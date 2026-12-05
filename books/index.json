@@ -1,15 +1,15 @@
 {
  "format": "dangwonhwa-books",
  "version": 1,
- "generatedAt": "2026-12-05T07:30:00.000Z",
+ "generatedAt": "2026-12-05T13:12:46.003Z",
  "source": {
   "fileName": "dangwonhwa-note-selective-backup.json",
   "sha256": "4990fe0965703f7cfdeef55cbae40bf00e5d596e7c46222328936f5750a417b5",
   "createdAt": "2026-12-03T23:25:08.999Z",
   "appVersion": "1.6.42"
  },
- "bookCount": 110,
- "totalBytes": 43787804,
+ "bookCount": 116,
+ "totalBytes": 47213485,
  "books": [
   {
    "id": "std-1796313208135019",
@@ -1550,6 +1550,102 @@
    "createdAt": "2026-12-05T00:00:00.000Z",
    "updatedAt": "2026-12-05T07:00:00.000Z",
    "sizeBytes": 3323523
+  },
+  {
+   "id": "final-realestate-sf15",
+   "title": "[파이널북] 스터디파이터 1.5차 부동산학원론 문제집",
+   "fileName": "스터디파이터_1.5차 부동산학원론_문제집 [업데이트일_250406].pdf",
+   "subjectId": "realestate",
+   "pageCount": 480,
+   "questionCount": 1228,
+   "withAnswer": 1227,
+   "withExplanation": 1044,
+   "theoryBlockCount": 47,
+   "createdAt": "2026-12-05T21:30:00.000Z",
+   "updatedAt": "2026-12-05T21:30:00.000Z",
+   "sizeBytes": 1127672,
+   "finalBook": true,
+   "finalOrder": 1
+  },
+  {
+   "id": "final-acc-2026-1-24",
+   "title": "[파이널북] 26년도 재무회계 1~24장 통합본",
+   "fileName": "회계_26년도_개정판_1-24장_최종_피클.pdf",
+   "subjectId": "accounting",
+   "pageCount": 361,
+   "questionCount": 589,
+   "withAnswer": 589,
+   "withExplanation": 589,
+   "theoryBlockCount": 53,
+   "createdAt": "2026-12-05T21:40:00.000Z",
+   "updatedAt": "2026-12-05T21:40:00.000Z",
+   "sizeBytes": 1110655,
+   "finalBook": true,
+   "finalOrder": 2
+  },
+  {
+   "id": "final-acc1-obj",
+   "title": "[파이널북] 재무회계1 객관식",
+   "fileName": "재무회계1_객관식 [250908].pdf",
+   "subjectId": "accounting",
+   "pageCount": 313,
+   "questionCount": 386,
+   "withAnswer": 381,
+   "withExplanation": 386,
+   "theoryBlockCount": 28,
+   "createdAt": "2026-12-05T21:30:00.000Z",
+   "updatedAt": "2026-12-05T21:30:00.000Z",
+   "sizeBytes": 652013,
+   "finalBook": true,
+   "finalOrder": 3
+  },
+  {
+   "id": "final-acc1-adv",
+   "title": "[파이널북] 재무회계1 심화객관식",
+   "fileName": "재무회계1_심화객관식 [250907].pdf",
+   "subjectId": "accounting",
+   "pageCount": 137,
+   "questionCount": 176,
+   "withAnswer": 175,
+   "withExplanation": 176,
+   "theoryBlockCount": 0,
+   "createdAt": "2026-12-05T21:30:00.000Z",
+   "updatedAt": "2026-12-05T21:30:00.000Z",
+   "sizeBytes": 266036,
+   "finalBook": true,
+   "finalOrder": 4
+  },
+  {
+   "id": "final-acc2-basic",
+   "title": "[파이널북] 재무회계2 기본문제집",
+   "fileName": "재무회계2 기본문제집 [업데이트일_26.03.14].pdf",
+   "subjectId": "accounting",
+   "pageCount": 64,
+   "questionCount": 94,
+   "withAnswer": 94,
+   "withExplanation": 94,
+   "theoryBlockCount": 0,
+   "createdAt": "2026-12-05T21:30:00.000Z",
+   "updatedAt": "2026-12-05T21:30:00.000Z",
+   "sizeBytes": 132494,
+   "finalBook": true,
+   "finalOrder": 5
+  },
+  {
+   "id": "final-econ-high100",
+   "title": "[파이널북] 경제학 고난도 100선",
+   "fileName": "경제학_고난도_100선_최종_피클.pdf",
+   "subjectId": "econ",
+   "pageCount": 102,
+   "questionCount": 100,
+   "withAnswer": 99,
+   "withExplanation": 100,
+   "theoryBlockCount": 0,
+   "createdAt": "2026-12-05T21:45:00",
+   "updatedAt": "2026-12-05T21:45:00",
+   "sizeBytes": 136811,
+   "finalBook": true,
+   "finalOrder": 6
   }
  ],
  "added": [
@@ -1570,6 +1666,42 @@
    "title": "회계학_1차_통합단권화_문제해설집(피클) (표준1)",
    "from": "회계학 1차 통합단권화 문제해설집(피클) PDF(998쪽) — 재무회계 1,258문 + 원가관리회계 557문",
    "addedAt": "2026-12-05T07:30:00.000Z"
+  },
+  {
+   "id": "final-realestate-sf15",
+   "title": "[파이널북] 스터디파이터 1.5차 부동산학원론 문제집",
+   "from": "스터디파이터 1.5차 부동산학원론 문제집 PDF — 5지선다·O/X 지문 원문 그대로",
+   "addedAt": "2026-12-05T13:12:46.003Z"
+  },
+  {
+   "id": "final-acc-2026-1-24",
+   "title": "[파이널북] 26년도 재무회계 1~24장 통합본",
+   "from": "26년도 개정판 재무회계 1~15장·16~24장 문제·해설 PDF 통합",
+   "addedAt": "2026-12-05T13:12:46.003Z"
+  },
+  {
+   "id": "final-acc1-obj",
+   "title": "[파이널북] 재무회계1 객관식",
+   "from": "재무회계1 객관식 [250908] PDF",
+   "addedAt": "2026-12-05T13:12:46.003Z"
+  },
+  {
+   "id": "final-acc1-adv",
+   "title": "[파이널북] 재무회계1 심화객관식",
+   "from": "재무회계1 심화객관식 [250907] PDF",
+   "addedAt": "2026-12-05T13:12:46.003Z"
+  },
+  {
+   "id": "final-acc2-basic",
+   "title": "[파이널북] 재무회계2 기본문제집",
+   "from": "재무회계2 기본문제집 [업데이트일_26.03.14] PDF",
+   "addedAt": "2026-12-05T13:12:46.003Z"
+  },
+  {
+   "id": "final-econ-high100",
+   "title": "[파이널북] 경제학 고난도 100선",
+   "from": "경제학 고난도 100선 문제·답안 PDF",
+   "addedAt": "2026-12-05T13:12:46.003Z"
   }
  ]
 }

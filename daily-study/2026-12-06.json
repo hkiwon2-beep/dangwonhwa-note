@@ -47,7 +47,7 @@
       "startPage": 7,
       "endPage": 20,
       "unit": "미시 01 경제학의 기초 — 32문 (생산가능곡선·기회비용, 유량과 저량, 자동안정화장치)",
-      "minutes": 60
+      "minutes": 45
     },
     {
       "category": "문풀",
@@ -56,8 +56,8 @@
       "driveUrl": "https://drive.google.com/file/d/1bPa68Adw4-cUhyXOk5JZW_aGSMb1R49Q/view",
       "startPage": 102,
       "endPage": 158,
-      "unit": "제8장 재고자산 + 제11장 충당부채(286~301쪽) 오답 20문 재현 — 40분 타이머 뒤 이번 주 오답 정리",
-      "minutes": 60
+      "unit": "제8장 재고자산 + 제11장 충당부채(286~301쪽) 오답 20문 재현 — 40분 타이머",
+      "minutes": 45
     },
     {
       "category": "마무리",
@@ -66,8 +66,8 @@
       "driveUrl": "https://drive.google.com/file/d/1APJJr4Z-cQC0USY0DvDJY8ME9TN2jJ8W/view",
       "startPage": 30,
       "endPage": 60,
-      "unit": "오답노트 첫 장 열기 + W1(12/7~13) 분량 펼쳐 두기 — 민법 제2장 자연인 p30~60, 감관법 문제·해설 p14~19",
-      "minutes": 30
+      "unit": "이번 주 틀린 것(민법 제1장·회계) 다시 풀기 + 오답노트 첫 장 열기, W1(12/7~13) 분량 펼쳐 두기 — 민법 제2장 자연인 p30~60",
+      "minutes": 60
     }
   ]
 }

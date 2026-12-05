@@ -12,7 +12,8 @@
     {
       "category": "아침",
       "subject": "5과목",
-      "bookTitle": "📝 오늘의 10문제 (26.12.05)",
+      "bookTitle": "261205_감정평가사_오늘의10문제_피클",
+      "driveUrl": "https://drive.google.com/file/d/1d6DrY2i7laYA9zSXCyAUvBK_TJqA25CU/view",
       "startPage": 1,
       "endPage": 7,
       "unit": "06:30~07:00 — 오늘의 10문제 풀고 채점 (회계2·민법2·감관법2·부동산학2·경제2)",
@@ -61,10 +62,11 @@
     {
       "category": "마무리",
       "subject": "5과목",
-      "bookTitle": "📝 오늘의 10문제 (26.12.05)",
+      "bookTitle": "261205_감정평가사_오늘의10문제_피클",
+      "driveUrl": "https://drive.google.com/file/d/1d6DrY2i7laYA9zSXCyAUvBK_TJqA25CU/view",
       "startPage": 1,
       "endPage": 7,
-      "unit": "이번 주 틀린 문제 다시 풀기 + 오답노트 한 줄, 내일(12/6) 분량 확인",
+      "unit": "이번 주 틀린 문제 다시 풀기(4·7·8번 복습) + 오답노트 한 줄, 내일(12/6) 분량 확인",
       "minutes": 60
     }
   ]

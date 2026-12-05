@@ -1,10 +1,10 @@
 {
   "format": "dangwonhwa-daily-study",
   "formatVersion": 1,
-  "date": "2026-12-05",
-  "title": "감정평가사 1차 · D-119 토요일 6시간",
-  "subtitle": "W0 마무리 — 감관법 국토계획법 → 민법 제1장 서론 → 부동산학·회계 문풀 → 오답 정리",
-  "dDay": "D-119",
+  "date": "2026-12-06",
+  "title": "감정평가사 1차 · D-118 일요일 6시간",
+  "subtitle": "W0 마무리(일요일) — 감관법 국토계획법 숫자·기간 표 → 민법 제1장 → 경제 미시 01 → 회계 오답 재현 → W1 예습",
+  "dDay": "D-118",
   "dayType": "weekend",
   "totalHours": 6,
   "roundLabel": "1회독 · W0",
@@ -12,11 +12,11 @@
     {
       "category": "아침",
       "subject": "5과목",
-      "bookTitle": "261205_감정평가사_오늘의10문제_피클",
-      "driveUrl": "https://drive.google.com/file/d/1d6DrY2i7laYA9zSXCyAUvBK_TJqA25CU/view",
+      "bookTitle": "261206_감정평가사_오늘의10문제_피클",
+      "driveUrl": "https://drive.google.com/file/d/1FDIA3opAvwhdCUPLUpp9hyFds0on3xO7/view",
       "startPage": 1,
       "endPage": 7,
-      "unit": "06:30~07:00 — 오늘의 10문제 풀고 채점 (회계2·민법2·감관법2·부동산학2·경제2)",
+      "unit": "06:30~07:00 — 오늘의 10문제 풀고 채점 (회계2·민법2·감관법2·부동산학2·경제2 · 06:30 해설 수정본)",
       "minutes": 30
     },
     {
@@ -26,48 +26,48 @@
       "driveUrl": "https://drive.google.com/file/d/1TSiVbPRHyY3iYo4ABgZfwy8Q6PPs5_IF/view",
       "startPage": 8,
       "endPage": 14,
-      "unit": "국토계획법 이론·핵심요약 — 숫자·기간은 표로 옮겨 적기",
+      "unit": "국토계획법 이론·핵심요약 — 숫자·기간 표 완성하고 소리 내어 확인(용도지역·지구·개발행위)",
       "minutes": 75
     },
     {
       "category": "주력",
       "subject": "민법",
-      "bookTitle": "민법_진정한통합문제집_피클",
+      "bookTitle": "민법 진정한 통합문제집(피클) (표준1)",
       "driveUrl": "https://drive.google.com/file/d/1APJJr4Z-cQC0USY0DvDJY8ME9TN2jJ8W/view",
       "startPage": 5,
       "endPage": 29,
-      "unit": "제1장 서론 — 45문 + 김지원 OX 104지문",
+      "unit": "제1장 서론 — 45문 + 김지원 OX 104지문 2회독(틀린 지문만 표시)",
       "minutes": 105
     },
     {
       "category": "문풀",
-      "subject": "부동산학원론",
-      "bookTitle": "학원론 기본 이론 통합",
-      "driveUrl": "https://drive.google.com/file/d/1YVZXPyQdTSGNI7ai0qW4ebJokKOmfD_E/view",
-      "startPage": 1,
-      "endPage": 26,
-      "unit": "제1~5장 — 부동산학 서설·개념·분류·특성·속성",
-      "minutes": 40
+      "subject": "경제학",
+      "bookTitle": "경제학_1차_통합단권화_문제해설집(피클)",
+      "driveUrl": "https://drive.google.com/file/d/1hnHkQ9EZ4VvjxafQtGcsjW3IltJpsFLN/view",
+      "startPage": 7,
+      "endPage": 20,
+      "unit": "미시 01 경제학의 기초 — 32문 (생산가능곡선·기회비용, 유량과 저량, 자동안정화장치)",
+      "minutes": 60
     },
     {
       "category": "문풀",
       "subject": "회계학",
-      "bookTitle": "회계학_1차_통합단권화_문제해설집(피클)",
+      "bookTitle": "회계학_1차_통합단권화_문제해설집(피클) (표준1)",
       "driveUrl": "https://drive.google.com/file/d/1bPa68Adw4-cUhyXOk5JZW_aGSMb1R49Q/view",
       "startPage": 102,
       "endPage": 158,
-      "unit": "제8장 재고자산 오답 + 제11장 충당부채(286~301쪽) — 20문 40분 타이머",
-      "minutes": 50
+      "unit": "제8장 재고자산 + 제11장 충당부채(286~301쪽) 오답 20문 재현 — 40분 타이머 뒤 이번 주 오답 정리",
+      "minutes": 60
     },
     {
       "category": "마무리",
-      "subject": "5과목",
-      "bookTitle": "261205_감정평가사_오늘의10문제_피클",
-      "driveUrl": "https://drive.google.com/file/d/1d6DrY2i7laYA9zSXCyAUvBK_TJqA25CU/view",
-      "startPage": 1,
-      "endPage": 7,
-      "unit": "이번 주 틀린 문제 다시 풀기(4·7·8번 복습) + 오답노트 한 줄, 내일(12/6) 분량 확인",
-      "minutes": 60
+      "subject": "민법",
+      "bookTitle": "민법 진정한 통합문제집(피클) (표준1)",
+      "driveUrl": "https://drive.google.com/file/d/1APJJr4Z-cQC0USY0DvDJY8ME9TN2jJ8W/view",
+      "startPage": 30,
+      "endPage": 60,
+      "unit": "오답노트 첫 장 열기 + W1(12/7~13) 분량 펼쳐 두기 — 민법 제2장 자연인 p30~60, 감관법 문제·해설 p14~19",
+      "minutes": 30
     }
   ]
 }

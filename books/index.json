@@ -1,15 +1,15 @@
 {
  "format": "dangwonhwa-books",
  "version": 1,
- "generatedAt": "2026-12-05T13:12:46.003Z",
+ "generatedAt": "2026-12-05T16:25:25.394Z",
  "source": {
   "fileName": "dangwonhwa-note-selective-backup.json",
   "sha256": "4990fe0965703f7cfdeef55cbae40bf00e5d596e7c46222328936f5750a417b5",
   "createdAt": "2026-12-03T23:25:08.999Z",
   "appVersion": "1.6.42"
  },
- "bookCount": 116,
- "totalBytes": 47213485,
+ "bookCount": 118,
+ "totalBytes": 51085236,
  "books": [
   {
    "id": "std-1796313208135019",
@@ -1646,6 +1646,38 @@
    "sizeBytes": 136811,
    "finalBook": true,
    "finalOrder": 6
+  },
+  {
+   "id": "final-econ-easy-merged",
+   "title": "[파이널북] 가장 쉬운 경제학 3종 통폐합",
+   "fileName": "스터디파이터_가장쉬운경제학_기출통합_최종_피클.pdf",
+   "subjectId": "econ",
+   "pageCount": 1029,
+   "questionCount": 2338,
+   "withAnswer": 2156,
+   "withExplanation": 2190,
+   "theoryBlockCount": 0,
+   "createdAt": "2026-12-05T00:00:00.000Z",
+   "updatedAt": "2026-12-05T00:00:00.000Z",
+   "sizeBytes": 2770670,
+   "finalBook": true,
+   "finalOrder": 7
+  },
+  {
+   "id": "std-1796487157060",
+   "title": "[파이널북] 민법 문풀 + 김지원 객관식 통합본",
+   "fileName": "민법_문풀_통합_김지원_중복정리_피클.pdf",
+   "subjectId": "civil",
+   "pageCount": 189,
+   "questionCount": 771,
+   "withAnswer": 771,
+   "withExplanation": 771,
+   "theoryBlockCount": 0,
+   "createdAt": "2026-12-05T16:12:37.055Z",
+   "updatedAt": "2026-12-05T16:12:37.055Z",
+   "sizeBytes": 1101081,
+   "finalBook": true,
+   "finalOrder": 8
   }
  ],
  "added": [
@@ -1702,6 +1734,18 @@
    "title": "[파이널북] 경제학 고난도 100선",
    "from": "경제학 고난도 100선 문제·답안 PDF",
    "addedAt": "2026-12-05T13:12:46.003Z"
+  },
+  {
+   "id": "final-econ-easy-merged",
+   "title": "[파이널북] 가장 쉬운 경제학 3종 통폐합",
+   "from": "스터디파이터 가장 쉬운 경제학 3종 통폐합 — 기본서·기출(2018-2021)·기출통합(2018~2024) 논점별 병합, 중복 제거(2,338문항·113논점)",
+   "addedAt": "2026-12-05T16:25:25.394Z"
+  },
+  {
+   "id": "std-1796487157060",
+   "title": "[파이널북] 민법 문풀 + 김지원 객관식 통합본",
+   "from": "민법 문풀 통합(1·2권) + 김지원 객관식 중복 정리 통합 — 771문항, 정답·해설 771/771",
+   "addedAt": "2026-12-05T16:25:25.394Z"
   }
  ]
 }

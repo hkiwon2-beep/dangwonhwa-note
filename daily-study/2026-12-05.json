@@ -1,0 +1,50 @@
+{
+  "format": "dangwonhwa-daily-study",
+  "formatVersion": 1,
+  "date": "2026-12-05",
+  "title": "감정평가사 1차 · 120일 필승 플랜",
+  "subtitle": "1회독 첫 주말 · 주력 → 문풀 → 마무리 순서로 6시간",
+  "dDay": "D-119",
+  "dayType": "weekend",
+  "totalHours": 6,
+  "roundLabel": "1회독 · W0",
+  "items": [
+    {
+      "category": "주력",
+      "subject": "회계학",
+      "bookTitle": "단권화_앱_시험출력_회계학_기출+해설",
+      "startPage": 8,
+      "endPage": 14,
+      "unit": "02. 재무제표 표시 · 공정가치 서열체계 — 문항 8~14쪽 개념 잡고 바로 풀기",
+      "minutes": 110
+    },
+    {
+      "category": "문풀",
+      "subject": "민법",
+      "bookTitle": "민법 이론+대표문제 26.11.30",
+      "startPage": 30,
+      "endPage": 45,
+      "unit": "채권총론 · 채권의 목적과 효과 — 대표문제 30~45쪽 풀이",
+      "minutes": 100
+    },
+    {
+      "category": "주력",
+      "subject": "부동산학원론",
+      "bookTitle": "부동산학원론 4종 통합 (표준1)",
+      "driveUrl": "https://drive.google.com/drive/folders/1MDpQGUwTUtTNhmbtz3YpnRgKuV7aQxmp",
+      "startPage": 12,
+      "endPage": 20,
+      "unit": "부동산 시장과 수요·공급 — 그래프 3개 직접 그려 보기",
+      "minutes": 80
+    },
+    {
+      "category": "마무리",
+      "subject": "경제학",
+      "bookTitle": "경제학 기출 33회",
+      "startPage": 1,
+      "endPage": 10,
+      "unit": "어제 틀린 문항 복습 + 오답함 정리",
+      "minutes": 70
+    }
+  ]
+}

@@ -1,15 +1,15 @@
 {
  "format": "dangwonhwa-books",
  "version": 1,
- "generatedAt": "2026-12-05T05:35:21.637Z",
+ "generatedAt": "2026-12-05T07:06:33.045Z",
  "source": {
   "fileName": "dangwonhwa-note-selective-backup.json",
   "sha256": "4990fe0965703f7cfdeef55cbae40bf00e5d596e7c46222328936f5750a417b5",
   "createdAt": "2026-12-03T23:25:08.999Z",
   "appVersion": "1.6.42"
  },
- "bookCount": 107,
- "totalBytes": 37176949,
+ "bookCount": 108,
+ "totalBytes": 38228461,
  "books": [
   {
    "id": "std-1796313208135019",
@@ -290,6 +290,20 @@
    "createdAt": "2026-12-03T16:01:42.580Z",
    "updatedAt": "2026-12-03T16:01:42.580Z",
    "sizeBytes": 191050
+  },
+  {
+   "id": "std-minbeop-ox",
+   "title": "민법 OX 문제 피클 통합 (표준1)",
+   "fileName": "민법 OX 문제 피클 통합.pdf",
+   "subjectId": "civil",
+   "pageCount": 208,
+   "questionCount": 2208,
+   "withAnswer": 1744,
+   "withExplanation": 966,
+   "theoryBlockCount": 0,
+   "createdAt": "2026-12-05T07:06:33.045Z",
+   "updatedAt": "2026-12-05T07:06:33.045Z",
+   "sizeBytes": 1051512
   },
   {
    "id": "std-1796313210641020",
@@ -1508,6 +1522,14 @@
    "createdAt": "2026-12-03T23:15:57.335Z",
    "updatedAt": "2026-12-03T23:22:41.526Z",
    "sizeBytes": 552584
+  }
+ ],
+ "added": [
+  {
+   "id": "std-minbeop-ox",
+   "title": "민법 OX 문제 피클 통합 (표준1)",
+   "from": "민법 OX 문제 피클 통합 — 감평사 민법 OX 문제 PDF · 물권 지문정리 HWP · 민법 OX 문제 최종확인 DOCX 2종 병합(2,208문)",
+   "addedAt": "2026-12-05T07:06:33.045Z"
   }
  ]
 }

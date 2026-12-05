@@ -1,15 +1,15 @@
 {
  "format": "dangwonhwa-books",
  "version": 1,
- "generatedAt": "2026-12-05T07:06:33.045Z",
+ "generatedAt": "2026-12-05T07:30:00.000Z",
  "source": {
   "fileName": "dangwonhwa-note-selective-backup.json",
   "sha256": "4990fe0965703f7cfdeef55cbae40bf00e5d596e7c46222328936f5750a417b5",
   "createdAt": "2026-12-03T23:25:08.999Z",
   "appVersion": "1.6.42"
  },
- "bookCount": 108,
- "totalBytes": 38228461,
+ "bookCount": 110,
+ "totalBytes": 42844927,
  "books": [
   {
    "id": "std-1796313208135019",
@@ -306,6 +306,20 @@
    "sizeBytes": 1051512
   },
   {
+   "id": "std-1796461800002",
+   "title": "민법 진정한 통합문제집(피클) (표준1)",
+   "fileName": "민법_진정한통합문제집_피클.pdf",
+   "subjectId": "civil",
+   "pageCount": 368,
+   "questionCount": 1879,
+   "withAnswer": 1791,
+   "withExplanation": 1394,
+   "theoryBlockCount": 0,
+   "createdAt": "2026-11-29T04:25:37.934Z",
+   "updatedAt": "2026-12-05T07:00:00.000Z",
+   "sizeBytes": 2351303
+  },
+  {
    "id": "std-1796313210641020",
    "title": "2022 중개사 공법 문제집 (표준1)",
    "fileName": "2022 중개사 공법 문제집.pdf",
@@ -549,13 +563,13 @@
    "fileName": "공법·감관법_1차_통합단권화_문제해설집(피클).pdf",
    "subjectId": "law",
    "pageCount": 654,
-   "questionCount": 1199,
-   "withAnswer": 915,
-   "withExplanation": 682,
+   "questionCount": 541,
+   "withAnswer": 517,
+   "withExplanation": 278,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-01T06:19:59.730Z",
-   "updatedAt": "2026-12-03T16:05:27.277Z",
-   "sizeBytes": 1877920
+   "updatedAt": "2026-12-05T07:00:00.000Z",
+   "sizeBytes": 935043
   },
   {
    "id": "std-1796313439734172",
@@ -871,13 +885,13 @@
    "fileName": "부동산 학원론 통합 1-31강.pdf",
    "subjectId": "realestate",
    "pageCount": 275,
-   "questionCount": 116,
-   "withAnswer": 114,
-   "withExplanation": 115,
-   "theoryBlockCount": 192,
+   "questionCount": 194,
+   "withAnswer": 194,
+   "withExplanation": 194,
+   "theoryBlockCount": 155,
    "createdAt": "2026-12-03T15:58:30.262Z",
-   "updatedAt": "2026-12-03T15:58:30.262Z",
-   "sizeBytes": 823178
+   "updatedAt": "2026-12-05T07:00:00.000Z",
+   "sizeBytes": 650221
   },
   {
    "id": "std-1796313519266207",
@@ -1333,13 +1347,13 @@
    "fileName": "원가 객관식 문제.pdf",
    "subjectId": "accounting",
    "pageCount": 87,
-   "questionCount": 45,
-   "withAnswer": 44,
-   "withExplanation": 45,
+   "questionCount": 139,
+   "withAnswer": 139,
+   "withExplanation": 139,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-03T16:01:14.114Z",
-   "updatedAt": "2026-12-03T16:01:14.114Z",
-   "sizeBytes": 154304
+   "updatedAt": "2026-12-05T07:00:00.000Z",
+   "sizeBytes": 211778
   },
   {
    "id": "std-1796313675072267",
@@ -1522,6 +1536,20 @@
    "createdAt": "2026-12-03T23:15:57.335Z",
    "updatedAt": "2026-12-03T23:22:41.526Z",
    "sizeBytes": 552584
+  },
+  {
+   "id": "std-1796461800001",
+   "title": "회계학_1차_통합단권화_문제해설집(피클) (표준1)",
+   "fileName": "회계학_1차_통합단권화_문제해설집(피클).pdf",
+   "subjectId": "accounting",
+   "pageCount": 998,
+   "questionCount": 1815,
+   "withAnswer": 1810,
+   "withExplanation": 1815,
+   "theoryBlockCount": 0,
+   "createdAt": "2026-12-05T00:00:00.000Z",
+   "updatedAt": "2026-12-05T07:00:00.000Z",
+   "sizeBytes": 3323523
   }
  ],
  "added": [
@@ -1530,6 +1558,18 @@
    "title": "민법 OX 문제 피클 통합 (표준1)",
    "from": "민법 OX 문제 피클 통합 — 감평사 민법 OX 문제 PDF · 물권 지문정리 HWP · 민법 OX 문제 최종확인 DOCX 2종 병합(2,208문)",
    "addedAt": "2026-12-05T07:06:33.045Z"
+  },
+  {
+   "id": "std-1796461800002",
+   "title": "민법 진정한 통합문제집(피클) (표준1)",
+   "from": "민법 진정한 통합문제집(피클) PDF(368쪽) — 스터디파이터 5지선다 959문 + 김지원 OX 920지문, 원문 정답·해설 블록 그대로",
+   "addedAt": "2026-12-05T07:30:00.000Z"
+  },
+  {
+   "id": "std-1796461800001",
+   "title": "회계학_1차_통합단권화_문제해설집(피클) (표준1)",
+   "from": "회계학 1차 통합단권화 문제해설집(피클) PDF(998쪽) — 재무회계 1,258문 + 원가관리회계 557문",
+   "addedAt": "2026-12-05T07:30:00.000Z"
   }
  ]
 }

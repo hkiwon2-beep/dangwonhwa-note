@@ -9,7 +9,7 @@
   "appVersion": "1.6.42"
  },
  "bookCount": 110,
- "totalBytes": 42844927,
+ "totalBytes": 43787804,
  "books": [
   {
    "id": "std-1796313208135019",
@@ -563,13 +563,13 @@
    "fileName": "공법·감관법_1차_통합단권화_문제해설집(피클).pdf",
    "subjectId": "law",
    "pageCount": 654,
-   "questionCount": 541,
-   "withAnswer": 517,
-   "withExplanation": 278,
+   "questionCount": 1199,
+   "withAnswer": 915,
+   "withExplanation": 682,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-01T06:19:59.730Z",
-   "updatedAt": "2026-12-05T07:00:00.000Z",
-   "sizeBytes": 935043
+   "updatedAt": "2026-12-03T16:05:27.277Z",
+   "sizeBytes": 1877920
   },
   {
    "id": "std-1796313439734172",

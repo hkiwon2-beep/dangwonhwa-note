@@ -1,15 +1,15 @@
 {
  "format": "dangwonhwa-books",
  "version": 1,
- "generatedAt": "2026-12-06T19:59:38.000Z",
+ "generatedAt": "2026-12-07T22:20:00.000Z",
  "source": {
   "fileName": "dangwonhwa-note-selective-backup.json",
   "sha256": "4990fe0965703f7cfdeef55cbae40bf00e5d596e7c46222328936f5750a417b5",
   "createdAt": "2026-12-03T23:25:08.999Z",
   "appVersion": "1.6.42"
  },
- "bookCount": 92,
- "totalBytes": 48150475,
+ "bookCount": 91,
+ "totalBytes": 46755510,
  "books": [
   {
    "id": "std-minbeop-past-merged",
@@ -1162,20 +1162,6 @@
    "sizeBytes": 422088
   },
   {
-   "id": "std-re1031-merged-0001",
-   "title": "부동산학원론 스피기준 1,029문 통합문제집(피클)",
-   "fileName": "부동산학원론_스피기준_1031문_통합문제집_피클.pdf",
-   "subjectId": "realestate",
-   "pageCount": 568,
-   "questionCount": 1029,
-   "withAnswer": 1028,
-   "withExplanation": 999,
-   "theoryBlockCount": 0,
-   "createdAt": "2026-12-06T01:59:18.000Z",
-   "updatedAt": "2026-12-06T02:30:00.000Z",
-   "sizeBytes": 1397328
-  },
-  {
    "id": "std-accounting-sf-8y-2018-2025",
    "title": "감정평가사 회계학 기출 8개년(스터디파이터) 문제·풀이·정답 통합 (표준1)",
    "fileName": "회계학 기출 8개년_문제답_스터디파이터_피클.pdf",
@@ -1281,11 +1267,11 @@
    "pageCount": 319,
    "questionCount": 265,
    "withAnswer": 265,
-   "withExplanation": 153,
+   "withExplanation": 174,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-07T01:40:00.000Z",
-   "updatedAt": "2026-12-07T01:40:00.000Z",
-   "sizeBytes": 256824
+   "updatedAt": "2026-12-07T21:45:00.000Z",
+   "sizeBytes": 257972
   },
   {
    "id": "theory-econ-hangwon-sd",
@@ -1298,8 +1284,8 @@
    "withExplanation": 0,
    "theoryBlockCount": 3020,
    "createdAt": "2026-12-07T04:30:00.000Z",
-   "updatedAt": "2026-12-07T04:30:00.000Z",
-   "sizeBytes": 1248195
+   "updatedAt": "2026-12-07T21:45:00.000Z",
+   "sizeBytes": 1247276
   },
   {
    "id": "bank-econ-hangwon-sd",
@@ -1312,8 +1298,8 @@
    "withExplanation": 443,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-07T04:30:00.000Z",
-   "updatedAt": "2026-12-07T04:30:00.000Z",
-   "sizeBytes": 598209
+   "updatedAt": "2026-12-07T21:45:00.000Z",
+   "sizeBytes": 600343
   }
  ],
  "added": [

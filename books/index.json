@@ -1,15 +1,15 @@
 {
  "format": "dangwonhwa-books",
  "version": 1,
- "generatedAt": "2026-12-07T03:40:00.000Z",
+ "generatedAt": "2026-12-07T04:30:00.000Z",
  "source": {
   "fileName": "dangwonhwa-note-selective-backup.json",
   "sha256": "4990fe0965703f7cfdeef55cbae40bf00e5d596e7c46222328936f5750a417b5",
   "createdAt": "2026-12-03T23:25:08.999Z",
   "appVersion": "1.6.42"
  },
- "bookCount": 90,
- "totalBytes": 46304065,
+ "bookCount": 92,
+ "totalBytes": 48150469,
  "books": [
   {
    "id": "std-minbeop-past-merged",
@@ -1286,6 +1286,34 @@
    "createdAt": "2026-12-07T01:40:00.000Z",
    "updatedAt": "2026-12-07T01:40:00.000Z",
    "sizeBytes": 256824
+  },
+  {
+   "id": "theory-econ-hangwon-sd",
+   "title": "한권 경제학 이론 (미시 10장 + 거시 9장 + 국제 2장)",
+   "fileName": "한권_경제학_시대에듀_스터디파이터_피클.pdf",
+   "subjectId": "econ",
+   "pageCount": 477,
+   "questionCount": 0,
+   "withAnswer": 0,
+   "withExplanation": 0,
+   "theoryBlockCount": 3020,
+   "createdAt": "2026-12-07T04:30:00.000Z",
+   "updatedAt": "2026-12-07T04:30:00.000Z",
+   "sizeBytes": 1248195
+  },
+  {
+   "id": "bank-econ-hangwon-sd",
+   "title": "한권 경제학 문제 (확인학습 443)",
+   "fileName": "한권_경제학_시대에듀_스터디파이터_피클.pdf",
+   "subjectId": "econ",
+   "pageCount": 477,
+   "questionCount": 443,
+   "withAnswer": 443,
+   "withExplanation": 443,
+   "theoryBlockCount": 0,
+   "createdAt": "2026-12-07T04:30:00.000Z",
+   "updatedAt": "2026-12-07T04:30:00.000Z",
+   "sizeBytes": 598209
   }
  ],
  "added": [
@@ -1426,6 +1454,18 @@
    "title": "SD 경제학원론 기본서 이론 (미시 10장 + 거시 9장 + 국제 2장)",
    "from": "SD 경제학원론 기본서 ② 이론 — 미시 10장 + 거시 9장 + 국제 2장 = 252블록 21단원 · 블록 id = sectionKey(문제의 theorySectionKey와 1:1, 462/462) · page·pageEnd를 385쪽 재조판 PDF 쪽번호로 맞춤 · 문항 0인 이론 전용 책",
    "addedAt": "2026-12-07T03:40:00+09:00"
+  },
+  {
+   "id": "theory-econ-hangwon-sd",
+   "title": "한권 경제학 이론 (미시 10장 + 거시 9장 + 국제 2장)",
+   "from": "한권 경제학(시대에듀) ① 이론 — 미시 10장 + 거시 9장 + 국제 2장 = 3,020블록 67절 21단원 · 블록 id는 원본 id 그대로(mic-ch01-s01-001 … int-ch02-s04-1602, 중복 0) · 1부 후반에서 원본에 있던 7블록(출제포인트 2·「1.」 항목 5)을 보완 · 문항 0인 이론 전용 책 · 쪽번호 477쪽 원본 책 기준 6~467",
+   "addedAt": "2026-12-07T04:30:00+09:00"
+  },
+  {
+   "id": "bank-econ-hangwon-sd",
+   "title": "한권 경제학 문제 (확인학습 443)",
+   "from": "한권 경제학(시대에듀) ② 확인학습문제 — 443문항(미시 1부 전반 118 + 1부 후반 102 + 2부 거시·국제 223, 21단원) · 선지 5개·정답·해설 443/443 · 테두리 상자 <보기>(ㄱ~ㄹ) 86문항 · 미시 1부는 OCR·육안 보정, 2부는 육안 판독 · 문항마다 theoryBookId·theorySectionKey로 이론 블록 443/443 연결(그 절 첫 블록) · 원문 「모두 정답」 1건(2부 5장 06번)은 ①~⑤ 모두 정답으로 채점되게 표기",
+   "addedAt": "2026-12-07T04:30:00+09:00"
   }
  ]
 }

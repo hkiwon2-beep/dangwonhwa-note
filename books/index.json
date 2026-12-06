@@ -1,15 +1,15 @@
 {
  "format": "dangwonhwa-books",
  "version": 1,
- "generatedAt": "2026-12-06T07:00:00.000Z",
+ "generatedAt": "2026-12-06T07:52:00.000Z",
  "source": {
   "fileName": "dangwonhwa-note-selective-backup.json",
   "sha256": "4990fe0965703f7cfdeef55cbae40bf00e5d596e7c46222328936f5750a417b5",
   "createdAt": "2026-12-03T23:25:08.999Z",
   "appVersion": "1.6.42"
  },
- "bookCount": 82,
- "totalBytes": 39148031,
+ "bookCount": 84,
+ "totalBytes": 42054914,
  "books": [
   {
    "id": "std-1796313248621055",
@@ -1003,9 +1003,7 @@
    "theoryBlockCount": 47,
    "createdAt": "2026-12-05T21:30:00.000Z",
    "updatedAt": "2026-12-05T21:30:00.000Z",
-   "sizeBytes": 1127672,
-   "finalBook": true,
-   "finalOrder": 1
+   "sizeBytes": 1127672
   },
   {
    "id": "final-acc-2026-1-24",
@@ -1021,7 +1019,7 @@
    "updatedAt": "2026-12-05T21:40:00.000Z",
    "sizeBytes": 1110655,
    "finalBook": true,
-   "finalOrder": 2
+   "finalOrder": 1
   },
   {
    "id": "final-acc1-obj",
@@ -1037,7 +1035,7 @@
    "updatedAt": "2026-12-05T21:30:00.000Z",
    "sizeBytes": 652013,
    "finalBook": true,
-   "finalOrder": 3
+   "finalOrder": 2
   },
   {
    "id": "final-acc1-adv",
@@ -1053,7 +1051,7 @@
    "updatedAt": "2026-12-05T21:30:00.000Z",
    "sizeBytes": 266036,
    "finalBook": true,
-   "finalOrder": 4
+   "finalOrder": 3
   },
   {
    "id": "final-acc2-basic",
@@ -1069,7 +1067,7 @@
    "updatedAt": "2026-12-05T21:30:00.000Z",
    "sizeBytes": 132494,
    "finalBook": true,
-   "finalOrder": 5
+   "finalOrder": 4
   },
   {
    "id": "final-econ-high100",
@@ -1085,7 +1083,7 @@
    "updatedAt": "2026-12-05T21:45:00",
    "sizeBytes": 136811,
    "finalBook": true,
-   "finalOrder": 6
+   "finalOrder": 5
   },
   {
    "id": "final-econ-easy-merged",
@@ -1101,7 +1099,7 @@
    "updatedAt": "2026-12-06T07:00:00.000Z",
    "sizeBytes": 2926423,
    "finalBook": true,
-   "finalOrder": 7
+   "finalOrder": 6
   },
   {
    "id": "std-1796487157060",
@@ -1117,7 +1115,7 @@
    "updatedAt": "2026-12-05T16:12:37.055Z",
    "sizeBytes": 1101081,
    "finalBook": true,
-   "finalOrder": 8
+   "finalOrder": 7
   },
   {
    "id": "final-acc-cost-2026",
@@ -1133,7 +1131,7 @@
    "updatedAt": "2026-12-06T09:30:00.000Z",
    "sizeBytes": 841463,
    "finalBook": true,
-   "finalOrder": 9
+   "finalOrder": 8
   },
   {
    "id": "std-1796488000001",
@@ -1176,6 +1174,34 @@
    "createdAt": "2026-12-06T11:07:07+09:00",
    "updatedAt": "2026-12-06T02:30:00.000Z",
    "sizeBytes": 551557
+  },
+  {
+   "id": "std-realestate-1421-merged",
+   "title": "부동산학원론 1,421문 통합문제집 — 스피기준 기출 1,029 + 스터디파이터 1.5차 워크북 OX 392(피클)",
+   "fileName": "부동산학원론_스피기준+스터디파이터1.5차_1421문_통합_피클.pdf",
+   "subjectId": "realestate",
+   "pageCount": 1048,
+   "questionCount": 1421,
+   "withAnswer": 1420,
+   "withExplanation": 1271,
+   "theoryBlockCount": 0,
+   "createdAt": "2026-12-06T06:40:00.000Z",
+   "updatedAt": "2026-12-06T06:40:00.000Z",
+   "sizeBytes": 1731060
+  },
+  {
+   "id": "std-minbeop-sidae-20231601",
+   "title": "민법 기출(시대에듀 1차 기출) 문제·정답 통합 (표준1)",
+   "fileName": "민법 기출(시대에듀_1차 기출)_문제답_통합.pdf",
+   "subjectId": "civil",
+   "pageCount": 444,
+   "questionCount": 400,
+   "withAnswer": 400,
+   "withExplanation": 400,
+   "theoryBlockCount": 0,
+   "createdAt": "2026-12-05T15:56:03.000Z",
+   "updatedAt": "2026-12-06T06:40:00.000Z",
+   "sizeBytes": 1175823
   }
  ],
  "added": [
@@ -1250,6 +1276,18 @@
    "title": "감관법·공법 통합단권화(피클) (표준1)",
    "from": "감관법_공법_통합단권화_피클 PDF(89쪽) — 감관법 1차·공인중개사 공법 통합단권화: 객관식 45 + OX 208 = 253문항(정답 253), 해설 109, 이론 블록 99",
    "addedAt": "2026-12-06T00:35:00.000Z"
+  },
+  {
+   "id": "std-realestate-1421-merged",
+   "title": "부동산학원론 1,421문 통합문제집 — 스피기준 기출 1,029 + 스터디파이터 1.5차 워크북 OX 392(피클)",
+   "from": "스피기준 기출 1,029 + 스터디파이터 1.5차 워크북 OX 392 — 원본 PDF 대조 복원 12문항·정답 정정 7문항, 24단원 구획(13단원 + 워크북 OX 11)",
+   "addedAt": "2026-12-06T07:52:00.000Z"
+  },
+  {
+   "id": "std-minbeop-sidae-20231601",
+   "title": "민법 기출(시대에듀 1차 기출) 문제·정답 통합 (표준1)",
+   "from": "시대에듀 민법 1차 기출 8회(2015~2022) + 최종모의 2회 = 400문항 — OCR 복구본, ㄱㄴㄷ·2단 선지 78문항 원본 PDF 대조 복구",
+   "addedAt": "2026-12-06T07:52:00.000Z"
   }
  ]
 }

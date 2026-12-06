@@ -8929,5 +8929,17 @@
  "readPages": 313,
  "looksScanned": false,
  "edited": 0,
- "kind": "theory"
+ "kind": "theory",
+ "inspection": {
+  "checkedAt": "2026-12-06",
+  "method": "원본 스캔(회계학 기본서 통합 565쪽) 텍스트층·이미지 대조",
+  "blocksTotal": 375,
+  "blocksFoundInSource": 294,
+  "blocksPartial": 29,
+  "blocksNotFound": 52,
+  "notes": [
+   "재무 17장 이론은 원문과 대조해 내용 일치를 확인했고, 「차입원가」처럼 원문에 있는 절이 통째로 빠진 곳이 있어 재조판 PDF에서는 원문 전체를 사용했다.",
+   "원가 9장·재무비율 절은 이미지 판독본이라 원문 스캔과 표본 대조했다."
+  ]
+ }
 }

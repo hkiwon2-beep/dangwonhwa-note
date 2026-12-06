@@ -1,7 +1,7 @@
 {
  "format": "dangwonhwa-books",
  "version": 1,
- "generatedAt": "2026-12-06T09:30:00.000Z",
+ "generatedAt": "2026-12-06T11:45:00.000Z",
  "source": {
   "fileName": "dangwonhwa-note-selective-backup.json",
   "sha256": "4990fe0965703f7cfdeef55cbae40bf00e5d596e7c46222328936f5750a417b5",
@@ -9,7 +9,7 @@
   "appVersion": "1.6.42"
  },
  "bookCount": 84,
- "totalBytes": 42482386,
+ "totalBytes": 42477165,
  "books": [
   {
    "id": "std-minbeop-past-merged",
@@ -1183,11 +1183,11 @@
    "pageCount": 565,
    "questionCount": 409,
    "withAnswer": 366,
-   "withExplanation": 384,
+   "withExplanation": 385,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-06T10:00:00.000Z",
    "updatedAt": "2026-12-06T10:00:00.000Z",
-   "sizeBytes": 696742
+   "sizeBytes": 690944
   },
   {
    "id": "theory-acc-basic-sd",
@@ -1201,7 +1201,7 @@
    "theoryBlockCount": 375,
    "createdAt": "2026-12-06T10:00:00.000Z",
    "updatedAt": "2026-12-06T10:00:00.000Z",
-   "sizeBytes": 475169
+   "sizeBytes": 475746
   }
  ],
  "added": [

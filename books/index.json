@@ -1,15 +1,15 @@
 {
  "format": "dangwonhwa-books",
  "version": 1,
- "generatedAt": "2026-12-06T01:20:00.000Z",
+ "generatedAt": "2026-12-06T02:30:00.000Z",
  "source": {
   "fileName": "dangwonhwa-note-selective-backup.json",
   "sha256": "4990fe0965703f7cfdeef55cbae40bf00e5d596e7c46222328936f5750a417b5",
   "createdAt": "2026-12-03T23:25:08.999Z",
   "appVersion": "1.6.42"
  },
- "bookCount": 80,
- "totalBytes": 38165198,
+ "bookCount": 82,
+ "totalBytes": 39132491,
  "books": [
   {
    "id": "std-1796313248621055",
@@ -451,13 +451,13 @@
    "fileName": "공법·감관법_1차_통합단권화_문제해설집(피클).pdf",
    "subjectId": "law",
    "pageCount": 654,
-   "questionCount": 1199,
-   "withAnswer": 915,
-   "withExplanation": 682,
+   "questionCount": 544,
+   "withAnswer": 525,
+   "withExplanation": 254,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-01T06:19:59.730Z",
-   "updatedAt": "2026-12-03T16:05:27.277Z",
-   "sizeBytes": 1877920
+   "updatedAt": "2026-12-06T02:30:00.000Z",
+   "sizeBytes": 756115
   },
   {
    "id": "std-1796313439734172",
@@ -1092,14 +1092,14 @@
    "title": "[파이널북] 가장 쉬운 경제학 3종 통폐합",
    "fileName": "스터디파이터_가장쉬운경제학_기출통합_최종_피클.pdf",
    "subjectId": "econ",
-   "pageCount": 1029,
-   "questionCount": 2338,
-   "withAnswer": 2156,
-   "withExplanation": 2190,
+   "pageCount": 905,
+   "questionCount": 2350,
+   "withAnswer": 2331,
+   "withExplanation": 2344,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-05T00:00:00.000Z",
-   "updatedAt": "2026-12-05T00:00:00.000Z",
-   "sizeBytes": 2770670,
+   "updatedAt": "2026-12-06T02:30:00.000Z",
+   "sizeBytes": 2910883,
    "finalBook": true,
    "finalOrder": 7
   },
@@ -1148,6 +1148,34 @@
    "createdAt": "2026-12-06T00:05:49Z",
    "updatedAt": "2026-12-06T00:05:49Z",
    "sizeBytes": 422088
+  },
+  {
+   "id": "std-re1031-merged-0001",
+   "title": "부동산학원론 스피기준 1,029문 통합문제집(피클)",
+   "fileName": "부동산학원론_스피기준_1031문_통합문제집_피클.pdf",
+   "subjectId": "realestate",
+   "pageCount": 568,
+   "questionCount": 1029,
+   "withAnswer": 1028,
+   "withExplanation": 999,
+   "theoryBlockCount": 0,
+   "createdAt": "2026-12-06T01:59:18.000Z",
+   "updatedAt": "2026-12-06T02:30:00.000Z",
+   "sizeBytes": 1397328
+  },
+  {
+   "id": "std-accounting-sf-8y-2018-2025",
+   "title": "감정평가사 회계학 기출 8개년(스터디파이터) 문제·풀이·정답 통합 (표준1)",
+   "fileName": "회계학 기출 8개년_문제답_스터디파이터_피클.pdf",
+   "subjectId": "accounting",
+   "pageCount": 221,
+   "questionCount": 320,
+   "withAnswer": 320,
+   "withExplanation": 320,
+   "theoryBlockCount": 0,
+   "createdAt": "2026-12-06T11:07:07+09:00",
+   "updatedAt": "2026-12-06T02:30:00.000Z",
+   "sizeBytes": 551557
   }
  ],
  "added": [

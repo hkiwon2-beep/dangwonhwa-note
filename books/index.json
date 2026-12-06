@@ -1,15 +1,15 @@
 {
  "format": "dangwonhwa-books",
  "version": 1,
- "generatedAt": "2026-12-06T00:03:29.000Z",
+ "generatedAt": "2026-12-06T00:35:00.000Z",
  "source": {
   "fileName": "dangwonhwa-note-selective-backup.json",
   "sha256": "4990fe0965703f7cfdeef55cbae40bf00e5d596e7c46222328936f5750a417b5",
   "createdAt": "2026-12-03T23:25:08.999Z",
   "appVersion": "1.6.42"
  },
- "bookCount": 119,
- "totalBytes": 51085236,
+ "bookCount": 120,
+ "totalBytes": 51507324,
  "books": [
   {
    "id": "std-1796313208135019",
@@ -1694,6 +1694,20 @@
    "sizeBytes": 841463,
    "finalBook": true,
    "finalOrder": 9
+  },
+  {
+   "id": "std-1796488000001",
+   "title": "감관법·공법 통합단권화(피클) (표준1)",
+   "fileName": "감관법_공법_통합단권화_피클.pdf",
+   "subjectId": "law",
+   "pageCount": 89,
+   "questionCount": 253,
+   "withAnswer": 253,
+   "withExplanation": 109,
+   "theoryBlockCount": 99,
+   "createdAt": "2026-12-06T00:05:49Z",
+   "updatedAt": "2026-12-06T00:05:49Z",
+   "sizeBytes": 422088
   }
  ],
  "added": [
@@ -1762,6 +1776,12 @@
    "title": "[파이널북] 민법 문풀 + 김지원 객관식 통합본",
    "from": "민법 문풀 통합(1·2권) + 김지원 객관식 중복 정리 통합 — 771문항, 정답·해설 771/771",
    "addedAt": "2026-12-05T16:25:25.394Z"
+  },
+  {
+   "id": "std-1796488000001",
+   "title": "감관법·공법 통합단권화(피클) (표준1)",
+   "from": "감관법_공법_통합단권화_피클 PDF(89쪽) — 감관법 1차·공인중개사 공법 통합단권화: 객관식 45 + OX 208 = 253문항(정답 253), 해설 109, 이론 블록 99",
+   "addedAt": "2026-12-06T00:35:00.000Z"
   }
  ]
 }

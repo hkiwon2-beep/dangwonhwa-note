@@ -1,15 +1,15 @@
 {
  "format": "dangwonhwa-books",
  "version": 1,
- "generatedAt": "2026-12-06T13:40:00.000Z",
+ "generatedAt": "2026-12-06T16:40:00.000Z",
  "source": {
   "fileName": "dangwonhwa-note-selective-backup.json",
   "sha256": "4990fe0965703f7cfdeef55cbae40bf00e5d596e7c46222328936f5750a417b5",
   "createdAt": "2026-12-03T23:25:08.999Z",
   "appVersion": "1.6.42"
  },
- "bookCount": 84,
- "totalBytes": 42478302,
+ "bookCount": 88,
+ "totalBytes": 44976753,
  "books": [
   {
    "id": "std-minbeop-past-merged",
@@ -1202,6 +1202,62 @@
    "createdAt": "2026-12-06T10:00:00.000Z",
    "updatedAt": "2026-12-06T13:40:00.000Z",
    "sizeBytes": 472051
+  },
+  {
+   "id": "theory-minbeop-hangwon-sd",
+   "title": "한권 민법 이론 (제1편 민법총칙·제2편 물권법·제3편 특별법, 24장)",
+   "fileName": "한권_민법_시대에듀_스터디파이터_피클.pdf",
+   "subjectId": "civil",
+   "pageCount": 390,
+   "questionCount": 0,
+   "withAnswer": 0,
+   "withExplanation": 0,
+   "theoryBlockCount": 885,
+   "createdAt": "2026-12-07T01:40:00.000Z",
+   "updatedAt": "2026-12-07T01:40:00.000Z",
+   "sizeBytes": 891584
+  },
+  {
+   "id": "bank-minbeop-hangwon-sd",
+   "title": "한권 민법 문제 (확인학습 226 + 핵심체크 OX 246)",
+   "fileName": "한권_민법_시대에듀_스터디파이터_피클.pdf",
+   "subjectId": "civil",
+   "pageCount": 390,
+   "questionCount": 472,
+   "withAnswer": 472,
+   "withExplanation": 315,
+   "theoryBlockCount": 0,
+   "createdAt": "2026-12-07T01:40:00.000Z",
+   "updatedAt": "2026-12-07T01:40:00.000Z",
+   "sizeBytes": 599169
+  },
+  {
+   "id": "theory-realestate-hangwon-sd",
+   "title": "한권 부동산학원론 이론 (제1~3편 15장 54절)",
+   "fileName": "한권_부동산학_시대에듀_스터디파이터_피클.pdf",
+   "subjectId": "realestate",
+   "pageCount": 319,
+   "questionCount": 0,
+   "withAnswer": 0,
+   "withExplanation": 0,
+   "theoryBlockCount": 298,
+   "createdAt": "2026-12-07T01:40:00.000Z",
+   "updatedAt": "2026-12-07T01:40:00.000Z",
+   "sizeBytes": 750874
+  },
+  {
+   "id": "bank-realestate-hangwon-sd",
+   "title": "한권 부동산학원론 문제 (확인학습 97 + 핵심체크 OX 168)",
+   "fileName": "한권_부동산학_시대에듀_스터디파이터_피클.pdf",
+   "subjectId": "realestate",
+   "pageCount": 319,
+   "questionCount": 265,
+   "withAnswer": 265,
+   "withExplanation": 153,
+   "theoryBlockCount": 0,
+   "createdAt": "2026-12-07T01:40:00.000Z",
+   "updatedAt": "2026-12-07T01:40:00.000Z",
+   "sizeBytes": 256824
   }
  ],
  "added": [
@@ -1306,6 +1362,30 @@
    "title": "회계학 기본서 통합 이론 (재무 17장 + 원가 9장)",
    "from": "회계학 기본서 통합 ② 이론 — 재무 17장 + 재무비율(Ch16 제3절) + 원가 9장 = 294블록(재무 266 + 원가 28) · bloc id가 sectionKey(문제의 theorySectionKey와 1:1) · 문항 0인 이론 전용 책",
    "addedAt": "2026-12-06T19:20:00.000Z"
+  },
+  {
+   "id": "theory-minbeop-hangwon-sd",
+   "title": "한권 민법 이론 (제1편 민법총칙·제2편 물권법·제3편 특별법, 24장)",
+   "from": "한권 민법 ① 이론 — 시대에듀 「한권 민법」 재조판 PDF(390쪽)를 24장·292절·885블록으로, 블록마다 PDF 쪽번호(7~389쪽) 표시 · 원문 2,257줄 보존(도해 위치 표시 11줄 추가)",
+   "addedAt": "2026-12-07T02:05:00+09:00"
+  },
+  {
+   "id": "bank-minbeop-hangwon-sd",
+   "title": "한권 민법 문제 (확인학습 226 + 핵심체크 OX 246)",
+   "from": "한권 민법 ② 문제 — 확인학습문제 226(선지 5개·정답 226·해설 226) + 핵심체크 OX 246지문 = 472문항 · 문항마다 theoryBookId·theorySectionKey로 이론 블록 연결(472/472)",
+   "addedAt": "2026-12-07T02:05:00+09:00"
+  },
+  {
+   "id": "theory-realestate-hangwon-sd",
+   "title": "한권 부동산학원론 이론 (제1~3편 15장 54절)",
+   "from": "한권 부동산학 ① 이론 — 시대에듀 「한권 부동산학」 재조판 PDF(319쪽)를 15장·68구역·298블록으로, 쪽번호 298/298 매핑(5~317쪽) · 원본 JSON의 인쇄 쪽번호를 PDF 쪽번호로 다시 뜸",
+   "addedAt": "2026-12-07T02:05:00+09:00"
+  },
+  {
+   "id": "bank-realestate-hangwon-sd",
+   "title": "한권 부동산학원론 문제 (확인학습 97 + 핵심체크 OX 168)",
+   "from": "한권 부동산학 ② 문제 — 확인학습문제 97(정답 97·해설 69) + 핵심체크 OX 168지문 = 265문항 · 선지 ⑤에 섞인 해설 6건 분리 · 이론 블록 연결 265/265",
+   "addedAt": "2026-12-07T02:05:00+09:00"
   }
  ]
 }

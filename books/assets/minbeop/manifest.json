@@ -1,0 +1,155 @@
+[
+ {
+  "page": 16,
+  "printedPage": 15,
+  "xref": 18,
+  "asset": "assets/minbeop/minbeop-fig-p016-18.png",
+  "bbox": [
+   142.4,
+   83.9,
+   516.6,
+   313.9
+  ],
+  "chapter": "civ-ch02",
+  "bytes": 561714
+ },
+ {
+  "page": 23,
+  "printedPage": 22,
+  "xref": 26,
+  "asset": "assets/minbeop/minbeop-fig-p023-26.png",
+  "bbox": [
+   142.4,
+   331.6,
+   516.6,
+   657.9
+  ],
+  "bytes": 816325
+ },
+ {
+  "page": 77,
+  "printedPage": 76,
+  "xref": 81,
+  "asset": "assets/minbeop/minbeop-fig-p077-81.png",
+  "bbox": [
+   142.4,
+   341.1,
+   516.6,
+   464.1
+  ],
+  "chapter": "civ-ch04",
+  "bytes": 191514
+ },
+ {
+  "page": 170,
+  "printedPage": 169,
+  "xref": 176,
+  "asset": "assets/minbeop/minbeop-fig-p170-176.png",
+  "bbox": [
+   142.4,
+   634.6,
+   516.6,
+   671.3
+  ],
+  "chapter": "civ-ch10",
+  "bytes": 92020
+ },
+ {
+  "page": 170,
+  "printedPage": 169,
+  "xref": 175,
+  "asset": "assets/minbeop/minbeop-fig-p170-175.png",
+  "bbox": [
+   142.4,
+   365.4,
+   516.6,
+   499.4
+  ],
+  "chapter": "civ-ch10",
+  "bytes": 276684
+ },
+ {
+  "page": 237,
+  "printedPage": 236,
+  "xref": 245,
+  "asset": "assets/minbeop/minbeop-fig-p237-245.png",
+  "bbox": [
+   142.4,
+   79.4,
+   516.6,
+   413.0
+  ],
+  "chapter": "civ-ch13",
+  "bytes": 749995
+ },
+ {
+  "page": 257,
+  "printedPage": 256,
+  "xref": 266,
+  "asset": "assets/minbeop/minbeop-fig-p257-266.png",
+  "bbox": [
+   142.4,
+   496.3,
+   516.6,
+   679.6
+  ],
+  "chapter": "civ-ch14",
+  "bytes": 428690
+ },
+ {
+  "page": 261,
+  "printedPage": 260,
+  "xref": 271,
+  "asset": "assets/minbeop/minbeop-fig-p261-271.png",
+  "bbox": [
+   142.4,
+   477.1,
+   516.6,
+   602.2
+  ],
+  "chapter": "civ-ch14",
+  "bytes": 311571
+ },
+ {
+  "page": 322,
+  "printedPage": 321,
+  "xref": 333,
+  "asset": "assets/minbeop/minbeop-fig-p322-333.png",
+  "bbox": [
+   142.4,
+   183.1,
+   516.6,
+   328.3
+  ],
+  "chapter": "civ-ch18",
+  "bytes": 210590
+ },
+ {
+  "page": 362,
+  "printedPage": 361,
+  "xref": 375,
+  "asset": "assets/minbeop/minbeop-fig-p362-375.png",
+  "bbox": [
+   142.4,
+   79.4,
+   516.6,
+   312.9
+  ],
+  "chapter": "civ-ch22",
+  "bytes": 735565
+ },
+ {
+  "page": 362,
+  "printedPage": 361,
+  "xref": 376,
+  "asset": "assets/minbeop/minbeop-fig-p362-376.png",
+  "bbox": [
+   142.4,
+   565.3,
+   516.6,
+   729.6
+  ],
+  "chapter": "civ-ch22",
+  "bytes": 532816
+ }
+]

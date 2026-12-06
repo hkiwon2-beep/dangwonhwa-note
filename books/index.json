@@ -8,8 +8,8 @@
   "createdAt": "2026-12-03T23:25:08.999Z",
   "appVersion": "1.6.42"
  },
- "bookCount": 82,
- "totalBytes": 41310475,
+ "bookCount": 84,
+ "totalBytes": 42482386,
  "books": [
   {
    "id": "std-minbeop-past-merged",
@@ -1174,6 +1174,34 @@
    "createdAt": "2026-12-06T06:40:00.000Z",
    "updatedAt": "2026-12-06T06:40:00.000Z",
    "sizeBytes": 1731060
+  },
+  {
+   "id": "bank-acc-basic-sd",
+   "title": "회계학 기본서 통합 문제 (예제 99 + 확인학습 310)",
+   "fileName": "회계학 기본서 통합_피클.pdf",
+   "subjectId": "accounting",
+   "pageCount": 565,
+   "questionCount": 409,
+   "withAnswer": 366,
+   "withExplanation": 384,
+   "theoryBlockCount": 0,
+   "createdAt": "2026-12-06T10:00:00.000Z",
+   "updatedAt": "2026-12-06T10:00:00.000Z",
+   "sizeBytes": 696742
+  },
+  {
+   "id": "theory-acc-basic-sd",
+   "title": "회계학 기본서 통합 이론 (재무 17장 + 원가 9장)",
+   "fileName": "회계학 기본서 통합_피클.pdf",
+   "subjectId": "accounting",
+   "pageCount": 565,
+   "questionCount": 0,
+   "withAnswer": 0,
+   "withExplanation": 0,
+   "theoryBlockCount": 375,
+   "createdAt": "2026-12-06T10:00:00.000Z",
+   "updatedAt": "2026-12-06T10:00:00.000Z",
+   "sizeBytes": 475169
   }
  ],
  "added": [
@@ -1266,6 +1294,18 @@
    "title": "민법 기출문제집 3권 통폐합 — 2015~2025년 11회차(26~36회) + 최종모의 2회 · 520문항 (피클)",
    "from": "민법 기출 3권 통폐합 — 시대에듀 1차 기출 400문 + 스터디파이터 10년 기출 388문 + 감정평가사 연도별 기출 305문(1,093문) → 같은 문항 병합 520문",
    "addedAt": "2026-12-06T09:30:00.000Z"
+  },
+  {
+   "id": "bank-acc-basic-sd",
+   "title": "회계학 기본서 통합 문제 (예제 99 + 확인학습 310)",
+   "from": "회계학 기본서 통합 ① 문제 — 「회계학 기본이론 통합(A)」 예제 99 + 「SD 회계학 기본서(B)」 확인학습 310 = 409문항 · 예제는 별도 구역으로 분리 · 문항마다 theorySectionKey로 이론 블록 연결",
+   "addedAt": "2026-12-06T19:20:00.000Z"
+  },
+  {
+   "id": "theory-acc-basic-sd",
+   "title": "회계학 기본서 통합 이론 (재무 17장 + 원가 9장)",
+   "from": "회계학 기본서 통합 ② 이론 — 재무 17장 + 재무비율(Ch16 제3절) + 원가 9장 = 375블록 · bloc id가 sectionKey(문제의 theorySectionKey와 1:1) · 문항 0인 이론 전용 책",
+   "addedAt": "2026-12-06T19:20:00.000Z"
   }
  ]
 }

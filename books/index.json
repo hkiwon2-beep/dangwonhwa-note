@@ -1,7 +1,7 @@
 {
  "format": "dangwonhwa-books",
  "version": 1,
- "generatedAt": "2026-12-07T22:20:00.000Z",
+ "generatedAt": "2026-12-07T08:00:00.000Z",
  "source": {
   "fileName": "dangwonhwa-note-selective-backup.json",
   "sha256": "4990fe0965703f7cfdeef55cbae40bf00e5d596e7c46222328936f5750a417b5",
@@ -9,11 +9,11 @@
   "appVersion": "1.6.42"
  },
  "bookCount": 91,
- "totalBytes": 46755510,
+ "totalBytes": 48068032,
  "books": [
   {
    "id": "std-minbeop-past-merged",
-   "title": "민법 기출문제집 3권 통폐합 — 2015~2025년 11회차(26~36회) + 최종모의 2회 · 520문항 (피클)",
+   "title": "민법 기출문제집 3권 통폐합 — 2015~2025년 11회차(26~36회)+최종모의 2회·520문항 [합본: 시대에듀 1차 기출 400 · 스터디파이터 연도별 388 · 감정평가사 연도별 2018~2025 305] (피클)",
    "fileName": "민법_기출_3권_통폐합_520문항_피클.pdf",
    "subjectId": "civil",
    "pageCount": 444,
@@ -23,7 +23,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-06T18:00:00+09:00",
    "updatedAt": "2026-12-06T18:00:00+09:00",
-   "sizeBytes": 1527492
+   "sizeBytes": 1527606
   },
   {
    "id": "std-1796313248621055",
@@ -223,7 +223,7 @@
   },
   {
    "id": "std-1796461800002",
-   "title": "민법 진정한 통합문제집(피클) (표준1)",
+   "title": "민법 진정한 통합문제집(1,879문) [합본: 원본 PDF 「민법_진정한통합문제집_피클.pdf」 단권] (표준1)",
    "fileName": "민법_진정한통합문제집_피클.pdf",
    "subjectId": "civil",
    "pageCount": 368,
@@ -233,7 +233,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-11-29T04:25:37.934Z",
    "updatedAt": "2026-12-05T07:00:00.000Z",
-   "sizeBytes": 2351303
+   "sizeBytes": 2351382
   },
   {
    "id": "std-1796313243475046",
@@ -345,7 +345,9 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-02T06:20:24.414Z",
    "updatedAt": "2026-12-03T23:12:16.045Z",
-   "sizeBytes": 853817
+   "sizeBytes": 853817,
+   "hidden": true,
+   "hiddenReason": "실세(@silse3) 정답·해설 불일치 교정 중 — v1.7.27 임시 제외"
   },
   {
    "id": "std-1796313309926132",
@@ -373,7 +375,9 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-02T06:20:49.917Z",
    "updatedAt": "2026-12-03T23:14:37.314Z",
-   "sizeBytes": 219541
+   "sizeBytes": 219541,
+   "hidden": true,
+   "hiddenReason": "실세(@silse3) 정답·해설 불일치 교정 중 — v1.7.27 임시 제외"
   },
   {
    "id": "std-1796313313596137",
@@ -433,7 +437,7 @@
   },
   {
    "id": "std-1796105999730",
-   "title": "공법·감관법_1차_통합단권화_문제해설집(피클) (표준1)",
+   "title": "공법·감관법_1차_통합단권화_문제해설집(544문) [합본: 감정평가법령 · 공법(공인중개사 기출 2020~2024)] (표준1)",
    "fileName": "공법·감관법_1차_통합단권화_문제해설집(피클).pdf",
    "subjectId": "law",
    "pageCount": 654,
@@ -443,7 +447,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-01T06:19:59.730Z",
    "updatedAt": "2026-12-06T02:30:00.000Z",
-   "sizeBytes": 756115
+   "sizeBytes": 756188
   },
   {
    "id": "std-1796313439734172",
@@ -993,7 +997,7 @@
   },
   {
    "id": "std-1796461800001",
-   "title": "회계학_1차_통합단권화_문제해설집(피클) (표준1)",
+   "title": "회계학_1차_통합단권화_문제해설집(1,815문) [합본: 재무회계 1~15장 단원별 문제집 · 원가관리회계 단원별 문제집 · 기출(감정평가사 2021~2026)] (표준1)",
    "fileName": "회계학_1차_통합단권화_문제해설집(피클).pdf",
    "subjectId": "accounting",
    "pageCount": 998,
@@ -1003,7 +1007,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-05T00:00:00.000Z",
    "updatedAt": "2026-12-05T07:00:00.000Z",
-   "sizeBytes": 3323523
+   "sizeBytes": 3323655
   },
   {
    "id": "final-realestate-sf15",
@@ -1021,7 +1025,7 @@
   },
   {
    "id": "final-acc-2026-1-24",
-   "title": "[파이널북] 26년도 재무회계 1~24장 통합본",
+   "title": "[파이널북] 26년도 재무회계 1~24장 통합본 [합본: 문제편 제1~15장 · 문제편 제16~24장 · 해설편]",
    "fileName": "회계_26년도_개정판_1-24장_최종_피클.pdf",
    "subjectId": "accounting",
    "pageCount": 361,
@@ -1031,7 +1035,7 @@
    "theoryBlockCount": 53,
    "createdAt": "2026-12-05T21:40:00.000Z",
    "updatedAt": "2026-12-05T21:40:00.000Z",
-   "sizeBytes": 1110655,
+   "sizeBytes": 1208600,
    "finalBook": true,
    "finalOrder": 1
   },
@@ -1101,7 +1105,7 @@
   },
   {
    "id": "final-econ-easy-merged",
-   "title": "[파이널북] 가장 쉬운 경제학 3종 통폐합",
+   "title": "[파이널북] 가장 쉬운 경제학 3종 통폐합 [합본: 기본서 1,208 · 2018~2021 기출 671 · 2018~2024 기출 통합 473]",
    "fileName": "스터디파이터_가장쉬운경제학_기출통합_최종_피클.pdf",
    "subjectId": "econ",
    "pageCount": 905,
@@ -1111,13 +1115,13 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-05T00:00:00.000Z",
    "updatedAt": "2026-12-06T07:00:00.000Z",
-   "sizeBytes": 2926423,
+   "sizeBytes": 3190508,
    "finalBook": true,
    "finalOrder": 6
   },
   {
    "id": "std-1796487157060",
-   "title": "[파이널북] 민법 문풀 + 김지원 객관식 통합본",
+   "title": "[파이널북] 민법 문풀 + 김지원 객관식 통합본 [합본: 민법 문풀 통합 · 김지원 객관식(+25문항)]",
    "fileName": "민법_문풀_통합_김지원_중복정리_피클.pdf",
    "subjectId": "civil",
    "pageCount": 189,
@@ -1127,13 +1131,13 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-05T16:12:37.055Z",
    "updatedAt": "2026-12-05T16:12:37.055Z",
-   "sizeBytes": 1101081,
+   "sizeBytes": 1211315,
    "finalBook": true,
    "finalOrder": 7
   },
   {
    "id": "final-acc-cost-2026",
-   "title": "[파이널북] 원가관리회계 단원별 통합 문제집",
+   "title": "[파이널북] 원가관리회계 단원별 통합 문제집 [합본: 스피기준 원가회계 객관식 단원별 228문 · 원가회계 기본서(26.03.09) 객관식 연습 185문]",
    "fileName": "원가관리회계_단원별통합_2026_피클.pdf",
    "subjectId": "accounting",
    "pageCount": 256,
@@ -1143,13 +1147,13 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-06T09:30:00.000Z",
    "updatedAt": "2026-12-06T09:30:00.000Z",
-   "sizeBytes": 841463,
+   "sizeBytes": 841586,
    "finalBook": true,
    "finalOrder": 8
   },
   {
    "id": "std-1796488000001",
-   "title": "감관법·공법 통합단권화(피클) (표준1)",
+   "title": "감관법·공법 통합단권화(253문) [합본: 국토계획법 · 도시정비법 · 건축법 · 감정평가법 · 부동산가격공시법 · 국유재산법 · 공간정보법 · 부동산등기법 8법률] (피클)",
    "fileName": "감관법_공법_통합단권화_피클.pdf",
    "subjectId": "law",
    "pageCount": 89,
@@ -1159,7 +1163,7 @@
    "theoryBlockCount": 99,
    "createdAt": "2026-12-06T00:05:49Z",
    "updatedAt": "2026-12-06T00:05:49Z",
-   "sizeBytes": 422088
+   "sizeBytes": 422260
   },
   {
    "id": "std-accounting-sf-8y-2018-2025",
@@ -1177,7 +1181,7 @@
   },
   {
    "id": "std-realestate-1421-merged",
-   "title": "부동산학원론 1,421문 통합문제집 — 스피기준 기출 1,029 + 스터디파이터 1.5차 워크북 OX 392(피클)",
+   "title": "부동산학원론 1,421문 통합문제집 [합본: 스피기준 기출 1,029 · 스터디파이터 1.5차 워크북 OX 392] (피클)",
    "fileName": "부동산학원론_스피기준+스터디파이터1.5차_1421문_통합_피클.pdf",
    "subjectId": "realestate",
    "pageCount": 1048,
@@ -1187,7 +1191,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-06T06:40:00.000Z",
    "updatedAt": "2026-12-06T06:40:00.000Z",
-   "sizeBytes": 1731060
+   "sizeBytes": 1731068
   },
   {
    "id": "bank-acc-basic-sd",
@@ -1229,7 +1233,7 @@
    "theoryBlockCount": 885,
    "createdAt": "2026-12-07T01:40:00.000Z",
    "updatedAt": "2026-12-07T01:40:00.000Z",
-   "sizeBytes": 891584
+   "sizeBytes": 932429
   },
   {
    "id": "bank-minbeop-hangwon-sd",
@@ -1237,13 +1241,13 @@
    "fileName": "한권_민법_시대에듀_스터디파이터_피클.pdf",
    "subjectId": "civil",
    "pageCount": 390,
-   "questionCount": 472,
-   "withAnswer": 472,
-   "withExplanation": 315,
+   "questionCount": 468,
+   "withAnswer": 468,
+   "withExplanation": 313,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-07T01:40:00.000Z",
    "updatedAt": "2026-12-07T01:40:00.000Z",
-   "sizeBytes": 599169
+   "sizeBytes": 657507
   },
   {
    "id": "theory-realestate-hangwon-sd",
@@ -1300,6 +1304,34 @@
    "createdAt": "2026-12-07T04:30:00.000Z",
    "updatedAt": "2026-12-07T21:45:00.000Z",
    "sizeBytes": 600343
+  },
+  {
+   "id": "theory-acc-hangwon-sd",
+   "title": "한권 회계학(시대에듀) 이론 — 73블록",
+   "fileName": "한권_회계학_시대에듀_스터디파이터_피클.pdf",
+   "subjectId": "accounting",
+   "pageCount": 270,
+   "questionCount": 0,
+   "withAnswer": 0,
+   "withExplanation": 0,
+   "theoryBlockCount": 73,
+   "createdAt": "2026-12-06T13:00:00.000Z",
+   "updatedAt": "2026-12-06T13:00:00.000Z",
+   "sizeBytes": 477649
+  },
+  {
+   "id": "bank-acc-hangwon-sd",
+   "title": "한권 회계학(시대에듀) — 확인학습 88 + 예제 54 · 142문항",
+   "fileName": "한권_회계학_시대에듀_스터디파이터_피클.pdf",
+   "subjectId": "accounting",
+   "pageCount": 216,
+   "questionCount": 142,
+   "withAnswer": 142,
+   "withExplanation": 142,
+   "theoryBlockCount": 0,
+   "createdAt": "2026-12-06T13:00:00.000Z",
+   "updatedAt": "2026-12-07T03:50:00.000Z",
+   "sizeBytes": 262725
   }
  ],
  "added": [

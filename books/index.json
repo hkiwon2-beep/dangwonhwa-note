@@ -1,16 +1,30 @@
 {
  "format": "dangwonhwa-books",
  "version": 1,
- "generatedAt": "2026-12-06T07:52:00.000Z",
+ "generatedAt": "2026-12-06T09:30:00.000Z",
  "source": {
   "fileName": "dangwonhwa-note-selective-backup.json",
   "sha256": "4990fe0965703f7cfdeef55cbae40bf00e5d596e7c46222328936f5750a417b5",
   "createdAt": "2026-12-03T23:25:08.999Z",
   "appVersion": "1.6.42"
  },
- "bookCount": 84,
- "totalBytes": 42054914,
+ "bookCount": 82,
+ "totalBytes": 41310475,
  "books": [
+  {
+   "id": "std-minbeop-past-merged",
+   "title": "민법 기출문제집 3권 통폐합 — 2015~2025년 11회차(26~36회) + 최종모의 2회 · 520문항 (피클)",
+   "fileName": "민법_기출_3권_통폐합_520문항_피클.pdf",
+   "subjectId": "civil",
+   "pageCount": 444,
+   "questionCount": 520,
+   "withAnswer": 520,
+   "withExplanation": 516,
+   "theoryBlockCount": 0,
+   "createdAt": "2026-12-06T18:00:00+09:00",
+   "updatedAt": "2026-12-06T18:00:00+09:00",
+   "sizeBytes": 1527492
+  },
   {
    "id": "std-1796313248621055",
    "title": "261128_감정평가사_오늘의10문제_피클 (표준1)",
@@ -152,20 +166,6 @@
    "sizeBytes": 126265
   },
   {
-   "id": "std-1796313330782146",
-   "title": "감정평가사 민법 연도별 기출문제집 [2018년-2025년] [업데이트일_26.04.02] (표준1)",
-   "fileName": "감정평가사 민법 연도별 기출문제집 [2018년-2025년] [업데이트일_26.04.02].pdf",
-   "subjectId": "civil",
-   "pageCount": 249,
-   "questionCount": 305,
-   "withAnswer": 294,
-   "withExplanation": 291,
-   "theoryBlockCount": 0,
-   "createdAt": "2026-12-03T15:55:30.782Z",
-   "updatedAt": "2026-12-03T15:55:30.782Z",
-   "sizeBytes": 477860
-  },
-  {
    "id": "std-1796313356674160",
    "title": "감평사 민법 OX 문제 (표준1)",
    "fileName": "감평사 민법 OX 문제.pdf",
@@ -206,20 +206,6 @@
    "createdAt": "2026-12-01T06:29:29.047Z",
    "updatedAt": "2026-12-03T16:05:27.291Z",
    "sizeBytes": 1064644
-  },
-  {
-   "id": "std-1796313574672225",
-   "title": "스터디파이터_감평민법 10년기출문제분석(연도별)-전체 (표준1)",
-   "fileName": "스터디파이터_감평민법 10년기출문제분석(연도별)-전체.pdf",
-   "subjectId": "civil",
-   "pageCount": 190,
-   "questionCount": 388,
-   "withAnswer": 369,
-   "withExplanation": 372,
-   "theoryBlockCount": 0,
-   "createdAt": "2026-12-03T15:59:34.672Z",
-   "updatedAt": "2026-12-03T15:59:34.672Z",
-   "sizeBytes": 618248
   },
   {
    "id": "std-minbeop-ox",
@@ -1188,20 +1174,6 @@
    "createdAt": "2026-12-06T06:40:00.000Z",
    "updatedAt": "2026-12-06T06:40:00.000Z",
    "sizeBytes": 1731060
-  },
-  {
-   "id": "std-minbeop-sidae-20231601",
-   "title": "민법 기출(시대에듀 1차 기출) 문제·정답 통합 (표준1)",
-   "fileName": "민법 기출(시대에듀_1차 기출)_문제답_통합.pdf",
-   "subjectId": "civil",
-   "pageCount": 444,
-   "questionCount": 400,
-   "withAnswer": 400,
-   "withExplanation": 400,
-   "theoryBlockCount": 0,
-   "createdAt": "2026-12-05T15:56:03.000Z",
-   "updatedAt": "2026-12-06T06:40:00.000Z",
-   "sizeBytes": 1175823
   }
  ],
  "added": [

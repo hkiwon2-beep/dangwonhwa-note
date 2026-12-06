@@ -1,0 +1,73 @@
+{
+  "format": "dangwonhwa-daily-study",
+  "formatVersion": 1,
+  "date": "2026-12-06",
+  "title": "감정평가사 1차 · D-118 일요일 6시간",
+  "subtitle": "W0 마무리(일요일) — 감관법 국토계획법 숫자·기간 표 → 민법 제1장 → 경제 02. 소비자이론 → 회계 오답 재현 → W1 예습",
+  "dDay": "D-118",
+  "dayType": "weekend",
+  "totalHours": 6,
+  "roundLabel": "1회독 · W0",
+  "items": [
+    {
+      "category": "아침",
+      "subject": "5과목",
+      "bookTitle": "261206_감정평가사_오늘의10문제_피클",
+      "driveUrl": "https://drive.google.com/file/d/1FDIA3opAvwhdCUPLUpp9hyFds0on3xO7/view",
+      "startPage": 1,
+      "endPage": 7,
+      "unit": "06:30~07:00 — 오늘의 10문제 풀고 채점 (회계2·민법2·감관법2·부동산학2·경제2 · 06:30 해설 수정본)",
+      "minutes": 30
+    },
+    {
+      "category": "주력",
+      "subject": "감정평가관계법규",
+      "bookTitle": "감관법_공법_통합단권화_피클",
+      "driveUrl": "https://drive.google.com/file/d/1TSiVbPRHyY3iYo4ABgZfwy8Q6PPs5_IF/view",
+      "startPage": 8,
+      "endPage": 14,
+      "unit": "국토계획법 이론·핵심요약 — 숫자·기간 표 완성하고 소리 내어 확인(용도지역·지구·개발행위)",
+      "minutes": 75
+    },
+    {
+      "category": "주력",
+      "subject": "민법",
+      "bookTitle": "민법 진정한 통합문제집(피클) (표준1)",
+      "driveUrl": "https://drive.google.com/file/d/1APJJr4Z-cQC0USY0DvDJY8ME9TN2jJ8W/view",
+      "startPage": 5,
+      "endPage": 29,
+      "unit": "제1장 서론 — 45문 + 김지원 OX 104지문 2회독(틀린 지문만 표시)",
+      "minutes": 105
+    },
+    {
+      "category": "문풀",
+      "subject": "경제학",
+      "bookTitle": "경제학원론 기출 단원별 통합본",
+      "driveUrl": "https://hkiwon2-beep.github.io/dangwonhwa-note/?book=exam-econ",
+      "startPage": 1,
+      "endPage": 1,
+      "unit": "02. 소비자이론 — 74문 (단원별 기출 · 45분 타이머)",
+      "minutes": 45
+    },
+    {
+      "category": "문풀",
+      "subject": "회계학",
+      "bookTitle": "회계학_1차_통합단권화_문제해설집(피클) (표준1)",
+      "driveUrl": "https://drive.google.com/file/d/1bPa68Adw4-cUhyXOk5JZW_aGSMb1R49Q/view",
+      "startPage": 102,
+      "endPage": 158,
+      "unit": "제8장 재고자산 + 제11장 충당부채(286~301쪽) 오답 20문 재현 — 40분 타이머",
+      "minutes": 45
+    },
+    {
+      "category": "마무리",
+      "subject": "민법",
+      "bookTitle": "민법 진정한 통합문제집(피클) (표준1)",
+      "driveUrl": "https://drive.google.com/file/d/1APJJr4Z-cQC0USY0DvDJY8ME9TN2jJ8W/view",
+      "startPage": 30,
+      "endPage": 60,
+      "unit": "이번 주 틀린 것(민법 제1장·회계) 다시 풀기 + 오답노트 첫 장 열기, W1(12/7~13) 분량 펼쳐 두기 — 민법 제2장 자연인 p30~60은 따로 한 파트로 정리한다",
+      "minutes": 60
+    }
+  ]
+}

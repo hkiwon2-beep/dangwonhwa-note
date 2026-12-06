@@ -9,7 +9,7 @@
   "appVersion": "1.6.42"
  },
  "bookCount": 90,
- "totalBytes": 46303962,
+ "totalBytes": 46304065,
  "books": [
   {
    "id": "std-minbeop-past-merged",
@@ -793,7 +793,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-07T03:40:00.000Z",
    "updatedAt": "2026-12-07T03:40:00.000Z",
-   "sizeBytes": 718016
+   "sizeBytes": 718036
   },
   {
    "id": "theory-econ-basic-sd",
@@ -807,7 +807,7 @@
    "theoryBlockCount": 252,
    "createdAt": "2026-12-07T03:40:00.000Z",
    "updatedAt": "2026-12-07T03:40:00.000Z",
-   "sizeBytes": 609193
+   "sizeBytes": 609276
   },
   {
    "id": "std-1796313286363095",

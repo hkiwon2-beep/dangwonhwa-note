@@ -1,7 +1,7 @@
 {
  "format": "dangwonhwa-books",
  "version": 1,
- "generatedAt": "2026-12-06T11:45:00.000Z",
+ "generatedAt": "2026-12-06T13:40:00.000Z",
  "source": {
   "fileName": "dangwonhwa-note-selective-backup.json",
   "sha256": "4990fe0965703f7cfdeef55cbae40bf00e5d596e7c46222328936f5750a417b5",
@@ -9,7 +9,7 @@
   "appVersion": "1.6.42"
  },
  "bookCount": 84,
- "totalBytes": 42477165,
+ "totalBytes": 42478302,
  "books": [
   {
    "id": "std-minbeop-past-merged",
@@ -1182,12 +1182,12 @@
    "subjectId": "accounting",
    "pageCount": 565,
    "questionCount": 409,
-   "withAnswer": 366,
-   "withExplanation": 385,
+   "withAnswer": 367,
+   "withExplanation": 405,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-06T10:00:00.000Z",
-   "updatedAt": "2026-12-06T10:00:00.000Z",
-   "sizeBytes": 690944
+   "updatedAt": "2026-12-06T13:40:00.000Z",
+   "sizeBytes": 695776
   },
   {
    "id": "theory-acc-basic-sd",
@@ -1198,10 +1198,10 @@
    "questionCount": 0,
    "withAnswer": 0,
    "withExplanation": 0,
-   "theoryBlockCount": 375,
+   "theoryBlockCount": 294,
    "createdAt": "2026-12-06T10:00:00.000Z",
-   "updatedAt": "2026-12-06T10:00:00.000Z",
-   "sizeBytes": 475746
+   "updatedAt": "2026-12-06T13:40:00.000Z",
+   "sizeBytes": 472051
   }
  ],
  "added": [
@@ -1304,7 +1304,7 @@
   {
    "id": "theory-acc-basic-sd",
    "title": "회계학 기본서 통합 이론 (재무 17장 + 원가 9장)",
-   "from": "회계학 기본서 통합 ② 이론 — 재무 17장 + 재무비율(Ch16 제3절) + 원가 9장 = 375블록 · bloc id가 sectionKey(문제의 theorySectionKey와 1:1) · 문항 0인 이론 전용 책",
+   "from": "회계학 기본서 통합 ② 이론 — 재무 17장 + 재무비율(Ch16 제3절) + 원가 9장 = 294블록(재무 266 + 원가 28) · bloc id가 sectionKey(문제의 theorySectionKey와 1:1) · 문항 0인 이론 전용 책",
    "addedAt": "2026-12-06T19:20:00.000Z"
   }
  ]

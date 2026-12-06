@@ -9,7 +9,7 @@
   "appVersion": "1.6.42"
  },
  "bookCount": 91,
- "totalBytes": 48068032,
+ "totalBytes": 48068025,
  "books": [
   {
    "id": "std-minbeop-past-merged",
@@ -1237,7 +1237,7 @@
   },
   {
    "id": "bank-minbeop-hangwon-sd",
-   "title": "한권 민법 문제 (확인학습 226 + 핵심체크 OX 246)",
+   "title": "한권 민법 문제 (확인학습 226 + 핵심체크 OX 242)",
    "fileName": "한권_민법_시대에듀_스터디파이터_피클.pdf",
    "subjectId": "civil",
    "pageCount": 390,
@@ -1247,7 +1247,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-07T01:40:00.000Z",
    "updatedAt": "2026-12-07T01:40:00.000Z",
-   "sizeBytes": 657507
+   "sizeBytes": 657500
   },
   {
    "id": "theory-realestate-hangwon-sd",

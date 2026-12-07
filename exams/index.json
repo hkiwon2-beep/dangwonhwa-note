@@ -158,12 +158,12 @@
    "fileName": "부동산학원론 기출 단원별 통합본.json",
    "questionCount": 800,
    "withAnswer": 800,
-   "withExplanation": 0,
+   "withExplanation": 183,
    "unitCount": 8,
    "sourceLabel": "2017~2026년 중 20회차",
    "createdAt": "2026-12-05T11:36:18.958Z",
-   "updatedAt": "2026-12-05T11:36:18.958Z",
-   "sizeBytes": 788679,
+   "updatedAt": "2026-12-08T07:40:00.000Z",
+   "sizeBytes": 885099,
    "units": [
     {
      "unit": "01 부동산학 총론 — 부동산의 개념·특성·활동",

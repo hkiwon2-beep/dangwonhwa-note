@@ -5,10 +5,10 @@
  "subjectId": "accounting",
  "pageCount": 565,
  "createdAt": "2026-12-06T10:00:00.000Z",
- "updatedAt": "2026-12-06T10:00:00.000Z",
+ "updatedAt": "2026-12-08T06:00:00+09:00",
  "formatVersion": 1,
  "questionCount": 409,
- "withAnswer": 367,
+ "withAnswer": 374,
  "withExplanation": 405,
  "missingAnswer": 42,
  "missingExplanation": 4,
@@ -1217,7 +1217,7 @@
     "④ ₩30 증가 ₩70 감소",
     "⑤ ₩30 증가 ₩30 증가"
    ],
-   "answer": "",
+   "answer": "①",
    "explanations": [
     {
      "text": "[[해설]]"
@@ -1236,7 +1236,7 @@
    "theoryBookId": "theory-acc-basic-sd",
    "theoryChapterKey": "fin-ch05",
    "theorySectionKey": "fin-ch05-s01",
-   "answerOrigin": "missing",
+   "answerOrigin": "explanation",
    "originMissingAnswer": true,
    "originMissingExplanation": false
   },
@@ -1253,7 +1253,7 @@
     "④ ₩430,000 감소 ₩350,000 증가",
     "⑤ ₩430,000 감소 ₩430,000 감소"
    ],
-   "answer": "",
+   "answer": "③",
    "explanations": [],
    "refs": [
     "2020 감정평가사"
@@ -1264,7 +1264,7 @@
    "theoryBookId": "theory-acc-basic-sd",
    "theoryChapterKey": "fin-ch05",
    "theorySectionKey": "fin-ch05-s01",
-   "answerOrigin": "missing",
+   "answerOrigin": "explanation",
    "originMissingAnswer": true,
    "originMissingExplanation": true
   },
@@ -1322,7 +1322,7 @@
     "④ A : ₩7,430,000 B : ₩6,430,000",
     "⑤ A : ₩9,530,000 B : ₩7,310,000"
    ],
-   "answer": "",
+   "answer": "③",
    "explanations": [
     {
      "text": "[[해설]]"
@@ -1341,7 +1341,7 @@
    "theoryBookId": "theory-acc-basic-sd",
    "theoryChapterKey": "fin-ch06",
    "theorySectionKey": "fin-ch06-s02",
-   "answerOrigin": "missing",
+   "answerOrigin": "explanation",
    "originMissingAnswer": true,
    "originMissingExplanation": false
   },
@@ -1403,7 +1403,7 @@
     "③ (차) 현금₩2,400,000 (대) 매출채권₩2,200,000 외환환산손실₩200,000",
     "④ (차) 현금₩2,400,000 (대) 매출채권₩2,200,000"
    ],
-   "answer": "",
+   "answer": "②",
    "explanations": [
     {
      "text": "<각 일자별 회계처리>"
@@ -1431,7 +1431,7 @@
    "theoryBookId": "theory-acc-basic-sd",
    "theoryChapterKey": "fin-ch06",
    "theorySectionKey": "fin-ch06-s03",
-   "answerOrigin": "missing",
+   "answerOrigin": "explanation",
    "originMissingAnswer": true,
    "originMissingExplanation": false
   },
@@ -1536,7 +1536,7 @@
     "④ ₩1,600",
     "⑤ ₩1,950"
    ],
-   "answer": "",
+   "answer": "①",
    "explanations": [],
    "refs": [
     "2021 감정평가사"
@@ -1547,7 +1547,7 @@
    "theoryBookId": "theory-acc-basic-sd",
    "theoryChapterKey": "fin-ch07",
    "theorySectionKey": "fin-ch07-s03",
-   "answerOrigin": "missing",
+   "answerOrigin": "key",
    "originMissingAnswer": true,
    "originMissingExplanation": true
   },
@@ -1594,7 +1594,7 @@
     "④ 이익 ₩2,000 ₩0",
     "⑤ 이익 ₩2,000 이익 ₩1,000"
    ],
-   "answer": "",
+   "answer": "④",
    "explanations": [
     {
      "text": "기타포괄손익－공정가치측정금융자산에 해당하는 지분상품 처분 시 선평가 후처분의 과정을"
@@ -1667,7 +1667,7 @@
    "theoryBookId": "theory-acc-basic-sd",
    "theoryChapterKey": "fin-ch07",
    "theorySectionKey": "fin-ch07-s03",
-   "answerOrigin": "missing",
+   "answerOrigin": "explanation",
    "originMissingAnswer": true,
    "originMissingExplanation": false
   },
@@ -2044,7 +2044,7 @@
     "④ 손실부담계약에 대한 충당부채를 인식하기 전에 당해 손실부담계약을 이행하기 위하여 사용하는 자산에서 발생한 손상차손을 먼저 인식한다.",
     "⑤ 손실부담계약의 경우 계약상의 의무에 따른 회피 불가능한 원가는 계약을 해지하기 위한 최소순원가로서 계약을 이행하기 위하여 소요되는 원가와 계약을 이행하지 못하였을 때 지 급하여야 할 보상금 (또는 위약금) 중에서 큰 금액을 말한다."
    ],
-   "answer": "",
+   "answer": "⑤",
    "explanations": [
     {
      "text": "⑤"
@@ -2060,7 +2060,7 @@
    "theoryBookId": "theory-acc-basic-sd",
    "theoryChapterKey": "fin-ch09",
    "theorySectionKey": "fin-ch09-s01",
-   "answerOrigin": "missing",
+   "answerOrigin": "explanation",
    "originMissingAnswer": true,
    "originMissingExplanation": false
   },

@@ -1,15 +1,15 @@
 {
  "format": "dangwonhwa-books",
  "version": 1,
- "generatedAt": "2026-12-07T05:55:00.000Z",
+ "generatedAt": "2026-12-07T07:20:00.000Z",
  "source": {
   "fileName": "dangwonhwa-note-selective-backup.json",
   "sha256": "4990fe0965703f7cfdeef55cbae40bf00e5d596e7c46222328936f5750a417b5",
   "createdAt": "2026-12-03T23:25:08.999Z",
   "appVersion": "1.6.42"
  },
- "bookCount": 94,
- "totalBytes": 48513693,
+ "bookCount": 96,
+ "totalBytes": 49766779,
  "books": [
   {
    "id": "std-minbeop-past-merged",
@@ -1342,6 +1342,34 @@
    "createdAt": "2026-12-06T23:45:00.000Z",
    "updatedAt": "2026-12-06T23:45:00.000Z",
    "sizeBytes": 617344
+  },
+  {
+   "id": "theory-law-hangwon-sd",
+   "title": "한권 법규(시대에듀) 이론 — 8편 61장 414블록",
+   "fileName": "한권_법규_시대에듀_스터디파이터_피클.pdf",
+   "subjectId": "law",
+   "pageCount": 363,
+   "questionCount": 0,
+   "withAnswer": 0,
+   "withExplanation": 0,
+   "theoryBlockCount": 414,
+   "createdAt": "2026-12-07T01:55:00.000Z",
+   "updatedAt": "2026-12-07T01:55:00.000Z",
+   "sizeBytes": 777543
+  },
+  {
+   "id": "bank-law-hangwon-sd",
+   "title": "한권 법규(시대에듀) 확인학습문제 — 241문항",
+   "fileName": "한권_법규_시대에듀_스터디파이터_피클.pdf",
+   "subjectId": "law",
+   "pageCount": 363,
+   "questionCount": 241,
+   "withAnswer": 241,
+   "withExplanation": 241,
+   "theoryBlockCount": 0,
+   "createdAt": "2026-12-07T01:55:00.000Z",
+   "updatedAt": "2026-12-07T01:55:00.000Z",
+   "sizeBytes": 475543
   }
  ],
  "added": [
@@ -1500,6 +1528,18 @@
    "title": "회계학 기출문제집(시대에듀) — 2016~2023 기출 + 최종모의 2회 (피클)",
    "from": "시대에듀 회계학 기출문제집(스캔 273쪽) — 2016~2023 기출 8회차 + 최종모의 2회 = 400문항(회차마다 40) · 232쪽 표준 PDF 재조판 · 정답 400·해설 400(원서 정답표의 복수정답 2문항은 그대로) · 쪽번호는 232쪽 표준 PDF와 대조해 매핑(3~232쪽)",
    "addedAt": "2026-12-06T23:45:00.000Z"
+  },
+  {
+   "id": "theory-law-hangwon-sd",
+   "title": "한권 법규(시대에듀) 이론 — 8편 61장 414블록",
+   "from": "한권 법규(시대에듀) ① 이론 — 시대에듀 「한권으로 끝내기 감정평가관계법규」 3.1판(363쪽)을 8편 61장 414블록으로, 블록마다 PDF 쪽번호(5~363쪽) 표시 · 표 이미지 27파일 참조(20블록, images 복수 배열 6블록)",
+   "addedAt": "2026-12-07T07:20:00.000Z"
+  },
+  {
+   "id": "bank-law-hangwon-sd",
+   "title": "한권 법규(시대에듀) 확인학습문제 — 241문항",
+   "from": "한권 법규(시대에듀) ② 확인학습문제 — 241문항(선지 5개·정답 241·해설 241) · 문항마다 theoryBookId·theorySectionKey로 이론 블록 연결(241/241 직접) · 3.1판에서 해설에 섞인 다음 문항 발문 2건 제거",
+   "addedAt": "2026-12-07T07:20:00.000Z"
   }
  ]
 }

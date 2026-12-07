@@ -1,7 +1,7 @@
 {
  "format": "dangwonhwa-books",
  "version": 1,
- "generatedAt": "2026-12-06T23:45:00.000Z",
+ "generatedAt": "2026-12-07T05:55:00.000Z",
  "source": {
   "fileName": "dangwonhwa-note-selective-backup.json",
   "sha256": "4990fe0965703f7cfdeef55cbae40bf00e5d596e7c46222328936f5750a417b5",
@@ -9,7 +9,7 @@
   "appVersion": "1.6.42"
  },
  "bookCount": 94,
- "totalBytes": 48660944,
+ "totalBytes": 48513693,
  "books": [
   {
    "id": "std-minbeop-past-merged",
@@ -1143,7 +1143,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-06T09:30:00.000Z",
    "updatedAt": "2026-12-06T09:30:00.000Z",
-   "sizeBytes": 841586,
+   "sizeBytes": 841552,
    "finalBook": true,
    "finalOrder": 8
   },
@@ -1215,7 +1215,7 @@
    "theoryBlockCount": 294,
    "createdAt": "2026-12-06T10:00:00.000Z",
    "updatedAt": "2026-12-06T13:40:00.000Z",
-   "sizeBytes": 472051
+   "sizeBytes": 463430
   },
   {
    "id": "theory-minbeop-hangwon-sd",
@@ -1229,7 +1229,7 @@
    "theoryBlockCount": 885,
    "createdAt": "2026-12-07T01:40:00.000Z",
    "updatedAt": "2026-12-07T01:40:00.000Z",
-   "sizeBytes": 932429
+   "sizeBytes": 923233
   },
   {
    "id": "bank-minbeop-hangwon-sd",
@@ -1257,7 +1257,7 @@
    "theoryBlockCount": 298,
    "createdAt": "2026-12-07T01:40:00.000Z",
    "updatedAt": "2026-12-07T01:40:00.000Z",
-   "sizeBytes": 750874
+   "sizeBytes": 738297
   },
   {
    "id": "bank-realestate-hangwon-sd",
@@ -1285,7 +1285,7 @@
    "theoryBlockCount": 3020,
    "createdAt": "2026-12-07T04:30:00.000Z",
    "updatedAt": "2026-12-07T21:45:00.000Z",
-   "sizeBytes": 1247276
+   "sizeBytes": 1133025
   },
   {
    "id": "bank-econ-hangwon-sd",
@@ -1313,7 +1313,7 @@
    "theoryBlockCount": 73,
    "createdAt": "2026-12-06T13:00:00.000Z",
    "updatedAt": "2026-12-06T13:00:00.000Z",
-   "sizeBytes": 477649
+   "sizeBytes": 475077
   },
   {
    "id": "bank-acc-hangwon-sd",

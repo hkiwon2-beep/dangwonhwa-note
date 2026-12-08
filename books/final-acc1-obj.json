@@ -5,7 +5,7 @@
  "subjectId": "accounting",
  "pageCount": 313,
  "createdAt": "2026-12-05T21:30:00.000Z",
- "updatedAt": "2026-12-08T04:09:22.181Z",
+ "updatedAt": "2026-12-08T18:20:00+09:00",
  "formatVersion": 1,
  "questionCount": 386,
  "withAnswer": 386,
@@ -3338,7 +3338,21 @@
    "source": "2015 감정평가사",
    "theoryBookId": "theory-final-acc1-obj",
    "theorySectionKey": "T4-022",
-   "theoryChapterKey": "acc1obj-ch09"
+   "theoryChapterKey": "acc1obj-ch09",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T4-022",
+     "chapterKey": "acc1obj-ch09",
+     "label": "논점 9-3 교환에 의한 취득"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T4-028",
+     "chapterKey": "acc1obj-ch09",
+     "label": "논점 9-9 유형자산의 취득원가"
+    }
+   ]
   },
   {
    "number": "05",
@@ -6525,7 +6539,21 @@
    "subtopic": "2015 세무사",
    "source": "2015 세무사",
    "theoryBookId": "theory-final-acc1-obj",
-   "theoryChapterKey": "acc1obj-ch10"
+   "theoryChapterKey": "acc1obj-ch10",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T5-030",
+     "chapterKey": "acc1obj-ch10",
+     "label": "무형자산"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T4-026",
+     "chapterKey": "acc1obj-ch09",
+     "label": "논점 9-7 재평가모형"
+    }
+   ]
   },
   {
    "number": "19",
@@ -6554,7 +6582,21 @@
    "subtopic": "2021 관세사",
    "source": "2021 관세사",
    "theoryBookId": "theory-final-acc1-obj",
-   "theoryChapterKey": "acc1obj-ch10"
+   "theoryChapterKey": "acc1obj-ch10",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T5-030",
+     "chapterKey": "acc1obj-ch10",
+     "label": "무형자산"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T4-026",
+     "chapterKey": "acc1obj-ch09",
+     "label": "논점 9-7 재평가모형"
+    }
+   ]
   },
   {
    "number": "01",
@@ -11442,7 +11484,21 @@
    "subtopic": "2011 감정평가사",
    "source": "2011 감정평가사",
    "theoryBookId": "theory-final-acc1-obj",
-   "theoryChapterKey": "acc1obj-ch21"
+   "theoryChapterKey": "acc1obj-ch21",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T10-057",
+     "chapterKey": "acc1obj-ch21",
+     "label": "투자부동산"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T4-026",
+     "chapterKey": "acc1obj-ch09",
+     "label": "논점 9-7 재평가모형"
+    }
+   ]
   }
  ],
  "theoryBlocks": [],

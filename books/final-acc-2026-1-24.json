@@ -5,7 +5,7 @@
  "subjectId": "accounting",
  "pageCount": 361,
  "createdAt": "2026-12-05T21:40:00.000Z",
- "updatedAt": "2026-12-08T04:09:22.181Z",
+ "updatedAt": "2026-12-08T18:20:00+09:00",
  "formatVersion": 1,
  "questionCount": 589,
  "withAnswer": 589,
@@ -2109,7 +2109,21 @@
    "answerOrigin": "inline",
    "theoryBookId": "theory-final-acc-2026-1-24",
    "theorySectionKey": "T5-005",
-   "theoryChapterKey": "acc26-ch05"
+   "theoryChapterKey": "acc26-ch05",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T5-005",
+     "chapterKey": "acc26-ch05",
+     "label": "논점 5-2 어음할인, 팩토링"
+    },
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T14-042",
+     "chapterKey": "acc26-ch14",
+     "label": "논점 14-1 금융자산"
+    }
+   ]
   },
   {
    "number": "02",
@@ -2239,7 +2253,21 @@
    "answerOrigin": "inline",
    "theoryBookId": "theory-final-acc-2026-1-24",
    "theorySectionKey": "T5-005",
-   "theoryChapterKey": "acc26-ch05"
+   "theoryChapterKey": "acc26-ch05",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T5-005",
+     "chapterKey": "acc26-ch05",
+     "label": "논점 5-2 어음할인, 팩토링"
+    },
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T14-042",
+     "chapterKey": "acc26-ch14",
+     "label": "논점 14-1 금융자산"
+    }
+   ]
   },
   {
    "number": "06",
@@ -2270,7 +2298,21 @@
    "answerOrigin": "inline",
    "theoryBookId": "theory-final-acc-2026-1-24",
    "theorySectionKey": "T5-005",
-   "theoryChapterKey": "acc26-ch05"
+   "theoryChapterKey": "acc26-ch05",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T5-005",
+     "chapterKey": "acc26-ch05",
+     "label": "논점 5-2 어음할인, 팩토링"
+    },
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T14-042",
+     "chapterKey": "acc26-ch14",
+     "label": "논점 14-1 금융자산"
+    }
+   ]
   },
   {
    "number": "07",
@@ -2301,7 +2343,21 @@
    "answerOrigin": "inline",
    "theoryBookId": "theory-final-acc-2026-1-24",
    "theorySectionKey": "T5-005",
-   "theoryChapterKey": "acc26-ch05"
+   "theoryChapterKey": "acc26-ch05",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T5-005",
+     "chapterKey": "acc26-ch05",
+     "label": "논점 5-2 어음할인, 팩토링"
+    },
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T14-042",
+     "chapterKey": "acc26-ch14",
+     "label": "논점 14-1 금융자산"
+    }
+   ]
   },
   {
    "number": "01",
@@ -6752,7 +6808,21 @@
    "answerOrigin": "inline",
    "theoryBookId": "theory-final-acc-2026-1-24",
    "theorySectionKey": "T9-031",
-   "theoryChapterKey": "acc26-ch09"
+   "theoryChapterKey": "acc26-ch09",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-031",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-7 재평가모형"
+    },
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T15-052",
+     "chapterKey": "acc26-ch15",
+     "label": "논점 15-5 이익잉여금"
+    }
+   ]
   },
   {
    "number": "04",
@@ -6783,7 +6853,21 @@
    "answerOrigin": "inline",
    "theoryBookId": "theory-final-acc-2026-1-24",
    "theorySectionKey": "T9-031",
-   "theoryChapterKey": "acc26-ch09"
+   "theoryChapterKey": "acc26-ch09",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-031",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-7 재평가모형"
+    },
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T15-052",
+     "chapterKey": "acc26-ch15",
+     "label": "논점 15-5 이익잉여금"
+    }
+   ]
   },
   {
    "number": "05",
@@ -6818,7 +6902,21 @@
    "answerOrigin": "inline",
    "theoryBookId": "theory-final-acc-2026-1-24",
    "theorySectionKey": "T9-031",
-   "theoryChapterKey": "acc26-ch09"
+   "theoryChapterKey": "acc26-ch09",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-031",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-7 재평가모형"
+    },
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T15-052",
+     "chapterKey": "acc26-ch15",
+     "label": "논점 15-5 이익잉여금"
+    }
+   ]
   },
   {
    "number": "06",
@@ -6856,7 +6954,21 @@
    "answerOrigin": "inline",
    "theoryBookId": "theory-final-acc-2026-1-24",
    "theorySectionKey": "T9-031",
-   "theoryChapterKey": "acc26-ch09"
+   "theoryChapterKey": "acc26-ch09",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-031",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-7 재평가모형"
+    },
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T15-052",
+     "chapterKey": "acc26-ch15",
+     "label": "논점 15-5 이익잉여금"
+    }
+   ]
   },
   {
    "number": "07",
@@ -6936,7 +7048,21 @@
    "answerOrigin": "inline",
    "theoryBookId": "theory-final-acc-2026-1-24",
    "theorySectionKey": "T9-031",
-   "theoryChapterKey": "acc26-ch09"
+   "theoryChapterKey": "acc26-ch09",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-031",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-7 재평가모형"
+    },
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T15-052",
+     "chapterKey": "acc26-ch15",
+     "label": "논점 15-5 이익잉여금"
+    }
+   ]
   },
   {
    "number": "09",
@@ -6971,7 +7097,21 @@
    "answerOrigin": "inline",
    "theoryBookId": "theory-final-acc-2026-1-24",
    "theorySectionKey": "T9-031",
-   "theoryChapterKey": "acc26-ch09"
+   "theoryChapterKey": "acc26-ch09",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-031",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-7 재평가모형"
+    },
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T15-052",
+     "chapterKey": "acc26-ch15",
+     "label": "논점 15-5 이익잉여금"
+    }
+   ]
   },
   {
    "number": "10",
@@ -7006,7 +7146,21 @@
    "answerOrigin": "inline",
    "theoryBookId": "theory-final-acc-2026-1-24",
    "theorySectionKey": "T9-031",
-   "theoryChapterKey": "acc26-ch09"
+   "theoryChapterKey": "acc26-ch09",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-031",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-7 재평가모형"
+    },
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T15-052",
+     "chapterKey": "acc26-ch15",
+     "label": "논점 15-5 이익잉여금"
+    }
+   ]
   },
   {
    "number": "11",
@@ -7037,7 +7191,21 @@
    "answerOrigin": "inline",
    "theoryBookId": "theory-final-acc-2026-1-24",
    "theorySectionKey": "T9-031",
-   "theoryChapterKey": "acc26-ch09"
+   "theoryChapterKey": "acc26-ch09",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-031",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-7 재평가모형"
+    },
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T15-052",
+     "chapterKey": "acc26-ch15",
+     "label": "논점 15-5 이익잉여금"
+    }
+   ]
   },
   {
    "number": "01",
@@ -7712,7 +7880,27 @@
    "answerOrigin": "inline",
    "theoryBookId": "theory-final-acc-2026-1-24",
    "theorySectionKey": "T10-033",
-   "theoryChapterKey": "acc26-ch10"
+   "theoryChapterKey": "acc26-ch10",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T10-033",
+     "chapterKey": "acc26-ch10",
+     "label": "논점 10-1 무형자산의 일반"
+    },
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-031",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-7 재평가모형"
+    },
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T15-052",
+     "chapterKey": "acc26-ch15",
+     "label": "논점 15-5 이익잉여금"
+    }
+   ]
   },
   {
    "number": "04",
@@ -7913,7 +8101,21 @@
    "answerOrigin": "inline",
    "theoryBookId": "theory-final-acc-2026-1-24",
    "theorySectionKey": "T10-034",
-   "theoryChapterKey": "acc26-ch10"
+   "theoryChapterKey": "acc26-ch10",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T10-034",
+     "chapterKey": "acc26-ch10",
+     "label": "논점 10-2 영업권"
+    },
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T14-042",
+     "chapterKey": "acc26-ch14",
+     "label": "논점 14-1 금융자산"
+    }
+   ]
   },
   {
    "number": "05",
@@ -11643,7 +11845,21 @@
    "answerOrigin": "inline",
    "theoryBookId": "theory-final-acc-2026-1-24",
    "theorySectionKey": "T14-045",
-   "theoryChapterKey": "acc26-ch14"
+   "theoryChapterKey": "acc26-ch14",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T14-045",
+     "chapterKey": "acc26-ch14",
+     "label": "논점 14-4 금융부채의 손상"
+    },
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T13-037",
+     "chapterKey": "acc26-ch13",
+     "label": "논점 13-1 사채의 발행"
+    }
+   ]
   },
   {
    "number": "04",

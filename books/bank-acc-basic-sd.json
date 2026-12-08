@@ -5,7 +5,7 @@
  "subjectId": "accounting",
  "pageCount": 565,
  "createdAt": "2026-12-06T10:00:00.000Z",
- "updatedAt": "2026-12-08T06:00:00+09:00",
+ "updatedAt": "2026-12-08T18:20:00+09:00",
  "formatVersion": 1,
  "questionCount": 409,
  "withAnswer": 374,
@@ -804,7 +804,21 @@
    "theorySectionKey": "fin-ch02-s02",
    "answerOrigin": "missing",
    "originMissingAnswer": true,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch02-s02",
+     "chapterKey": "fin-ch02",
+     "label": "1. 현금가격상당액"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s01-t05",
+     "chapterKey": "fin-ch03",
+     "label": "6. 감가상각방법"
+    }
+   ]
   },
   {
    "number": "예제 18",
@@ -921,7 +935,27 @@
    "theorySectionKey": "fin-ch03-s02",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s02",
+     "chapterKey": "fin-ch03",
+     "label": "1) 손상징후의 검토"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch07-s04-t03",
+     "chapterKey": "fin-ch07",
+     "label": "4. 손상징후"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s02-t04",
+     "chapterKey": "fin-ch03",
+     "label": "5) 손상차손환입"
+    }
+   ]
   },
   {
    "number": "예제 21",
@@ -1124,7 +1158,27 @@
    "theorySectionKey": "fin-ch03-s03",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s03",
+     "chapterKey": "fin-ch03",
+     "label": "1. 측정방법"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch07-s04-t03",
+     "chapterKey": "fin-ch07",
+     "label": "4. 손상징후"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s05",
+     "chapterKey": "fin-ch10",
+     "label": "1. 이익잉여금"
+    }
+   ]
   },
   {
    "number": "예제 24",
@@ -1202,7 +1256,21 @@
    "theorySectionKey": "fin-ch04-s05",
    "answerOrigin": "badge",
    "originMissingAnswer": true,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch04-s05",
+     "chapterKey": "fin-ch04",
+     "label": "1. 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch09-s01-t01",
+     "chapterKey": "fin-ch09",
+     "label": "2. 우발부채(부채X)"
+    }
+   ]
   },
   {
    "number": "예제 26",
@@ -1238,7 +1306,21 @@
    "theorySectionKey": "fin-ch05-s01",
    "answerOrigin": "explanation",
    "originMissingAnswer": true,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch05-s01",
+     "chapterKey": "fin-ch05",
+     "label": "1. 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch04-s04-t01",
+     "chapterKey": "fin-ch04",
+     "label": "2. 원가모형"
+    }
+   ]
   },
   {
    "number": "예제 27",
@@ -1266,7 +1348,27 @@
    "theorySectionKey": "fin-ch05-s01",
    "answerOrigin": "explanation",
    "originMissingAnswer": true,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch05-s01",
+     "chapterKey": "fin-ch05",
+     "label": "1. 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s03-t01",
+     "chapterKey": "fin-ch03",
+     "label": "2. 재평가모형"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s05",
+     "chapterKey": "fin-ch10",
+     "label": "1. 이익잉여금"
+    }
+   ]
   },
   {
    "number": "예제 28",
@@ -1455,7 +1557,21 @@
    "theorySectionKey": "fin-ch06-s04",
    "answerOrigin": "missing",
    "originMissingAnswer": true,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch06-s04",
+     "chapterKey": "fin-ch06",
+     "label": "1. 대손의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch06-s04-t02",
+     "chapterKey": "fin-ch06",
+     "label": "3. 대손예상액의 추정방법"
+    }
+   ]
   },
   {
    "number": "예제 33",
@@ -1773,7 +1889,27 @@
    "theorySectionKey": "fin-ch08-s02",
    "answerOrigin": "badge",
    "originMissingAnswer": true,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch08-s02",
+     "chapterKey": "fin-ch08",
+     "label": "1. 사채의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch07-s03-t02",
+     "chapterKey": "fin-ch07",
+     "label": "3. 거래원가"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s06-t04",
+     "chapterKey": "fin-ch13",
+     "label": "5. 현재가치"
+    }
+   ]
   },
   {
    "number": "예제 40",
@@ -1832,7 +1968,21 @@
    "theorySectionKey": "fin-ch08-s02",
    "answerOrigin": "badge",
    "originMissingAnswer": true,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch08-s02",
+     "chapterKey": "fin-ch08",
+     "label": "1. 사채의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s06-t04",
+     "chapterKey": "fin-ch13",
+     "label": "5. 현재가치"
+    }
+   ]
   },
   {
    "number": "예제 41",
@@ -1870,7 +2020,21 @@
    "theorySectionKey": "fin-ch08-s02",
    "answerOrigin": "badge",
    "originMissingAnswer": true,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch08-s02",
+     "chapterKey": "fin-ch08",
+     "label": "1. 사채의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s06-t04",
+     "chapterKey": "fin-ch13",
+     "label": "5. 현재가치"
+    }
+   ]
   },
   {
    "number": "예제 42",
@@ -1987,7 +2151,21 @@
    "theorySectionKey": "fin-ch09-s01",
    "answerOrigin": "missing",
    "originMissingAnswer": true,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch09-s01",
+     "chapterKey": "fin-ch09",
+     "label": "1. 충당부채(부채O)"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s03-t01",
+     "chapterKey": "fin-ch13",
+     "label": "2. 보고기간"
+    }
+   ]
   },
   {
    "number": "예제 44",
@@ -2029,7 +2207,27 @@
    "theorySectionKey": "fin-ch09-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch09-s01",
+     "chapterKey": "fin-ch09",
+     "label": "1. 충당부채(부채O)"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch02-s02-t08",
+     "chapterKey": "fin-ch02",
+     "label": "9. 복구비용"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s06-t04",
+     "chapterKey": "fin-ch13",
+     "label": "5. 현재가치"
+    }
+   ]
   },
   {
    "number": "예제 45",
@@ -2468,7 +2666,21 @@
    "theorySectionKey": "fin-ch10-s06",
    "answerOrigin": "missing",
    "originMissingAnswer": true,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s06",
+     "chapterKey": "fin-ch10",
+     "label": "1. 전환사채"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s06-t03",
+     "chapterKey": "fin-ch10",
+     "label": "2. 발행일의 회계처리"
+    }
+   ]
   },
   {
    "number": "예제 54",
@@ -2505,7 +2717,21 @@
    "theorySectionKey": "fin-ch10-s06",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s06",
+     "chapterKey": "fin-ch10",
+     "label": "1. 전환사채"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s06-t04",
+     "chapterKey": "fin-ch13",
+     "label": "5. 현재가치"
+    }
+   ]
   },
   {
    "number": "예제 55",
@@ -2601,7 +2827,21 @@
    "theorySectionKey": "fin-ch10-s06",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s06",
+     "chapterKey": "fin-ch10",
+     "label": "1. 전환사채"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s06-t04",
+     "chapterKey": "fin-ch13",
+     "label": "5. 현재가치"
+    }
+   ]
   },
   {
    "number": "예제 56",
@@ -2631,7 +2871,21 @@
    "theorySectionKey": "fin-ch10-s06",
    "answerOrigin": "missing",
    "originMissingAnswer": true,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s06",
+     "chapterKey": "fin-ch10",
+     "label": "1. 전환사채"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s06-t01",
+     "chapterKey": "fin-ch10",
+     "label": "2. 신주인수권부 사채"
+    }
+   ]
   },
   {
    "number": "예제 57",
@@ -2672,7 +2926,21 @@
    "theorySectionKey": "fin-ch10-s06",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s06",
+     "chapterKey": "fin-ch10",
+     "label": "1. 전환사채"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s06-t01",
+     "chapterKey": "fin-ch10",
+     "label": "2. 신주인수권부 사채"
+    }
+   ]
   },
   {
    "number": "예제 58",
@@ -3163,7 +3431,21 @@
    "theorySectionKey": "fin-ch12-s03",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch12-s03",
+     "chapterKey": "fin-ch12",
+     "label": "1. 영업활동 현금흐름(직접법)"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch12-s03-t02",
+     "chapterKey": "fin-ch12",
+     "label": "3. 공급자에게 지급한 현금유출(매입활동)"
+    }
+   ]
   },
   {
    "number": "예제 69",
@@ -3317,7 +3599,21 @@
    "theorySectionKey": "fin-ch13-s07",
    "answerOrigin": "missing",
    "originMissingAnswer": true,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s07",
+     "chapterKey": "fin-ch13",
+     "label": "1. 자본의 개념"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s07-t02",
+     "chapterKey": "fin-ch13",
+     "label": "3. 재무자본유지"
+    }
+   ]
   },
   {
    "number": "예제 73",
@@ -3358,7 +3654,21 @@
    "theorySectionKey": "fin-ch13-s07",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s07",
+     "chapterKey": "fin-ch13",
+     "label": "1. 자본의 개념"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s07-t05",
+     "chapterKey": "fin-ch13",
+     "label": "6. 실물자본유지"
+    }
+   ]
   },
   {
    "number": "예제 74",
@@ -3524,7 +3834,21 @@
    "theorySectionKey": "fin-ch15-s01",
    "answerOrigin": "missing",
    "originMissingAnswer": true,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch15-s01",
+     "chapterKey": "fin-ch15",
+     "label": "1. 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s01-t05",
+     "chapterKey": "fin-ch03",
+     "label": "6. 감가상각방법"
+    }
+   ]
   },
   {
    "number": "예제 78",
@@ -3645,7 +3969,21 @@
    "theorySectionKey": "fin-ch15-s02",
    "answerOrigin": "missing",
    "originMissingAnswer": true,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch15-s02",
+     "chapterKey": "fin-ch15",
+     "label": "1. 오류수정"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s05",
+     "chapterKey": "fin-ch10",
+     "label": "1. 이익잉여금"
+    }
+   ]
   },
   {
    "number": "예제 81",
@@ -3807,7 +4145,21 @@
    "theorySectionKey": "fin-ch16-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch16-s01",
+     "chapterKey": "fin-ch16",
+     "label": "1. 단기종업원급여"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s06-t04",
+     "chapterKey": "fin-ch13",
+     "label": "5. 현재가치"
+    }
+   ]
   },
   {
    "number": "예제 84",
@@ -4086,7 +4438,21 @@
    "theorySectionKey": "fin-ch16-s03",
    "answerOrigin": "missing",
    "originMissingAnswer": true,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch16-s03",
+     "chapterKey": "fin-ch16",
+     "label": "1. 주당이익의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s03-t04",
+     "chapterKey": "fin-ch10",
+     "label": "5. 자기주식"
+    }
+   ]
   },
   {
    "number": "예제 90",
@@ -4116,7 +4482,21 @@
    "theorySectionKey": "fin-ch16-s03",
    "answerOrigin": "missing",
    "originMissingAnswer": true,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch16-s03",
+     "chapterKey": "fin-ch16",
+     "label": "1. 주당이익의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s03-t04",
+     "chapterKey": "fin-ch10",
+     "label": "5. 자기주식"
+    }
+   ]
   },
   {
    "number": "예제 91",
@@ -4158,7 +4538,21 @@
    "theorySectionKey": "fin-ch16-s03",
    "answerOrigin": "missing",
    "originMissingAnswer": true,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch16-s03",
+     "chapterKey": "fin-ch16",
+     "label": "1. 주당이익의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch16-s03-t02",
+     "chapterKey": "fin-ch16",
+     "label": "3. 기본주당이익"
+    }
+   ]
   },
   {
    "number": "예제 92",
@@ -4193,7 +4587,21 @@
    "theorySectionKey": "fin-ch16-s03",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch16-s03",
+     "chapterKey": "fin-ch16",
+     "label": "1. 주당이익의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s03-t04",
+     "chapterKey": "fin-ch10",
+     "label": "5. 자기주식"
+    }
+   ]
   },
   {
    "number": "예제 93",
@@ -4270,7 +4678,21 @@
    "theorySectionKey": "fin-ch17-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch17-s01",
+     "chapterKey": "fin-ch17",
+     "label": "1. 법인세회계의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch17-s01-t04",
+     "chapterKey": "fin-ch17",
+     "label": "5. 이연법인세자산과 이연법인세부채"
+    }
+   ]
   },
   {
    "number": "예제 95",
@@ -4309,7 +4731,21 @@
    "theorySectionKey": "fin-ch17-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch17-s01",
+     "chapterKey": "fin-ch17",
+     "label": "1. 법인세회계의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch17-s01-t04",
+     "chapterKey": "fin-ch17",
+     "label": "5. 이연법인세자산과 이연법인세부채"
+    }
+   ]
   },
   {
    "number": "예제 96",
@@ -4416,7 +4852,21 @@
    "theorySectionKey": "fin-ch17-s02",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch17-s02",
+     "chapterKey": "fin-ch17",
+     "label": "1. 리스"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s06-t04",
+     "chapterKey": "fin-ch13",
+     "label": "5. 현재가치"
+    }
+   ]
   },
   {
    "number": "예제 99",
@@ -5110,7 +5560,21 @@
    "theorySectionKey": "fin-ch01-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch01-s01",
+     "chapterKey": "fin-ch01",
+     "label": "1. 재고자산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch01-s04",
+     "chapterKey": "fin-ch01",
+     "label": "1. 재고자산감모손실과 재고자산평가손실"
+    }
+   ]
   },
   {
    "number": "19",
@@ -5511,7 +5975,21 @@
    "theorySectionKey": "fin-ch02-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch02-s01",
+     "chapterKey": "fin-ch02",
+     "label": "1. 유형자산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s01-t05",
+     "chapterKey": "fin-ch03",
+     "label": "6. 감가상각방법"
+    }
+   ]
   },
   {
    "number": "11",
@@ -5543,7 +6021,21 @@
    "theorySectionKey": "fin-ch02-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch02-s01",
+     "chapterKey": "fin-ch02",
+     "label": "1. 유형자산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch04-s04-t01",
+     "chapterKey": "fin-ch04",
+     "label": "2. 원가모형"
+    }
+   ]
   },
   {
    "number": "12",
@@ -5613,7 +6105,27 @@
    "theorySectionKey": "fin-ch02-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch02-s01",
+     "chapterKey": "fin-ch02",
+     "label": "1. 유형자산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch09-s01",
+     "chapterKey": "fin-ch09",
+     "label": "1. 충당부채(부채O)"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch04-s04-t01",
+     "chapterKey": "fin-ch04",
+     "label": "2. 원가모형"
+    }
+   ]
   },
   {
    "number": "01",
@@ -5741,7 +6253,21 @@
    "theorySectionKey": "fin-ch03-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s01",
+     "chapterKey": "fin-ch03",
+     "label": "1. 감가상각의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s01-t05",
+     "chapterKey": "fin-ch03",
+     "label": "6. 감가상각방법"
+    }
+   ]
   },
   {
    "number": "05",
@@ -5781,7 +6307,21 @@
    "theorySectionKey": "fin-ch03-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s01",
+     "chapterKey": "fin-ch03",
+     "label": "1. 감가상각의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch04-s04-t01",
+     "chapterKey": "fin-ch04",
+     "label": "2. 원가모형"
+    }
+   ]
   },
   {
    "number": "06",
@@ -5813,7 +6353,21 @@
    "theorySectionKey": "fin-ch03-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s01",
+     "chapterKey": "fin-ch03",
+     "label": "1. 감가상각의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s01-t05",
+     "chapterKey": "fin-ch03",
+     "label": "6. 감가상각방법"
+    }
+   ]
   },
   {
    "number": "07",
@@ -5853,7 +6407,21 @@
    "theorySectionKey": "fin-ch03-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s01",
+     "chapterKey": "fin-ch03",
+     "label": "1. 감가상각의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch04-s04-t01",
+     "chapterKey": "fin-ch04",
+     "label": "2. 원가모형"
+    }
+   ]
   },
   {
    "number": "08",
@@ -5889,7 +6457,21 @@
    "theorySectionKey": "fin-ch03-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s01",
+     "chapterKey": "fin-ch03",
+     "label": "1. 감가상각의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch04-s04-t01",
+     "chapterKey": "fin-ch04",
+     "label": "2. 원가모형"
+    }
+   ]
   },
   {
    "number": "09",
@@ -5921,7 +6503,27 @@
    "theorySectionKey": "fin-ch03-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s01",
+     "chapterKey": "fin-ch03",
+     "label": "1. 감가상각의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch04-s04-t01",
+     "chapterKey": "fin-ch04",
+     "label": "2. 원가모형"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch07-s04-t03",
+     "chapterKey": "fin-ch07",
+     "label": "4. 손상징후"
+    }
+   ]
   },
   {
    "number": "10",
@@ -5998,7 +6600,21 @@
    "theorySectionKey": "fin-ch03-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s01",
+     "chapterKey": "fin-ch03",
+     "label": "1. 감가상각의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s05",
+     "chapterKey": "fin-ch10",
+     "label": "1. 이익잉여금"
+    }
+   ]
   },
   {
    "number": "12",
@@ -6062,7 +6678,21 @@
    "theorySectionKey": "fin-ch03-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s01",
+     "chapterKey": "fin-ch03",
+     "label": "1. 감가상각의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch04-s04-t01",
+     "chapterKey": "fin-ch04",
+     "label": "2. 원가모형"
+    }
+   ]
   },
   {
    "number": "14",
@@ -6094,7 +6724,21 @@
    "theorySectionKey": "fin-ch03-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s01",
+     "chapterKey": "fin-ch03",
+     "label": "1. 감가상각의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s05",
+     "chapterKey": "fin-ch10",
+     "label": "1. 이익잉여금"
+    }
+   ]
   },
   {
    "number": "15",
@@ -6130,7 +6774,27 @@
    "theorySectionKey": "fin-ch03-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s01",
+     "chapterKey": "fin-ch03",
+     "label": "1. 감가상각의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s02-t04",
+     "chapterKey": "fin-ch03",
+     "label": "5) 손상차손환입"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch04-s04-t01",
+     "chapterKey": "fin-ch04",
+     "label": "2. 원가모형"
+    }
+   ]
   },
   {
    "number": "16",
@@ -6162,7 +6826,21 @@
    "theorySectionKey": "fin-ch03-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s01",
+     "chapterKey": "fin-ch03",
+     "label": "1. 감가상각의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s05",
+     "chapterKey": "fin-ch10",
+     "label": "1. 이익잉여금"
+    }
+   ]
   },
   {
    "number": "17",
@@ -6194,7 +6872,21 @@
    "theorySectionKey": "fin-ch03-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s01",
+     "chapterKey": "fin-ch03",
+     "label": "1. 감가상각의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s05",
+     "chapterKey": "fin-ch10",
+     "label": "1. 이익잉여금"
+    }
+   ]
   },
   {
    "number": "18",
@@ -6226,7 +6918,21 @@
    "theorySectionKey": "fin-ch03-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s01",
+     "chapterKey": "fin-ch03",
+     "label": "1. 감가상각의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s05",
+     "chapterKey": "fin-ch10",
+     "label": "1. 이익잉여금"
+    }
+   ]
   },
   {
    "number": "19",
@@ -6262,7 +6968,21 @@
    "theorySectionKey": "fin-ch03-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s01",
+     "chapterKey": "fin-ch03",
+     "label": "1. 감가상각의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s05",
+     "chapterKey": "fin-ch10",
+     "label": "1. 이익잉여금"
+    }
+   ]
   },
   {
    "number": "01",
@@ -6678,7 +7398,21 @@
    "theorySectionKey": "fin-ch04-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch04-s01",
+     "chapterKey": "fin-ch04",
+     "label": "1. 개요"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch07-s04-t03",
+     "chapterKey": "fin-ch07",
+     "label": "4. 손상징후"
+    }
+   ]
   },
   {
    "number": "13",
@@ -6710,7 +7444,27 @@
    "theorySectionKey": "fin-ch04-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch04-s01",
+     "chapterKey": "fin-ch04",
+     "label": "1. 개요"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s03-t01",
+     "chapterKey": "fin-ch03",
+     "label": "2. 재평가모형"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s05",
+     "chapterKey": "fin-ch10",
+     "label": "1. 이익잉여금"
+    }
+   ]
   },
   {
    "number": "14",
@@ -6782,7 +7536,21 @@
    "theorySectionKey": "fin-ch05-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch05-s01",
+     "chapterKey": "fin-ch05",
+     "label": "1. 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch05-s01-t01",
+     "chapterKey": "fin-ch05",
+     "label": "2. 투자부동산의 회계처리"
+    }
+   ]
   },
   {
    "number": "02",
@@ -6926,7 +7694,21 @@
    "theorySectionKey": "fin-ch05-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch05-s01",
+     "chapterKey": "fin-ch05",
+     "label": "1. 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s03-t01",
+     "chapterKey": "fin-ch03",
+     "label": "2. 재평가모형"
+    }
+   ]
   },
   {
    "number": "01",
@@ -7411,7 +8193,21 @@
    "theorySectionKey": "fin-ch07-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch07-s01",
+     "chapterKey": "fin-ch07",
+     "label": "1. 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch08-s01-t01",
+     "chapterKey": "fin-ch08",
+     "label": "2. 금융부채"
+    }
+   ]
   },
   {
    "number": "04",
@@ -7933,7 +8729,21 @@
    "theorySectionKey": "fin-ch08-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch08-s01",
+     "chapterKey": "fin-ch08",
+     "label": "1. 부채"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch07-s03-t02",
+     "chapterKey": "fin-ch07",
+     "label": "3. 거래원가"
+    }
+   ]
   },
   {
    "number": "05",
@@ -8219,7 +9029,27 @@
    "theorySectionKey": "fin-ch08-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch08-s01",
+     "chapterKey": "fin-ch08",
+     "label": "1. 부채"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s06",
+     "chapterKey": "fin-ch10",
+     "label": "1. 전환사채"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s06-t04",
+     "chapterKey": "fin-ch13",
+     "label": "5. 현재가치"
+    }
+   ]
   },
   {
    "number": "13",
@@ -8543,7 +9373,21 @@
    "theorySectionKey": "fin-ch09-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch09-s01",
+     "chapterKey": "fin-ch09",
+     "label": "1. 충당부채(부채O)"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s06-t04",
+     "chapterKey": "fin-ch13",
+     "label": "5. 현재가치"
+    }
+   ]
   },
   {
    "number": "10",
@@ -8703,7 +9547,21 @@
    "theorySectionKey": "fin-ch10-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s01",
+     "chapterKey": "fin-ch10",
+     "label": "1. 자본의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s05-t02",
+     "chapterKey": "fin-ch10",
+     "label": "3. 무상증자․주식분할․주식병합"
+    }
+   ]
   },
   {
    "number": "03",
@@ -9339,7 +10197,21 @@
    "theorySectionKey": "fin-ch10-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s01",
+     "chapterKey": "fin-ch10",
+     "label": "1. 자본의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s06-t04",
+     "chapterKey": "fin-ch13",
+     "label": "5. 현재가치"
+    }
+   ]
   },
   {
    "number": "01",
@@ -9403,7 +10275,21 @@
    "theorySectionKey": "fin-ch11-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch11-s01",
+     "chapterKey": "fin-ch11",
+     "label": "1. 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s05-t01",
+     "chapterKey": "fin-ch13",
+     "label": "2. 인식기준"
+    }
+   ]
   },
   {
    "number": "03",
@@ -9605,7 +10491,21 @@
    "theorySectionKey": "fin-ch11-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch11-s01",
+     "chapterKey": "fin-ch11",
+     "label": "1. 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s06-t04",
+     "chapterKey": "fin-ch13",
+     "label": "5. 현재가치"
+    }
+   ]
   },
   {
    "number": "09",
@@ -9930,7 +10830,21 @@
    "theorySectionKey": "fin-ch12-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch12-s01",
+     "chapterKey": "fin-ch12",
+     "label": "1. 현금흐름표의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch12-s02",
+     "chapterKey": "fin-ch12",
+     "label": "1. 영업활동 현금흐름"
+    }
+   ]
   },
   {
    "number": "04",
@@ -9968,7 +10882,21 @@
    "theorySectionKey": "fin-ch12-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch12-s01",
+     "chapterKey": "fin-ch12",
+     "label": "1. 현금흐름표의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch12-s02",
+     "chapterKey": "fin-ch12",
+     "label": "1. 영업활동 현금흐름"
+    }
+   ]
   },
   {
    "number": "05",
@@ -10008,7 +10936,21 @@
    "theorySectionKey": "fin-ch12-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch12-s01",
+     "chapterKey": "fin-ch12",
+     "label": "1. 현금흐름표의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch12-s03-t02",
+     "chapterKey": "fin-ch12",
+     "label": "3. 공급자에게 지급한 현금유출(매입활동)"
+    }
+   ]
   },
   {
    "number": "06",
@@ -10046,7 +10988,21 @@
    "theorySectionKey": "fin-ch12-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch12-s01",
+     "chapterKey": "fin-ch12",
+     "label": "1. 현금흐름표의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch12-s02",
+     "chapterKey": "fin-ch12",
+     "label": "1. 영업활동 현금흐름"
+    }
+   ]
   },
   {
    "number": "07",
@@ -10354,7 +11310,21 @@
    "theorySectionKey": "fin-ch13-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s01",
+     "chapterKey": "fin-ch13",
+     "label": "1. 재무보고를 위한 개념체계의 목적"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s02",
+     "chapterKey": "fin-ch13",
+     "label": "1. 근본적 질적특성"
+    }
+   ]
   },
   {
    "number": "02",
@@ -10610,7 +11580,21 @@
    "theorySectionKey": "fin-ch13-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s01",
+     "chapterKey": "fin-ch13",
+     "label": "1. 재무보고를 위한 개념체계의 목적"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s02-t01",
+     "chapterKey": "fin-ch13",
+     "label": "2. 보강적 질적특성"
+    }
+   ]
   },
   {
    "number": "10",
@@ -10776,7 +11760,21 @@
    "theorySectionKey": "fin-ch13-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s01",
+     "chapterKey": "fin-ch13",
+     "label": "1. 재무보고를 위한 개념체계의 목적"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s07-t05",
+     "chapterKey": "fin-ch13",
+     "label": "6. 실물자본유지"
+    }
+   ]
   },
   {
    "number": "01",
@@ -11268,7 +12266,21 @@
    "theorySectionKey": "fin-ch14-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch14-s01",
+     "chapterKey": "fin-ch14",
+     "label": "1. 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s03-t01",
+     "chapterKey": "fin-ch13",
+     "label": "2. 보고기간"
+    }
+   ]
   },
   {
    "number": "16",
@@ -11300,7 +12312,21 @@
    "theorySectionKey": "fin-ch14-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch14-s01",
+     "chapterKey": "fin-ch14",
+     "label": "1. 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s03-t01",
+     "chapterKey": "fin-ch13",
+     "label": "2. 보고기간"
+    }
+   ]
   },
   {
    "number": "01",
@@ -11575,7 +12601,21 @@
    "theorySectionKey": "fin-ch15-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch15-s01",
+     "chapterKey": "fin-ch15",
+     "label": "1. 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s05",
+     "chapterKey": "fin-ch10",
+     "label": "1. 이익잉여금"
+    }
+   ]
   },
   {
    "number": "09",
@@ -11607,7 +12647,21 @@
    "theorySectionKey": "fin-ch15-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch15-s01",
+     "chapterKey": "fin-ch15",
+     "label": "1. 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s01-t05",
+     "chapterKey": "fin-ch03",
+     "label": "6. 감가상각방법"
+    }
+   ]
   },
   {
    "number": "10",
@@ -11639,7 +12693,21 @@
    "theorySectionKey": "fin-ch15-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch15-s01",
+     "chapterKey": "fin-ch15",
+     "label": "1. 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch14-s02-t02",
+     "chapterKey": "fin-ch14",
+     "label": "3. 유동자산"
+    }
+   ]
   },
   {
    "number": "11",
@@ -11708,7 +12776,21 @@
    "theorySectionKey": "fin-ch15-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch15-s01",
+     "chapterKey": "fin-ch15",
+     "label": "1. 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s04",
+     "chapterKey": "fin-ch10",
+     "label": "1. 자본잉여금"
+    }
+   ]
   },
   {
    "number": "13",
@@ -11883,7 +12965,21 @@
    "theorySectionKey": "fin-ch16-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch16-s01",
+     "chapterKey": "fin-ch16",
+     "label": "1. 단기종업원급여"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s06-t04",
+     "chapterKey": "fin-ch13",
+     "label": "5. 현재가치"
+    }
+   ]
   },
   {
    "number": "05",
@@ -12166,7 +13262,21 @@
    "theorySectionKey": "fin-ch16-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch16-s01",
+     "chapterKey": "fin-ch16",
+     "label": "1. 단기종업원급여"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch14-s02-t03",
+     "chapterKey": "fin-ch14",
+     "label": "4. 유동부채"
+    }
+   ]
   },
   {
    "number": "13",
@@ -12452,7 +13562,21 @@
    "theorySectionKey": "fin-ch17-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch17-s01",
+     "chapterKey": "fin-ch17",
+     "label": "1. 법인세회계의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch17-s01-t04",
+     "chapterKey": "fin-ch17",
+     "label": "5. 이연법인세자산과 이연법인세부채"
+    }
+   ]
   },
   {
    "number": "04",
@@ -12488,7 +13612,21 @@
    "theorySectionKey": "fin-ch17-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch17-s01",
+     "chapterKey": "fin-ch17",
+     "label": "1. 법인세회계의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch17-s01-t04",
+     "chapterKey": "fin-ch17",
+     "label": "5. 이연법인세자산과 이연법인세부채"
+    }
+   ]
   },
   {
    "number": "05",
@@ -12709,7 +13847,21 @@
    "theorySectionKey": "fin-ch17-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch17-s01",
+     "chapterKey": "fin-ch17",
+     "label": "1. 법인세회계의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s03-t01",
+     "chapterKey": "fin-ch03",
+     "label": "2. 재평가모형"
+    }
+   ]
   },
   {
    "number": "01",
@@ -13009,7 +14161,21 @@
    "theorySectionKey": "cost-ch01-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch01-s01",
+     "chapterKey": "cost-ch01",
+     "label": "원가관리회계의 기초이론 — 1. 원가관리회…"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "01",
@@ -13299,7 +14465,21 @@
    "theorySectionKey": "cost-ch03-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "02",
@@ -13336,7 +14516,21 @@
    "theorySectionKey": "cost-ch03-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "03",
@@ -13372,7 +14566,21 @@
    "theorySectionKey": "cost-ch03-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "04",
@@ -13408,7 +14616,21 @@
    "theorySectionKey": "cost-ch03-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "05",
@@ -13445,7 +14667,21 @@
    "theorySectionKey": "cost-ch03-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "06",
@@ -13482,7 +14718,21 @@
    "theorySectionKey": "cost-ch03-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "07",
@@ -13519,7 +14769,21 @@
    "theorySectionKey": "cost-ch03-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "08",
@@ -13555,7 +14819,21 @@
    "theorySectionKey": "cost-ch03-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "09",
@@ -13593,7 +14871,21 @@
    "theorySectionKey": "cost-ch03-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "10",
@@ -13625,7 +14917,21 @@
    "theorySectionKey": "cost-ch03-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "01",
@@ -14401,7 +15707,21 @@
    "theorySectionKey": "cost-ch06-s01",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch06-s01",
+     "chapterKey": "cost-ch06",
+     "label": "전부원가계산과 변동원가계산 — 1. 전부원…"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch01-s02",
+     "chapterKey": "cost-ch01",
+     "label": "원가흐름 — 1. 제조원가의 3요소"
+    }
+   ]
   },
   {
    "number": "06",

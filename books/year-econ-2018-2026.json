@@ -5,7 +5,7 @@
  "subjectId": "econ",
  "pageCount": 266,
  "createdAt": "2026-12-08T07:00:00+09:00",
- "updatedAt": "2026-12-08T07:00:00+09:00",
+ "updatedAt": "2026-12-08T18:20:00+09:00",
  "formatVersion": 1,
  "questionCount": 360,
  "withAnswer": 360,
@@ -302,7 +302,27 @@
    "source": "경제학 연도별 기출(스터디파이터)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-hangwon-sd",
+     "blockId": "mic-ch02-s01-026",
+     "chapterKey": "mic-ch02",
+     "label": "(1)수요 함수(demandfunction)"
+    },
+    {
+     "bookId": "theory-econ-hangwon-sd",
+     "blockId": "mic-ch04-s03-033",
+     "chapterKey": "mic-ch04",
+     "label": "(3)평균 비용"
+    },
+    {
+     "bookId": "theory-econ-hangwon-sd",
+     "blockId": "mic-ch05-s01-065",
+     "chapterKey": "mic-ch05",
+     "label": "(2)장기 균형"
+    }
+   ]
   },
   {
    "number": "10",
@@ -1456,7 +1476,21 @@
    "source": "경제학 연도별 기출(스터디파이터)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-hangwon-sd",
+     "blockId": "mic-ch02-s01-026",
+     "chapterKey": "mic-ch02",
+     "label": "(1)수요 함수(demandfunction)"
+    },
+    {
+     "bookId": "theory-econ-hangwon-sd",
+     "blockId": "mic-ch04-s03-042",
+     "chapterKey": "mic-ch04",
+     "label": "(4)한계 비용"
+    }
+   ]
   },
   {
    "number": "07",
@@ -2706,7 +2740,21 @@
    "source": "경제학 연도별 기출(스터디파이터)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-hangwon-sd",
+     "blockId": "mic-ch04-s03-042",
+     "chapterKey": "mic-ch04",
+     "label": "(4)한계 비용"
+    },
+    {
+     "bookId": "theory-econ-hangwon-sd",
+     "blockId": "mic-ch02-s01-026",
+     "chapterKey": "mic-ch02",
+     "label": "(1)수요 함수(demandfunction)"
+    }
+   ]
   },
   {
    "number": "07",
@@ -2930,7 +2978,21 @@
    "source": "경제학 연도별 기출(스터디파이터)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-hangwon-sd",
+     "blockId": "mic-ch02-s01-026",
+     "chapterKey": "mic-ch02",
+     "label": "(1)수요 함수(demandfunction)"
+    },
+    {
+     "bookId": "theory-econ-hangwon-sd",
+     "blockId": "mic-ch04-s03-042",
+     "chapterKey": "mic-ch04",
+     "label": "(4)한계 비용"
+    }
+   ]
   },
   {
    "number": "14",
@@ -3026,7 +3088,21 @@
    "source": "경제학 연도별 기출(스터디파이터)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-hangwon-sd",
+     "blockId": "mic-ch04-s03-033",
+     "chapterKey": "mic-ch04",
+     "label": "(3)평균 비용"
+    },
+    {
+     "bookId": "theory-econ-hangwon-sd",
+     "blockId": "mic-ch05-s01-065",
+     "chapterKey": "mic-ch05",
+     "label": "(2)장기 균형"
+    }
+   ]
   },
   {
    "number": "17",
@@ -4301,7 +4377,21 @@
    "source": "경제학 연도별 기출(스터디파이터)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-hangwon-sd",
+     "blockId": "mic-ch06-s02-011",
+     "chapterKey": "mic-ch06",
+     "label": "4. 가격차별"
+    },
+    {
+     "bookId": "theory-econ-hangwon-sd",
+     "blockId": "mic-ch04-s03-033",
+     "chapterKey": "mic-ch04",
+     "label": "(3)평균 비용"
+    }
+   ]
   },
   {
    "number": "17",
@@ -5325,7 +5415,21 @@
    "source": "경제학 연도별 기출(스터디파이터)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-hangwon-sd",
+     "blockId": "mic-ch04-s03-042",
+     "chapterKey": "mic-ch04",
+     "label": "(4)한계 비용"
+    },
+    {
+     "bookId": "theory-econ-hangwon-sd",
+     "blockId": "mic-ch05-s01-019",
+     "chapterKey": "mic-ch05",
+     "label": "(1)이윤 극대화 조건"
+    }
+   ]
   },
   {
    "number": "09",
@@ -6440,7 +6544,21 @@
    "source": "경제학 연도별 기출(스터디파이터)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-hangwon-sd",
+     "blockId": "mic-ch02-s01-026",
+     "chapterKey": "mic-ch02",
+     "label": "(1)수요 함수(demandfunction)"
+    },
+    {
+     "bookId": "theory-econ-hangwon-sd",
+     "blockId": "mic-ch03-s01-084",
+     "chapterKey": "mic-ch03",
+     "label": "(3)생산자 잉여(producer'ssur…"
+    }
+   ]
   },
   {
    "number": "04",
@@ -6723,7 +6841,21 @@
    "source": "경제학 연도별 기출(스터디파이터)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-hangwon-sd",
+     "blockId": "mic-ch05-s01-065",
+     "chapterKey": "mic-ch05",
+     "label": "(2)장기 균형"
+    },
+    {
+     "bookId": "theory-econ-hangwon-sd",
+     "blockId": "mic-ch04-s03-042",
+     "chapterKey": "mic-ch04",
+     "label": "(4)한계 비용"
+    }
+   ]
   },
   {
    "number": "13",
@@ -8126,7 +8258,21 @@
    "source": "경제학 연도별 기출(스터디파이터)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-hangwon-sd",
+     "blockId": "mic-ch02-s01-026",
+     "chapterKey": "mic-ch02",
+     "label": "(1)수요 함수(demandfunction)"
+    },
+    {
+     "bookId": "theory-econ-hangwon-sd",
+     "blockId": "mic-ch04-s03-042",
+     "chapterKey": "mic-ch04",
+     "label": "(4)한계 비용"
+    }
+   ]
   },
   {
    "number": "17",
@@ -9182,7 +9328,21 @@
    "source": "경제학 연도별 기출(스터디파이터)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-hangwon-sd",
+     "blockId": "mic-ch02-s01-026",
+     "chapterKey": "mic-ch02",
+     "label": "(1)수요 함수(demandfunction)"
+    },
+    {
+     "bookId": "theory-econ-hangwon-sd",
+     "blockId": "mic-ch04-s03-042",
+     "chapterKey": "mic-ch04",
+     "label": "(4)한계 비용"
+    }
+   ]
   },
   {
    "number": "10",
@@ -9214,7 +9374,21 @@
    "source": "경제학 연도별 기출(스터디파이터)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-hangwon-sd",
+     "blockId": "mic-ch02-s01-026",
+     "chapterKey": "mic-ch02",
+     "label": "(1)수요 함수(demandfunction)"
+    },
+    {
+     "bookId": "theory-econ-hangwon-sd",
+     "blockId": "mic-ch06-s02-011",
+     "chapterKey": "mic-ch06",
+     "label": "4. 가격차별"
+    }
+   ]
   },
   {
    "number": "11",
@@ -9246,7 +9420,21 @@
    "source": "경제학 연도별 기출(스터디파이터)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-hangwon-sd",
+     "blockId": "mic-ch02-s01-026",
+     "chapterKey": "mic-ch02",
+     "label": "(1)수요 함수(demandfunction)"
+    },
+    {
+     "bookId": "theory-econ-hangwon-sd",
+     "blockId": "mic-ch04-s03-042",
+     "chapterKey": "mic-ch04",
+     "label": "(4)한계 비용"
+    }
+   ]
   },
   {
    "number": "12",
@@ -9310,7 +9498,21 @@
    "source": "경제학 연도별 기출(스터디파이터)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-hangwon-sd",
+     "blockId": "mic-ch02-s01-026",
+     "chapterKey": "mic-ch02",
+     "label": "(1)수요 함수(demandfunction)"
+    },
+    {
+     "bookId": "theory-econ-hangwon-sd",
+     "blockId": "mic-ch04-s03-042",
+     "chapterKey": "mic-ch04",
+     "label": "(4)한계 비용"
+    }
+   ]
   },
   {
    "number": "14",
@@ -9470,7 +9672,21 @@
    "source": "경제학 연도별 기출(스터디파이터)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-hangwon-sd",
+     "blockId": "mic-ch02-s01-026",
+     "chapterKey": "mic-ch02",
+     "label": "(1)수요 함수(demandfunction)"
+    },
+    {
+     "bookId": "theory-econ-hangwon-sd",
+     "blockId": "mic-ch03-s01-084",
+     "chapterKey": "mic-ch03",
+     "label": "(3)생산자 잉여(producer'ssur…"
+    }
+   ]
   },
   {
    "number": "19",
@@ -9502,7 +9718,21 @@
    "source": "경제학 연도별 기출(스터디파이터)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-hangwon-sd",
+     "blockId": "mic-ch02-s01-026",
+     "chapterKey": "mic-ch02",
+     "label": "(1)수요 함수(demandfunction)"
+    },
+    {
+     "bookId": "theory-econ-hangwon-sd",
+     "blockId": "mic-ch04-s03-042",
+     "chapterKey": "mic-ch04",
+     "label": "(4)한계 비용"
+    }
+   ]
   },
   {
    "number": "20",
@@ -9534,7 +9764,21 @@
    "source": "경제학 연도별 기출(스터디파이터)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-hangwon-sd",
+     "blockId": "mic-ch02-s01-080",
+     "chapterKey": "mic-ch02",
+     "label": "(2)수요의 가격 탄력성"
+    },
+    {
+     "bookId": "theory-econ-hangwon-sd",
+     "blockId": "mic-ch03-s01-084",
+     "chapterKey": "mic-ch03",
+     "label": "(3)생산자 잉여(producer'ssur…"
+    }
+   ]
   },
   {
    "number": "21",
@@ -10390,7 +10634,21 @@
    "source": "경제학 연도별 기출(스터디파이터)",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-hangwon-sd",
+     "blockId": "mic-ch02-s01-026",
+     "chapterKey": "mic-ch02",
+     "label": "(1)수요 함수(demandfunction)"
+    },
+    {
+     "bookId": "theory-econ-hangwon-sd",
+     "blockId": "mic-ch05-s01-065",
+     "chapterKey": "mic-ch05",
+     "label": "(2)장기 균형"
+    }
+   ]
   },
   {
    "number": "09",

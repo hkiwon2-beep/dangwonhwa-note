@@ -9,7 +9,7 @@
   "appVersion": "1.6.42"
  },
  "bookCount": 42,
- "totalBytes": 37293777,
+ "totalBytes": 38037646,
  "books": [
   {
    "id": "std-minbeop-past-merged",
@@ -113,8 +113,8 @@
    "withExplanation": 462,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-07T03:40:00.000Z",
-   "updatedAt": "2026-12-06T19:59:38.000Z",
-   "sizeBytes": 718042
+   "updatedAt": "2026-12-08T18:20:00+09:00",
+   "sizeBytes": 739596
   },
   {
    "id": "theory-econ-basic-sd",
@@ -173,8 +173,8 @@
    "withExplanation": 589,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-05T21:40:00.000Z",
-   "updatedAt": "2026-12-08T04:09:22.181Z",
-   "sizeBytes": 1180875,
+   "updatedAt": "2026-12-08T18:20:00+09:00",
+   "sizeBytes": 1186258,
    "finalBook": true,
    "finalOrder": 1,
    "pairedBookId": "theory-final-acc-2026-1-24",
@@ -206,8 +206,8 @@
    "withExplanation": 386,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-05T21:30:00.000Z",
-   "updatedAt": "2026-12-08T04:09:22.181Z",
-   "sizeBytes": 657114,
+   "updatedAt": "2026-12-08T18:20:00+09:00",
+   "sizeBytes": 658450,
    "finalBook": true,
    "finalOrder": 2,
    "pairedBookId": "theory-final-acc1-obj",
@@ -239,8 +239,8 @@
    "withExplanation": 176,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-05T21:30:00.000Z",
-   "updatedAt": "2026-12-08T06:00:00+09:00",
-   "sizeBytes": 266069,
+   "updatedAt": "2026-12-08T18:20:00+09:00",
+   "sizeBytes": 311849,
    "finalBook": true,
    "finalOrder": 3
   },
@@ -255,8 +255,8 @@
    "withExplanation": 94,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-05T21:30:00.000Z",
-   "updatedAt": "2026-12-05T21:30:00.000Z",
-   "sizeBytes": 132494,
+   "updatedAt": "2026-12-08T18:20:00+09:00",
+   "sizeBytes": 147774,
    "finalBook": true,
    "finalOrder": 4
   },
@@ -271,8 +271,8 @@
    "withExplanation": 100,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-05T21:45:00",
-   "updatedAt": "2026-12-05T21:45:00",
-   "sizeBytes": 136811,
+   "updatedAt": "2026-12-08T18:20:00+09:00",
+   "sizeBytes": 152720,
    "finalBook": true,
    "finalOrder": 5
   },
@@ -287,8 +287,8 @@
    "withExplanation": 2346,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-05T00:00:00.000Z",
-   "updatedAt": "2026-12-08T07:40:00.000Z",
-   "sizeBytes": 3049024,
+   "updatedAt": "2026-12-08T18:20:00+09:00",
+   "sizeBytes": 3155974,
    "finalBook": true,
    "finalOrder": 6
   },
@@ -319,8 +319,8 @@
    "withExplanation": 413,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-06T09:30:00.000Z",
-   "updatedAt": "2026-12-06T09:30:00.000Z",
-   "sizeBytes": 841552,
+   "updatedAt": "2026-12-08T18:20:00+09:00",
+   "sizeBytes": 862674,
    "finalBook": true,
    "finalOrder": 8
   },
@@ -365,8 +365,8 @@
    "withExplanation": 320,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-06T11:07:07+09:00",
-   "updatedAt": "2026-12-06T02:30:00.000Z",
-   "sizeBytes": 551557,
+   "updatedAt": "2026-12-08T18:20:00+09:00",
+   "sizeBytes": 560743,
    "hidden": true,
    "hiddenReason": "회계학 기출 단원별 통합본(1,200문)의 감평부 400문에 이 책 320문이 연도별 40/40으로 모두 들어 있어 서재에서 내렸다 — 회독·오답·필기 키는 매핑표(mig-2026-12-08-acc-sf8-to-gib10y)로 정본에 옮긴다."
   },
@@ -412,8 +412,8 @@
    "withExplanation": 405,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-06T10:00:00.000Z",
-   "updatedAt": "2026-12-08T06:00:00+09:00",
-   "sizeBytes": 695818
+   "updatedAt": "2026-12-08T18:20:00+09:00",
+   "sizeBytes": 727984
   },
   {
    "id": "theory-acc-basic-sd",
@@ -510,8 +510,8 @@
    "withExplanation": 443,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-07T04:30:00.000Z",
-   "updatedAt": "2026-12-07T21:45:00.000Z",
-   "sizeBytes": 600343
+   "updatedAt": "2026-12-08T18:20:00+09:00",
+   "sizeBytes": 688573
   },
   {
    "id": "theory-acc-hangwon-sd",
@@ -538,8 +538,8 @@
    "withExplanation": 142,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-06T13:00:00.000Z",
-   "updatedAt": "2026-12-07T03:50:00.000Z",
-   "sizeBytes": 262725
+   "updatedAt": "2026-12-08T18:20:00+09:00",
+   "sizeBytes": 264512
   },
   {
    "id": "std-sidae-acc-400",
@@ -552,8 +552,8 @@
    "withExplanation": 400,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-06T23:45:00.000Z",
-   "updatedAt": "2026-12-08T09:00:00+09:00",
-   "sizeBytes": 617570
+   "updatedAt": "2026-12-08T18:20:00+09:00",
+   "sizeBytes": 677302
   },
   {
    "id": "theory-law-hangwon-sd",
@@ -594,8 +594,8 @@
    "withExplanation": 726,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-08T06:10:00+09:00",
-   "updatedAt": "2026-12-08T09:00:00+09:00",
-   "sizeBytes": 2036814
+   "updatedAt": "2026-12-08T18:20:00+09:00",
+   "sizeBytes": 2309192
   },
   {
    "id": "calc-realestate-eduwill",
@@ -636,8 +636,8 @@
    "withExplanation": 304,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-08T07:00:00+09:00",
-   "updatedAt": "2026-12-08T07:00:00+09:00",
-   "sizeBytes": 494537
+   "updatedAt": "2026-12-08T18:20:00+09:00",
+   "sizeBytes": 500956
   },
   {
    "id": "ox-econ-yoon-workbook",
@@ -650,8 +650,8 @@
    "withExplanation": 225,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-08T07:00:00+09:00",
-   "updatedAt": "2026-12-08T07:00:00+09:00",
-   "sizeBytes": 155069
+   "updatedAt": "2026-12-08T18:20:00+09:00",
+   "sizeBytes": 195726
   },
   {
    "id": "theory-econ-yoon-core",

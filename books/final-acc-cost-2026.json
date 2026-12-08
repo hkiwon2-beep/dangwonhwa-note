@@ -5,7 +5,7 @@
  "subjectId": "accounting",
  "pageCount": 256,
  "createdAt": "2026-12-06T09:30:00.000Z",
- "updatedAt": "2026-12-06T09:30:00.000Z",
+ "updatedAt": "2026-12-08T18:20:00+09:00",
  "formatVersion": 1,
  "questionCount": 413,
  "withAnswer": 413,
@@ -3097,7 +3097,21 @@
    "bookNumber": "12",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch08-s01",
+     "chapterKey": "cost-ch08",
+     "label": "활동기준원가계산(activity-based…"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "24",
@@ -5423,7 +5437,21 @@
    "bookNumber": "18",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch08-s01",
+     "chapterKey": "cost-ch08",
+     "label": "활동기준원가계산(activity-based…"
+    }
+   ]
   },
   {
    "number": "20",
@@ -5555,7 +5583,21 @@
    "bookNumber": "19",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "21",
@@ -6322,7 +6364,21 @@
    "bookNumber": "1",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "02",
@@ -6413,7 +6469,21 @@
    "bookNumber": "3",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "04",
@@ -6478,7 +6548,21 @@
    "bookNumber": "4",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "05",
@@ -6522,7 +6606,21 @@
    "bookNumber": "5",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "06",
@@ -6696,7 +6794,21 @@
    "bookNumber": "6",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "07",
@@ -6789,7 +6901,21 @@
    "bookNumber": "7",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "08",
@@ -6861,7 +6987,21 @@
    "bookNumber": "8",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "09",
@@ -6894,7 +7034,21 @@
    "bookNumber": "9",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "10",
@@ -6936,7 +7090,21 @@
    "bookNumber": "10",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "11",
@@ -6987,7 +7155,21 @@
    "bookNumber": "11",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "12",
@@ -7080,7 +7262,21 @@
    "bookNumber": "12",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "13",
@@ -7146,7 +7342,21 @@
    "bookNumber": "13",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "14",
@@ -7200,7 +7410,21 @@
    "bookNumber": "14",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "15",
@@ -7275,7 +7499,21 @@
    "bookNumber": "15",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "16",
@@ -7311,7 +7549,21 @@
    "bookNumber": "16",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "17",
@@ -7360,7 +7612,21 @@
    "bookNumber": "17",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "18",
@@ -7430,7 +7696,21 @@
    "bookNumber": "18",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "19",
@@ -7482,7 +7762,21 @@
    "bookNumber": "19",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "20",
@@ -7612,7 +7906,27 @@
    "bookNumber": "20",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch02-s01",
+     "chapterKey": "cost-ch02",
+     "label": "원가배분 — 1. 원가배분"
+    }
+   ]
   },
   {
    "number": "21",
@@ -7696,7 +8010,21 @@
    "bookNumber": "21",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "22",
@@ -7819,7 +8147,21 @@
    "bookNumber": "22",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "23",
@@ -7933,7 +8275,27 @@
    "bookNumber": "23",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch04-s01",
+     "chapterKey": "cost-ch04",
+     "label": "결합원가 — 1. 결합원가(연산품원가계산)"
+    }
+   ]
   },
   {
    "number": "24",
@@ -8027,7 +8389,21 @@
    "bookNumber": "01",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "25",
@@ -8106,7 +8482,21 @@
    "bookNumber": "02",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "26",
@@ -8155,7 +8545,21 @@
    "bookNumber": "03",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "27",
@@ -8209,7 +8613,21 @@
    "bookNumber": "04",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "28",
@@ -8317,7 +8735,21 @@
    "bookNumber": "06",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "30",
@@ -8365,7 +8797,21 @@
    "bookNumber": "07",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "31",
@@ -8491,7 +8937,21 @@
    "bookNumber": "08",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "32",
@@ -8578,7 +9038,21 @@
    "bookNumber": "09",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "33",
@@ -8623,7 +9097,21 @@
    "bookNumber": "10",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "34",
@@ -8680,7 +9168,21 @@
    "bookNumber": "11",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "35",
@@ -8785,7 +9287,21 @@
    "bookNumber": "12",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "36",
@@ -8914,7 +9430,21 @@
    "bookNumber": "13",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "37",
@@ -9010,7 +9540,21 @@
    "bookNumber": "14",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "01",
@@ -9367,7 +9911,27 @@
    "bookNumber": "6",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch04-s01",
+     "chapterKey": "cost-ch04",
+     "label": "결합원가 — 1. 결합원가(연산품원가계산)"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch02-s01",
+     "chapterKey": "cost-ch02",
+     "label": "원가배분 — 1. 원가배분"
+    }
+   ]
   },
   {
    "number": "07",
@@ -9725,7 +10289,21 @@
    "bookNumber": "12",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch04-s01",
+     "chapterKey": "cost-ch04",
+     "label": "결합원가 — 1. 결합원가(연산품원가계산)"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch01-s03",
+     "chapterKey": "fin-ch01",
+     "label": "1. 매출총이익률법"
+    }
+   ]
   },
   {
    "number": "13",
@@ -9786,7 +10364,21 @@
    "bookNumber": "13",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch04-s01",
+     "chapterKey": "cost-ch04",
+     "label": "결합원가 — 1. 결합원가(연산품원가계산)"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch02-s01",
+     "chapterKey": "cost-ch02",
+     "label": "원가배분 — 1. 원가배분"
+    }
+   ]
   },
   {
    "number": "14",
@@ -10132,7 +10724,21 @@
    "bookNumber": "16",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch04-s01",
+     "chapterKey": "cost-ch04",
+     "label": "결합원가 — 1. 결합원가(연산품원가계산)"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch05-s01",
+     "chapterKey": "cost-ch05",
+     "label": "표준원가계산 — 1. 표준원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "17",
@@ -10596,7 +11202,21 @@
    "bookNumber": "09",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch04-s01",
+     "chapterKey": "cost-ch04",
+     "label": "결합원가 — 1. 결합원가(연산품원가계산)"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch01-s03",
+     "chapterKey": "fin-ch01",
+     "label": "1. 매출총이익률법"
+    }
+   ]
   },
   {
    "number": "26",
@@ -11261,7 +11881,21 @@
    "bookNumber": "9",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch05-s01",
+     "chapterKey": "cost-ch05",
+     "label": "표준원가계산 — 1. 표준원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch05-s01-t04",
+     "chapterKey": "cost-ch05",
+     "label": "4. 차이분석"
+    }
+   ]
   },
   {
    "number": "10",
@@ -11541,7 +12175,27 @@
    "bookNumber": "12",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch05-s01",
+     "chapterKey": "cost-ch05",
+     "label": "표준원가계산 — 1. 표준원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch01-s02",
+     "chapterKey": "cost-ch01",
+     "label": "원가흐름 — 1. 제조원가의 3요소"
+    }
+   ]
   },
   {
    "number": "13",
@@ -11654,7 +12308,21 @@
    "bookNumber": "14",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch05-s01",
+     "chapterKey": "cost-ch05",
+     "label": "표준원가계산 — 1. 표준원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch05-s01-t04",
+     "chapterKey": "cost-ch05",
+     "label": "4. 차이분석"
+    }
+   ]
   },
   {
    "number": "15",
@@ -12049,7 +12717,21 @@
    "bookNumber": "19",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch05-s01",
+     "chapterKey": "cost-ch05",
+     "label": "표준원가계산 — 1. 표준원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch07-s01",
+     "chapterKey": "cost-ch07",
+     "label": "원가추정 — 1. 원가추정"
+    }
+   ]
   },
   {
    "number": "20",
@@ -12367,7 +13049,21 @@
    "bookNumber": "07",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch05-s01",
+     "chapterKey": "cost-ch05",
+     "label": "표준원가계산 — 1. 표준원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch05-s01-t04",
+     "chapterKey": "cost-ch05",
+     "label": "4. 차이분석"
+    }
+   ]
   },
   {
    "number": "27",
@@ -14008,7 +14704,21 @@
    "bookNumber": "09",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch06-s01",
+     "chapterKey": "cost-ch06",
+     "label": "전부원가계산과 변동원가계산 — 1. 전부원…"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch01-s02",
+     "chapterKey": "cost-ch01",
+     "label": "원가흐름 — 1. 제조원가의 3요소"
+    }
+   ]
   },
   {
    "number": "23",
@@ -14071,7 +14781,21 @@
    "bookNumber": "10",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch06-s01",
+     "chapterKey": "cost-ch06",
+     "label": "전부원가계산과 변동원가계산 — 1. 전부원…"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch01-s02",
+     "chapterKey": "cost-ch01",
+     "label": "원가흐름 — 1. 제조원가의 3요소"
+    }
+   ]
   },
   {
    "number": "24",
@@ -14350,7 +15074,21 @@
    "bookNumber": "16",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch06-s01",
+     "chapterKey": "cost-ch06",
+     "label": "전부원가계산과 변동원가계산 — 1. 전부원…"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch01-s02",
+     "chapterKey": "cost-ch01",
+     "label": "원가흐름 — 1. 제조원가의 3요소"
+    }
+   ]
   },
   {
    "number": "01",
@@ -16942,7 +17680,21 @@
    "bookNumber": "28",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch07-s01",
+     "chapterKey": "cost-ch07",
+     "label": "원가추정 — 1. 원가추정"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch07-s03",
+     "chapterKey": "cost-ch07",
+     "label": "단기의사결정 — 1. 의의와 2. 의사결정…"
+    }
+   ]
   },
   {
    "number": "29",

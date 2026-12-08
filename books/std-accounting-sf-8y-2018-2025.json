@@ -5,7 +5,7 @@
  "subjectId": "accounting",
  "pageCount": 221,
  "createdAt": "2026-12-06T11:07:07+09:00",
- "updatedAt": "2026-12-06T11:07:07+09:00",
+ "updatedAt": "2026-12-08T18:20:00+09:00",
  "formatVersion": 1,
  "questionCount": 320,
  "withAnswer": 320,
@@ -114,7 +114,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2018년 제29회 03번",
    "pageEnd": 4,
    "pageTop": 206.4,
-   "pageBottom": 691.1
+   "pageBottom": 691.1,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s03-t01",
+     "chapterKey": "fin-ch03",
+     "label": "2. 재평가모형"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s05",
+     "chapterKey": "fin-ch10",
+     "label": "1. 이익잉여금"
+    }
+   ]
   },
   {
    "number": "04",
@@ -182,7 +196,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2018년 제29회 05번",
    "pageEnd": 6,
    "pageTop": 569.6,
-   "pageBottom": 432.2
+   "pageBottom": 432.2,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s03-t01",
+     "chapterKey": "fin-ch03",
+     "label": "2. 재평가모형"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s05",
+     "chapterKey": "fin-ch10",
+     "label": "1. 이익잉여금"
+    }
+   ]
   },
   {
    "number": "06",
@@ -1483,7 +1511,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2019년 제30회 04번",
    "pageEnd": 30,
    "pageTop": 444.1,
-   "pageBottom": 715.4
+   "pageBottom": 715.4,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch07-s04-t03",
+     "chapterKey": "fin-ch07",
+     "label": "4. 손상징후"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s02-t04",
+     "chapterKey": "fin-ch03",
+     "label": "5) 손상차손환입"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch04-s04-t01",
+     "chapterKey": "fin-ch04",
+     "label": "2. 원가모형"
+    }
+   ]
   },
   {
    "number": "05",
@@ -1603,7 +1651,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2019년 제30회 08번",
    "pageEnd": 32,
    "pageTop": 277.9,
-   "pageBottom": 482.7
+   "pageBottom": 482.7,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch07-s04-t03",
+     "chapterKey": "fin-ch07",
+     "label": "4. 손상징후"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch04-s04-t01",
+     "chapterKey": "fin-ch04",
+     "label": "2. 원가모형"
+    }
+   ]
   },
   {
    "number": "09",
@@ -2551,7 +2613,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2019년 제30회 36번",
    "pageEnd": 51,
    "pageTop": 50.0,
-   "pageBottom": 280.6
+   "pageBottom": 280.6,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch05-s01",
+     "chapterKey": "cost-ch05",
+     "label": "표준원가계산 — 1. 표준원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "37",
@@ -2867,7 +2943,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2020년 제31회 06번",
    "pageEnd": 57,
    "pageTop": 313.9,
-   "pageBottom": 752.4
+   "pageBottom": 752.4,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch04-s04-t01",
+     "chapterKey": "fin-ch04",
+     "label": "2. 원가모형"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch07-s04-t03",
+     "chapterKey": "fin-ch07",
+     "label": "4. 손상징후"
+    }
+   ]
   },
   {
    "number": "07",
@@ -2902,7 +2992,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2020년 제31회 07번",
    "pageEnd": 58,
    "pageTop": 50.0,
-   "pageBottom": 650.8
+   "pageBottom": 650.8,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch09-s01-t03",
+     "chapterKey": "fin-ch09",
+     "label": "4. 충당부채의 인식"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s06-t04",
+     "chapterKey": "fin-ch13",
+     "label": "5. 현재가치"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch04-s04-t01",
+     "chapterKey": "fin-ch04",
+     "label": "2. 원가모형"
+    }
+   ]
   },
   {
    "number": "08",
@@ -2992,7 +3102,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2020년 제31회 10번",
    "pageEnd": 60,
    "pageTop": 50.0,
-   "pageBottom": 278.4
+   "pageBottom": 278.4,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s05-t01",
+     "chapterKey": "fin-ch13",
+     "label": "2. 인식기준"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch04-s04-t01",
+     "chapterKey": "fin-ch04",
+     "label": "2. 원가모형"
+    }
+   ]
   },
   {
    "number": "11",
@@ -3026,7 +3150,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2020년 제31회 11번",
    "pageEnd": 60,
    "pageTop": 302.4,
-   "pageBottom": 601.7
+   "pageBottom": 601.7,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch08-s01-t01",
+     "chapterKey": "fin-ch08",
+     "label": "2. 금융부채"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch07-s03-t02",
+     "chapterKey": "fin-ch07",
+     "label": "3. 거래원가"
+    }
+   ]
   },
   {
    "number": "12",
@@ -3254,7 +3392,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2020년 제31회 18번",
    "pageEnd": 65,
    "pageTop": 579.7,
-   "pageBottom": 148.8
+   "pageBottom": 148.8,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch04-s04-t01",
+     "chapterKey": "fin-ch04",
+     "label": "2. 원가모형"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s05-t01",
+     "chapterKey": "fin-ch13",
+     "label": "2. 인식기준"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s01-t05",
+     "chapterKey": "fin-ch03",
+     "label": "6. 감가상각방법"
+    }
+   ]
   },
   {
    "number": "19",
@@ -3651,7 +3809,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2020년 제31회 29번",
    "pageEnd": 73,
    "pageTop": 50.0,
-   "pageBottom": 695.5
+   "pageBottom": 695.5,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s03-t01",
+     "chapterKey": "fin-ch03",
+     "label": "2. 재평가모형"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s05",
+     "chapterKey": "fin-ch10",
+     "label": "1. 이익잉여금"
+    }
+   ]
   },
   {
    "number": "30",
@@ -4297,7 +4469,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2021년 제32회 09번",
    "pageEnd": 88,
    "pageTop": 403.9,
-   "pageBottom": 610.4
+   "pageBottom": 610.4,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch08-s01-t01",
+     "chapterKey": "fin-ch08",
+     "label": "2. 금융부채"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s06-t04",
+     "chapterKey": "fin-ch13",
+     "label": "5. 현재가치"
+    }
+   ]
   },
   {
    "number": "10",
@@ -4516,7 +4702,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2021년 제32회 16번",
    "pageEnd": 91,
    "pageTop": 377.8,
-   "pageBottom": 632.7
+   "pageBottom": 632.7,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch04-s04-t01",
+     "chapterKey": "fin-ch04",
+     "label": "2. 원가모형"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch02-s02-t14",
+     "chapterKey": "fin-ch02",
+     "label": "11. 차입원가"
+    }
+   ]
   },
   {
    "number": "17",
@@ -4580,7 +4780,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2021년 제32회 18번",
    "pageEnd": 92,
    "pageTop": 341.6,
-   "pageBottom": 712.9
+   "pageBottom": 712.9,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch09-s01",
+     "chapterKey": "fin-ch09",
+     "label": "1. 충당부채(부채O)"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s06-t04",
+     "chapterKey": "fin-ch13",
+     "label": "5. 현재가치"
+    }
+   ]
   },
   {
    "number": "19",
@@ -4652,7 +4866,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2021년 제32회 20번",
    "pageEnd": 93,
    "pageTop": 434.6,
-   "pageBottom": 757.7
+   "pageBottom": 757.7,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch04-s04-t01",
+     "chapterKey": "fin-ch04",
+     "label": "2. 원가모형"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch07-s04-t03",
+     "chapterKey": "fin-ch07",
+     "label": "4. 손상징후"
+    }
+   ]
   },
   {
    "number": "21",
@@ -4966,7 +5194,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2021년 제32회 30번",
    "pageEnd": 99,
    "pageTop": 50.0,
-   "pageBottom": 362.9
+   "pageBottom": 362.9,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch09-s01",
+     "chapterKey": "fin-ch09",
+     "label": "1. 충당부채(부채O)"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s06-t04",
+     "chapterKey": "fin-ch13",
+     "label": "5. 현재가치"
+    }
+   ]
   },
   {
    "number": "31",
@@ -6133,7 +6375,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2022년 제33회 25번",
    "pageEnd": 123,
    "pageTop": 424.4,
-   "pageBottom": 646.5
+   "pageBottom": 646.5,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s03-t01",
+     "chapterKey": "fin-ch03",
+     "label": "2. 재평가모형"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s05",
+     "chapterKey": "fin-ch10",
+     "label": "1. 이익잉여금"
+    }
+   ]
   },
   {
    "number": "26",
@@ -6231,7 +6487,21 @@
    "answerNote": "복수정답",
    "pageEnd": 126,
    "pageTop": 359.1,
-   "pageBottom": 544.7
+   "pageBottom": 544.7,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s03-t01",
+     "chapterKey": "fin-ch03",
+     "label": "2. 재평가모형"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s05",
+     "chapterKey": "fin-ch10",
+     "label": "1. 이익잉여금"
+    }
+   ]
   },
   {
    "number": "29",
@@ -8553,7 +8823,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2024년 제35회 17번",
    "pageEnd": 178,
    "pageTop": 358.0,
-   "pageBottom": 320.5
+   "pageBottom": 320.5,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s03-t01",
+     "chapterKey": "fin-ch03",
+     "label": "2. 재평가모형"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s05",
+     "chapterKey": "fin-ch10",
+     "label": "1. 이익잉여금"
+    }
+   ]
   },
   {
    "number": "18",
@@ -8723,7 +9007,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2024년 제35회 22번",
    "pageEnd": 182,
    "pageTop": 364.0,
-   "pageBottom": 189.5
+   "pageBottom": 189.5,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s02-t04",
+     "chapterKey": "fin-ch03",
+     "label": "5) 손상차손환입"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch04-s04-t01",
+     "chapterKey": "fin-ch04",
+     "label": "2. 원가모형"
+    }
+   ]
   },
   {
    "number": "23",
@@ -8787,7 +9085,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2024년 제35회 24번",
    "pageEnd": 183,
    "pageTop": 50.0,
-   "pageBottom": 314.0
+   "pageBottom": 314.0,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch04-s04-t01",
+     "chapterKey": "fin-ch04",
+     "label": "2. 원가모형"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch09-s01-t03",
+     "chapterKey": "fin-ch09",
+     "label": "4. 충당부채의 인식"
+    }
+   ]
   },
   {
    "number": "25",
@@ -8946,7 +9258,21 @@
    "answerNote": "전원정답",
    "pageEnd": 185,
    "pageTop": 343.0,
-   "pageBottom": 704.1
+   "pageBottom": 704.1,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s01-t05",
+     "chapterKey": "fin-ch03",
+     "label": "6. 감가상각방법"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch04-s04-t01",
+     "chapterKey": "fin-ch04",
+     "label": "2. 원가모형"
+    }
+   ]
   },
   {
    "number": "30",
@@ -9508,7 +9834,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2025년 제36회 06번",
    "pageEnd": 198,
    "pageTop": 50.0,
-   "pageBottom": 351.2
+   "pageBottom": 351.2,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch04-s04-t01",
+     "chapterKey": "fin-ch04",
+     "label": "2. 원가모형"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch02-s02-t09",
+     "chapterKey": "fin-ch02",
+     "label": "10. 정부보조금"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch09-s01-t03",
+     "chapterKey": "fin-ch09",
+     "label": "4. 충당부채의 인식"
+    }
+   ]
   },
   {
    "number": "07",
@@ -9542,7 +9888,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2025년 제36회 07번",
    "pageEnd": 198,
    "pageTop": 375.2,
-   "pageBottom": 697.6
+   "pageBottom": 697.6,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s03-t01",
+     "chapterKey": "fin-ch03",
+     "label": "2. 재평가모형"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s05",
+     "chapterKey": "fin-ch10",
+     "label": "1. 이익잉여금"
+    }
+   ]
   },
   {
    "number": "08",
@@ -9731,7 +10091,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2025년 제36회 13번",
    "pageEnd": 202,
    "pageTop": 50.0,
-   "pageBottom": 414.0
+   "pageBottom": 414.0,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch04-s04-t01",
+     "chapterKey": "fin-ch04",
+     "label": "2. 원가모형"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch14-s02-t02",
+     "chapterKey": "fin-ch14",
+     "label": "3. 유동자산"
+    }
+   ]
   },
   {
    "number": "14",
@@ -9954,7 +10328,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2025년 제36회 20번",
    "pageEnd": 205,
    "pageTop": 356.2,
-   "pageBottom": 683.4
+   "pageBottom": 683.4,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch09-s01",
+     "chapterKey": "fin-ch09",
+     "label": "1. 충당부채(부채O)"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s06-t04",
+     "chapterKey": "fin-ch13",
+     "label": "5. 현재가치"
+    }
+   ]
   },
   {
    "number": "21",

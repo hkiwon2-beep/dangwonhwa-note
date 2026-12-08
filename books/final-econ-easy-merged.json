@@ -5,7 +5,7 @@
  "subjectId": "econ",
  "pageCount": 905,
  "createdAt": "2026-12-06T00:00:00.000Z",
- "updatedAt": "2026-12-08T07:40:00.000Z",
+ "updatedAt": "2026-12-08T18:20:00+09:00",
  "formatVersion": 1,
  "questionCount": 2350,
  "withAnswer": 2344,
@@ -242,7 +242,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c01-s03",
+     "label": "논점 1-3 생산가능곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c01-s02",
+     "label": "논점 1-2 기회비용"
+    }
+   ]
   },
   {
    "number": "03",
@@ -896,7 +908,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s01",
+     "label": "논점 3-1 수요의 가격탄력성"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s02",
+     "label": "논점 2-2 공급함수"
+    }
+   ]
   },
   {
    "number": "08",
@@ -1236,7 +1260,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s02",
+     "label": "논점 3-2 기타 탄력성"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s01",
+     "label": "논점 3-1 수요의 가격탄력성"
+    }
+   ]
   },
   {
    "number": "08",
@@ -1264,7 +1300,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s02",
+     "label": "논점 3-2 기타 탄력성"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s01",
+     "label": "논점 3-1 수요의 가격탄력성"
+    }
+   ]
   },
   {
    "number": "09",
@@ -1293,7 +1341,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s02",
+     "label": "논점 3-2 기타 탄력성"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c06-s05",
+     "label": "논점 6-5 가격소비곡선 (PCC곡선)"
+    }
+   ]
   },
   {
    "number": "10",
@@ -1322,7 +1382,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s02",
+     "label": "논점 3-2 기타 탄력성"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s01",
+     "label": "논점 3-1 수요의 가격탄력성"
+    }
+   ]
   },
   {
    "number": "11",
@@ -1379,7 +1451,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s02",
+     "label": "논점 3-2 기타 탄력성"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "01",
@@ -1578,7 +1662,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s03",
+     "label": "논점 3-3 공급의 가격탄력성"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s01",
+     "label": "논점 3-1 수요의 가격탄력성"
+    }
+   ]
   },
   {
    "number": "08",
@@ -1635,7 +1731,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s03",
+     "label": "논점 3-3 공급의 가격탄력성"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "10",
@@ -2033,7 +2141,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c04-s02",
+     "label": "논점 4-2 최고가격제"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c01-s03",
+     "label": "논점 1-3 생산가능곡선"
+    }
+   ]
   },
   {
    "number": "07",
@@ -2713,7 +2833,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c04-s04",
+     "label": "논점 4-4 조세의 전가와 귀착"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s03",
+     "label": "논점 3-3 공급의 가격탄력성"
+    }
+   ]
   },
   {
    "number": "14",
@@ -2742,7 +2874,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c04-s04",
+     "label": "논점 4-4 조세의 전가와 귀착"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "15",
@@ -3883,7 +4027,19 @@
    "examCategory": "공인노무사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c06-s03",
+     "label": "논점 6-3 소비자균형조건"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c06-s05",
+     "label": "논점 6-5 가격소비곡선 (PCC곡선)"
+    }
+   ]
   },
   {
    "number": "05",
@@ -3970,7 +4126,19 @@
    "examCategory": "공인노무사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c06-s03",
+     "label": "논점 6-3 소비자균형조건"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c06-s04",
+     "label": "논점 6-4 소득소비곡선 (ICC곡선)"
+    }
+   ]
   },
   {
    "number": "08",
@@ -3999,7 +4167,19 @@
    "examCategory": "공인노무사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c06-s03",
+     "label": "논점 6-3 소비자균형조건"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "01",
@@ -4431,7 +4611,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c06-s05",
+     "label": "논점 6-5 가격소비곡선 (PCC곡선)"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c06-s07",
+     "label": "논점 6-7 보상수요곡선"
+    }
+   ]
   },
   {
    "number": "01",
@@ -5062,7 +5254,19 @@
    "examCategory": "공인노무사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c10-s01",
+     "label": "논점 10-1 총 한계생산"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c10-s02",
+     "label": "논점 10-2 등량곡선"
+    }
+   ]
   },
   {
    "number": "04",
@@ -5118,7 +5322,19 @@
    "examCategory": "공인노무사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c10-s01",
+     "label": "논점 10-1 총 한계생산"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c10-s02",
+     "label": "논점 10-2 등량곡선"
+    }
+   ]
   },
   {
    "number": "06",
@@ -6268,7 +6484,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c11-s02",
+     "label": "논점 11-2 장기비용"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c11-s01",
+     "label": "논점 11-1 단기비용"
+    }
+   ]
   },
   {
    "number": "07",
@@ -6297,7 +6525,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c11-s02",
+     "label": "논점 11-2 장기비용"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c11-s01",
+     "label": "논점 11-1 단기비용"
+    }
+   ]
   },
   {
    "number": "08",
@@ -6641,7 +6881,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c11-s02",
+     "label": "논점 11-2 장기비용"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c01-s02",
+     "label": "논점 1-2 기회비용"
+    }
+   ]
   },
   {
    "number": "01",
@@ -7042,7 +7294,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c12-s02",
+     "label": "논점 12-2 완전경쟁시장의 단기균형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c11-s01",
+     "label": "논점 11-1 단기비용"
+    }
+   ]
   },
   {
    "number": "05",
@@ -7386,7 +7650,19 @@
    "examCategory": "공인노무사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c12-s03",
+     "label": "논점 12-3 완전경쟁시장의 장기균형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c11-s02",
+     "label": "논점 11-2 장기비용"
+    }
+   ]
   },
   {
    "number": "08",
@@ -7415,7 +7691,19 @@
    "examCategory": "공인노무사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c12-s03",
+     "label": "논점 12-3 완전경쟁시장의 장기균형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c11-s02",
+     "label": "논점 11-2 장기비용"
+    }
+   ]
   },
   {
    "number": "01",
@@ -7703,7 +7991,19 @@
    "examCategory": "공인노무사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c13-s02",
+     "label": "논점 13-2 독점시장의 장단기 균형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s01",
+     "label": "논점 3-1 수요의 가격탄력성"
+    }
+   ]
   },
   {
    "number": "03",
@@ -7732,7 +8032,19 @@
    "examCategory": "공인노무사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c13-s02",
+     "label": "논점 13-2 독점시장의 장단기 균형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s01",
+     "label": "논점 3-1 수요의 가격탄력성"
+    }
+   ]
   },
   {
    "number": "04",
@@ -7790,7 +8102,19 @@
    "examCategory": "공인노무사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c13-s02",
+     "label": "논점 13-2 독점시장의 장단기 균형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "06",
@@ -8276,7 +8600,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c13-s03",
+     "label": "논점 13-3 독점기업의 가격설정방식"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "09",
@@ -8361,7 +8697,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c13-s03",
+     "label": "논점 13-3 독점기업의 가격설정방식"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s01",
+     "label": "논점 3-1 수요의 가격탄력성"
+    }
+   ]
   },
   {
    "number": "12",
@@ -8389,7 +8737,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c13-s03",
+     "label": "논점 13-3 독점기업의 가격설정방식"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "13",
@@ -8613,7 +8973,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c13-s04",
+     "label": "논점 13-4 독점에 대한 평가"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "07",
@@ -8641,7 +9013,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c13-s04",
+     "label": "논점 13-4 독점에 대한 평가"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "01",
@@ -10359,7 +10743,19 @@
    "examCategory": "공인노무사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c17-s02",
+     "label": "논점 17-2 요소공급곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s01",
+     "label": "논점 3-1 수요의 가격탄력성"
+    }
+   ]
   },
   {
    "number": "12",
@@ -10677,7 +11073,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c17-s03",
+     "label": "논점 17-3 생산요소시장의 균형성립"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c01-s02",
+     "label": "논점 1-2 기회비용"
+    }
+   ]
   },
   {
    "number": "01",
@@ -10906,7 +11314,19 @@
    "originMissingAnswer": false,
    "originMissingExplanation": true,
    "answerOrigin": "missing",
-   "answerNote": "정답 표기 없음 — 균형 w=7·L=10, 경제적 지대 25·전용수입 45"
+   "answerNote": "정답 표기 없음 — 균형 w=7·L=10, 경제적 지대 25·전용수입 45",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c18-s01",
+     "label": "논점 18-1 기능별 소득분배이론"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "01",
@@ -13108,7 +13528,19 @@
    "originMissingAnswer": true,
    "originMissingExplanation": false,
    "answerOrigin": "missing",
-   "answerNote": "원문: 정답 없음 — 계산상 보조금은 필요하지 않다(0원)"
+   "answerNote": "원문: 정답 없음 — 계산상 보조금은 필요하지 않다(0원)",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c21-s02",
+     "label": "논점 21-2 외부성의 사적인 해결방안"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "07",
@@ -14046,7 +14478,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c01-s01",
+     "label": "논점 1-1 유량과 저량"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c01-s01",
+     "label": "논점 1-1 국내총생산 (GDP)"
+    }
+   ]
   },
   {
    "number": "02",
@@ -14132,7 +14576,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c01-s01",
+     "label": "논점 1-1 유량과 저량"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c01-s01",
+     "label": "논점 1-1 국내총생산 (GDP)"
+    }
+   ]
   },
   {
    "number": "05",
@@ -14217,7 +14673,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c01-s01",
+     "label": "논점 1-1 유량과 저량"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c01-s01",
+     "label": "논점 1-1 국내총생산 (GDP)"
+    }
+   ]
   },
   {
    "number": "08",
@@ -14246,7 +14714,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c01-s01",
+     "label": "논점 1-1 유량과 저량"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c01-s01",
+     "label": "논점 1-1 국내총생산 (GDP)"
+    }
+   ]
   },
   {
    "number": "09",
@@ -14388,7 +14868,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c01-s01",
+     "label": "논점 1-1 유량과 저량"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c01-s01",
+     "label": "논점 1-1 국내총생산 (GDP)"
+    }
+   ]
   },
   {
    "number": "14",
@@ -14416,7 +14908,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c01-s01",
+     "label": "논점 1-1 유량과 저량"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c01-s01",
+     "label": "논점 1-1 국내총생산 (GDP)"
+    }
+   ]
   },
   {
    "number": "01",
@@ -14557,7 +15061,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c01-s02",
+     "label": "논점 1-2 기회비용"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c01-s01",
+     "label": "논점 1-1 국내총생산 (GDP)"
+    }
+   ]
   },
   {
    "number": "06",
@@ -14642,7 +15158,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c01-s02",
+     "label": "논점 1-2 기회비용"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c01-s01",
+     "label": "논점 1-1 국내총생산 (GDP)"
+    }
+   ]
   },
   {
    "number": "01",
@@ -14670,7 +15198,19 @@
    "examCategory": "공인노무사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c01-s03",
+     "label": "논점 1-3 생산가능곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c01-s01",
+     "label": "논점 1-1 국내총생산 (GDP)"
+    }
+   ]
   },
   {
    "number": "02",
@@ -14727,7 +15267,19 @@
    "examCategory": "공인노무사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c01-s03",
+     "label": "논점 1-3 생산가능곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "04",
@@ -14813,7 +15365,19 @@
    "examCategory": "공인노무사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c01-s03",
+     "label": "논점 1-3 생산가능곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c01-s01",
+     "label": "논점 1-1 국내총생산 (GDP)"
+    }
+   ]
   },
   {
    "number": "07",
@@ -15752,7 +16316,19 @@
    "examCategory": "공인노무사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c02-s01",
+     "label": "논점 2-1 고전학파의 국민소득결정"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s02",
+     "label": "논점 10-2 총공급곡선"
+    }
+   ]
   },
   {
    "number": "03",
@@ -16465,7 +17041,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c03-s02",
+     "label": "논점 3-2 균형국민소득의 결정"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c09-s01",
+     "label": "논점 9-1 재정정책"
+    }
+   ]
   },
   {
    "number": "02",
@@ -16748,7 +17336,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c03-s02",
+     "label": "논점 3-2 균형국민소득의 결정"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c03-s03",
+     "label": "논점 3-3 승수효과"
+    }
+   ]
   },
   {
    "number": "12",
@@ -17258,7 +17858,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c04-s01",
+     "label": "논점 4-1 절대소득가설"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c04-s03",
+     "label": "논점 4-3 항상소득가설"
+    }
+   ]
   },
   {
    "number": "06",
@@ -17287,7 +17899,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c04-s01",
+     "label": "논점 4-1 절대소득가설"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c04-s03",
+     "label": "논점 4-3 항상소득가설"
+    }
+   ]
   },
   {
    "number": "07",
@@ -17344,7 +17968,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c04-s01",
+     "label": "논점 4-1 절대소득가설"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c04-s03",
+     "label": "논점 4-3 항상소득가설"
+    }
+   ]
   },
   {
    "number": "09",
@@ -17373,7 +18009,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c04-s01",
+     "label": "논점 4-1 절대소득가설"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c04-s03",
+     "label": "논점 4-3 항상소득가설"
+    }
+   ]
   },
   {
    "number": "10",
@@ -17402,7 +18050,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c04-s01",
+     "label": "논점 4-1 절대소득가설"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c04-s03",
+     "label": "논점 4-3 항상소득가설"
+    }
+   ]
   },
   {
    "number": "11",
@@ -17488,7 +18148,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c04-s01",
+     "label": "논점 4-1 절대소득가설"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c04-s03",
+     "label": "논점 4-3 항상소득가설"
+    }
+   ]
   },
   {
    "number": "14",
@@ -19790,7 +20462,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c07-s01",
+     "label": "논점 7-1 고전학파의 화폐수요이론"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "09",
@@ -20301,7 +20985,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c07-s03",
+     "label": "논점 7-3 케인즈학파의 화폐수요이론"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c07-s04",
+     "label": "논점 7-4 프리드만의 신화폐수량설"
+    }
+   ]
   },
   {
    "number": "03",
@@ -20866,7 +21562,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c08-s01",
+     "label": "논점 8-1 생산물시장과 IS곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c09-s01",
+     "label": "논점 9-1 재정정책"
+    }
+   ]
   },
   {
    "number": "03",
@@ -21383,7 +22091,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c08-s02",
+     "label": "논점 8-2 화폐시장과 LM곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "04",
@@ -21610,7 +22330,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c08-s02",
+     "label": "논점 8-2 화폐시장과 LM곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "01",
@@ -22266,7 +22998,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c09-s02",
+     "label": "논점 9-2 리카도의 등가정리"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c09-s03",
+     "label": "논점 9-3 금융정책(=통화정책)"
+    }
+   ]
   },
   {
    "number": "10",
@@ -22579,7 +23323,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c09-s02",
+     "label": "논점 9-2 리카도의 등가정리"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c09-s03",
+     "label": "논점 9-3 금융정책(=통화정책)"
+    }
+   ]
   },
   {
    "number": "01",
@@ -22607,7 +23363,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c09-s03",
+     "label": "논점 9-3 금융정책(=통화정책)"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c09-s01",
+     "label": "논점 9-1 재정정책"
+    }
+   ]
   },
   {
    "number": "02",
@@ -22834,7 +23602,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c09-s04",
+     "label": "논점 9-4 금융정책의 전달경로와 수단"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c09-s03",
+     "label": "논점 9-3 금융정책(=통화정책)"
+    }
+   ]
   },
   {
    "number": "03",
@@ -22890,7 +23670,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c09-s04",
+     "label": "논점 9-4 금융정책의 전달경로와 수단"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c09-s01",
+     "label": "논점 9-1 재정정책"
+    }
+   ]
   },
   {
    "number": "01",
@@ -23118,7 +23910,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c09-s01",
+     "label": "논점 9-1 재정정책"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c01-s01",
+     "label": "논점 1-1 국내총생산 (GDP)"
+    }
+   ]
   },
   {
    "number": "04",
@@ -23290,7 +24094,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c09-s01",
+     "label": "논점 9-1 재정정책"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "01",
@@ -23348,7 +24164,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s01",
+     "label": "논점 10-1 총수요곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c14-s01",
+     "label": "논점 14-1 경기변동"
+    }
+   ]
   },
   {
    "number": "03",
@@ -23462,7 +24290,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s01",
+     "label": "논점 10-1 총수요곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c01-s01",
+     "label": "논점 1-1 국내총생산 (GDP)"
+    }
+   ]
   },
   {
    "number": "07",
@@ -23921,7 +24761,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s02",
+     "label": "논점 10-2 총공급곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s01",
+     "label": "논점 10-1 총수요곡선"
+    }
+   ]
   },
   {
    "number": "04",
@@ -24205,7 +25057,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s03",
+     "label": "논점 10-3 재정정책과 금융정책의 효과"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s02",
+     "label": "논점 10-2 총공급곡선"
+    }
+   ]
   },
   {
    "number": "03",
@@ -24289,7 +25153,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s03",
+     "label": "논점 10-3 재정정책과 금융정책의 효과"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s01",
+     "label": "논점 10-1 총수요곡선"
+    }
+   ]
   },
   {
    "number": "06",
@@ -24318,7 +25194,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s03",
+     "label": "논점 10-3 재정정책과 금융정책의 효과"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s02",
+     "label": "논점 10-2 총공급곡선"
+    }
+   ]
   },
   {
    "number": "07",
@@ -24347,7 +25235,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s03",
+     "label": "논점 10-3 재정정책과 금융정책의 효과"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s01",
+     "label": "논점 10-1 총수요곡선"
+    }
+   ]
   },
   {
    "number": "08",
@@ -24375,7 +25275,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s03",
+     "label": "논점 10-3 재정정책과 금융정책의 효과"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c09-s01",
+     "label": "논점 9-1 재정정책"
+    }
+   ]
   },
   {
    "number": "09",
@@ -24433,7 +25345,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s03",
+     "label": "논점 10-3 재정정책과 금융정책의 효과"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s02",
+     "label": "논점 10-2 총공급곡선"
+    }
+   ]
   },
   {
    "number": "11",
@@ -24491,7 +25415,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s03",
+     "label": "논점 10-3 재정정책과 금융정책의 효과"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "13",
@@ -24605,7 +25541,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s03",
+     "label": "논점 10-3 재정정책과 금융정책의 효과"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c01-s01",
+     "label": "논점 1-1 국내총생산 (GDP)"
+    }
+   ]
   },
   {
    "number": "17",
@@ -24662,7 +25610,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s03",
+     "label": "논점 10-3 재정정책과 금융정책의 효과"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s02",
+     "label": "논점 10-2 총공급곡선"
+    }
+   ]
   },
   {
    "number": "19",
@@ -24691,7 +25651,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s03",
+     "label": "논점 10-3 재정정책과 금융정책의 효과"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s01",
+     "label": "논점 10-1 총수요곡선"
+    }
+   ]
   },
   {
    "number": "20",
@@ -24749,7 +25721,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s03",
+     "label": "논점 10-3 재정정책과 금융정책의 효과"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s02",
+     "label": "논점 10-2 총공급곡선"
+    }
+   ]
   },
   {
    "number": "01",
@@ -24863,7 +25847,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s01",
+     "label": "논점 11-1 물가지수"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "05",
@@ -25437,7 +26433,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s01",
+     "label": "논점 11-1 물가지수"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "03",
@@ -25493,7 +26501,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s01",
+     "label": "논점 11-1 물가지수"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "05",
@@ -25522,7 +26542,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s01",
+     "label": "논점 11-1 물가지수"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "06",
@@ -25606,7 +26638,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s01",
+     "label": "논점 11-1 물가지수"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "09",
@@ -25635,7 +26679,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s01",
+     "label": "논점 11-1 물가지수"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "01",
@@ -26660,7 +27716,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c12-s03",
+     "label": "논점 12-3 필립스곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "03",
@@ -26746,7 +27814,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c12-s03",
+     "label": "논점 12-3 필립스곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "06",
@@ -26775,7 +27855,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c12-s03",
+     "label": "논점 12-3 필립스곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "07",
@@ -26803,7 +27895,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c12-s03",
+     "label": "논점 12-3 필립스곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "08",
@@ -26832,7 +27936,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c12-s03",
+     "label": "논점 12-3 필립스곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "09",
@@ -26945,7 +28061,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c12-s03",
+     "label": "논점 12-3 필립스곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "13",
@@ -27001,7 +28129,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c12-s03",
+     "label": "논점 12-3 필립스곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "15",
@@ -27115,7 +28255,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c12-s03",
+     "label": "논점 12-3 필립스곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s01",
+     "label": "논점 10-1 총수요곡선"
+    }
+   ]
   },
   {
    "number": "19",
@@ -27230,7 +28382,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c12-s03",
+     "label": "논점 12-3 필립스곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "23",
@@ -27259,7 +28423,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c12-s03",
+     "label": "논점 12-3 필립스곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "24",
@@ -27317,7 +28493,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c12-s03",
+     "label": "논점 12-3 필립스곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "01",
@@ -27403,7 +28591,19 @@
    "examCategory": "공인노무사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c12-s04",
+     "label": "논점 12-4 완전경쟁시장의 평가"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "04",
@@ -27547,7 +28747,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c13-s01",
+     "label": "논점 13-1 새고전학파"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s02",
+     "label": "논점 10-2 총공급곡선"
+    }
+   ]
   },
   {
    "number": "03",
@@ -27863,7 +29075,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c13-s01",
+     "label": "논점 13-1 새고전학파"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "14",
@@ -27976,7 +29200,19 @@
    "examCategory": "공인노무사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c13-s02",
+     "label": "논점 13-2 새케인즈학파"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s02",
+     "label": "논점 10-2 총공급곡선"
+    }
+   ]
   },
   {
    "number": "04",
@@ -28147,7 +29383,19 @@
    "examCategory": "공인노무사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c13-s03",
+     "label": "논점 13-3 두 학파의 안정화정책에 대한…"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c09-s01",
+     "label": "논점 9-1 재정정책"
+    }
+   ]
   },
   {
    "number": "02",
@@ -28203,7 +29451,19 @@
    "examCategory": "공인노무사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c13-s03",
+     "label": "논점 13-3 두 학파의 안정화정책에 대한…"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c13-s01",
+     "label": "논점 13-1 새고전학파"
+    }
+   ]
   },
   {
    "number": "04",
@@ -28232,7 +29492,19 @@
    "examCategory": "공인노무사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c13-s03",
+     "label": "논점 13-3 두 학파의 안정화정책에 대한…"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s02",
+     "label": "논점 10-2 총공급곡선"
+    }
+   ]
   },
   {
    "number": "05",
@@ -28261,7 +29533,19 @@
    "examCategory": "공인노무사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c13-s03",
+     "label": "논점 13-3 두 학파의 안정화정책에 대한…"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c13-s01",
+     "label": "논점 13-1 새고전학파"
+    }
+   ]
   },
   {
    "number": "06",
@@ -28318,7 +29602,19 @@
    "examCategory": "공인노무사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c13-s03",
+     "label": "논점 13-3 두 학파의 안정화정책에 대한…"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c13-s02",
+     "label": "논점 13-2 새케인즈학파"
+    }
+   ]
   },
   {
    "number": "08",
@@ -28347,7 +29643,19 @@
    "examCategory": "공인노무사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c13-s03",
+     "label": "논점 13-3 두 학파의 안정화정책에 대한…"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c13-s01",
+     "label": "논점 13-1 새고전학파"
+    }
+   ]
   },
   {
    "number": "09",
@@ -28404,7 +29712,19 @@
    "examCategory": "공인노무사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c13-s03",
+     "label": "논점 13-3 두 학파의 안정화정책에 대한…"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "11",
@@ -28433,7 +29753,19 @@
    "examCategory": "공인노무사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c13-s03",
+     "label": "논점 13-3 두 학파의 안정화정책에 대한…"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c09-s01",
+     "label": "논점 9-1 재정정책"
+    }
+   ]
   },
   {
    "number": "12",
@@ -28775,7 +30107,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c14-s02",
+     "label": "논점 14-2 새고전학파의 경기변동이론(E…"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c14-s01",
+     "label": "논점 14-1 경기변동"
+    }
+   ]
   },
   {
    "number": "02",
@@ -28804,7 +30148,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c14-s02",
+     "label": "논점 14-2 새고전학파의 경기변동이론(E…"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c14-s01",
+     "label": "논점 14-1 경기변동"
+    }
+   ]
   },
   {
    "number": "03",
@@ -28832,7 +30188,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c14-s02",
+     "label": "논점 14-2 새고전학파의 경기변동이론(E…"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c14-s01",
+     "label": "논점 14-1 경기변동"
+    }
+   ]
   },
   {
    "number": "04",
@@ -28860,7 +30228,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c14-s02",
+     "label": "논점 14-2 새고전학파의 경기변동이론(E…"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c14-s01",
+     "label": "논점 14-1 경기변동"
+    }
+   ]
   },
   {
    "number": "05",
@@ -28888,7 +30268,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c14-s02",
+     "label": "논점 14-2 새고전학파의 경기변동이론(E…"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c14-s01",
+     "label": "논점 14-1 경기변동"
+    }
+   ]
   },
   {
    "number": "06",
@@ -28916,7 +30308,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c14-s02",
+     "label": "논점 14-2 새고전학파의 경기변동이론(E…"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c14-s01",
+     "label": "논점 14-1 경기변동"
+    }
+   ]
   },
   {
    "number": "07",
@@ -28945,7 +30349,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c14-s02",
+     "label": "논점 14-2 새고전학파의 경기변동이론(E…"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c14-s01",
+     "label": "논점 14-1 경기변동"
+    }
+   ]
   },
   {
    "number": "01",
@@ -29734,7 +31150,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c15-s05",
+     "label": "논점 15-5 굴절수요곡선모형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c15-s03",
+     "label": "논점 15-3 솔로우 모형"
+    }
+   ]
   },
   {
    "number": "05",
@@ -29820,7 +31248,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c15-s06",
+     "label": "논점 15-6 협조적 과점시장"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c15-s04",
+     "label": "논점 15-4 내생적 성장이론"
+    }
+   ]
   },
   {
    "number": "02",
@@ -29877,7 +31317,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c15-s06",
+     "label": "논점 15-6 협조적 과점시장"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c15-s04",
+     "label": "논점 15-4 내생적 성장이론"
+    }
+   ]
   },
   {
    "number": "04",
@@ -29934,7 +31386,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c15-s06",
+     "label": "논점 15-6 협조적 과점시장"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c15-s03",
+     "label": "논점 15-3 솔로우 모형"
+    }
+   ]
   },
   {
    "number": "06",
@@ -29962,7 +31426,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c15-s06",
+     "label": "논점 15-6 협조적 과점시장"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c15-s03",
+     "label": "논점 15-3 솔로우 모형"
+    }
+   ]
   },
   {
    "number": "07",
@@ -30019,7 +31495,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c15-s06",
+     "label": "논점 15-6 협조적 과점시장"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c15-s04",
+     "label": "논점 15-4 내생적 성장이론"
+    }
+   ]
   },
   {
    "number": "09",
@@ -30447,7 +31935,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c16-s01",
+     "label": "논점 16-1 절대우위와 비교우위"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c01-s02",
+     "label": "논점 1-2 기회비용"
+    }
+   ]
   },
   {
    "number": "04",
@@ -31348,7 +32848,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c16-s02",
+     "label": "논점 16-2 전통적 무역이론"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s03",
+     "label": "논점 3-3 공급의 가격탄력성"
+    }
+   ]
   },
   {
    "number": "15",
@@ -31715,7 +33227,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c16-s04",
+     "label": "논점 16-4 무역정책론"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c19-s02",
+     "label": "논점 19-2 사회후생함수"
+    }
+   ]
   },
   {
    "number": "02",
@@ -32198,7 +33722,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c17-s01",
+     "label": "논점 17-1 환율이론"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c17-s03",
+     "label": "논점 17-3 환율제도"
+    }
+   ]
   },
   {
    "number": "05",
@@ -32569,7 +34105,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c17-s01",
+     "label": "논점 17-1 환율이론"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c17-s03",
+     "label": "논점 17-3 환율제도"
+    }
+   ]
   },
   {
    "number": "18",
@@ -32940,7 +34488,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c17-s02",
+     "label": "논점 17-2 환율결정이론"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "12",
@@ -32998,7 +34558,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c17-s02",
+     "label": "논점 17-2 환율결정이론"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s01",
+     "label": "논점 11-1 물가지수"
+    }
+   ]
   },
   {
    "number": "14",
@@ -33364,7 +34936,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c17-s01",
+     "label": "논점 17-1 환율이론"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c17-s03",
+     "label": "논점 17-3 환율제도"
+    }
+   ]
   },
   {
    "number": "02",
@@ -33422,7 +35006,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c17-s01",
+     "label": "논점 17-1 환율이론"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c17-s03",
+     "label": "논점 17-3 환율제도"
+    }
+   ]
   },
   {
    "number": "04",
@@ -33451,7 +35047,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c17-s01",
+     "label": "논점 17-1 환율이론"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c17-s03",
+     "label": "논점 17-3 환율제도"
+    }
+   ]
   },
   {
    "number": "01",
@@ -34024,7 +35632,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c18-s02",
+     "label": "논점 18-2 계층별 소득분배이론"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s01",
+     "label": "논점 3-1 수요의 가격탄력성"
+    }
+   ]
   },
   {
    "number": "01",
@@ -34052,7 +35672,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c18-s03",
+     "label": "논점 18-3 IS-LM-BP모형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s01",
+     "label": "논점 3-1 수요의 가격탄력성"
+    }
+   ]
   },
   {
    "number": "02",
@@ -34080,7 +35712,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c18-s03",
+     "label": "논점 18-3 IS-LM-BP모형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c17-s03",
+     "label": "논점 17-3 환율제도"
+    }
+   ]
   },
   {
    "number": "03",
@@ -34108,7 +35752,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c18-s03",
+     "label": "논점 18-3 IS-LM-BP모형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c17-s03",
+     "label": "논점 17-3 환율제도"
+    }
+   ]
   },
   {
    "number": "04",
@@ -34194,7 +35850,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c18-s03",
+     "label": "논점 18-3 IS-LM-BP모형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c17-s03",
+     "label": "논점 17-3 환율제도"
+    }
+   ]
   },
   {
    "number": "07",
@@ -34307,7 +35975,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c18-s03",
+     "label": "논점 18-3 IS-LM-BP모형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c17-s03",
+     "label": "논점 17-3 환율제도"
+    }
+   ]
   },
   {
    "number": "11",
@@ -34336,7 +36016,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c18-s03",
+     "label": "논점 18-3 IS-LM-BP모형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c17-s03",
+     "label": "논점 17-3 환율제도"
+    }
+   ]
   },
   {
    "number": "12",
@@ -34392,7 +36084,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c18-s03",
+     "label": "논점 18-3 IS-LM-BP모형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c17-s03",
+     "label": "논점 17-3 환율제도"
+    }
+   ]
   },
   {
    "number": "05",
@@ -34705,7 +36409,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s02",
+     "label": "논점 2-2 공급함수"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "06",
@@ -34876,7 +36592,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s01",
+     "label": "논점 3-1 수요의 가격탄력성"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s02",
+     "label": "논점 2-2 공급함수"
+    }
+   ]
   },
   {
    "number": "16",
@@ -34904,7 +36632,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s01",
+     "label": "논점 3-1 수요의 가격탄력성"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s03",
+     "label": "논점 3-3 공급의 가격탄력성"
+    }
+   ]
   },
   {
    "number": "17",
@@ -34961,7 +36701,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s01",
+     "label": "논점 3-1 수요의 가격탄력성"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s02",
+     "label": "논점 2-2 공급함수"
+    }
+   ]
   },
   {
    "number": "19",
@@ -35017,7 +36769,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s01",
+     "label": "논점 3-1 수요의 가격탄력성"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s03",
+     "label": "논점 3-3 공급의 가격탄력성"
+    }
+   ]
   },
   {
    "number": "21",
@@ -35131,7 +36895,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s01",
+     "label": "논점 3-1 수요의 가격탄력성"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "13",
@@ -35159,7 +36935,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s02",
+     "label": "논점 3-2 기타 탄력성"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s01",
+     "label": "논점 3-1 수요의 가격탄력성"
+    }
+   ]
   },
   {
    "number": "14",
@@ -35187,7 +36975,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s02",
+     "label": "논점 3-2 기타 탄력성"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s01",
+     "label": "논점 3-1 수요의 가격탄력성"
+    }
+   ]
   },
   {
    "number": "15",
@@ -35215,7 +37015,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s02",
+     "label": "논점 3-2 기타 탄력성"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s01",
+     "label": "논점 3-1 수요의 가격탄력성"
+    }
+   ]
   },
   {
    "number": "16",
@@ -35243,7 +37055,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s02",
+     "label": "논점 3-2 기타 탄력성"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s01",
+     "label": "논점 3-1 수요의 가격탄력성"
+    }
+   ]
   },
   {
    "number": "17",
@@ -35272,7 +37096,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s02",
+     "label": "논점 3-2 기타 탄력성"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s01",
+     "label": "논점 3-1 수요의 가격탄력성"
+    }
+   ]
   },
   {
    "number": "18",
@@ -35356,7 +37192,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s02",
+     "label": "논점 3-2 기타 탄력성"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s01",
+     "label": "논점 3-1 수요의 가격탄력성"
+    }
+   ]
   },
   {
    "number": "12",
@@ -35553,7 +37401,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s03",
+     "label": "논점 3-3 공급의 가격탄력성"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "19",
@@ -35639,7 +37499,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s03",
+     "label": "논점 3-3 공급의 가격탄력성"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "07",
@@ -35667,7 +37539,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c04-s01",
+     "label": "논점 4-1 소비자잉여와 생산자잉여"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "08",
@@ -35892,7 +37776,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c04-s02",
+     "label": "논점 4-2 최고가격제"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c04-s03",
+     "label": "논점 4-3 최저가격제"
+    }
+   ]
   },
   {
    "number": "12",
@@ -36513,7 +38409,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c04-s04",
+     "label": "논점 4-4 조세의 전가와 귀착"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s01",
+     "label": "논점 3-1 수요의 가격탄력성"
+    }
+   ]
   },
   {
    "number": "37",
@@ -37790,7 +39698,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c09-s01",
+     "label": "논점 9-1 피셔의 2기간 모형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "09",
@@ -37846,7 +39766,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c10-s01",
+     "label": "논점 10-1 총 한계생산"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c10-s02",
+     "label": "논점 10-2 등량곡선"
+    }
+   ]
   },
   {
    "number": "10",
@@ -37904,7 +39836,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c10-s01",
+     "label": "논점 10-1 총 한계생산"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c10-s02",
+     "label": "논점 10-2 등량곡선"
+    }
+   ]
   },
   {
    "number": "12",
@@ -37933,7 +39877,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c10-s01",
+     "label": "논점 10-1 총 한계생산"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c10-s02",
+     "label": "논점 10-2 등량곡선"
+    }
+   ]
   },
   {
    "number": "13",
@@ -38019,7 +39975,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c10-s01",
+     "label": "논점 10-1 총 한계생산"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c10-s05",
+     "label": "논점 10-5 대체탄력성"
+    }
+   ]
   },
   {
    "number": "16",
@@ -38900,7 +40868,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c12-s02",
+     "label": "논점 12-2 완전경쟁시장의 단기균형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s02",
+     "label": "논점 2-2 공급함수"
+    }
+   ]
   },
   {
    "number": "15",
@@ -39156,7 +41136,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c12-s03",
+     "label": "논점 12-3 완전경쟁시장의 장기균형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c11-s02",
+     "label": "논점 11-2 장기비용"
+    }
+   ]
   },
   {
    "number": "11",
@@ -39185,7 +41177,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c12-s03",
+     "label": "논점 12-3 완전경쟁시장의 장기균형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "12",
@@ -39242,7 +41246,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c12-s03",
+     "label": "논점 12-3 완전경쟁시장의 장기균형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c11-s02",
+     "label": "논점 11-2 장기비용"
+    }
+   ]
   },
   {
    "number": "09",
@@ -39498,7 +41514,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c13-s02",
+     "label": "논점 13-2 독점시장의 장단기 균형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "17",
@@ -39583,7 +41611,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c13-s02",
+     "label": "논점 13-2 독점시장의 장단기 균형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "20",
@@ -39725,7 +41765,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c13-s02",
+     "label": "논점 13-2 독점시장의 장단기 균형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "15",
@@ -39840,7 +41892,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c13-s03",
+     "label": "논점 13-3 독점기업의 가격설정방식"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s01",
+     "label": "논점 3-1 수요의 가격탄력성"
+    }
+   ]
   },
   {
    "number": "19",
@@ -39924,7 +41988,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c13-s03",
+     "label": "논점 13-3 독점기업의 가격설정방식"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "22",
@@ -39952,7 +42028,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c13-s03",
+     "label": "논점 13-3 독점기업의 가격설정방식"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "23",
@@ -40066,7 +42154,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c13-s04",
+     "label": "논점 13-4 독점에 대한 평가"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "09",
@@ -40180,7 +42280,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c13-s04",
+     "label": "논점 13-4 독점에 대한 평가"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "13",
@@ -40208,7 +42320,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c13-s04",
+     "label": "논점 13-4 독점에 대한 평가"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "16",
@@ -42255,7 +44379,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c18-s02",
+     "label": "논점 18-2 계층별 소득분배이론"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c19-s02",
+     "label": "논점 19-2 사회후생함수"
+    }
+   ]
   },
   {
    "number": "15",
@@ -42852,7 +44988,19 @@
    "examCategory": "공인노무사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c21-s01",
+     "label": "논점 21-1 외부성과 자원배분"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s02",
+     "label": "논점 2-2 공급함수"
+    }
+   ]
   },
   {
    "number": "31",
@@ -43614,7 +45762,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c01-s01",
+     "label": "논점 1-1 유량과 저량"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c01-s01",
+     "label": "논점 1-1 국내총생산 (GDP)"
+    }
+   ]
   },
   {
    "number": "16",
@@ -43642,7 +45802,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c01-s01",
+     "label": "논점 1-1 유량과 저량"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c01-s01",
+     "label": "논점 1-1 국내총생산 (GDP)"
+    }
+   ]
   },
   {
    "number": "17",
@@ -43728,7 +45900,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c01-s01",
+     "label": "논점 1-1 유량과 저량"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c01-s01",
+     "label": "논점 1-1 국내총생산 (GDP)"
+    }
+   ]
   },
   {
    "number": "20",
@@ -43756,7 +45940,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c01-s01",
+     "label": "논점 1-1 유량과 저량"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c01-s01",
+     "label": "논점 1-1 국내총생산 (GDP)"
+    }
+   ]
   },
   {
    "number": "21",
@@ -43812,7 +46008,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c01-s02",
+     "label": "논점 1-2 기회비용"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c01-s01",
+     "label": "논점 1-1 국내총생산 (GDP)"
+    }
+   ]
   },
   {
    "number": "10",
@@ -44040,7 +46248,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c02-s01",
+     "label": "논점 2-1 고전학파의 국민소득결정"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c01-s01",
+     "label": "논점 1-1 국내총생산 (GDP)"
+    }
+   ]
   },
   {
    "number": "16",
@@ -44097,7 +46317,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c02-s01",
+     "label": "논점 2-1 고전학파의 국민소득결정"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c01-s01",
+     "label": "논점 1-1 국내총생산 (GDP)"
+    }
+   ]
   },
   {
    "number": "18",
@@ -44865,7 +47097,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c04-s01",
+     "label": "논점 4-1 절대소득가설"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c04-s03",
+     "label": "논점 4-3 항상소득가설"
+    }
+   ]
   },
   {
    "number": "13",
@@ -45035,7 +47279,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c06-s01",
+     "label": "논점 6-1 통화량과 통화지표"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "12",
@@ -45685,7 +47941,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c07-s02",
+     "label": "논점 7-2 케인즈의 화폐수요이론"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "09",
@@ -45770,7 +48038,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c07-s02",
+     "label": "논점 7-2 케인즈의 화폐수요이론"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c01-s02",
+     "label": "논점 1-2 기회비용"
+    }
+   ]
   },
   {
    "number": "08",
@@ -45798,7 +48078,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c07-s03",
+     "label": "논점 7-3 케인즈학파의 화폐수요이론"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "09",
@@ -46024,7 +48316,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c08-s02",
+     "label": "논점 8-2 화폐시장과 LM곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "17",
@@ -46108,7 +48412,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c08-s02",
+     "label": "논점 8-2 화폐시장과 LM곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "20",
@@ -46475,7 +48791,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c09-s01",
+     "label": "논점 9-1 재정정책"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "27",
@@ -46503,7 +48831,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c09-s01",
+     "label": "논점 9-1 재정정책"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c09-s03",
+     "label": "논점 9-3 금융정책(=통화정책)"
+    }
+   ]
   },
   {
    "number": "28",
@@ -46728,7 +49068,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c09-s01",
+     "label": "논점 9-1 재정정책"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s01",
+     "label": "논점 10-1 총수요곡선"
+    }
+   ]
   },
   {
    "number": "36",
@@ -46784,7 +49136,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c09-s01",
+     "label": "논점 9-1 재정정책"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s01",
+     "label": "논점 10-1 총수요곡선"
+    }
+   ]
   },
   {
    "number": "38",
@@ -46926,7 +49290,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c09-s03",
+     "label": "논점 9-3 금융정책(=통화정책)"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c09-s01",
+     "label": "논점 9-1 재정정책"
+    }
+   ]
   },
   {
    "number": "12",
@@ -46954,7 +49330,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c09-s03",
+     "label": "논점 9-3 금융정책(=통화정책)"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "06",
@@ -47296,7 +49684,19 @@
    "examCategory": "공인노무사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s02",
+     "label": "논점 10-2 총공급곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s01",
+     "label": "논점 10-1 총수요곡선"
+    }
+   ]
   },
   {
    "number": "22",
@@ -47578,7 +49978,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s03",
+     "label": "논점 10-3 재정정책과 금융정책의 효과"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c09-s01",
+     "label": "논점 9-1 재정정책"
+    }
+   ]
   },
   {
    "number": "32",
@@ -47607,7 +50019,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s03",
+     "label": "논점 10-3 재정정책과 금융정책의 효과"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s01",
+     "label": "논점 10-1 총수요곡선"
+    }
+   ]
   },
   {
    "number": "33",
@@ -47636,7 +50060,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s03",
+     "label": "논점 10-3 재정정책과 금융정책의 효과"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s01",
+     "label": "논점 10-1 총수요곡선"
+    }
+   ]
   },
   {
    "number": "34",
@@ -47694,7 +50130,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s03",
+     "label": "논점 10-3 재정정책과 금융정책의 효과"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s01",
+     "label": "논점 10-1 총수요곡선"
+    }
+   ]
   },
   {
    "number": "36",
@@ -47722,7 +50170,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s03",
+     "label": "논점 10-3 재정정책과 금융정책의 효과"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s01",
+     "label": "논점 10-1 총수요곡선"
+    }
+   ]
   },
   {
    "number": "37",
@@ -47750,7 +50210,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s03",
+     "label": "논점 10-3 재정정책과 금융정책의 효과"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s02",
+     "label": "논점 10-2 총공급곡선"
+    }
+   ]
   },
   {
    "number": "38",
@@ -47778,7 +50250,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s03",
+     "label": "논점 10-3 재정정책과 금융정책의 효과"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c14-s01",
+     "label": "논점 14-1 경기변동"
+    }
+   ]
   },
   {
    "number": "39",
@@ -47864,7 +50348,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s01",
+     "label": "논점 11-1 물가지수"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "15",
@@ -48319,7 +50815,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s01",
+     "label": "논점 11-1 물가지수"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "11",
@@ -48347,7 +50855,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s01",
+     "label": "논점 11-1 물가지수"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "12",
@@ -48375,7 +50895,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s01",
+     "label": "논점 11-1 물가지수"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "13",
@@ -48404,7 +50936,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s01",
+     "label": "논점 11-1 물가지수"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "18",
@@ -49342,7 +51886,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c12-s03",
+     "label": "논점 12-3 필립스곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "27",
@@ -49398,7 +51954,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c12-s03",
+     "label": "논점 12-3 필립스곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "29",
@@ -49455,7 +52023,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c12-s03",
+     "label": "논점 12-3 필립스곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "31",
@@ -49483,7 +52063,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c12-s03",
+     "label": "논점 12-3 필립스곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "32",
@@ -49512,7 +52104,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c12-s03",
+     "label": "논점 12-3 필립스곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "33",
@@ -49540,7 +52144,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c12-s03",
+     "label": "논점 12-3 필립스곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "34",
@@ -49568,7 +52184,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c12-s03",
+     "label": "논점 12-3 필립스곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "35",
@@ -49596,7 +52224,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c12-s03",
+     "label": "논점 12-3 필립스곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "07",
@@ -49624,7 +52264,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c12-s04",
+     "label": "논점 12-4 완전경쟁시장의 평가"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "08",
@@ -49652,7 +52304,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c12-s04",
+     "label": "논점 12-4 완전경쟁시장의 평가"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "09",
@@ -49681,7 +52345,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c12-s04",
+     "label": "논점 12-4 완전경쟁시장의 평가"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "10",
@@ -49709,7 +52385,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c12-s04",
+     "label": "논점 12-4 완전경쟁시장의 평가"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "15",
@@ -49850,7 +52538,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c13-s03",
+     "label": "논점 13-3 두 학파의 안정화정책에 대한…"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c14-s01",
+     "label": "논점 14-1 경기변동"
+    }
+   ]
   },
   {
    "number": "14",
@@ -49964,7 +52664,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c13-s03",
+     "label": "논점 13-3 두 학파의 안정화정책에 대한…"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "18",
@@ -49992,7 +52704,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c13-s03",
+     "label": "논점 13-3 두 학파의 안정화정책에 대한…"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "19",
@@ -50020,7 +52744,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c13-s03",
+     "label": "논점 13-3 두 학파의 안정화정책에 대한…"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "20",
@@ -50048,7 +52784,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c13-s03",
+     "label": "논점 13-3 두 학파의 안정화정책에 대한…"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "21",
@@ -50076,7 +52824,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c13-s03",
+     "label": "논점 13-3 두 학파의 안정화정책에 대한…"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "22",
@@ -50361,7 +53121,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c13-s04",
+     "label": "논점 13-4 공급경제학"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c09-s01",
+     "label": "논점 9-1 재정정책"
+    }
+   ]
   },
   {
    "number": "12",
@@ -50389,7 +53161,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c13-s04",
+     "label": "논점 13-4 공급경제학"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c09-s01",
+     "label": "논점 9-1 재정정책"
+    }
+   ]
   },
   {
    "number": "13",
@@ -50473,7 +53257,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c14-s02",
+     "label": "논점 14-2 새고전학파의 경기변동이론(E…"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c14-s01",
+     "label": "논점 14-1 경기변동"
+    }
+   ]
   },
   {
    "number": "09",
@@ -50501,7 +53297,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c14-s02",
+     "label": "논점 14-2 새고전학파의 경기변동이론(E…"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c01-s01",
+     "label": "논점 1-1 국내총생산 (GDP)"
+    }
+   ]
   },
   {
    "number": "10",
@@ -50529,7 +53337,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c14-s02",
+     "label": "논점 14-2 새고전학파의 경기변동이론(E…"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c14-s01",
+     "label": "논점 14-1 경기변동"
+    }
+   ]
   },
   {
    "number": "11",
@@ -50557,7 +53377,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c14-s02",
+     "label": "논점 14-2 새고전학파의 경기변동이론(E…"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c14-s01",
+     "label": "논점 14-1 경기변동"
+    }
+   ]
   },
   {
    "number": "12",
@@ -50585,7 +53417,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c14-s02",
+     "label": "논점 14-2 새고전학파의 경기변동이론(E…"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c14-s01",
+     "label": "논점 14-1 경기변동"
+    }
+   ]
   },
   {
    "number": "13",
@@ -50613,7 +53457,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c14-s02",
+     "label": "논점 14-2 새고전학파의 경기변동이론(E…"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c14-s01",
+     "label": "논점 14-1 경기변동"
+    }
+   ]
   },
   {
    "number": "14",
@@ -50642,7 +53498,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c14-s02",
+     "label": "논점 14-2 새고전학파의 경기변동이론(E…"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c14-s01",
+     "label": "논점 14-1 경기변동"
+    }
+   ]
   },
   {
    "number": "15",
@@ -50670,7 +53538,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c14-s02",
+     "label": "논점 14-2 새고전학파의 경기변동이론(E…"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c14-s01",
+     "label": "논점 14-1 경기변동"
+    }
+   ]
   },
   {
    "number": "16",
@@ -50698,7 +53578,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c14-s02",
+     "label": "논점 14-2 새고전학파의 경기변동이론(E…"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c14-s01",
+     "label": "논점 14-1 경기변동"
+    }
+   ]
   },
   {
    "number": "17",
@@ -50754,7 +53646,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c14-s02",
+     "label": "논점 14-2 새고전학파의 경기변동이론(E…"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c14-s01",
+     "label": "논점 14-1 경기변동"
+    }
+   ]
   },
   {
    "number": "09",
@@ -51008,7 +53912,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c15-s04",
+     "label": "논점 15-4 내생적 성장이론"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c15-s03",
+     "label": "논점 15-3 솔로우 모형"
+    }
+   ]
   },
   {
    "number": "09",
@@ -51179,7 +54095,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c15-s04",
+     "label": "논점 15-4 내생적 성장이론"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c15-s03",
+     "label": "논점 15-3 솔로우 모형"
+    }
+   ]
   },
   {
    "number": "15",
@@ -51319,7 +54247,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c15-s06",
+     "label": "논점 15-6 협조적 과점시장"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c15-s04",
+     "label": "논점 15-4 내생적 성장이론"
+    }
+   ]
   },
   {
    "number": "13",
@@ -51715,7 +54655,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c16-s01",
+     "label": "논점 16-1 절대우위와 비교우위"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c01-s03",
+     "label": "논점 1-3 생산가능곡선"
+    }
+   ]
   },
   {
    "number": "23",
@@ -51856,7 +54808,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c16-s01",
+     "label": "논점 16-1 절대우위와 비교우위"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c01-s03",
+     "label": "논점 1-3 생산가능곡선"
+    }
+   ]
   },
   {
    "number": "28",
@@ -51884,7 +54848,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c16-s01",
+     "label": "논점 16-1 절대우위와 비교우위"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c01-s03",
+     "label": "논점 1-3 생산가능곡선"
+    }
+   ]
   },
   {
    "number": "29",
@@ -51912,7 +54888,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c16-s01",
+     "label": "논점 16-1 절대우위와 비교우위"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c01-s03",
+     "label": "논점 1-3 생산가능곡선"
+    }
+   ]
   },
   {
    "number": "30",
@@ -51940,7 +54928,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c16-s01",
+     "label": "논점 16-1 절대우위와 비교우위"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c01-s03",
+     "label": "논점 1-3 생산가능곡선"
+    }
+   ]
   },
   {
    "number": "31",
@@ -51968,7 +54968,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c16-s01",
+     "label": "논점 16-1 절대우위와 비교우위"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c01-s03",
+     "label": "논점 1-3 생산가능곡선"
+    }
+   ]
   },
   {
    "number": "23",
@@ -52249,7 +55261,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c16-s04",
+     "label": "논점 16-4 무역정책론"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "18",
@@ -52277,7 +55301,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c16-s04",
+     "label": "논점 16-4 무역정책론"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "20",
@@ -52333,7 +55369,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c17-s01",
+     "label": "논점 17-1 환율이론"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c17-s03",
+     "label": "논점 17-3 환율제도"
+    }
+   ]
   },
   {
    "number": "22",
@@ -52361,7 +55409,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c17-s01",
+     "label": "논점 17-1 환율이론"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c17-s03",
+     "label": "논점 17-3 환율제도"
+    }
+   ]
   },
   {
    "number": "23",
@@ -52474,7 +55534,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c17-s02",
+     "label": "논점 17-2 환율결정이론"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c01-s01",
+     "label": "논점 1-1 국내총생산 (GDP)"
+    }
+   ]
   },
   {
    "number": "16",
@@ -53124,7 +56196,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c18-s03",
+     "label": "논점 18-3 IS-LM-BP모형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c17-s03",
+     "label": "논점 17-3 환율제도"
+    }
+   ]
   },
   {
    "number": "16",
@@ -53180,7 +56264,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c18-s03",
+     "label": "논점 18-3 IS-LM-BP모형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c17-s03",
+     "label": "논점 17-3 환율제도"
+    }
+   ]
   },
   {
    "number": "18",
@@ -53265,7 +56361,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c18-s03",
+     "label": "논점 18-3 IS-LM-BP모형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c17-s03",
+     "label": "논점 17-3 환율제도"
+    }
+   ]
   },
   {
    "number": "21",
@@ -53293,7 +56401,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c18-s03",
+     "label": "논점 18-3 IS-LM-BP모형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c09-s03",
+     "label": "논점 9-3 금융정책(=통화정책)"
+    }
+   ]
   },
   {
    "number": "22",
@@ -53321,7 +56441,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c18-s03",
+     "label": "논점 18-3 IS-LM-BP모형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c17-s03",
+     "label": "논점 17-3 환율제도"
+    }
+   ]
   },
   {
    "number": "23",
@@ -53349,7 +56481,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c18-s03",
+     "label": "논점 18-3 IS-LM-BP모형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c17-s03",
+     "label": "논점 17-3 환율제도"
+    }
+   ]
   },
   {
    "number": "24",
@@ -53406,7 +56550,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c18-s03",
+     "label": "논점 18-3 IS-LM-BP모형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c17-s03",
+     "label": "논점 17-3 환율제도"
+    }
+   ]
   },
   {
    "number": "26",
@@ -53519,7 +56675,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c12-s02",
+     "label": "논점 12-2 학파별 실업이론"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s02",
+     "label": "논점 2-2 공급함수"
+    }
+   ]
   },
   {
    "number": "09",
@@ -53603,7 +56771,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c12-s02",
+     "label": "논점 12-2 완전경쟁시장의 단기균형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s02",
+     "label": "논점 2-2 공급함수"
+    }
+   ]
   },
   {
    "number": "19",
@@ -53771,7 +56951,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "missing"
+   "answerOrigin": "missing",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c16-s01",
+     "label": "논점 16-1 절대우위와 비교우위"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c01-s03",
+     "label": "논점 1-3 생산가능곡선"
+    }
+   ]
   },
   {
    "number": "09",
@@ -53855,7 +57047,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s03",
+     "label": "논점 10-3 재정정책과 금융정책의 효과"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s02",
+     "label": "논점 10-2 총공급곡선"
+    }
+   ]
   },
   {
    "number": "19",
@@ -53995,7 +57199,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c12-s03",
+     "label": "논점 12-3 필립스곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "16",
@@ -54051,7 +57267,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c18-s03",
+     "label": "논점 18-3 IS-LM-BP모형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c17-s03",
+     "label": "논점 17-3 환율제도"
+    }
+   ]
   },
   {
    "number": "14",
@@ -54107,7 +57335,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "missing"
+   "answerOrigin": "missing",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s03",
+     "label": "논점 3-3 공급의 가격탄력성"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "18",
@@ -54135,7 +57375,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c15-s04",
+     "label": "논점 15-4 내생적 성장이론"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c15-s03",
+     "label": "논점 15-3 솔로우 모형"
+    }
+   ]
   },
   {
    "number": "17",
@@ -54191,7 +57443,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c16-s01",
+     "label": "논점 16-1 절대우위와 비교우위"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c01-s02",
+     "label": "논점 1-2 기회비용"
+    }
+   ]
   },
   {
    "number": "27",
@@ -54219,7 +57483,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c18-s03",
+     "label": "논점 18-3 IS-LM-BP모형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c17-s03",
+     "label": "논점 17-3 환율제도"
+    }
+   ]
   },
   {
    "number": "22",
@@ -54359,7 +57635,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s01",
+     "label": "논점 3-1 수요의 가격탄력성"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "28",
@@ -54695,7 +57983,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c13-s03",
+     "label": "논점 13-3 두 학파의 안정화정책에 대한…"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c13-s02",
+     "label": "논점 13-2 새케인즈학파"
+    }
+   ]
   },
   {
    "number": "31",
@@ -54751,7 +58051,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c13-s03",
+     "label": "논점 13-3 두 학파의 안정화정책에 대한…"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "19",
@@ -54807,7 +58119,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s02",
+     "label": "논점 10-2 총공급곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s01",
+     "label": "논점 10-1 총수요곡선"
+    }
+   ]
   },
   {
    "number": "07",
@@ -54863,7 +58187,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c13-s03",
+     "label": "논점 13-3 독점기업의 가격설정방식"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "39",
@@ -54919,7 +58255,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c08-s02",
+     "label": "논점 8-2 화폐시장과 LM곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "38",
@@ -54975,7 +58323,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c04-s04",
+     "label": "논점 4-4 조세의 전가와 귀착"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "08",
@@ -55171,7 +58531,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c15-s05",
+     "label": "논점 15-5 굴절수요곡선모형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c15-s03",
+     "label": "논점 15-3 솔로우 모형"
+    }
+   ]
   },
   {
    "number": "18",
@@ -55283,7 +58655,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s01",
+     "label": "논점 11-1 물가지수"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "37",
@@ -55311,7 +58695,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c12-s03",
+     "label": "논점 12-3 필립스곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "27",
@@ -55339,7 +58735,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c13-s03",
+     "label": "논점 13-3 독점기업의 가격설정방식"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s01",
+     "label": "논점 3-1 수요의 가격탄력성"
+    }
+   ]
   },
   {
    "number": "14",
@@ -55923,7 +59331,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c04-s04",
+     "label": "논점 4-4 조세의 전가와 귀착"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "33",
@@ -56147,7 +59567,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c13-s03",
+     "label": "논점 13-3 독점기업의 가격설정방식"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c04-s04",
+     "label": "논점 4-4 생애주기가설"
+    }
+   ]
   },
   {
    "number": "10",
@@ -57115,7 +60547,19 @@
    "examCategory": "공인노무사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s01",
+     "label": "논점 11-1 물가지수"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "40",
@@ -57231,7 +60675,19 @@
    "examCategory": "공인노무사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c17-s02",
+     "label": "논점 17-2 요소공급곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c10-s05",
+     "label": "논점 10-5 대체탄력성"
+    }
+   ]
   },
   {
    "number": "06",
@@ -57676,7 +61132,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c13-s02",
+     "label": "논점 13-2 독점시장의 장단기 균형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s01",
+     "label": "논점 3-1 수요의 가격탄력성"
+    }
+   ]
   },
   {
    "number": "20",
@@ -57705,7 +61173,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c06-s05",
+     "label": "논점 6-5 가격소비곡선 (PCC곡선)"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c06-s07",
+     "label": "논점 6-7 보상수요곡선"
+    }
+   ]
   },
   {
    "number": "17",
@@ -58024,7 +61504,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c12-s03",
+     "label": "논점 12-3 필립스곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "28",
@@ -58053,7 +61545,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c13-s03",
+     "label": "논점 13-3 두 학파의 안정화정책에 대한…"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "37",
@@ -58140,7 +61644,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s01",
+     "label": "논점 11-1 물가지수"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "40",
@@ -58198,7 +61714,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c18-s03",
+     "label": "논점 18-3 IS-LM-BP모형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c17-s03",
+     "label": "논점 17-3 환율제도"
+    }
+   ]
   },
   {
    "number": "08",
@@ -58256,7 +61784,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-table"
+   "answerOrigin": "answer-table",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c14-s02",
+     "label": "논점 14-2 새고전학파의 경기변동이론(E…"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c14-s01",
+     "label": "논점 14-1 경기변동"
+    }
+   ]
   },
   {
    "number": "21",
@@ -58372,7 +61912,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c08-s02",
+     "label": "논점 8-2 화폐시장과 LM곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s01",
+     "label": "논점 10-1 총수요곡선"
+    }
+   ]
   },
   {
    "number": "42",
@@ -58430,7 +61982,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s03",
+     "label": "논점 10-3 재정정책과 금융정책의 효과"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s02",
+     "label": "논점 10-2 총공급곡선"
+    }
+   ]
   },
   {
    "number": "22",
@@ -58516,7 +62080,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s03",
+     "label": "논점 3-3 공급의 가격탄력성"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s01",
+     "label": "논점 3-1 수요의 가격탄력성"
+    }
+   ]
   },
   {
    "number": "38",
@@ -58684,7 +62260,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c12-s03",
+     "label": "논점 12-3 완전경쟁시장의 장기균형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "25",
@@ -58740,7 +62328,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c16-s02",
+     "label": "논점 16-2 전통적 무역이론"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "23",
@@ -58852,7 +62452,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c12-s03",
+     "label": "논점 12-3 필립스곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "43",
@@ -58880,7 +62492,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c04-s04",
+     "label": "논점 4-4 조세의 전가와 귀착"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "27",
@@ -59048,7 +62672,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c06-s04",
+     "label": "논점 6-4 소득소비곡선 (ICC곡선)"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "10",
@@ -59104,7 +62740,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c08-s02",
+     "label": "논점 8-2 화폐시장과 LM곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "11",
@@ -59132,7 +62780,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c19-s02",
+     "label": "논점 19-2 사회후생함수"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s02",
+     "label": "논점 10-2 총공급곡선"
+    }
+   ]
   },
   {
    "number": "21",
@@ -59160,7 +62820,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c10-s01",
+     "label": "논점 10-1 총 한계생산"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c10-s02",
+     "label": "논점 10-2 등량곡선"
+    }
+   ]
   },
   {
    "number": "21",
@@ -59328,7 +63000,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c04-s04",
+     "label": "논점 4-4 조세의 전가와 귀착"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s01",
+     "label": "논점 3-1 수요의 가격탄력성"
+    }
+   ]
   },
   {
    "number": "16",
@@ -59356,7 +63040,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c12-s03",
+     "label": "논점 12-3 완전경쟁시장의 장기균형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "24",
@@ -59440,7 +63136,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s01",
+     "label": "논점 3-1 수요의 가격탄력성"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "30",
@@ -59552,7 +63260,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c04-s01",
+     "label": "논점 4-1 절대소득가설"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c04-s03",
+     "label": "논점 4-3 항상소득가설"
+    }
+   ]
   },
   {
    "number": "23",
@@ -60113,7 +63833,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c12-s03",
+     "label": "논점 12-3 필립스곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "44",
@@ -60225,7 +63957,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c11-s02",
+     "label": "논점 11-2 장기비용"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s02",
+     "label": "논점 2-2 공급함수"
+    }
+   ]
   },
   {
    "number": "26",
@@ -60396,7 +64140,19 @@
    "examCategory": "공인노무사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s02",
+     "label": "논점 3-2 기타 탄력성"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s01",
+     "label": "논점 3-1 수요의 가격탄력성"
+    }
+   ]
   },
   {
    "number": "22",
@@ -60424,7 +64180,19 @@
    "examCategory": "공인노무사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c10-s01",
+     "label": "논점 10-1 총 한계생산"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c10-s05",
+     "label": "논점 10-5 대체탄력성"
+    }
+   ]
   },
   {
    "number": "18",
@@ -60568,7 +64336,19 @@
    "examCategory": "공인노무사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c10-s01",
+     "label": "논점 10-1 총 한계생산"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c10-s05",
+     "label": "논점 10-5 대체탄력성"
+    }
+   ]
   },
   {
    "number": "23",
@@ -60769,7 +64549,19 @@
    "examCategory": "공인노무사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c07-s01",
+     "label": "논점 7-1 고전학파의 화폐수요이론"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "21",
@@ -61197,7 +64989,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c06-s02",
+     "label": "논점 6-2 여러가지 효용함수"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c06-s06",
+     "label": "논점 6-6 가격효과"
+    }
+   ]
   },
   {
    "number": "27",
@@ -61225,7 +65029,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s01",
+     "label": "논점 3-1 수요의 가격탄력성"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "47",
@@ -61337,7 +65153,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c12-s02",
+     "label": "논점 12-2 완전경쟁시장의 단기균형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c11-s01",
+     "label": "논점 11-1 단기비용"
+    }
+   ]
   },
   {
    "number": "20",
@@ -61421,7 +65249,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c13-s03",
+     "label": "논점 13-3 독점기업의 가격설정방식"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "37",
@@ -61561,7 +65401,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c14-s01",
+     "label": "논점 14-1 독점적 경쟁시장"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c12-s02",
+     "label": "논점 12-2 완전경쟁시장의 단기균형"
+    }
+   ]
   },
   {
    "number": "10",
@@ -61701,7 +65553,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c04-s01",
+     "label": "논점 4-1 절대소득가설"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c04-s04",
+     "label": "논점 4-4 생애주기가설"
+    }
+   ]
   },
   {
    "number": "22",
@@ -61949,7 +65813,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c15-s06",
+     "label": "논점 15-6 협조적 과점시장"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c15-s04",
+     "label": "논점 15-4 내생적 성장이론"
+    }
+   ]
   },
   {
    "number": "23",
@@ -62061,7 +65937,19 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c04-s01",
+     "label": "논점 4-1 절대소득가설"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c04-s03",
+     "label": "논점 4-3 항상소득가설"
+    }
+   ]
   },
   {
    "number": "47",
@@ -62204,7 +66092,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c04-s01",
+     "label": "논점 4-1 소비자잉여와 생산자잉여"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "21",
@@ -62464,7 +66364,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c14-s01",
+     "label": "논점 14-1 독점적 경쟁시장"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c12-s03",
+     "label": "논점 12-3 완전경쟁시장의 장기균형"
+    }
+   ]
   },
   {
    "number": "08",
@@ -62781,7 +66693,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c03-s02",
+     "label": "논점 3-2 균형국민소득의 결정"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c01-s01",
+     "label": "논점 1-1 국내총생산 (GDP)"
+    }
+   ]
   },
   {
    "number": "34",
@@ -63011,7 +66935,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s03",
+     "label": "논점 10-3 재정정책과 금융정책의 효과"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s01",
+     "label": "논점 10-1 총수요곡선"
+    }
+   ]
   },
   {
    "number": "23",
@@ -63127,7 +67063,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c12-s03",
+     "label": "논점 12-3 필립스곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c01-s01",
+     "label": "논점 1-1 국내총생산 (GDP)"
+    }
+   ]
   },
   {
    "number": "19",
@@ -63155,7 +67103,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s02",
+     "label": "논점 10-2 총공급곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s01",
+     "label": "논점 10-1 총수요곡선"
+    }
+   ]
   },
   {
    "number": "16",
@@ -63212,7 +67172,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c15-s04",
+     "label": "논점 15-4 내생적 성장이론"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c15-s03",
+     "label": "논점 15-3 솔로우 모형"
+    }
+   ]
   },
   {
    "number": "28",
@@ -63416,7 +67388,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c10-s01",
+     "label": "논점 10-1 총 한계생산"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c10-s02",
+     "label": "논점 10-2 등량곡선"
+    }
+   ]
   },
   {
    "number": "27",
@@ -63590,7 +67574,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s02",
+     "label": "논점 3-2 기타 탄력성"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s03",
+     "label": "논점 3-3 공급의 가격탄력성"
+    }
+   ]
   },
   {
    "number": "19",
@@ -63735,7 +67731,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c13-s02",
+     "label": "논점 13-2 독점시장의 장단기 균형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "29",
@@ -63967,7 +67975,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c12-s03",
+     "label": "논점 12-3 필립스곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "45",
@@ -63996,7 +68016,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c12-s03",
+     "label": "논점 12-3 필립스곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "44",
@@ -64199,7 +68231,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c17-s03",
+     "label": "논점 17-3 환율제도"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "10",
@@ -64315,7 +68359,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c08-s02",
+     "label": "논점 8-2 화폐시장과 LM곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "24",
@@ -64344,7 +68400,19 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c17-s02",
+     "label": "논점 17-2 환율결정이론"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c17-s03",
+     "label": "논점 17-3 환율제도"
+    }
+   ]
   },
   {
    "number": "20",
@@ -64575,7 +68643,19 @@
    "examCategory": "공인노무사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c13-s02",
+     "label": "논점 13-2 독점시장의 장단기 균형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "24",
@@ -64835,7 +68915,19 @@
    "examCategory": "공인노무사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s02",
+     "label": "논점 3-2 기타 탄력성"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s01",
+     "label": "논점 3-1 수요의 가격탄력성"
+    }
+   ]
   },
   {
    "number": "24",
@@ -64893,7 +68985,19 @@
    "examCategory": "공인노무사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c04-s04",
+     "label": "논점 4-4 조세의 전가와 귀착"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s02",
+     "label": "논점 2-2 공급함수"
+    }
+   ]
   },
   {
    "number": "35",
@@ -65270,7 +69374,19 @@
    "examCategory": "공인노무사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c13-s03",
+     "label": "논점 13-3 두 학파의 안정화정책에 대한…"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c13-s01",
+     "label": "논점 13-1 새고전학파"
+    }
+   ]
   },
   {
    "number": "39",
@@ -65328,7 +69444,19 @@
    "examCategory": "공인노무사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c17-s02",
+     "label": "논점 17-2 환율결정이론"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c17-s03",
+     "label": "논점 17-3 환율제도"
+    }
+   ]
   },
   {
    "number": "29",
@@ -65386,7 +69514,19 @@
    "examCategory": "공인노무사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c12-s03",
+     "label": "논점 12-3 필립스곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "28",
@@ -65701,7 +69841,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c18-s01",
+     "label": "논점 18-1 기능별 소득분배이론"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c09-s01",
+     "label": "논점 9-1 재정정책"
+    }
+   ]
   },
   {
    "number": "28",
@@ -65785,7 +69937,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c13-s03",
+     "label": "논점 13-3 독점기업의 가격설정방식"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "09",
@@ -65925,7 +70089,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c17-s01",
+     "label": "논점 17-1 기업의 요소수요원리"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "47",
@@ -65953,7 +70129,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c12-s03",
+     "label": "논점 12-3 필립스곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "32",
@@ -66038,7 +70226,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c18-s03",
+     "label": "논점 18-3 IS-LM-BP모형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c17-s03",
+     "label": "논점 17-3 환율제도"
+    }
+   ]
   },
   {
    "number": "22",
@@ -66150,7 +70350,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c21-s01",
+     "label": "논점 21-1 외부성과 자원배분"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "29",
@@ -66318,7 +70530,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c01-s01",
+     "label": "논점 1-1 유량과 저량"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c01-s01",
+     "label": "논점 1-1 국내총생산 (GDP)"
+    }
+   ]
   },
   {
    "number": "11",
@@ -66542,7 +70766,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c13-s02",
+     "label": "논점 13-2 독점시장의 장단기 균형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "35",
@@ -66766,7 +71002,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s01",
+     "label": "논점 3-1 수요의 가격탄력성"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "25",
@@ -66794,7 +71042,19 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c09-s02",
+     "label": "논점 9-2 리카도의 등가정리"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c09-s03",
+     "label": "논점 9-3 금융정책(=통화정책)"
+    }
+   ]
   },
   {
    "number": "36",

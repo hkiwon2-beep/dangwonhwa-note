@@ -1,11 +1,11 @@
 {
  "id": "final-acc-2026-1-24",
- "title": "[파이널북] 26년도 재무회계 1~24장 통합본 [합본: 문제편 제1~15장 · 문제편 제16~24장 · 해설편]",
+ "title": "[파이널북] 26년도 재무회계 1~24장 통합본 (문제)",
  "fileName": "회계_26년도_개정판_1-24장_최종_피클.pdf",
  "subjectId": "accounting",
  "pageCount": 361,
  "createdAt": "2026-12-05T21:40:00.000Z",
- "updatedAt": "2026-12-05T21:40:00.000Z",
+ "updatedAt": "2026-12-08T04:09:22.181Z",
  "formatVersion": 1,
  "questionCount": 589,
  "withAnswer": 589,
@@ -13,7 +13,7 @@
  "missingAnswer": 0,
  "missingExplanation": 0,
  "missingEither": 0,
- "theoryBlockCount": 53,
+ "theoryBlockCount": 0,
  "textPdf": true,
  "questions": [
   {
@@ -122,7 +122,9 @@
    "source": "재무보고를 위한 개념체계 논점 2-1 개념체계의 위상과 목적",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch02"
   },
   {
    "number": "02",
@@ -150,7 +152,9 @@
    "source": "재무보고를 위한 개념체계 논점 2-1 개념체계의 위상과 목적",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch02"
   },
   {
    "number": "01",
@@ -177,7 +181,9 @@
    "source": "재무보고를 위한 개념체계 논점 2-2 일반목적재무보고",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch02"
   },
   {
    "number": "02",
@@ -204,7 +210,9 @@
    "source": "재무보고를 위한 개념체계 논점 2-2 일반목적재무보고",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch02"
   },
   {
    "number": "03",
@@ -232,7 +240,9 @@
    "source": "재무보고를 위한 개념체계 논점 2-2 일반목적재무보고",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch02"
   },
   {
    "number": "04",
@@ -260,7 +270,9 @@
    "source": "재무보고를 위한 개념체계 논점 2-2 일반목적재무보고",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch02"
   },
   {
    "number": "01",
@@ -291,7 +303,9 @@
    "source": "재무보고를 위한 개념체계 논점 2-3 유용한 재무정보의 질적특성",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch02"
   },
   {
    "number": "02",
@@ -319,7 +333,9 @@
    "source": "재무보고를 위한 개념체계 논점 2-3 유용한 재무정보의 질적특성",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch02"
   },
   {
    "number": "03",
@@ -346,7 +362,9 @@
    "source": "재무보고를 위한 개념체계 논점 2-3 유용한 재무정보의 질적특성",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch02"
   },
   {
    "number": "04",
@@ -373,7 +391,9 @@
    "source": "재무보고를 위한 개념체계 논점 2-3 유용한 재무정보의 질적특성",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch02"
   },
   {
    "number": "05",
@@ -400,7 +420,9 @@
    "source": "재무보고를 위한 개념체계 논점 2-3 유용한 재무정보의 질적특성",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch02"
   },
   {
    "number": "06",
@@ -428,7 +450,9 @@
    "source": "재무보고를 위한 개념체계 논점 2-3 유용한 재무정보의 질적특성",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch02"
   },
   {
    "number": "07",
@@ -456,7 +480,9 @@
    "source": "재무보고를 위한 개념체계 논점 2-3 유용한 재무정보의 질적특성",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch02"
   },
   {
    "number": "08",
@@ -484,7 +510,9 @@
    "source": "재무보고를 위한 개념체계 논점 2-3 유용한 재무정보의 질적특성",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch02"
   },
   {
    "number": "09",
@@ -512,7 +540,9 @@
    "source": "재무보고를 위한 개념체계 논점 2-3 유용한 재무정보의 질적특성",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch02"
   },
   {
    "number": "01",
@@ -539,7 +569,9 @@
    "source": "재무보고를 위한 개념체계 논점 2-4 재무제표와 보고기업",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch02"
   },
   {
    "number": "02",
@@ -566,7 +598,9 @@
    "source": "재무보고를 위한 개념체계 논점 2-4 재무제표와 보고기업",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch02"
   },
   {
    "number": "03",
@@ -594,7 +628,9 @@
    "source": "재무보고를 위한 개념체계 논점 2-4 재무제표와 보고기업",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch02"
   },
   {
    "number": "01",
@@ -621,7 +657,9 @@
    "source": "재무보고를 위한 개념체계 논점 2-5 재무제표의 요소",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch02"
   },
   {
    "number": "02",
@@ -649,7 +687,9 @@
    "source": "재무보고를 위한 개념체계 논점 2-5 재무제표의 요소",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch02"
   },
   {
    "number": "01",
@@ -677,7 +717,9 @@
    "source": "재무보고를 위한 개념체계 논점 2-6 재무제표의 요소의 인식과 제거",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch02"
   },
   {
    "number": "01",
@@ -708,7 +750,9 @@
    "source": "재무보고를 위한 개념체계 논점 2-7 재무제표 요소의 측정",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch02"
   },
   {
    "number": "02",
@@ -736,7 +780,9 @@
    "source": "재무보고를 위한 개념체계 논점 2-7 재무제표 요소의 측정",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch02"
   },
   {
    "number": "03",
@@ -764,7 +810,9 @@
    "source": "재무보고를 위한 개념체계 논점 2-7 재무제표 요소의 측정",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch02"
   },
   {
    "number": "04",
@@ -792,7 +840,9 @@
    "source": "재무보고를 위한 개념체계 논점 2-7 재무제표 요소의 측정",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch02"
   },
   {
    "number": "05",
@@ -820,7 +870,9 @@
    "source": "재무보고를 위한 개념체계 논점 2-7 재무제표 요소의 측정",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch02"
   },
   {
    "number": "06",
@@ -848,7 +900,9 @@
    "source": "재무보고를 위한 개념체계 논점 2-7 재무제표 요소의 측정",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch02"
   },
   {
    "number": "07",
@@ -875,7 +929,9 @@
    "source": "재무보고를 위한 개념체계 논점 2-7 재무제표 요소의 측정",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch02"
   },
   {
    "number": "01",
@@ -902,7 +958,10 @@
    "source": "재무보고를 위한 개념체계 논점 2-9 자본과 자본유지개념",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T2-001",
+   "theoryChapterKey": "acc26-ch02"
   },
   {
    "number": "02",
@@ -934,7 +993,10 @@
    "source": "재무보고를 위한 개념체계 논점 2-9 자본과 자본유지개념",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T2-001",
+   "theoryChapterKey": "acc26-ch02"
   },
   {
    "number": "03",
@@ -966,7 +1028,10 @@
    "source": "재무보고를 위한 개념체계 논점 2-9 자본과 자본유지개념",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T2-001",
+   "theoryChapterKey": "acc26-ch02"
   },
   {
    "number": "04",
@@ -994,7 +1059,10 @@
    "source": "재무보고를 위한 개념체계 논점 2-9 자본과 자본유지개념",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T2-001",
+   "theoryChapterKey": "acc26-ch02"
   },
   {
    "number": "05",
@@ -1024,7 +1092,10 @@
    "source": "재무보고를 위한 개념체계 논점 2-9 자본과 자본유지개념",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T2-001",
+   "theoryChapterKey": "acc26-ch02"
   },
   {
    "number": "01",
@@ -1052,7 +1123,9 @@
    "source": "재무보고를 위한 개념체계 논점 2-10 공정가치 측정",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch02"
   },
   {
    "number": "02",
@@ -1080,7 +1153,9 @@
    "source": "재무보고를 위한 개념체계 논점 2-10 공정가치 측정",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch02"
   },
   {
    "number": "03",
@@ -1108,7 +1183,9 @@
    "source": "재무보고를 위한 개념체계 논점 2-10 공정가치 측정",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch02"
   },
   {
    "number": "01",
@@ -1720,7 +1797,10 @@
    "source": "현금및현금성자산 논점 4-1 현금및현금성자산",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T4-002",
+   "theoryChapterKey": "acc26-ch04"
   },
   {
    "number": "02",
@@ -1754,7 +1834,10 @@
    "source": "현금및현금성자산 논점 4-1 현금및현금성자산",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T4-002",
+   "theoryChapterKey": "acc26-ch04"
   },
   {
    "number": "03",
@@ -1786,7 +1869,10 @@
    "source": "현금및현금성자산 논점 4-1 현금및현금성자산",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T4-002",
+   "theoryChapterKey": "acc26-ch04"
   },
   {
    "number": "01",
@@ -1815,7 +1901,10 @@
    "source": "현금및현금성자산 논점 4-2 은행계정조정표",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T4-003",
+   "theoryChapterKey": "acc26-ch04"
   },
   {
    "number": "02",
@@ -1848,7 +1937,10 @@
    "source": "현금및현금성자산 논점 4-2 은행계정조정표",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T4-003",
+   "theoryChapterKey": "acc26-ch04"
   },
   {
    "number": "03",
@@ -1876,7 +1968,10 @@
    "source": "현금및현금성자산 논점 4-2 은행계정조정표",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T4-003",
+   "theoryChapterKey": "acc26-ch04"
   },
   {
    "number": "04",
@@ -1912,7 +2007,10 @@
    "source": "현금및현금성자산 논점 4-2 은행계정조정표",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T4-003",
+   "theoryChapterKey": "acc26-ch04"
   },
   {
    "number": "01",
@@ -1944,7 +2042,10 @@
    "source": "수취채권 논점 5-1 대손회계",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T5-004",
+   "theoryChapterKey": "acc26-ch05"
   },
   {
    "number": "02",
@@ -1975,7 +2076,10 @@
    "source": "수취채권 논점 5-1 대손회계",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T5-004",
+   "theoryChapterKey": "acc26-ch05"
   },
   {
    "number": "01",
@@ -2002,7 +2106,10 @@
    "source": "수취채권 논점 5-2 어음할인, 팩토링",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T5-005",
+   "theoryChapterKey": "acc26-ch05"
   },
   {
    "number": "02",
@@ -2032,7 +2139,10 @@
    "source": "수취채권 논점 5-2 어음할인, 팩토링",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T5-005",
+   "theoryChapterKey": "acc26-ch05"
   },
   {
    "number": "03",
@@ -2064,7 +2174,10 @@
    "source": "수취채권 논점 5-2 어음할인, 팩토링",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T5-005",
+   "theoryChapterKey": "acc26-ch05"
   },
   {
    "number": "04",
@@ -2092,7 +2205,10 @@
    "source": "수취채권 논점 5-2 어음할인, 팩토링",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T5-005",
+   "theoryChapterKey": "acc26-ch05"
   },
   {
    "number": "05",
@@ -2120,7 +2236,10 @@
    "source": "수취채권 논점 5-2 어음할인, 팩토링",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T5-005",
+   "theoryChapterKey": "acc26-ch05"
   },
   {
    "number": "06",
@@ -2148,7 +2267,10 @@
    "source": "수취채권 논점 5-2 어음할인, 팩토링",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T5-005",
+   "theoryChapterKey": "acc26-ch05"
   },
   {
    "number": "07",
@@ -2176,7 +2298,10 @@
    "source": "수취채권 논점 5-2 어음할인, 팩토링",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T5-005",
+   "theoryChapterKey": "acc26-ch05"
   },
   {
    "number": "01",
@@ -2208,7 +2333,10 @@
    "source": "수익 논점 6-1 고객에게 지급할 대가",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T6-006",
+   "theoryChapterKey": "acc26-ch06"
   },
   {
    "number": "02",
@@ -2235,7 +2363,10 @@
    "source": "수익 논점 6-1 고객에게 지급할 대가",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T6-006",
+   "theoryChapterKey": "acc26-ch06"
   },
   {
    "number": "01",
@@ -2263,7 +2394,10 @@
    "source": "수익 논점 6-2 계약자산과 계약부채",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T6-007",
+   "theoryChapterKey": "acc26-ch06"
   },
   {
    "number": "02",
@@ -2296,7 +2430,10 @@
    "source": "수익 논점 6-2 계약자산과 계약부채",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T6-007",
+   "theoryChapterKey": "acc26-ch06"
   },
   {
    "number": "01",
@@ -2324,7 +2461,10 @@
    "source": "수익 논점 6-3 할부판매",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T6-008",
+   "theoryChapterKey": "acc26-ch06"
   },
   {
    "number": "01",
@@ -2351,7 +2491,10 @@
    "source": "수익 논점 6-4 선수금에 포함된 유의적인 금융요소",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T6-009",
+   "theoryChapterKey": "acc26-ch06"
   },
   {
    "number": "02",
@@ -2378,7 +2521,10 @@
    "source": "수익 논점 6-4 선수금에 포함된 유의적인 금융요소",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T6-009",
+   "theoryChapterKey": "acc26-ch06"
   },
   {
    "number": "01",
@@ -2406,7 +2552,10 @@
    "source": "수익 논점 6-5 상품권판매",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T6-010",
+   "theoryChapterKey": "acc26-ch06"
   },
   {
    "number": "02",
@@ -2435,7 +2584,10 @@
    "source": "수익 논점 6-5 상품권판매",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T6-010",
+   "theoryChapterKey": "acc26-ch06"
   },
   {
    "number": "03",
@@ -2467,7 +2619,10 @@
    "source": "수익 논점 6-5 상품권판매",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T6-010",
+   "theoryChapterKey": "acc26-ch06"
   },
   {
    "number": "01",
@@ -2494,7 +2649,10 @@
    "source": "수익 논점 6-6 반품조건부 판매",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T6-011",
+   "theoryChapterKey": "acc26-ch06"
   },
   {
    "number": "02",
@@ -2522,7 +2680,10 @@
    "source": "수익 논점 6-6 반품조건부 판매",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T6-011",
+   "theoryChapterKey": "acc26-ch06"
   },
   {
    "number": "03",
@@ -2550,7 +2711,10 @@
    "source": "수익 논점 6-6 반품조건부 판매",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T6-011",
+   "theoryChapterKey": "acc26-ch06"
   },
   {
    "number": "04",
@@ -2581,7 +2745,10 @@
    "source": "수익 논점 6-6 반품조건부 판매",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T6-011",
+   "theoryChapterKey": "acc26-ch06"
   },
   {
    "number": "01",
@@ -2609,7 +2776,10 @@
    "source": "수익 논점 6-7 판매 후 재매입 약정",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T6-012",
+   "theoryChapterKey": "acc26-ch06"
   },
   {
    "number": "02",
@@ -2642,7 +2812,10 @@
    "source": "수익 논점 6-7 판매 후 재매입 약정",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T6-012",
+   "theoryChapterKey": "acc26-ch06"
   },
   {
    "number": "03",
@@ -2670,7 +2843,10 @@
    "source": "수익 논점 6-7 판매 후 재매입 약정",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T6-012",
+   "theoryChapterKey": "acc26-ch06"
   },
   {
    "number": "01",
@@ -2703,7 +2879,10 @@
    "source": "수익 논점 6-8 고객충성제도",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T6-013",
+   "theoryChapterKey": "acc26-ch06"
   },
   {
    "number": "02",
@@ -2730,7 +2909,10 @@
    "source": "수익 논점 6-8 고객충성제도",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T6-013",
+   "theoryChapterKey": "acc26-ch06"
   },
   {
    "number": "03",
@@ -2758,7 +2940,10 @@
    "source": "수익 논점 6-8 고객충성제도",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T6-013",
+   "theoryChapterKey": "acc26-ch06"
   },
   {
    "number": "04",
@@ -2786,7 +2971,10 @@
    "source": "수익 논점 6-8 고객충성제도",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T6-013",
+   "theoryChapterKey": "acc26-ch06"
   },
   {
    "number": "05",
@@ -2818,7 +3006,10 @@
    "source": "수익 논점 6-8 고객충성제도",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T6-013",
+   "theoryChapterKey": "acc26-ch06"
   },
   {
    "number": "06",
@@ -2848,7 +3039,10 @@
    "source": "수익 논점 6-8 고객충성제도",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T6-013",
+   "theoryChapterKey": "acc26-ch06"
   },
   {
    "number": "01",
@@ -2876,7 +3070,10 @@
    "source": "수익 논점 6-9 보증부 판매",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T6-014",
+   "theoryChapterKey": "acc26-ch06"
   },
   {
    "number": "02",
@@ -2908,7 +3105,10 @@
    "source": "수익 논점 6-9 보증부 판매",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T6-014",
+   "theoryChapterKey": "acc26-ch06"
   },
   {
    "number": "03",
@@ -2938,7 +3138,10 @@
    "source": "수익 논점 6-9 보증부 판매",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T6-014",
+   "theoryChapterKey": "acc26-ch06"
   },
   {
    "number": "01",
@@ -2971,7 +3174,10 @@
    "source": "수익 논점 6-10 라이선스",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T6-015",
+   "theoryChapterKey": "acc26-ch06"
   },
   {
    "number": "01",
@@ -2998,7 +3204,9 @@
    "source": "수익 논점 6-11 수익인식 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch06"
   },
   {
    "number": "02",
@@ -3025,7 +3233,9 @@
    "source": "수익 논점 6-11 수익인식 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch06"
   },
   {
    "number": "03",
@@ -3052,7 +3262,9 @@
    "source": "수익 논점 6-11 수익인식 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch06"
   },
   {
    "number": "04",
@@ -3079,7 +3291,9 @@
    "source": "수익 논점 6-11 수익인식 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch06"
   },
   {
    "number": "05",
@@ -3106,7 +3320,9 @@
    "source": "수익 논점 6-11 수익인식 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch06"
   },
   {
    "number": "06",
@@ -3133,7 +3349,9 @@
    "source": "수익 논점 6-11 수익인식 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch06"
   },
   {
    "number": "07",
@@ -3161,7 +3379,9 @@
    "source": "수익 논점 6-11 수익인식 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch06"
   },
   {
    "number": "08",
@@ -3189,7 +3409,9 @@
    "source": "수익 논점 6-11 수익인식 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch06"
   },
   {
    "number": "09",
@@ -3217,7 +3439,9 @@
    "source": "수익 논점 6-11 수익인식 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch06"
   },
   {
    "number": "10",
@@ -3245,7 +3469,9 @@
    "source": "수익 논점 6-11 수익인식 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch06"
   },
   {
    "number": "11",
@@ -3273,7 +3499,9 @@
    "source": "수익 논점 6-11 수익인식 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch06"
   },
   {
    "number": "01",
@@ -3305,7 +3533,10 @@
    "source": "건설계약 논점 7-1 계약수익과 계약원가의 인식",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T7-016",
+   "theoryChapterKey": "acc26-ch07"
   },
   {
    "number": "02",
@@ -3338,7 +3569,10 @@
    "source": "건설계약 논점 7-1 계약수익과 계약원가의 인식",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T7-016",
+   "theoryChapterKey": "acc26-ch07"
   },
   {
    "number": "03",
@@ -3373,7 +3607,10 @@
    "source": "건설계약 논점 7-1 계약수익과 계약원가의 인식",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T7-016",
+   "theoryChapterKey": "acc26-ch07"
   },
   {
    "number": "04",
@@ -3412,7 +3649,10 @@
    "source": "건설계약 논점 7-1 계약수익과 계약원가의 인식",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T7-016",
+   "theoryChapterKey": "acc26-ch07"
   },
   {
    "number": "01",
@@ -3444,7 +3684,10 @@
    "source": "건설계약 논점 7-2 공사전체에 손실이 예상되는 건설계약",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T7-017",
+   "theoryChapterKey": "acc26-ch07"
   },
   {
    "number": "02",
@@ -3476,7 +3719,10 @@
    "source": "건설계약 논점 7-2 공사전체에 손실이 예상되는 건설계약",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T7-017",
+   "theoryChapterKey": "acc26-ch07"
   },
   {
    "number": "01",
@@ -3510,7 +3756,10 @@
    "source": "재고자산 논점 8-1 재고자산의 취득원가",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T8-018",
+   "theoryChapterKey": "acc26-ch08"
   },
   {
    "number": "02",
@@ -3542,7 +3791,10 @@
    "source": "재고자산 논점 8-1 재고자산의 취득원가",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T8-018",
+   "theoryChapterKey": "acc26-ch08"
   },
   {
    "number": "01",
@@ -3569,7 +3821,10 @@
    "source": "재고자산 논점 8-2 기말재고자산의 포함 여부",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T8-019",
+   "theoryChapterKey": "acc26-ch08"
   },
   {
    "number": "02",
@@ -3602,7 +3857,10 @@
    "source": "재고자산 논점 8-2 기말재고자산의 포함 여부",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T8-019",
+   "theoryChapterKey": "acc26-ch08"
   },
   {
    "number": "03",
@@ -3635,7 +3893,10 @@
    "source": "재고자산 논점 8-2 기말재고자산의 포함 여부",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T8-019",
+   "theoryChapterKey": "acc26-ch08"
   },
   {
    "number": "04",
@@ -3669,7 +3930,10 @@
    "source": "재고자산 논점 8-2 기말재고자산의 포함 여부",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T8-019",
+   "theoryChapterKey": "acc26-ch08"
   },
   {
    "number": "01",
@@ -3704,7 +3968,10 @@
    "source": "재고자산 논점 8-3 재고자산의 수량, 취득단가 결정",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T8-020",
+   "theoryChapterKey": "acc26-ch08"
   },
   {
    "number": "02",
@@ -3739,7 +4006,10 @@
    "source": "재고자산 논점 8-3 재고자산의 수량, 취득단가 결정",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T8-020",
+   "theoryChapterKey": "acc26-ch08"
   },
   {
    "number": "01",
@@ -3770,7 +4040,10 @@
    "source": "재고자산 논점 8-4 재고자산의 감모손실과 평가손실",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T8-021",
+   "theoryChapterKey": "acc26-ch08"
   },
   {
    "number": "02",
@@ -3803,7 +4076,10 @@
    "source": "재고자산 논점 8-4 재고자산의 감모손실과 평가손실",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T8-021",
+   "theoryChapterKey": "acc26-ch08"
   },
   {
    "number": "03",
@@ -3831,7 +4107,10 @@
    "source": "재고자산 논점 8-4 재고자산의 감모손실과 평가손실",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T8-021",
+   "theoryChapterKey": "acc26-ch08"
   },
   {
    "number": "04",
@@ -3862,7 +4141,10 @@
    "source": "재고자산 논점 8-4 재고자산의 감모손실과 평가손실",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T8-021",
+   "theoryChapterKey": "acc26-ch08"
   },
   {
    "number": "05",
@@ -3896,7 +4178,10 @@
    "source": "재고자산 논점 8-4 재고자산의 감모손실과 평가손실",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T8-021",
+   "theoryChapterKey": "acc26-ch08"
   },
   {
    "number": "06",
@@ -3927,7 +4212,10 @@
    "source": "재고자산 논점 8-4 재고자산의 감모손실과 평가손실",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T8-021",
+   "theoryChapterKey": "acc26-ch08"
   },
   {
    "number": "07",
@@ -3959,7 +4247,10 @@
    "source": "재고자산 논점 8-4 재고자산의 감모손실과 평가손실",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T8-021",
+   "theoryChapterKey": "acc26-ch08"
   },
   {
    "number": "08",
@@ -3994,7 +4285,10 @@
    "source": "재고자산 논점 8-4 재고자산의 감모손실과 평가손실",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T8-021",
+   "theoryChapterKey": "acc26-ch08"
   },
   {
    "number": "09",
@@ -4029,7 +4323,10 @@
    "source": "재고자산 논점 8-4 재고자산의 감모손실과 평가손실",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T8-021",
+   "theoryChapterKey": "acc26-ch08"
   },
   {
    "number": "01",
@@ -4059,7 +4356,10 @@
    "source": "재고자산 논점 8-5 저가법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T8-022",
+   "theoryChapterKey": "acc26-ch08"
   },
   {
    "number": "02",
@@ -4090,7 +4390,10 @@
    "source": "재고자산 논점 8-5 저가법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T8-022",
+   "theoryChapterKey": "acc26-ch08"
   },
   {
    "number": "03",
@@ -4121,7 +4424,10 @@
    "source": "재고자산 논점 8-5 저가법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T8-022",
+   "theoryChapterKey": "acc26-ch08"
   },
   {
    "number": "04",
@@ -4153,7 +4459,10 @@
    "source": "재고자산 논점 8-5 저가법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T8-022",
+   "theoryChapterKey": "acc26-ch08"
   },
   {
    "number": "05",
@@ -4186,7 +4495,10 @@
    "source": "재고자산 논점 8-5 저가법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T8-022",
+   "theoryChapterKey": "acc26-ch08"
   },
   {
    "number": "06",
@@ -4218,7 +4530,10 @@
    "source": "재고자산 논점 8-5 저가법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T8-022",
+   "theoryChapterKey": "acc26-ch08"
   },
   {
    "number": "07",
@@ -4255,7 +4570,10 @@
    "source": "재고자산 논점 8-5 저가법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T8-022",
+   "theoryChapterKey": "acc26-ch08"
   },
   {
    "number": "08",
@@ -4289,7 +4607,10 @@
    "source": "재고자산 논점 8-5 저가법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T8-022",
+   "theoryChapterKey": "acc26-ch08"
   },
   {
    "number": "01",
@@ -4323,7 +4644,10 @@
    "source": "재고자산 논점 8-6 매출총이익률법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T8-023",
+   "theoryChapterKey": "acc26-ch08"
   },
   {
    "number": "02",
@@ -4356,7 +4680,10 @@
    "source": "재고자산 논점 8-6 매출총이익률법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T8-023",
+   "theoryChapterKey": "acc26-ch08"
   },
   {
    "number": "01",
@@ -4392,7 +4719,10 @@
    "source": "재고자산 논점 8-7 소매재고법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T8-024",
+   "theoryChapterKey": "acc26-ch08"
   },
   {
    "number": "02",
@@ -4429,7 +4759,10 @@
    "source": "재고자산 논점 8-7 소매재고법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T8-024",
+   "theoryChapterKey": "acc26-ch08"
   },
   {
    "number": "03",
@@ -4466,7 +4799,10 @@
    "source": "재고자산 논점 8-7 소매재고법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T8-024",
+   "theoryChapterKey": "acc26-ch08"
   },
   {
    "number": "04",
@@ -4501,7 +4837,10 @@
    "source": "재고자산 논점 8-7 소매재고법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T8-024",
+   "theoryChapterKey": "acc26-ch08"
   },
   {
    "number": "05",
@@ -4538,7 +4877,10 @@
    "source": "재고자산 논점 8-7 소매재고법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T8-024",
+   "theoryChapterKey": "acc26-ch08"
   },
   {
    "number": "06",
@@ -4575,7 +4917,10 @@
    "source": "재고자산 논점 8-7 소매재고법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T8-024",
+   "theoryChapterKey": "acc26-ch08"
   },
   {
    "number": "07",
@@ -4613,7 +4958,10 @@
    "source": "재고자산 논점 8-7 소매재고법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T8-024",
+   "theoryChapterKey": "acc26-ch08"
   },
   {
    "number": "08",
@@ -4652,7 +5000,10 @@
    "source": "재고자산 논점 8-7 소매재고법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T8-024",
+   "theoryChapterKey": "acc26-ch08"
   },
   {
    "number": "09",
@@ -4692,7 +5043,10 @@
    "source": "재고자산 논점 8-7 소매재고법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T8-024",
+   "theoryChapterKey": "acc26-ch08"
   },
   {
    "number": "10",
@@ -4724,7 +5078,10 @@
    "source": "재고자산 논점 8-7 소매재고법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T8-024",
+   "theoryChapterKey": "acc26-ch08"
   },
   {
    "number": "01",
@@ -4751,7 +5108,9 @@
    "source": "재고자산 논점 8-8 재고자산 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch08"
   },
   {
    "number": "02",
@@ -4778,7 +5137,9 @@
    "source": "재고자산 논점 8-8 재고자산 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch08"
   },
   {
    "number": "03",
@@ -4806,7 +5167,23 @@
    "source": "재고자산 논점 8-8 재고자산 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch08",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T8-018",
+     "chapterKey": "acc26-ch08",
+     "label": "논점 8-1 재고자산의 취득원가"
+    },
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T8-022",
+     "chapterKey": "acc26-ch08",
+     "label": "논점 8-5 저가법"
+    }
+   ]
   },
   {
    "number": "04",
@@ -4834,7 +5211,9 @@
    "source": "재고자산 논점 8-8 재고자산 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch08"
   },
   {
    "number": "05",
@@ -4862,7 +5241,9 @@
    "source": "재고자산 논점 8-8 재고자산 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch08"
   },
   {
    "number": "06",
@@ -4890,7 +5271,9 @@
    "source": "재고자산 논점 8-8 재고자산 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch08"
   },
   {
    "number": "07",
@@ -4918,7 +5301,9 @@
    "source": "재고자산 논점 8-8 재고자산 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch08"
   },
   {
    "number": "01",
@@ -4952,7 +5337,10 @@
    "source": "유형자산 논점 9-1 유형자산의 취득원가",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-025",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "02",
@@ -4982,7 +5370,10 @@
    "source": "유형자산 논점 9-1 유형자산의 취득원가",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-025",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "03",
@@ -5014,7 +5405,10 @@
    "source": "유형자산 논점 9-1 유형자산의 취득원가",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-025",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "04",
@@ -5041,7 +5435,10 @@
    "source": "유형자산 논점 9-1 유형자산의 취득원가",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-025",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "01",
@@ -5072,7 +5469,10 @@
    "source": "유형자산 논점 9-2 복구원가",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-026",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "02",
@@ -5104,7 +5504,24 @@
    "source": "유형자산 논점 9-2 복구원가",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-026",
+   "theoryChapterKey": "acc26-ch09",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-026",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-2 복구원가"
+    },
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-025",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-1 유형자산의 취득원가"
+    }
+   ]
   },
   {
    "number": "03",
@@ -5135,7 +5552,10 @@
    "source": "유형자산 논점 9-2 복구원가",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-026",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "04",
@@ -5163,7 +5583,10 @@
    "source": "유형자산 논점 9-2 복구원가",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-026",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "05",
@@ -5191,7 +5614,10 @@
    "source": "유형자산 논점 9-2 복구원가",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-026",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "06",
@@ -5223,7 +5649,10 @@
    "source": "유형자산 논점 9-2 복구원가",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-026",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "07",
@@ -5251,7 +5680,10 @@
    "source": "유형자산 논점 9-2 복구원가",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-026",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "08",
@@ -5279,7 +5711,10 @@
    "source": "유형자산 논점 9-2 복구원가",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-026",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "09",
@@ -5307,7 +5742,10 @@
    "source": "유형자산 논점 9-2 복구원가",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-026",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "01",
@@ -5336,7 +5774,10 @@
    "source": "유형자산 논점 9-3 교환에 의한 취득",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-027",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "02",
@@ -5366,7 +5807,10 @@
    "source": "유형자산 논점 9-3 교환에 의한 취득",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-027",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "03",
@@ -5394,7 +5838,10 @@
    "source": "유형자산 논점 9-3 교환에 의한 취득",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-027",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "04",
@@ -5424,7 +5871,10 @@
    "source": "유형자산 논점 9-3 교환에 의한 취득",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-027",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "05",
@@ -5457,7 +5907,10 @@
    "source": "유형자산 논점 9-3 교환에 의한 취득",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-027",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "06",
@@ -5491,7 +5944,10 @@
    "source": "유형자산 논점 9-3 교환에 의한 취득",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-027",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "07",
@@ -5519,7 +5975,10 @@
    "source": "유형자산 논점 9-3 교환에 의한 취득",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-027",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "01",
@@ -5547,7 +6006,10 @@
    "source": "유형자산 논점 9-4 정부보조금에 의한 취득",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-028",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "02",
@@ -5575,7 +6037,10 @@
    "source": "유형자산 논점 9-4 정부보조금에 의한 취득",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-028",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "03",
@@ -5603,7 +6068,10 @@
    "source": "유형자산 논점 9-4 정부보조금에 의한 취득",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-028",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "04",
@@ -5634,7 +6102,10 @@
    "source": "유형자산 논점 9-4 정부보조금에 의한 취득",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-028",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "01",
@@ -5663,7 +6134,10 @@
    "source": "유형자산 논점 9-5 감가상각비",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-029",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "02",
@@ -5690,7 +6164,10 @@
    "source": "유형자산 논점 9-5 감가상각비",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-029",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "03",
@@ -5722,7 +6199,10 @@
    "source": "유형자산 논점 9-5 감가상각비",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-029",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "04",
@@ -5750,7 +6230,10 @@
    "source": "유형자산 논점 9-5 감가상각비",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-029",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "05",
@@ -5778,7 +6261,10 @@
    "source": "유형자산 논점 9-5 감가상각비",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-029",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "06",
@@ -5806,7 +6292,10 @@
    "source": "유형자산 논점 9-5 감가상각비",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-029",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "01",
@@ -5837,7 +6326,10 @@
    "source": "유형자산 논점 9-6 유형자산 손상차손과 손상차손환입",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-030",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "02",
@@ -5865,7 +6357,10 @@
    "source": "유형자산 논점 9-6 유형자산 손상차손과 손상차손환입",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-030",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "03",
@@ -5896,7 +6391,10 @@
    "source": "유형자산 논점 9-6 유형자산 손상차손과 손상차손환입",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-030",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "04",
@@ -5928,7 +6426,10 @@
    "source": "유형자산 논점 9-6 유형자산 손상차손과 손상차손환입",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-030",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "05",
@@ -5956,7 +6457,10 @@
    "source": "유형자산 논점 9-6 유형자산 손상차손과 손상차손환입",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-030",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "06",
@@ -5984,7 +6488,10 @@
    "source": "유형자산 논점 9-6 유형자산 손상차손과 손상차손환입",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-030",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "07",
@@ -6012,7 +6519,10 @@
    "source": "유형자산 논점 9-6 유형자산 손상차손과 손상차손환입",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-030",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "08",
@@ -6045,7 +6555,10 @@
    "source": "유형자산 논점 9-6 유형자산 손상차손과 손상차손환입",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-030",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "09",
@@ -6073,7 +6586,10 @@
    "source": "유형자산 논점 9-6 유형자산 손상차손과 손상차손환입",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-030",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "10",
@@ -6107,7 +6623,10 @@
    "source": "유형자산 논점 9-6 유형자산 손상차손과 손상차손환입",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-030",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "11",
@@ -6139,7 +6658,10 @@
    "source": "유형자산 논점 9-6 유형자산 손상차손과 손상차손환입",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-030",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "01",
@@ -6166,7 +6688,10 @@
    "source": "유형자산 논점 9-7 재평가모형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-031",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "02",
@@ -6193,7 +6718,10 @@
    "source": "유형자산 논점 9-7 재평가모형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-031",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "03",
@@ -6221,7 +6749,10 @@
    "source": "유형자산 논점 9-7 재평가모형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-031",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "04",
@@ -6249,7 +6780,10 @@
    "source": "유형자산 논점 9-7 재평가모형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-031",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "05",
@@ -6281,7 +6815,10 @@
    "source": "유형자산 논점 9-7 재평가모형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-031",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "06",
@@ -6316,7 +6853,10 @@
    "source": "유형자산 논점 9-7 재평가모형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-031",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "07",
@@ -6344,7 +6884,24 @@
    "source": "유형자산 논점 9-7 재평가모형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-031",
+   "theoryChapterKey": "acc26-ch09",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-031",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-7 재평가모형"
+    },
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-025",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-1 유형자산의 취득원가"
+    }
+   ]
   },
   {
    "number": "08",
@@ -6376,7 +6933,10 @@
    "source": "유형자산 논점 9-7 재평가모형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-031",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "09",
@@ -6408,7 +6968,10 @@
    "source": "유형자산 논점 9-7 재평가모형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-031",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "10",
@@ -6440,7 +7003,10 @@
    "source": "유형자산 논점 9-7 재평가모형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-031",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "11",
@@ -6468,7 +7034,10 @@
    "source": "유형자산 논점 9-7 재평가모형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-031",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "01",
@@ -6500,7 +7069,10 @@
    "source": "유형자산 논점 9-8 차입원가",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-032",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "02",
@@ -6536,7 +7108,10 @@
    "source": "유형자산 논점 9-8 차입원가",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-032",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "03",
@@ -6571,7 +7146,10 @@
    "source": "유형자산 논점 9-8 차입원가",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-032",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "04",
@@ -6607,7 +7185,10 @@
    "source": "유형자산 논점 9-8 차입원가",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-032",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "05",
@@ -6645,7 +7226,10 @@
    "source": "유형자산 논점 9-8 차입원가",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-032",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "06",
@@ -6677,7 +7261,10 @@
    "source": "유형자산 논점 9-8 차입원가",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-032",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "07",
@@ -6713,7 +7300,10 @@
    "source": "유형자산 논점 9-8 차입원가",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-032",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "08",
@@ -6741,7 +7331,10 @@
    "source": "유형자산 논점 9-8 차입원가",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-032",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "09",
@@ -6778,7 +7371,10 @@
    "source": "유형자산 논점 9-8 차입원가",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-032",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "10",
@@ -6814,7 +7410,10 @@
    "source": "유형자산 논점 9-8 차입원가",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-032",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "11",
@@ -6850,7 +7449,10 @@
    "source": "유형자산 논점 9-8 차입원가",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T9-032",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "01",
@@ -6877,7 +7479,9 @@
    "source": "유형자산 논점 9-9 유형자산 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "02",
@@ -6905,7 +7509,23 @@
    "source": "유형자산 논점 9-9 유형자산 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch09",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-025",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-1 유형자산의 취득원가"
+    },
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-026",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-2 복구원가"
+    }
+   ]
   },
   {
    "number": "03",
@@ -6933,7 +7553,9 @@
    "source": "유형자산 논점 9-9 유형자산 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "04",
@@ -6960,7 +7582,9 @@
    "source": "유형자산 논점 9-9 유형자산 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "05",
@@ -6987,7 +7611,9 @@
    "source": "유형자산 논점 9-9 유형자산 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch09"
   },
   {
    "number": "01",
@@ -7015,7 +7641,10 @@
    "source": "무형자산 논점 10-1 무형자산의 일반",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T10-033",
+   "theoryChapterKey": "acc26-ch10"
   },
   {
    "number": "02",
@@ -7047,7 +7676,10 @@
    "source": "무형자산 논점 10-1 무형자산의 일반",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T10-033",
+   "theoryChapterKey": "acc26-ch10"
   },
   {
    "number": "03",
@@ -7077,7 +7709,10 @@
    "source": "무형자산 논점 10-1 무형자산의 일반",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T10-033",
+   "theoryChapterKey": "acc26-ch10"
   },
   {
    "number": "04",
@@ -7111,7 +7746,10 @@
    "source": "무형자산 논점 10-1 무형자산의 일반",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T10-033",
+   "theoryChapterKey": "acc26-ch10"
   },
   {
    "number": "05",
@@ -7148,7 +7786,10 @@
    "source": "무형자산 논점 10-1 무형자산의 일반",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T10-033",
+   "theoryChapterKey": "acc26-ch10"
   },
   {
    "number": "01",
@@ -7176,7 +7817,10 @@
    "source": "무형자산 논점 10-2 영업권",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T10-034",
+   "theoryChapterKey": "acc26-ch10"
   },
   {
    "number": "02",
@@ -7204,7 +7848,10 @@
    "source": "무형자산 논점 10-2 영업권",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T10-034",
+   "theoryChapterKey": "acc26-ch10"
   },
   {
    "number": "03",
@@ -7232,7 +7879,10 @@
    "source": "무형자산 논점 10-2 영업권",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T10-034",
+   "theoryChapterKey": "acc26-ch10"
   },
   {
    "number": "04",
@@ -7260,7 +7910,10 @@
    "source": "무형자산 논점 10-2 영업권",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T10-034",
+   "theoryChapterKey": "acc26-ch10"
   },
   {
    "number": "05",
@@ -7303,7 +7956,10 @@
    "source": "무형자산 논점 10-2 영업권",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T10-034",
+   "theoryChapterKey": "acc26-ch10"
   },
   {
    "number": "06",
@@ -7342,7 +7998,10 @@
    "source": "무형자산 논점 10-2 영업권",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T10-034",
+   "theoryChapterKey": "acc26-ch10"
   },
   {
    "number": "01",
@@ -7369,7 +8028,9 @@
    "source": "무형자산 논점 10-3 무형자산 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch10"
   },
   {
    "number": "02",
@@ -7396,7 +8057,9 @@
    "source": "무형자산 논점 10-3 무형자산 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch10"
   },
   {
    "number": "03",
@@ -7424,7 +8087,9 @@
    "source": "무형자산 논점 10-3 무형자산 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch10"
   },
   {
    "number": "04",
@@ -7452,7 +8117,9 @@
    "source": "무형자산 논점 10-3 무형자산 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch10"
   },
   {
    "number": "05",
@@ -7480,7 +8147,9 @@
    "source": "무형자산 논점 10-3 무형자산 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch10"
   },
   {
    "number": "06",
@@ -7508,7 +8177,9 @@
    "source": "무형자산 논점 10-3 무형자산 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch10"
   },
   {
    "number": "07",
@@ -7536,7 +8207,9 @@
    "source": "무형자산 논점 10-3 무형자산 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch10"
   },
   {
    "number": "08",
@@ -7564,7 +8237,9 @@
    "source": "무형자산 논점 10-3 무형자산 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch10"
   },
   {
    "number": "09",
@@ -7592,7 +8267,9 @@
    "source": "무형자산 논점 10-3 무형자산 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch10"
   },
   {
    "number": "10",
@@ -7620,7 +8297,9 @@
    "source": "무형자산 논점 10-3 무형자산 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch10"
   },
   {
    "number": "11",
@@ -7648,7 +8327,9 @@
    "source": "무형자산 논점 10-3 무형자산 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch10"
   },
   {
    "number": "12",
@@ -7676,7 +8357,9 @@
    "source": "무형자산 논점 10-3 무형자산 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch10"
   },
   {
    "number": "13",
@@ -7704,7 +8387,9 @@
    "source": "무형자산 논점 10-3 무형자산 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch10"
   },
   {
    "number": "14",
@@ -7732,7 +8417,9 @@
    "source": "무형자산 논점 10-3 무형자산 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch10"
   },
   {
    "number": "01",
@@ -7764,7 +8451,10 @@
    "source": "충당부채 논점 11-1 제품보증충당부채",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T11-035",
+   "theoryChapterKey": "acc26-ch11"
   },
   {
    "number": "02",
@@ -7796,7 +8486,10 @@
    "source": "충당부채 논점 11-1 제품보증충당부채",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T11-035",
+   "theoryChapterKey": "acc26-ch11"
   },
   {
    "number": "03",
@@ -7834,7 +8527,10 @@
    "source": "충당부채 논점 11-1 제품보증충당부채",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T11-035",
+   "theoryChapterKey": "acc26-ch11"
   },
   {
    "number": "04",
@@ -7864,7 +8560,10 @@
    "source": "충당부채 논점 11-1 제품보증충당부채",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T11-035",
+   "theoryChapterKey": "acc26-ch11"
   },
   {
    "number": "05",
@@ -7897,7 +8596,10 @@
    "source": "충당부채 논점 11-1 제품보증충당부채",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T11-035",
+   "theoryChapterKey": "acc26-ch11"
   },
   {
    "number": "01",
@@ -7924,7 +8626,9 @@
    "source": "충당부채 논점 11-2 충당부채 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch11"
   },
   {
    "number": "02",
@@ -7955,7 +8659,9 @@
    "source": "충당부채 논점 11-2 충당부채 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch11"
   },
   {
    "number": "03",
@@ -7982,7 +8688,9 @@
    "source": "충당부채 논점 11-2 충당부채 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch11"
   },
   {
    "number": "04",
@@ -8010,7 +8718,9 @@
    "source": "충당부채 논점 11-2 충당부채 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch11"
   },
   {
    "number": "05",
@@ -8038,7 +8748,9 @@
    "source": "충당부채 논점 11-2 충당부채 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch11"
   },
   {
    "number": "06",
@@ -8066,7 +8778,9 @@
    "source": "충당부채 논점 11-2 충당부채 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch11"
   },
   {
    "number": "07",
@@ -8094,7 +8808,9 @@
    "source": "충당부채 논점 11-2 충당부채 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch11"
   },
   {
    "number": "08",
@@ -8122,7 +8838,9 @@
    "source": "충당부채 논점 11-2 충당부채 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch11"
   },
   {
    "number": "09",
@@ -8150,7 +8868,9 @@
    "source": "충당부채 논점 11-2 충당부채 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch11"
   },
   {
    "number": "10",
@@ -8178,7 +8898,9 @@
    "source": "충당부채 논점 11-2 충당부채 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch11"
   },
   {
    "number": "11",
@@ -8206,7 +8928,9 @@
    "source": "충당부채 논점 11-2 충당부채 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch11"
   },
   {
    "number": "01",
@@ -8234,7 +8958,9 @@
    "source": "종업원급여 논점 12-1 기타 종업원급여, 유급휴가",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch12"
   },
   {
    "number": "01",
@@ -8268,7 +8994,10 @@
    "source": "종업원급여 논점 12-2 퇴직급여",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T12-036",
+   "theoryChapterKey": "acc26-ch12"
   },
   {
    "number": "02",
@@ -8301,7 +9030,10 @@
    "source": "종업원급여 논점 12-2 퇴직급여",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T12-036",
+   "theoryChapterKey": "acc26-ch12"
   },
   {
    "number": "03",
@@ -8335,7 +9067,10 @@
    "source": "종업원급여 논점 12-2 퇴직급여",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T12-036",
+   "theoryChapterKey": "acc26-ch12"
   },
   {
    "number": "04",
@@ -8371,7 +9106,10 @@
    "source": "종업원급여 논점 12-2 퇴직급여",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T12-036",
+   "theoryChapterKey": "acc26-ch12"
   },
   {
    "number": "05",
@@ -8408,7 +9146,10 @@
    "source": "종업원급여 논점 12-2 퇴직급여",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T12-036",
+   "theoryChapterKey": "acc26-ch12"
   },
   {
    "number": "06",
@@ -8440,7 +9181,10 @@
    "source": "종업원급여 논점 12-2 퇴직급여",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T12-036",
+   "theoryChapterKey": "acc26-ch12"
   },
   {
    "number": "07",
@@ -8476,7 +9220,10 @@
    "source": "종업원급여 논점 12-2 퇴직급여",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T12-036",
+   "theoryChapterKey": "acc26-ch12"
   },
   {
    "number": "08",
@@ -8509,7 +9256,10 @@
    "source": "종업원급여 논점 12-2 퇴직급여",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T12-036",
+   "theoryChapterKey": "acc26-ch12"
   },
   {
    "number": "09",
@@ -8543,7 +9293,10 @@
    "source": "종업원급여 논점 12-2 퇴직급여",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T12-036",
+   "theoryChapterKey": "acc26-ch12"
   },
   {
    "number": "10",
@@ -8577,7 +9330,10 @@
    "source": "종업원급여 논점 12-2 퇴직급여",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T12-036",
+   "theoryChapterKey": "acc26-ch12"
   },
   {
    "number": "11",
@@ -8611,7 +9367,10 @@
    "source": "종업원급여 논점 12-2 퇴직급여",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T12-036",
+   "theoryChapterKey": "acc26-ch12"
   },
   {
    "number": "12",
@@ -8646,7 +9405,10 @@
    "source": "종업원급여 논점 12-2 퇴직급여",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T12-036",
+   "theoryChapterKey": "acc26-ch12"
   },
   {
    "number": "01",
@@ -8673,7 +9435,9 @@
    "source": "종업원급여 논점 12-3 퇴직급여 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch12"
   },
   {
    "number": "02",
@@ -8700,7 +9464,9 @@
    "source": "종업원급여 논점 12-3 퇴직급여 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch12"
   },
   {
    "number": "03",
@@ -8727,7 +9493,9 @@
    "source": "종업원급여 논점 12-3 퇴직급여 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch12"
   },
   {
    "number": "04",
@@ -8755,7 +9523,9 @@
    "source": "종업원급여 논점 12-3 퇴직급여 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch12"
   },
   {
    "number": "05",
@@ -8783,7 +9553,9 @@
    "source": "종업원급여 논점 12-3 퇴직급여 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch12"
   },
   {
    "number": "06",
@@ -8811,7 +9583,9 @@
    "source": "종업원급여 논점 12-3 퇴직급여 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch12"
   },
   {
    "number": "07",
@@ -8839,7 +9613,9 @@
    "source": "종업원급여 논점 12-3 퇴직급여 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch12"
   },
   {
    "number": "01",
@@ -8870,7 +9646,10 @@
    "source": "금융부채와 사채 논점 13-1 사채의 발행",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T13-037",
+   "theoryChapterKey": "acc26-ch13"
   },
   {
    "number": "02",
@@ -8908,7 +9687,10 @@
    "source": "금융부채와 사채 논점 13-1 사채의 발행",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T13-037",
+   "theoryChapterKey": "acc26-ch13"
   },
   {
    "number": "03",
@@ -8936,7 +9718,10 @@
    "source": "금융부채와 사채 논점 13-1 사채의 발행",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T13-037",
+   "theoryChapterKey": "acc26-ch13"
   },
   {
    "number": "04",
@@ -8973,7 +9758,10 @@
    "source": "금융부채와 사채 논점 13-1 사채의 발행",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T13-037",
+   "theoryChapterKey": "acc26-ch13"
   },
   {
    "number": "05",
@@ -9008,7 +9796,10 @@
    "source": "금융부채와 사채 논점 13-1 사채의 발행",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T13-037",
+   "theoryChapterKey": "acc26-ch13"
   },
   {
    "number": "06",
@@ -9036,7 +9827,10 @@
    "source": "금융부채와 사채 논점 13-1 사채의 발행",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T13-037",
+   "theoryChapterKey": "acc26-ch13"
   },
   {
    "number": "07",
@@ -9068,7 +9862,10 @@
    "source": "금융부채와 사채 논점 13-1 사채의 발행",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T13-037",
+   "theoryChapterKey": "acc26-ch13"
   },
   {
    "number": "01",
@@ -9099,7 +9896,10 @@
    "source": "금융부채와 사채 논점 13-2 사채의 중도발행",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T13-038",
+   "theoryChapterKey": "acc26-ch13"
   },
   {
    "number": "02",
@@ -9130,7 +9930,10 @@
    "source": "금융부채와 사채 논점 13-2 사채의 중도발행",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T13-038",
+   "theoryChapterKey": "acc26-ch13"
   },
   {
    "number": "03",
@@ -9161,7 +9964,10 @@
    "source": "금융부채와 사채 논점 13-2 사채의 중도발행",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T13-038",
+   "theoryChapterKey": "acc26-ch13"
   },
   {
    "number": "01",
@@ -9192,7 +9998,10 @@
    "source": "금융부채와 사채 논점 13-3 연속상환사채",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T13-039",
+   "theoryChapterKey": "acc26-ch13"
   },
   {
    "number": "02",
@@ -9229,7 +10038,10 @@
    "source": "금융부채와 사채 논점 13-3 연속상환사채",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T13-039",
+   "theoryChapterKey": "acc26-ch13"
   },
   {
    "number": "03",
@@ -9263,7 +10075,10 @@
    "source": "금융부채와 사채 논점 13-3 연속상환사채",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T13-039",
+   "theoryChapterKey": "acc26-ch13"
   },
   {
    "number": "04",
@@ -9296,7 +10111,10 @@
    "source": "금융부채와 사채 논점 13-3 연속상환사채",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T13-039",
+   "theoryChapterKey": "acc26-ch13"
   },
   {
    "number": "05",
@@ -9324,7 +10142,10 @@
    "source": "금융부채와 사채 논점 13-3 연속상환사채",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T13-039",
+   "theoryChapterKey": "acc26-ch13"
   },
   {
    "number": "06",
@@ -9362,7 +10183,10 @@
    "source": "금융부채와 사채 논점 13-3 연속상환사채",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T13-039",
+   "theoryChapterKey": "acc26-ch13"
   },
   {
    "number": "01",
@@ -9393,7 +10217,10 @@
    "source": "금융부채와 사채 논점 13-4 사채의 조기상환",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T13-040",
+   "theoryChapterKey": "acc26-ch13"
   },
   {
    "number": "02",
@@ -9424,7 +10251,10 @@
    "source": "금융부채와 사채 논점 13-4 사채의 조기상환",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T13-040",
+   "theoryChapterKey": "acc26-ch13"
   },
   {
    "number": "03",
@@ -9455,7 +10285,10 @@
    "source": "금융부채와 사채 논점 13-4 사채의 조기상환",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T13-040",
+   "theoryChapterKey": "acc26-ch13"
   },
   {
    "number": "04",
@@ -9486,7 +10319,10 @@
    "source": "금융부채와 사채 논점 13-4 사채의 조기상환",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T13-040",
+   "theoryChapterKey": "acc26-ch13"
   },
   {
    "number": "05",
@@ -9519,7 +10355,10 @@
    "source": "금융부채와 사채 논점 13-4 사채의 조기상환",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T13-040",
+   "theoryChapterKey": "acc26-ch13"
   },
   {
    "number": "06",
@@ -9547,7 +10386,10 @@
    "source": "금융부채와 사채 논점 13-4 사채의 조기상환",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T13-040",
+   "theoryChapterKey": "acc26-ch13"
   },
   {
    "number": "07",
@@ -9575,7 +10417,10 @@
    "source": "금융부채와 사채 논점 13-4 사채의 조기상환",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T13-040",
+   "theoryChapterKey": "acc26-ch13"
   },
   {
    "number": "08",
@@ -9612,7 +10457,10 @@
    "source": "금융부채와 사채 논점 13-4 사채의 조기상환",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T13-040",
+   "theoryChapterKey": "acc26-ch13"
   },
   {
    "number": "09",
@@ -9648,7 +10496,24 @@
    "source": "금융부채와 사채 논점 13-4 사채의 조기상환",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T13-040",
+   "theoryChapterKey": "acc26-ch13",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T13-040",
+     "chapterKey": "acc26-ch13",
+     "label": "논점 13-4 사채의 조기상환"
+    },
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T13-039",
+     "chapterKey": "acc26-ch13",
+     "label": "논점 13-3 연속상환사채"
+    }
+   ]
   },
   {
    "number": "01",
@@ -9683,7 +10548,10 @@
    "source": "금융부채와 사채 논점 13-5 조건변경",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T13-041",
+   "theoryChapterKey": "acc26-ch13"
   },
   {
    "number": "02",
@@ -9718,7 +10586,10 @@
    "source": "금융부채와 사채 논점 13-5 조건변경",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T13-041",
+   "theoryChapterKey": "acc26-ch13"
   },
   {
    "number": "03",
@@ -9753,7 +10624,10 @@
    "source": "금융부채와 사채 논점 13-5 조건변경",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T13-041",
+   "theoryChapterKey": "acc26-ch13"
   },
   {
    "number": "01",
@@ -9784,7 +10658,10 @@
    "source": "금융자산과 유가증권 논점 14-1 금융자산",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T14-042",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "02",
@@ -9812,7 +10689,10 @@
    "source": "금융자산과 유가증권 논점 14-1 금융자산",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T14-042",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "03",
@@ -9839,7 +10719,24 @@
    "source": "금융자산과 유가증권 논점 14-1 금융자산",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T14-042",
+   "theoryChapterKey": "acc26-ch14",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T14-042",
+     "chapterKey": "acc26-ch14",
+     "label": "논점 14-1 금융자산"
+    },
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T15-051",
+     "chapterKey": "acc26-ch15",
+     "label": "논점 15-4 상환우선주"
+    }
+   ]
   },
   {
    "number": "04",
@@ -9867,7 +10764,10 @@
    "source": "금융자산과 유가증권 논점 14-1 금융자산",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T14-042",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "05",
@@ -9900,7 +10800,10 @@
    "source": "금융자산과 유가증권 논점 14-1 금융자산",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T14-042",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "06",
@@ -9933,7 +10836,10 @@
    "source": "금융자산과 유가증권 논점 14-1 금융자산",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T14-042",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "01",
@@ -9961,7 +10867,10 @@
    "source": "금융자산과 유가증권 논점 14-2 지분상품",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T14-043",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "02",
@@ -9992,7 +10901,10 @@
    "source": "금융자산과 유가증권 논점 14-2 지분상품",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T14-043",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "03",
@@ -10024,7 +10936,10 @@
    "source": "금융자산과 유가증권 논점 14-2 지분상품",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T14-043",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "04",
@@ -10052,7 +10967,10 @@
    "source": "금융자산과 유가증권 논점 14-2 지분상품",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T14-043",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "05",
@@ -10084,7 +11002,10 @@
    "source": "금융자산과 유가증권 논점 14-2 지분상품",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T14-043",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "06",
@@ -10116,7 +11037,10 @@
    "source": "금융자산과 유가증권 논점 14-2 지분상품",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T14-043",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "07",
@@ -10151,7 +11075,10 @@
    "source": "금융자산과 유가증권 논점 14-2 지분상품",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T14-043",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "08",
@@ -10184,7 +11111,10 @@
    "source": "금융자산과 유가증권 논점 14-2 지분상품",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T14-043",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "09",
@@ -10220,7 +11150,10 @@
    "source": "금융자산과 유가증권 논점 14-2 지분상품",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T14-043",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "10",
@@ -10252,7 +11185,10 @@
    "source": "금융자산과 유가증권 논점 14-2 지분상품",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T14-043",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "11",
@@ -10285,7 +11221,10 @@
    "source": "금융자산과 유가증권 논점 14-2 지분상품",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T14-043",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "01",
@@ -10313,7 +11252,10 @@
    "source": "금융자산과 유가증권 논점 14-3 채무상품",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T14-044",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "02",
@@ -10341,7 +11283,10 @@
    "source": "금융자산과 유가증권 논점 14-3 채무상품",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T14-044",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "03",
@@ -10369,7 +11314,10 @@
    "source": "금융자산과 유가증권 논점 14-3 채무상품",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T14-044",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "04",
@@ -10408,7 +11356,10 @@
    "source": "금융자산과 유가증권 논점 14-3 채무상품",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T14-044",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "05",
@@ -10444,7 +11395,10 @@
    "source": "금융자산과 유가증권 논점 14-3 채무상품",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T14-044",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "06",
@@ -10477,7 +11431,10 @@
    "source": "금융자산과 유가증권 논점 14-3 채무상품",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T14-044",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "07",
@@ -10505,7 +11462,10 @@
    "source": "금융자산과 유가증권 논점 14-3 채무상품",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T14-044",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "08",
@@ -10532,7 +11492,10 @@
    "source": "금융자산과 유가증권 논점 14-3 채무상품",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T14-044",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "09",
@@ -10560,7 +11523,10 @@
    "source": "금융자산과 유가증권 논점 14-3 채무상품",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T14-044",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "01",
@@ -10598,7 +11564,10 @@
    "source": "금융자산과 유가증권 논점 14-4 금융부채의 손상",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T14-045",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "02",
@@ -10636,7 +11605,10 @@
    "source": "금융자산과 유가증권 논점 14-4 금융부채의 손상",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T14-045",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "03",
@@ -10668,7 +11640,10 @@
    "source": "금융자산과 유가증권 논점 14-4 금융부채의 손상",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T14-045",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "04",
@@ -10702,7 +11677,10 @@
    "source": "금융자산과 유가증권 논점 14-4 금융부채의 손상",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T14-045",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "05",
@@ -10738,7 +11716,10 @@
    "source": "금융자산과 유가증권 논점 14-4 금융부채의 손상",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T14-045",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "06",
@@ -10774,7 +11755,10 @@
    "source": "금융자산과 유가증권 논점 14-4 금융부채의 손상",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T14-045",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "01",
@@ -10802,7 +11786,10 @@
    "source": "금융자산과 유가증권 논점 14-5 금융자산의 재분류",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T14-046",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "02",
@@ -10830,7 +11817,10 @@
    "source": "금융자산과 유가증권 논점 14-5 금융자산의 재분류",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T14-046",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "03",
@@ -10861,7 +11851,10 @@
    "source": "금융자산과 유가증권 논점 14-5 금융자산의 재분류",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T14-046",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "04",
@@ -10894,7 +11887,10 @@
    "source": "금융자산과 유가증권 논점 14-5 금융자산의 재분류",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T14-046",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "05",
@@ -10933,7 +11929,10 @@
    "source": "금융자산과 유가증권 논점 14-5 금융자산의 재분류",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T14-046",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "06",
@@ -10971,7 +11970,10 @@
    "source": "금융자산과 유가증권 논점 14-5 금융자산의 재분류",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T14-046",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "01",
@@ -10999,7 +12001,10 @@
    "source": "금융자산과 유가증권 논점 14-6 관계기업투자(지분법)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T14-047",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "02",
@@ -11026,7 +12031,10 @@
    "source": "금융자산과 유가증권 논점 14-6 관계기업투자(지분법)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T14-047",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "03",
@@ -11054,7 +12062,10 @@
    "source": "금융자산과 유가증권 논점 14-6 관계기업투자(지분법)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T14-047",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "04",
@@ -11082,7 +12093,10 @@
    "source": "금융자산과 유가증권 논점 14-6 관계기업투자(지분법)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T14-047",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "05",
@@ -11110,7 +12124,10 @@
    "source": "금융자산과 유가증권 논점 14-6 관계기업투자(지분법)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T14-047",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "06",
@@ -11141,7 +12158,10 @@
    "source": "금융자산과 유가증권 논점 14-6 관계기업투자(지분법)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T14-047",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "01",
@@ -11169,7 +12189,9 @@
    "source": "금융자산과 유가증권 논점 14-7 금융자산 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "02",
@@ -11197,7 +12219,9 @@
    "source": "금융자산과 유가증권 논점 14-7 금융자산 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "03",
@@ -11225,7 +12249,9 @@
    "source": "금융자산과 유가증권 논점 14-7 금융자산 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "04",
@@ -11255,7 +12281,9 @@
    "source": "금융자산과 유가증권 논점 14-7 금융자산 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "05",
@@ -11283,7 +12311,9 @@
    "source": "금융자산과 유가증권 논점 14-7 금융자산 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "06",
@@ -11310,7 +12340,9 @@
    "source": "금융자산과 유가증권 논점 14-7 금융자산 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch14"
   },
   {
    "number": "01",
@@ -11342,7 +12374,10 @@
    "source": "자본 논점 15-1 배당금",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T15-048",
+   "theoryChapterKey": "acc26-ch15"
   },
   {
    "number": "02",
@@ -11373,7 +12408,10 @@
    "source": "자본 논점 15-1 배당금",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T15-048",
+   "theoryChapterKey": "acc26-ch15"
   },
   {
    "number": "03",
@@ -11404,7 +12442,10 @@
    "source": "자본 논점 15-1 배당금",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T15-048",
+   "theoryChapterKey": "acc26-ch15"
   },
   {
    "number": "04",
@@ -11436,7 +12477,10 @@
    "source": "자본 논점 15-1 배당금",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T15-048",
+   "theoryChapterKey": "acc26-ch15"
   },
   {
    "number": "05",
@@ -11468,7 +12512,10 @@
    "source": "자본 논점 15-1 배당금",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T15-048",
+   "theoryChapterKey": "acc26-ch15"
   },
   {
    "number": "06",
@@ -11500,7 +12547,10 @@
    "source": "자본 논점 15-1 배당금",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T15-048",
+   "theoryChapterKey": "acc26-ch15"
   },
   {
    "number": "07",
@@ -11533,7 +12583,10 @@
    "source": "자본 논점 15-1 배당금",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T15-048",
+   "theoryChapterKey": "acc26-ch15"
   },
   {
    "number": "01",
@@ -11560,7 +12613,10 @@
    "source": "자본 논점 15-2 증자·감자·출자",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T15-049",
+   "theoryChapterKey": "acc26-ch15"
   },
   {
    "number": "02",
@@ -11588,7 +12644,10 @@
    "source": "자본 논점 15-2 증자·감자·출자",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T15-049",
+   "theoryChapterKey": "acc26-ch15"
   },
   {
    "number": "03",
@@ -11616,7 +12675,10 @@
    "source": "자본 논점 15-2 증자·감자·출자",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T15-049",
+   "theoryChapterKey": "acc26-ch15"
   },
   {
    "number": "01",
@@ -11644,7 +12706,10 @@
    "source": "자본 논점 15-3 자기주식",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T15-050",
+   "theoryChapterKey": "acc26-ch15"
   },
   {
    "number": "02",
@@ -11677,7 +12742,10 @@
    "source": "자본 논점 15-3 자기주식",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T15-050",
+   "theoryChapterKey": "acc26-ch15"
   },
   {
    "number": "03",
@@ -11711,7 +12779,10 @@
    "source": "자본 논점 15-3 자기주식",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T15-050",
+   "theoryChapterKey": "acc26-ch15"
   },
   {
    "number": "01",
@@ -11739,7 +12810,10 @@
    "source": "자본 논점 15-4 상환우선주",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T15-051",
+   "theoryChapterKey": "acc26-ch15"
   },
   {
    "number": "02",
@@ -11774,7 +12848,10 @@
    "source": "자본 논점 15-4 상환우선주",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T15-051",
+   "theoryChapterKey": "acc26-ch15"
   },
   {
    "number": "03",
@@ -11811,7 +12888,10 @@
    "source": "자본 논점 15-4 상환우선주",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T15-051",
+   "theoryChapterKey": "acc26-ch15"
   },
   {
    "number": "01",
@@ -11843,7 +12923,10 @@
    "source": "자본 논점 15-5 이익잉여금",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T15-052",
+   "theoryChapterKey": "acc26-ch15"
   },
   {
    "number": "02",
@@ -11877,7 +12960,10 @@
    "source": "자본 논점 15-5 이익잉여금",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T15-052",
+   "theoryChapterKey": "acc26-ch15"
   },
   {
    "number": "03",
@@ -11908,7 +12994,10 @@
    "source": "자본 논점 15-5 이익잉여금",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T15-052",
+   "theoryChapterKey": "acc26-ch15"
   },
   {
    "number": "04",
@@ -11945,7 +13034,10 @@
    "source": "자본 논점 15-5 이익잉여금",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T15-052",
+   "theoryChapterKey": "acc26-ch15"
   },
   {
    "number": "01",
@@ -11979,7 +13071,10 @@
    "source": "자본 논점 15-6 자본의 증감분석",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T15-053",
+   "theoryChapterKey": "acc26-ch15"
   },
   {
    "number": "02",
@@ -12014,7 +13109,10 @@
    "source": "자본 논점 15-6 자본의 증감분석",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T15-053",
+   "theoryChapterKey": "acc26-ch15"
   },
   {
    "number": "03",
@@ -12050,7 +13148,10 @@
    "source": "자본 논점 15-6 자본의 증감분석",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T15-053",
+   "theoryChapterKey": "acc26-ch15"
   },
   {
    "number": "04",
@@ -12082,7 +13183,10 @@
    "source": "자본 논점 15-6 자본의 증감분석",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T15-053",
+   "theoryChapterKey": "acc26-ch15"
   },
   {
    "number": "05",
@@ -12114,7 +13218,10 @@
    "source": "자본 논점 15-6 자본의 증감분석",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T15-053",
+   "theoryChapterKey": "acc26-ch15"
   },
   {
    "number": "06",
@@ -12152,7 +13259,10 @@
    "source": "자본 논점 15-6 자본의 증감분석",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T15-053",
+   "theoryChapterKey": "acc26-ch15"
   },
   {
    "number": "07",
@@ -12192,7 +13302,10 @@
    "source": "자본 논점 15-6 자본의 증감분석",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T15-053",
+   "theoryChapterKey": "acc26-ch15"
   },
   {
    "number": "08",
@@ -12226,7 +13339,10 @@
    "source": "자본 논점 15-6 자본의 증감분석",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T15-053",
+   "theoryChapterKey": "acc26-ch15"
   },
   {
    "number": "09",
@@ -12261,7 +13377,10 @@
    "source": "자본 논점 15-6 자본의 증감분석",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theorySectionKey": "T15-053",
+   "theoryChapterKey": "acc26-ch15"
   },
   {
    "number": "01",
@@ -12289,7 +13408,9 @@
    "source": "자본 논점 15-7 자본 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch15"
   },
   {
    "number": "02",
@@ -12317,7 +13438,9 @@
    "source": "자본 논점 15-7 자본 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch15"
   },
   {
    "number": "03",
@@ -12345,7 +13468,23 @@
    "source": "자본 논점 15-7 자본 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch15",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T15-048",
+     "chapterKey": "acc26-ch15",
+     "label": "논점 15-1 배당금"
+    },
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T15-051",
+     "chapterKey": "acc26-ch15",
+     "label": "논점 15-4 상환우선주"
+    }
+   ]
   },
   {
    "number": "04",
@@ -12373,7 +13512,23 @@
    "source": "자본 논점 15-7 자본 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch15",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T15-048",
+     "chapterKey": "acc26-ch15",
+     "label": "논점 15-1 배당금"
+    },
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T15-051",
+     "chapterKey": "acc26-ch15",
+     "label": "논점 15-4 상환우선주"
+    }
+   ]
   },
   {
    "number": "05",
@@ -12401,7 +13556,9 @@
    "source": "자본 논점 15-7 자본 이론형",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-final-acc-2026-1-24",
+   "theoryChapterKey": "acc26-ch15"
   },
   {
    "number": "01",
@@ -18145,1808 +19302,14 @@
    "answerOrigin": "inline"
   }
  ],
- "theoryBlocks": [
-  {
-   "id": "T2-001",
-   "chapter": "제2장 재무보고를 위한 개념체계 · 논점 2-9 자본과 자본유지개념",
-   "title": "논점 2-9 자본과 자본유지개념",
-   "lines": [
-    "① 명목화폐 재무자본유지개념",
-    "700(이익)",
-    "1,000(자본)",
-    "1,000(자본)",
-    "기초",
-    "기말",
-    "② 불변구매력 재무자본유지개념",
-    "500(이익)",
-    "200(유지)",
-    "물가20%",
-    "동일한 구매력",
-    "1,000(자본)",
-    "1,000(자본)",
-    "상승",
-    "기초",
-    "기말",
-    "③ 실물자본유지개념",
-    "300(이익)",
-    "400(유지)",
-    "1,000",
-    "동일한 생산력",
-    "1,000",
-    "(10개)",
-    "기초",
-    "기말",
-    "(@100)",
-    "(@140)"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 13,
-   "pageEnd": 13
-  },
-  {
-   "id": "T4-002",
-   "chapter": "제4장 현금및현금성자산 · 논점 4-1 현금및현금성자산",
-   "title": "논점 4-1 현금및현금성자산",
-   "lines": [
-    "1. 현금",
-    "1) 현금으로 분류되는 것",
-    "구  분 | 내  용",
-    "통화 | 지폐, 주화(외국지폐, 외국주화 포함), 소액현금, 지점전도금",
-    "통화대용증권 | 타인발행수표(선일자수표 제외), 우편환증서, 송금환, 배당금 지급통지표, 만기가 도래한 국공채 이자표, 만기도래 어음 등",
-    "요구불예금 | 입출금이 자유로운 예금(보통예금, 당좌예금)",
-    "2) 현금으로 분류되지 않는 것",
-    "선일자수표, 가불증, 차용증서, 우표, 수입인지, 부도수표, 사용이 제한되어 있는 예금, 당좌차월,",
-    "당좌개설보증금, 받을어음, 타인발행약속어음 등",
-    "2. 현금성자산",
-    "1) 의의",
-    "현금성자산이란 큰 거래비용 없이 현금으로 전환이 용이하고 이자율변동에 따른 가치변동의 위험이 중요",
-    "하지 않은 단기 투자자산으로서 취득 당시 만기(또는 상환일)가 3개월 이내에 도래하는 것을 말한다.",
-    "(주의 : 보고기간종료일 기준이 아닌 취득일을 기준으로 판단)",
-    "2) 사례",
-    "① 취득 당시 만기가 3개월 이내에 도래하는 채권",
-    "② 취득 당시 상환일까지의 기간이 3개월 이내인 상환우선주",
-    "③ 환매채(3개월 이내의 환매조건)"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 26,
-   "pageEnd": 26
-  },
-  {
-   "id": "T4-003",
-   "chapter": "제4장 현금및현금성자산 · 논점 4-2 은행계정조정표",
-   "title": "논점 4-2 은행계정조정표",
-   "lines": [
-    "불일치 유형 | 회사측 조정 | 은행측 조정",
-    "회사미기입예금(회사미통지입금) | ○(회사잔액에 가산)",
-    "부도수표 | ○(회사잔액에 차감)",
-    "은행수수료, 이자비용 | ○(회사잔액에 차감)",
-    "은행미기입예금 |  | ○(은행잔액에 가산)",
-    "기발행미인출수표(미결제수표) |  | ○(은행잔액에 차감)",
-    "은행 또는 회사의 오류 | ○(회사잔액에 가감) | ○(은행잔액에 가감)"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 28,
-   "pageEnd": 28
-  },
-  {
-   "id": "T5-004",
-   "chapter": "제5장 수취채권 · 논점 5-1 대손회계",
-   "title": "논점 5-1 대손회계",
-   "lines": [
-    "X1.12.31",
-    "X2.4.1",
-    "X2.7.1",
-    "X2.10.1",
-    "X2.12.31",
-    "(대손예상액 200)",
-    "(대손 30 발생)",
-    "(대손 190 발생)",
-    "(대손 80 회수)",
-    "(대손예상액 180)",
-    "대충(200)",
-    "대충(180)",
-    "대손충당금(30)",
-    "대손상각비(50)",
-    "대충(170)",
-    "대손충당금(170)",
-    "대손상각비(100)",
-    "대손상각비(20)",
-    "대충(150)",
-    "대충(80)",
-    "대충(0)"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 31,
-   "pageEnd": 31
-  },
-  {
-   "id": "T5-005",
-   "chapter": "제5장 수취채권 · 논점 5-2 어음할인, 팩토링",
-   "title": "논점 5-2 어음할인, 팩토링",
-   "lines": [
-    "1. 어음할인의 구조",
-    "① 어음의 액면가",
-    "② 할인시 어음가치 : 액면가 + 경과이자",
-    "③ 어음의 만기가치 : 액면가액 + 만기시 액면이자",
-    "④ 수수료(할인액) :  ③×할인율(수수료율)×할인월수/12",
-    "⑤ 어음할인시 현금수령액 : ③ - ④",
-    "⑥ 매출채권처분손실 : ② - ⑤",
-    "2. 그림정리",
-    "(1) 어음발행일",
-    "(2) 어음할인시",
-    "(3) 어음만기일",
-    "③ 만기가치",
-    "(어음 + 만기)",
-    "② 할인시 어음가치",
-    "(액면가 + 경과이자)",
-    "④ 수수료",
-    "(할인액)",
-    "⑥ 매출채권 처분손실",
-    "⑤ 현금수령액",
-    "① 액면가"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 32,
-   "pageEnd": 32
-  },
-  {
-   "id": "T6-006",
-   "chapter": "제6장 수익 · 논점 6-1 고객에게 지급할 대가",
-   "title": "논점 6-1 고객에게 지급할 대가",
-   "lines": [
-    "고객에게 지급하는 대가의 성격 |  | 회계처리",
-    "고객으로부터 제공받을 재화나 용역의 대가가 아닌 경우 |  | 수익에서 차감",
-    "고객으로부터 제공받을 재화나 용역의 대가인 경우 | 원칙 공정가치 초과지급시 공정가치를 모르는 경우 | 별도의 구매거래로 인식 초과지급액은 수익에서 차감 전액 수익에서 차감",
-    "공정가치 초과지급시 | 초과지급액은 수익에서 차감"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 35,
-   "pageEnd": 35
-  },
-  {
-   "id": "T6-007",
-   "chapter": "제6장 수익 · 논점 6-2 계약자산과 계약부채",
-   "title": "논점 6-2 계약자산과 계약부채",
-   "lines": [
-    "1. 계약자산",
-    "① 계약자산은 기업이 고객에게 이전한 재화나 용역에 대하여 그 대가를 받을 기업의 권리로 그 권리에",
-    "시간의 경과 외의 조건( 예 기업의 미래  수행)이 있는 자산",
-    "② 계약자산 중 대가를 받을 무조건적인 권리를 갖게 된 금액(수행의무 이행시)은 수취채권으로 별도 표시함.",
-    "③ 재화나 용역이전(계약자산, 수익인식) → 수행의무 이행(수취채권) → 현금수취",
-    "2. 계약부채",
-    "① 기업이 고객에게서 이미 받은 대가 또는 지급기일이 된 대가에 상응하여 고객에게 재화나 용역을",
-    "이전하여야 하는 기업의 의무",
-    "② 현금수취(계약부채) → 수행의무 이행 → 수익인식"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 37,
-   "pageEnd": 37
-  },
-  {
-   "id": "T6-008",
-   "chapter": "제6장 수익 · 논점 6-3 할부판매",
-   "title": "논점 6-3 할부판매",
-   "lines": [
-    "x1초",
-    "x1말",
-    "x2말",
-    "(                  )",
-    "이자수익",
-    "할부금",
-    "(                  )",
-    "현재가치",
-    "(=매출액)",
-    "이자수익",
-    "매출총이익",
-    "(                  )",
-    "할부금",
-    "매출원가",
-    "(                  )"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 39,
-   "pageEnd": 39
-  },
-  {
-   "id": "T6-009",
-   "chapter": "제6장 수익 · 논점 6-4 선수금에 포함된 유의적인 금융요소",
-   "title": "논점 6-4 선수금에 포함된 유의적인 금융요소",
-   "lines": [
-    "x1초",
-    "x1말",
-    "x2말",
-    "(                  )",
-    "매출",
-    "- 매출원가",
-    "이자비용",
-    "매출총이익",
-    "(                  )",
-    "이자비용",
-    "현금수취",
-    "(계약부채)"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 40,
-   "pageEnd": 40
-  },
-  {
-   "id": "T6-010",
-   "chapter": "제6장 수익 · 논점 6-5 상품권판매",
-   "title": "논점 6-5 상품권판매",
-   "lines": [
-    "수익(매출-현금환불액)",
-    "회수분",
-    "상품권 발행액",
-    "(계약부채)",
-    "미회수분",
-    "계약부채"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 41,
-   "pageEnd": 41
-  },
-  {
-   "id": "T6-011",
-   "chapter": "제6장 수익 · 논점 6-6 반품조건부 판매",
-   "title": "논점 6-6 반품조건부 판매",
-   "lines": [
-    "1. 반품권이 부여된 판매의 회계처리",
-    "구분 | 회계처리",
-    "① 반품이 예상되지 않는 부분",
-    "판매가 | 매출 인식",
-    "원가 | 매출원가 인식",
-    "② 반품이 예상되는 부분",
-    "판매가 | 환불부채 인식",
-    "원가 판매가 | 반환제품회수권 인식 환불부채 인식",
-    "반품가능성을 예측할 수",
-    "있는 경우",
-    "반품가능성을 예측할 수 없는 경우 | 판매가 원가 | 환불부채 인식 반환제품회수권 인식",
-    "반품",
-    "매가  : 매출",
-    "예상 X",
-    "(원가) : 매출원가",
-    "반품조건부 판매액",
-    "(매출원가)",
-    "반품",
-    "매가  : 환불부채",
-    "예상 O",
-    "(원가) : 반환제품회수권 - 회수원가 - 손상차손"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 43,
-   "pageEnd": 43
-  },
-  {
-   "id": "T6-012",
-   "chapter": "제6장 수익 · 논점 6-7 판매 후 재매입 약정",
-   "title": "논점 6-7 판매 후 재매입 약정",
-   "lines": [
-    "1. 재매입약정의 종류",
-    "① 선도계약 :  자산을 다시 사야하는 기업의 의무",
-    "② 콜옵션계약 :  자산을 다시 살 수 있는 기업의 권리",
-    "③ 풋옵션계약 :  고객이 요청하면 자산을 다시 사야 하는 기업의 의무",
-    "2. 선도나 콜옵션계약에 의한 재매입약정",
-    "재매입가(120)",
-    ": 옵션행사 : 상환, 미행사 : 매출",
-    "금융약정으로 인식",
-    "(이자비용 20)",
-    "판매가(100)",
-    "판매가(100)",
-    "행사기간",
-    "리스약정으로 인식",
-    "(리스수익 10)",
-    "재매입가(90)",
-    ": 옵션행사 : 반환, 미행사 : 매출",
-    "3. 풋옵션계약에 의한 재매입약정",
-    "① 고객이 그 권리를 행사할 가능성이 유의적인 경우 :  선도나 콜옵션과 회계처리 동일",
-    "② 고객이 그 권리를 행사할 가능성이 유의적이지 않은 경우 :  반품권이 있는 매출로 처리",
-    "4. 만기에 옵션이 행사되지 않은 경우",
-    "관련 부채를 제거하고 매출수익을 인식한다."
-   ],
-   "source": "문제편 핵심요약",
-   "page": 45,
-   "pageEnd": 45
-  },
-  {
-   "id": "T6-013",
-   "chapter": "제6장 수익 · 논점 6-8 고객충성제도",
-   "title": "논점 6-8 고객충성제도",
-   "lines": [
-    "매출(수익인식)",
-    "판매금액",
-    "포인트매출",
-    "계약부채",
-    "(수익인식)",
-    "포인트회수"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 47,
-   "pageEnd": 47
-  },
-  {
-   "id": "T6-014",
-   "chapter": "제6장 수익 · 논점 6-9 보증부 판매",
-   "title": "논점 6-9 보증부 판매",
-   "lines": [
-    "1. 보증의무의 종류와 회계처리 방법",
-    "구분 | 회계처리",
-    "고객에게 보증에 대한 별도의 구매선택이 있는 경우 | 수행의무임 → 거래가격을 재화와 용역에 배분하여 각각 수익으로 인식",
-    "수행의무가 아님",
-    "확신유형의 보증",
-    "고객에게 보증에 대한",
-    "→ 충당부채를 인식함",
-    "별도의 구매선택이",
-    "수행의무임",
-    "없는 경우",
-    "용역유형의 보증",
-    "→ 거래가격을 재화와 용역에 배분하여 각각 수익으로 인식",
-    "2. 거래가격의 배분",
-    "① 총거래가격을 개별판매가격에 기초하여 제품가격과 계약부채(하자보증)에 각각 배분한다.",
-    "② 하자보증이 이행될 때, 계약부채(하자보증)를 수익(보증용역수익)으로 인식한다."
-   ],
-   "source": "문제편 핵심요약",
-   "page": 50,
-   "pageEnd": 50
-  },
-  {
-   "id": "T6-015",
-   "chapter": "제6장 수익 · 논점 6-10 라이선스",
-   "title": "논점 6-10 라이선스",
-   "lines": [
-    "1. 라이선스의 종류와 수익의 인식",
-    "1) 라이선스접근권",
-    "① 라이선스 기간 전체에 걸쳐 존재하는 기업의 지적재산에 접근할 권리를 말한다.",
-    "② 라이선스 기간에 걸쳐 수익으로 인식(기간에 걸쳐 의무이행)",
-    "2) 라이선스사용권",
-    "① 고객이 라이선스를 부여하는 시점에 존재하는 기업의 지적재산을 사용할 권리를 말한다.",
-    "② 사용권을 이전한 시점에 수익으로 인식한다.(한 시점에 의무이행)",
-    "3) 라이선스대가의 일부가 로열티 약정인 경우",
-    "① 지적재산의 라이선스를 제공하는 대가로 판매기준 로열티나 사용기준 로열티를 받기로 약속할 수 있다.",
-    "② ○라이선스의 대가로 수령할 금액의 불확실성이 높기에 변동대가의 추정치를 수익으로 인식하지 않으며,",
-    "대가의 확정과 의무이행 중 늦은 시점에 수익을 인식"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 52,
-   "pageEnd": 52
-  },
-  {
-   "id": "T7-016",
-   "chapter": "제7장 건설계약 · 논점 7-1 계약수익과 계약원가의 인식",
-   "title": "논점 7-1 계약수익과 계약원가의 인식",
-   "lines": [
-    "1. 계약이익의 산정",
-    "1) 예시",
-    "20x1년",
-    "20x2년",
-    "20x3년",
-    "총공사계약금액",
-    "￦120,000,000",
-    "￦120,000,000",
-    "￦120,000,000",
-    "누적발생원가",
-    "￦20,000,000",
-    "￦55,000,000",
-    "￦105,000,000",
-    "추정총계약원가",
-    "100,000,000",
-    "110,000,000",
-    "105,000,000",
-    "진행률",
-    "20%",
-    "50%",
-    "100%",
-    "누적계약수익",
-    "￦24,000,000",
-    "￦60,000,000",
-    "￦120,000,000",
-    "전기누적계약수익",
-    "－",
-    "￦24,000,000",
-    "￦60,000,000",
-    "당기계약수익 당기계약원가 | ￦24,000,000 (20,000,000) |  | ￦36,000,000 (35,000,000) | ￦60,000,000 (50,000,000)",
-    "계약이익 | ￦4,000,000 |  | ￦1,000,000 | ￦10,000,000",
-    "",
-    "* 진행률 : 누적발생원가 / 추정총계약원가 2) 간편식 (계약이익의 산정)",
-    "누적 계약이익 |  |  | 당기 계약이익",
-    "20x1년 = (1.2억 - 1억)×20% = 4,000,000 |  |  |  | ￦4,000,000",
-    "20x2년 = (1.4억 - 1.1억)×50% = 15,000,000 |  |  |  | ￦11,000,000",
-    "20x3년 = (1.4억 - 1.05억)×100% = 35,000,000 |  |  | ￦20,000,000",
-    "2. 건설계약의 재무상태표 표시 (수청회)",
-    "1) 누적 계약수익 - 누적 청구액",
-    "① (+)인 경우 : 계약자산",
-    "② (-)인 경우 : 계약부채",
-    "2) 누적 청구액 - 누적 회수액",
-    "① (+)인 경우 : 계약미수금",
-    "② (-)인 경우 : 계약선수금"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 57,
-   "pageEnd": 57
-  },
-  {
-   "id": "T7-017",
-   "chapter": "제7장 건설계약 · 논점 7-2 공사전체에 손실이 예상되는 건설계약",
-   "title": "논점 7-2 공사전체에 손실이 예상되는 건설계약",
-   "lines": [
-    "1. 손실이 예상되는 해의 당기손익을 구하는 방법",
-    "① x2년도 계약손익 + 계약전체 예상손실×(1-진행률)",
-    "② x2년도 누적 계약손익(계약전체 예상손실) - x1년도 누적 계약손익 = x2년도 당시 계약손익"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 60,
-   "pageEnd": 60
-  },
-  {
-   "id": "T8-018",
-   "chapter": "제8장 재고자산 · 논점 8-1 재고자산의 취득원가",
-   "title": "논점 8-1 재고자산의 취득원가",
-   "lines": [
-    "1. 개념",
-    "재고자산의 취득원가는 매입원가, 전환원가 및 재고자산을 현재의 장소에 현재의 상태로 이르게 하는 데",
-    "발생한 기타 원가 모두를 포함한다.",
-    "2. 매입원가(상품매매기업)",
-    "1) 산식",
-    "매입가격 + 가산항목 - 차감항목",
-    "2) 포함항목",
-    "① 수입관세(관세환급금은 불포함), 매입운임, 하역료, 보험료",
-    "② 특정한 고객을 위한 비제조 간접원가 또는 제품 디자인원가",
-    "3) 차감항목",
-    "매입할인, 매입에누리, 매입환출, 리베이트",
-    "4) 불포함항목",
-    "비정상적으로 낭비된 부분, 보관이 필요한 경우 이외에 발생하는 보관원가, 재고자산에 기여하지 않은",
-    "관리간접원가, 판매원가(비용처리)"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 61,
-   "pageEnd": 61
-  },
-  {
-   "id": "T8-019",
-   "chapter": "제8장 재고자산 · 논점 8-2 기말재고자산의 포함 여부",
-   "title": "논점 8-2 기말재고자산의 포함 여부",
-   "lines": [
-    "구 분 |  | 기말재고자산의 포함 여부",
-    "미착상품 | 선적지 인도조건 도착지 인도조건 | 판매자 : 포함 X 구매자 : 포함 O 판매자 : 포함 O 구매자 : 포함 X",
-    "적송품 | 수탁자 미판매분 수탁자 판매분 | 포함 O 포함 X",
-    "시송품 | 구매의사 표시 O 구매의사 표시 X | 포함 X 포함 O",
-    "반품조건부 판매 | 반품가능성 예측가능 반품가능성 예측불능 | 포함 X 포함 X",
-    "할부판매상품 | 포함 X",
-    "저당상품 | 저당권 설정 저당권 실행 (소유권 이전) | 포함 O 포함 X",
-    "도착지 인도조건 수탁자 미판매분 | 판매자 : 포함 O 구매자 : 포함 X 포함 O",
-    "수탁자 판매분 구매의사 표시 O | 포함 X 포함 X",
-    "구매의사 표시 X 반품가능성 예측가능 | 포함 O 포함 X",
-    "반품가능성 예측불능 할부판매상품 저당권 설정 | 포함 X 포함 X 포함 O"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 62,
-   "pageEnd": 62
-  },
-  {
-   "id": "T8-020",
-   "chapter": "제8장 재고자산 · 논점 8-3 재고자산의 수량, 취득단가 결정",
-   "title": "논점 8-3 재고자산의 수량, 취득단가 결정",
-   "lines": [
-    "1. 재고자산의 수량결정 방법",
-    "1) 계속기록법",
-    "① 기초재고수량＋당기매입수량－당기판매수량＝기말재고수량",
-    "② 감모수량이 기말재고에 반영되어, 기말재고자산이 과대평가된다.",
-    "2) 실지재고조사법",
-    "① 기초재고수량＋당기매입수량－기말실지재고수량＝당기판매수량",
-    "② 감모수량이 매출원가에 반영되어, 매출원가가 과대평가된다.",
-    "3) 혼합법(병행법)",
-    "① 계속기록법과 실지재고조사법을 병행하는 방법",
-    "② 혼합법 적용시 재고자산 감모수량을 파악할 수 있다.",
-    "2. 재고자산의 취득단가 결정",
-    "1) 개요",
-    "K-IFRS에서는 원칙적으로 개별법을 사용하여 취득단가를 결정하고, 개별법으로 원가를 결정할 수",
-    "없는 재고자산의 원가는 선입선출법, 가중평균법을 사용하여 결정하도록 규정하고 있다.",
-    "2) 개별법",
-    "재고가 판매되는 시점마다 개별적으로 판매된 재고자산의 단가를 추적하여 매출원가를 산정하는",
-    "방법이다.",
-    "3) 선입선출법(FIFO법)",
-    "① 물량의 실제흐름과는 관계없이, 먼저 구입한 상품이 먼저 사용되거나 판매된 것으로 가정하여",
-    "기말재고액을 결정하는 방법이다.",
-    "② 선입선출법하에서는 계속기록법과 실지재고조사법 중 어느 것으로 기말재고자산을 파악하더라도",
-    "한 회계기간에 계상되는 기말재고자산 및 매출원가의 금액은 동일하다.",
-    "4) 후입선출법",
-    "① 한국채택국제회계기준에서는 후입선출법을 허용하고 있지 않다.",
-    "② 재고자산이 감소하게 될 경우 과거의 원가로 계상되어 있는 기초재고자산의 일부 청산되어",
-    "매출원가가 감소하는 후입선출청산현상이 발생하는 등의 이익조정의 가능성이 있다.",
-    "5) 가중평균법",
-    "① ○실지재고조사법하의 평균법(총평균법) : 기말 재고실사시에 일괄하여 한번만 평균단가를 계산하는",
-    "방식이며, 매출원가에 적용되는 단가와 기말재고자산에 적용되는 단가가 동일하게 적용된다.",
-    "② ○계속기록법하의 평균법(이동평균법) : 재고자산을 매입할 때마다 재고자산의 평균단가를 산출하고",
-    "그 평균단가에 의하여 매출원가를 산정하는 방법이다.",
-    "3. 원가흐름의 가정이 재무제표에 미치는 영향",
-    "① 기말재고자산  :   선입선출법  >  이동평균법  >  총평균법  >  후입선출법",
-    "② 매출원가        :   선입선출법  <  이동평균법  <  총평균법  <  후입선출법",
-    "③ 당기순이익     :   선입선출법  >  이동평균법  >  총평균법  >  후입선출법",
-    "④ 법인세           :   선입선출법  >  이동평균법  >  총평균법  >  후입선출법",
-    "⑤ 현금흐름        :   선입선출법  <  이동평균법  <  총평균법  <  후입선출법"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 65,
-   "pageEnd": 65
-  },
-  {
-   "id": "T8-021",
-   "chapter": "제8장 재고자산 · 논점 8-4 재고자산의 감모손실과 평가손실",
-   "title": "논점 8-4 재고자산의 감모손실과 평가손실",
-   "lines": [
-    "1. 재고자산의 감모손실",
-    "① 재고자산의 실지재고수량과 장부수량과의 차액을 재고자산의 감모라고 하며, 이 수량에 취득단가를",
-    "곱한 금액을 재고자산감모손실이라고 한다.",
-    "② 한국채택국제회계기준에서는 모든 감모손실은 발생한 기간에 비용으로 인식한다고 규정하고 있다.",
-    "③ 일반기업회계기준에서는 정상감모손실은 매출원가에, 비정상감모손실은 기타비용으로 처리한다.",
-    "2. 재고자산 평가손실",
-    "① 재고자산의 금액은 취득원가와 순실현가능가치 중 낮은 금액으로 측정하는데 이를 저가법이라고 한다.",
-    "재고자산의 가치 = min [ 취득원가, 순실현가치 ]",
-    "② 재고자산평가손실은 발생한 기간에 비용으로 인식하고 동 금액은 재고자산평가충당금의 과목으로 하여",
-    "재고자산의 차감계정으로 표시한다. 참고로 일반기업회계기준에서는 재고자산평가손실을 매출원가에",
-    "가산한다.",
-    "3. 재고자산평가손실의 환입",
-    "① 재고자산의 감액을 초래했던 상황이 해소되거나 경제상황의 변동으로 순실현가능가치가 상승한",
-    "명백한 증거가 있는 경우에는 최초의 장부금액을 초과하지 않는 범위 내에서 평가손실을 환입한다.",
-    "② 재고자산감모손실을 먼저 인식하고 재고자산평가손실을 나중에 인식하여야 한다.",
-    "재고자산(250)",
-    "재고자산(200)",
-    "재고자산(200)",
-    "재고자산(200)",
-    "재고자산평가충당금환입(80)",
-    "재고자산평가손실(150)",
-    "매출원가 차감",
-    "재고자산(120)",
-    "매출원가 가산",
-    "재고자산평가충당금환입(70)",
-    "매출원가 차감",
-    "재고자산(50)"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 67,
-   "pageEnd": 67
-  },
-  {
-   "id": "T8-022",
-   "chapter": "제8장 재고자산 · 논점 8-5 저가법",
-   "title": "논점 8-5 저가법",
-   "lines": [
-    "1. 재고자산의 순실현가능가치",
-    "① 완성될 제품이 원가 이상으로 판매될 것으로 예상하는 경우에는 그 생산에 투입하기 위해 보유하는",
-    "원재료 및 기타소모품을 감액하지 않는다.",
-    "② 그러나 원재료 가격이 하락하여 제품의 원가가 순실현가능가치를 초과할 것으로 예상된다면 해당",
-    "원재료를 순실현가능가치로 감액한다.",
-    "③ 원재료의 경우 현행대체원가가 순실현가능가치에 대한 최선의 이용가능한 측정치가 될 수 있다.",
-    "<순실현가능가치의 측정>",
-    "보유목적 |  | 사례 | 순실현가능가치",
-    "판매 |  | 상품ㆍ제품ㆍ재공품 | 예상판매금액－추가가공원가와 판매비용",
-    "사용 |  | 원재료 | 현행대체원가",
-    "확정판매계약의 이행 |  | 확정판매계약 | 계약가격－판매비용",
-    "2. 저가평가의 방법",
-    "원칙 |  | 항목별 기준 (가장 보수적인 방법)",
-    "예외 |  | 조별 기준 (단, 재고자산항목이 서로 유사하거나 관련되어 있는 경우에 한함)",
-    "인정 X | 총계 기준"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 73,
-   "pageEnd": 73
-  },
-  {
-   "id": "T8-023",
-   "chapter": "제8장 재고자산 · 논점 8-6 매출총이익률법",
-   "title": "논점 8-6 매출총이익률법",
-   "lines": [
-    "1. 개요",
-    "① 매출총이익률법은 과거의 매출총이익률이 당기와 유사할 것이라는 가정하에 매출총이익률을 이용하여",
-    "매출원가와 기말재고자산의 금액을 추정하는 방법",
-    "② 화재 등으로 인해 회계장부가 소실된 경우 대안으로 사용할 수 있는 방법일 뿐, 기업회계기준에서는",
-    "인정하지 않는 방법",
-    "2. 중요개념",
-    "① 매출총이익률 = (매출 - 매출원가) / 매출×100",
-    "② 매출원가율 = 매출원가 / 매출×100 = 1 - 매출총이익률",
-    "3. 문제풀이 단계",
-    "① 1단계 : 당기매출액×(1 - 과거 매출총이익률) = 당기매출원가(추정)",
-    "② 2단계 : 판매가능재고(기초재고 + 당기매입) - 당기매출원가 = 기말재고자산(추정)",
-    "* 매출원가를 구하여 기말재고(원가)를 구하는 방법"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 77,
-   "pageEnd": 77
-  },
-  {
-   "id": "T8-024",
-   "chapter": "제8장 재고자산 · 논점 8-7 소매재고법",
-   "title": "논점 8-7 소매재고법",
-   "lines": [
-    "1. 개요",
-    "① 판매가로 표시된 기말 재고자산금액에 원가율을 곱하여 기말재고자산의 원가를 산정하고",
-    "이를 이용하여 매출원가를 산정하는 재고자산 추정방식으로 매출가격환원법이라고도 한다.",
-    "② 평가한 결과가 실제원가와 유사한 경우에 편의상 사용할 수 있는 방법",
-    "③ 이익률이 유사하고 품종변화가 심한 다품종 상품을 취급하는 유통업에서 사용",
-    "2. 문제풀이 양식(필수암기)",
-    "재고자산",
-    "구분 | 원가 | 매가 | 구분 | 원가 | 매가",
-    "기초재고",
-    "당기순매출",
-    "(5)",
-    "×××",
-    "×××",
-    "×××",
-    "당기순매입",
-    "×××",
-    "×××",
-    "종업원할인",
-    "×××",
-    "순인상액",
-    "×××",
-    "정상파손",
-    "×××",
-    "순인하액",
-    "(×××)",
-    "비정상파손",
-    "(×××)",
-    "(×××)",
-    "기말재고",
-    "(4)",
-    "(3)",
-    "합계 | (1) | (2) | 합계 | (1) | (2)",
-    "① 당기순매입(원가) = 당기매입 + 매입운임 - (매입에누리 + 매입할인 + 매입환출)",
-    "② 당기순매입(매가) = 당기매입 - 매입환출",
-    "③ 당기순매출(매가) = 매출 - (매출에누리 + 매출할인 + 매출환입)",
-    "④ 매입환출은 원가와 매가 모두에서 고려하나, 매출환입은 매가에서만 고려한다.",
-    "⑥ 비정상파손은 원가와 매가 모두에서 고려하나, 정상파손은 매가에서만 고려한다.",
-    "3. (기말재고에 적용할) 원가율 산정방법",
-    "① 평균원가 소매재고법",
-    "원가율(%) = (1)",
-    "(2)",
-    "② 선입선출 소매재고법",
-    "(1) - 기초재고(원가)",
-    "원가율(%) =",
-    "(2) - 기초재고(매가)",
-    "③ 저가기준 소매재고법(전통적 소매재고법)",
-    "(1)",
-    "원가율(%) =",
-    "(2) + 순인하액(매가)",
-    "4. 문제풀이 단계",
-    "① 1단계 : (1)과 (2)를 이용하여 원가율을 계산한다.",
-    "② 2단계 : 매가로 표시된 기말재고자산(3)을 구한다.",
-    "③ 3단계 : 원가로 표시된 기말재고자산(4)을 구한다.",
-    "④ 4단계 : (1) - (4)로 매출원가(5)를 산정한다.",
-    "⑤ 5단계 : 매출액 - 매출원가(5)로 매출총이익을 산정한다.(필요시)"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 79,
-   "pageEnd": 79
-  },
-  {
-   "id": "T9-025",
-   "chapter": "제9장 유형자산 · 논점 9-1 유형자산의 취득원가",
-   "title": "논점 9-1 유형자산의 취득원가",
-   "lines": [
-    "1. 유형자산의 취득원가",
-    "1) 포함되는 원가",
-    "① 관세 및 환급불가능한 취득 관련 세금을 가산하고 매입할인과 리베이트 등을 차감한 구입가격",
-    "② 경영진이 의도하는 방식으로 자산을 가동하는 데 필요한 장소와 상태에 이르게 하는데 직접 관련되는 원가",
-    "㉠ 유형자산의 매입 또는 건설과 직접적으로 관련되어 발생한 종업원급여",
-    "㉡ 설치장소 준비 원가",
-    "㉢ 최초의 운송 및 취급 관련 원가",
-    "㉣ 설치원가 및 조립원가",
-    "㉤ 유형자산이 정상적으로 작동되는지 여부를 시험하는 과정에서 발생하는 원가.",
-    "(단, 시제품의 판매이익은 별도의 당기손익으로 인식, 취득원가에 불포함)",
-    "㉥ 전문가에게 지급하는 수수료",
-    "③ 자산을 해체, 제거하거나 부지를 복구하는 데 소요될 것으로 최초에 추정되는 원가",
-    "2) 포함되지 않는 원가",
-    "① 새로운 시설을 개설하는 데 소요되는 원가",
-    "② 새로운 상품과 서비스를 소개하는 데 소요되는 원가( 예 광고 및 판촉활동관련 원가)",
-    "③ 새로운 지역에서 또는 새로운 고객층을 대상으로 영업을 하는 데 소요되는 원가( 예 직원 교육훈련비)",
-    "④ 관리 및 기타 일반간접원가",
-    "2. 토지의 취득원가",
-    "① 구입가격에 중개수수료, 취득세, 등록세 및 법률비용 등 취득부대비용을 가산한 금액",
-    "② 단, 토지의 보유와 관련하여 부담하는 재산세 등의 세금은 취득원가에 포함하지 않고 비용으로 처리",
-    "③ 진입도로, 도로포장, 조경공사 등의 처리",
-    "내용연수 / 유지보수 책임 | 회  계  처  리",
-    "내용연수가 영구적임 | 토지의 취득원가에 가산",
-    "내용연수가 유한함 | 기업의 유지보수 책임 有 국가나 지방자치단체의 유지보수 책임 有 | 구축물로 계상하고 감가상각함 토지의 취득원가에 가산",
-    "3. 토지와 건물의 일괄구입",
-    "구입 목적 | 토지원가 | 건물원가",
-    "모두 사용 |  | 일괄구입가격을 공정가치비율로 배분한 금액",
-    "일괄구입 후 건물 즉시 철거 | 일괄구입가격 + 건물 철거비용 - 폐자재 처분수입 | 없음",
-    "4. 사용중인 건물을 철거하는 경우",
-    "기존 건물의 장부금액은 처분손실로 처리하며, 철거비용도 처분손실에 포함하여 당기비용으로 처리한다."
-   ],
-   "source": "문제편 핵심요약",
-   "page": 89,
-   "pageEnd": 89
-  },
-  {
-   "id": "T9-026",
-   "chapter": "제9장 유형자산 · 논점 9-2 복구원가",
-   "title": "논점 9-2 복구원가",
-   "lines": [
-    "1. 복구원가의 의의",
-    "① 경제적 사용이 종료된 후에 환경보전을 위하여 반드시 원상을 회복시켜야 하는데, 이 경우 소요될 것으로",
-    "추정되는 비용을 복구비용이라고 한다.",
-    "② 유형자산의 취득을 위하여 불가피하게 지출한 금액이므로 취득부대비용으로 보아 유형자산의 취득원가에",
-    "가산하여야 한다.",
-    "2. 복구비용의 처리",
-    "취득일",
-    "내용연수 종료일",
-    "① 구입가격",
-    "② 예상복구비용",
-    "할인율로 현가",
-    "+",
-    "③ 복구비용현가",
-    "유효이자율법 적용",
-    "(복구충당부채)",
-    "=",
-    "④ 유형자산 취득원가",
-    "(① + ③)",
-    "3. 회계처리",
-    "1) 유형자산 취득시",
-    "유형자산 취득원가 = 유형자산 매입금액(현금등가액) + 예상복구비용(현가액)",
-    "2) 결산시",
-    "① 감가상각비 = 유형자산 감가상각대상 금액(취득원가 - 잔존가치) / 내용연수",
-    "② 이자비용 = 기초 복구충당부채 장부금액×유효이자율",
-    "3) 복구비용 발생시",
-    "① 복구충당부채(예상 복구비용)  <  실제 복구비용 : 복구공사손실",
-    "② 복구충당부채(예상 복구비용)  >  실제 복구비용 : 복구공사이익"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 92,
-   "pageEnd": 92
-  },
-  {
-   "id": "T9-027",
-   "chapter": "제9장 유형자산 · 논점 9-3 교환에 의한 취득",
-   "title": "논점 9-3 교환에 의한 취득",
-   "lines": [
-    "1. 교환에 의한 취득",
-    "경    우 | 취득한 자산의 취득원가 | 처분손익",
-    "원칙",
-    "제공한 자산의 공정가치",
-    "인식 O",
-    "(제공한 자산의 공정가치가 더 명확한 경우)",
-    "(+ 현금지급액 - 현금수취액)",
-    "상업적",
-    "취득한 자산의 공정가치가 더 명확한 경우 | 취득한 자산의 공정가치 | 인식 O",
-    "실질",
-    "있음",
-    "공정가치를 모두 신뢰성 있게",
-    "제공한 자산의 장부금액",
-    "인식 X",
-    "측정할 수 없는 경우",
-    "(+현금지급액 - 현금수취액)",
-    "상업적 실질 결여 | 제공한 자산의 장부금액 (+현금지급액 - 현금수취액) | 인식 X",
-    "2. 교환에 의한 취득시 유형자산 처분손익",
-    "= 취득한 자산의 취득원가 - (제공한 자산의 장부금액 + 현금지급액 - 현금수취액)"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 98,
-   "pageEnd": 98
-  },
-  {
-   "id": "T9-028",
-   "chapter": "제9장 유형자산 · 논점 9-4 정부보조금에 의한 취득",
-   "title": "논점 9-4 정부보조금에 의한 취득",
-   "lines": [
-    "1. 자산관련 정부보조금",
-    "구  분 | 내  용",
-    "자산차감법 | 정부보조금을 관련 자산의 장부금액에서 차감하여 표시함 → 자산의 내용연수에 걸쳐 감가상각비를 감소시킴",
-    "이연수익법 | 정부보조금을 이연수익(부채)으로 표시함 → 자산의 내용연수에 걸쳐 정부보조금수익을 인식",
-    "2. 자산차감법",
-    "① 보조금 수취시 자산의 장부금액 = 유형자산 취득원가 - 정부보조금",
-    "② 매년 감가상각비 = (① - 잔존가치)×상각률",
-    "③ 자산처분시 장부금액 = (① - 감가누계액)",
-    "④ 유형자산 처분손익 = 처분가격 - ③",
-    "3. 자산을 처분하는 연도에 당기손익에 영향을 미치는 항목",
-    "① 해당 연도의 감가상각비",
-    "② 유형자산처분손익"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 102,
-   "pageEnd": 102
-  },
-  {
-   "id": "T9-029",
-   "chapter": "제9장 유형자산 · 논점 9-5 감가상각비",
-   "title": "논점 9-5 감가상각비",
-   "lines": [
-    "1. 감가상각비 산정방법",
-    "① 정액법 :  (취득원가 - 잔존가치) / 내용연수",
-    "② 정률법 :  미상각잔액(취득원가 - 감가상각누계액)×상각률",
-    "③ 연수합계법 :  (취득원가－잔존가치)×(잔존 내용연수 / 내용연수의 합계)",
-    "④ 생산량비례법 :  (취득원가－잔존가치)×(당기생산량 / 총예정생산량)",
-    "2. 기중 취득하는 경우의 감가상각",
-    "x1.1.1",
-    "x1.5.1",
-    "x1말",
-    "x2.5.1",
-    "x2말",
-    "자산취득",
-    "① 8개월치",
-    "② 4개월치",
-    "③ 8개월치",
-    "1) 정액법과 연수합계법",
-    "(1) x1년 감가상각비(①) : 감가상각대상금액×상각률x1 x 8/12",
-    "(2) x2년 감가상각비(② + ③) : 감가상각대상금액×(상각률x1×4/12 + 상각률x2×8/12)",
-    "2) 정률법",
-    "(1) x1년 감가상각비  :  (취득원가×상각률)×8/12",
-    "(2) x1년 말 장부금액 :  취득원가 - (1)",
-    "(3) x2년 감가상각비  :  (2)×상각률"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 105,
-   "pageEnd": 105
-  },
-  {
-   "id": "T9-030",
-   "chapter": "제9장 유형자산 · 논점 9-6 유형자산 손상차손과 손상차손환입",
-   "title": "논점 9-6 유형자산 손상차손과 손상차손환입",
-   "lines": [
-    "1. 관련 수식의 정리",
-    "① 회수가능액 = Max[순공정가치, 사용가치]",
-    "② 손상차손 ＝ 자산의 장부금액 － 회수가능액",
-    "③ 환입 ＝ min(회수가능액, 손상차손을 인식하지 않았을 경우의 장부금액) － 장부금액",
-    "2. 사례 분석",
-    "10,000",
-    "9,000",
-    "8,000",
-    "7,000",
-    "6,000",
-    "손상차손",
-    "(1,600)",
-    "손상차손",
-    "(1,200)",
-    "6,400",
-    "5,600",
-    "4,800",
-    "x1말",
-    "x2말",
-    "x3말",
-    "x4말"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 109,
-   "pageEnd": 109
-  },
-  {
-   "id": "T9-031",
-   "chapter": "제9장 유형자산 · 논점 9-7 재평가모형",
-   "title": "논점 9-7 재평가모형",
-   "lines": [
-    "1. 재평가모형하에서 재평가 회계처리",
-    "1) (최초평가) 재평가이익 발생시",
-    "x1초",
-    "x1말",
-    "x2말",
-    "감가상각",
-    "감가상각",
-    "12,600",
-    "(1,400)",
-    "(1,400)",
-    "감가상각",
-    "감가상각",
-    "재잉 3,600",
-    "11,200",
-    "10,000",
-    "(1,000)",
-    "(1,000)",
-    "9,000",
-    "재잉 (3,600)",
-    "재손 (1,600)",
-    "6,000",
-    "2) (최초평가) 재평가손실 발생시",
-    "x1초",
-    "x1말",
-    "x2말",
-    "800,000",
-    "감가상각",
-    "감가상각",
-    "(200,000)",
-    "(200,000)",
-    "600,000",
-    "재손 (30,000)",
-    "570,000",
-    "420,000",
-    "감가상각",
-    "감가상각",
-    "재잉 10,000",
-    "(190,000)",
-    "(190,000)",
-    "재이 30,000",
-    "380,000",
-    "2. 재평가잉여금의 처리방법",
-    "1) 비상각자산의 재평가잉여금 : 그 자산이 제거(폐기되거나 처분)될 때 일괄적으로 이익잉여금으로 대체가능",
-    "2) 상각자산의 재평가잉여금 : ① 또는 ② 선택",
-    "① 그 자산이 제거(폐기되거나 처분)될 때 일괄적으로 이익잉여금으로 대체가능",
-    "② 기업이 그 자산을 사용함에 따라 재평가잉여금의 일부를 대체가능(잔존내용연수에 걸쳐 정액법 논리적용)",
-    "3) 재평가잉여금의 이익잉여금 대체",
-    "① 재평가잉여금 : 재분류조정대상 X",
-    "② 재평가잉여금의 이익잉여금 대체 : 자본계정간의 변동으로 포괄손익계산서의 기타포괄손익에는",
-    "영향이 없음",
-    "3. 재평가모형하의 손상차손",
-    "x1초",
-    "x1말",
-    "x2말",
-    "x3말",
-    "1,000,000",
-    "감가상각",
-    "880,000",
-    "(200,000)",
-    "재잉",
-    "감가상각",
-    "80,000",
-    "(220,000)",
-    "800,000",
-    "660,000",
-    "재잉 (60,000)",
-    "600,000",
-    "재잉 (20,000)",
-    "손상 (100,000)",
-    "480,000",
-    "470,000",
-    "재잉 40,000",
-    "430,000",
-    "감가상각",
-    "(160,000)",
-    "재잉 10,000",
-    "손상환입 100,000",
-    "320,000"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 115,
-   "pageEnd": 115
-  },
-  {
-   "id": "T9-032",
-   "chapter": "제9장 유형자산 · 논점 9-8 차입원가",
-   "title": "논점 9-8 차입원가",
-   "lines": [
-    "1. 차입원가 문제풀이 순서",
-    "1) 연평균지출액(정부보조금이 있는 경우 차감)",
-    "2) 특정차입금 자본화차입원가(일시운용수익이 있는 경우 차감)",
-    "3) 일반차입금 자본화차입원가",
-    "(연평균지출액 - 특정차입금 연평균지출액)×8% = 이자액(한도는 ￦80,000)",
-    "<예시>",
-    "차 입 금 | 차입금액 | 차입기간 | 연평균차입금 | 이자율 | 이자비용",
-    "A | ￦500,000 | 12/12 | ￦500,000 | 10% | ￦50,000",
-    "B | ￦1,000,000 | 6/12 | ￦500,000 | 6% | ￦30,000",
-    "합    계 | ￦1,500,000 |  | ￦1,000,000 |  | ￦80,000",
-    "※ 자본화이자율 : 이자비용 / 연평균차입금 = ￦80,000 / ￦1,000,000 = 8%",
-    "4) 자본화차입원가 : 2) + 3)"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 123,
-   "pageEnd": 123
-  },
-  {
-   "id": "T10-033",
-   "chapter": "제10장 무형자산 · 논점 10-1 무형자산의 일반",
-   "title": "논점 10-1 무형자산의 일반",
-   "lines": [
-    "1. 무형자산의 인식과 측정",
-    "1) 무형자산의 인식요건",
-    "㉠",
-    "무형자산의 정의를 충족(식별가능성, 통제가능성, 미래경제적효익)",
-    "㉡",
-    "자산으로부터 발생하는 미래경제적효익이 기업에 유입될 가능성이 높다.",
-    "㉢",
-    "자산의 원가를 신뢰성 있게 측정할 수 있다.",
-    "① 무형자산의 인식요건을 모두 충족하는 경우",
-    ": 무형자산으로 인식하지만, 충족시키지 못할 경우에는 발생시점에 비용으로 인식함",
-    "② 최초에 비용으로 인식한 무형항목에 대한 지출은 그 이후에 무형자산의 인식요건을 모두 충족하더라도",
-    "무형자산의 원가로 인식할 수 없음",
-    "③ 발생한 기간의 비용으로 인식하는 지출의 예",
-    "㉠",
-    "사업개시활동에 대한 지출 : 창업비, 개업비, 사업개시비용",
-    "㉡",
-    "교육 훈련을 위한 지출",
-    "㉢",
-    "광고 또는 판매촉진 활동을 위한 지출",
-    "㉣",
-    "기업의 전부 또는 일부의 이전 또는 조직 개편에 관련된 지출",
-    "2) 무형자산의 측정",
-    "(1) 개별취득",
-    "구분 | 사  례",
-    "원가 포함 | ㉠ 그 자산을 사용 가능한 상태로 만드는데 직접적으로 발생하는 종업원급여 ㉡ 그 자산을 사용 가능한 상태로 만드는데 직접적으로 발생한 전문가 수수료 ㉢ 그 자산이 적절하게 기능을 발휘하는지 검사하는데 발생하는 원가",
-    "원가 제외 | ㉠ 새로운 제품이나 용역의 홍보원가 ㉡ 새로운 지역에서 또는 새로운 계층의 고객을 대상으로 사업을 수행하는 데에서 발생하는 원가(교육훈련비 포함) ㉢ 관리원가와 기타 일반경비원가",
-    "① 무형자산 원가의 인식은 그 자산을 경영자가 의도하는 방식으로 운용될 수 있는 상태에 이르면",
-    "중지함",
-    "② 무형자산을 사용하거나 재배치하는데 발생하는 원가는 무형자산의 장부금액에 포함하지 아니함",
-    "(2) 브랜드, 제호, 출판표제, 고객목록 등",
-    "구분 | 최초 인식 | 취득이나 완성 후의 지출",
-    "내부적으로 창출한 브랜드, 고객목록 등 외부에서 구입한 브랜드, 고객목록 등 | 당기비용 무형자산 | 당기비용",
-    "(3) 내부적으로 창출한 무형자산의 원가에 포함되는 예",
-    "① 무형자산의 창출에 사용되었거나 소비된 재료원가, 용역원가 등",
-    "② 무형자산의 창출을 위하여 발생한 종업원급여",
-    "③ 법적 권리를 등록하기 위한 수수료",
-    "④ 무형자산의 창출에 사용된 특허권과 라이선스의 상각비",
-    "(4) 내부적으로 창출한 무형자산의 원가에 포함되지 않는 예",
-    "① 판매비, 관리비 및 기타 일반경비 지출. 다만, 무형자산을 의도한 용도로 사용할 수 있도록",
-    "준비하는 데 직접 관련된 경우는 제외함",
-    "② 자산이 계획된 성과를 달성하기 전에 발생한 명백한 비효율로 인한 손실과 초기 영업손실",
-    "③ 자산을 운용하는 직원의 교육훈련과 관련된 지출",
-    "④ 연구활동과 관련된 지출",
-    "2. 무형자산의 상각, 손상, 재평가",
-    "1) 무형자산의 상각",
-    "(1) 내용연수가 유한한 경우",
-    "구분 | 내  용 | 비  고",
-    "잔존가치 | 영(0) | 제3자의 구입약정, 활성시장 존재시 잔존가치 有",
-    "내용연수 | Min(경제적 내용연수, 법적 내용연수)",
-    "상각방법 | 경제적효익이 소비되는 형태를 반영한 체계적인 방법 | 소비되는 형태를 결정할 수 없는 경우에는 정액법",
-    "손상검사 | 손상징후 있을 때",
-    "(2) 내용연수가 비한정인 경우",
-    "구분 | 내  용 | 비  고",
-    "상각 여부 | 상각하지 아니함 | 유한 내용연수로 변경 가능 (회계추정의 변경)",
-    "손상검사 | 매년 또는 손상징후가 있을 때 | -",
-    "2) 무형자산의 손상검사 시기",
-    "구분 | 비  고",
-    "내용연수가 비한정인 무형자산 아직 사용할 수 없는 무형자산 | 손상징후에 관계없이 매년 회수가능액을 추정하여 손상검사 (매년 또는 손상징후가 있을 때 손상검사)",
-    "내용연수가 유한인 무형자산 | 손상징후가 있을 때 회수가능액을 추정하여 손상검사",
-    "* 무형자산 중 영업권 : 손상차손환입을 인식할 수 없음",
-    "3. 연구비와 개발비",
-    "1) 연구단계",
-    "㉠",
-    "새로운 지식을 얻고자 하는 활동",
-    "㉡",
-    "연구결과 또는 기타 지식을 탐색, 평가, 최종 선택 및 응용하는 활동",
-    "㉢",
-    "재료, 장치, 제품, 공정, 시스템, 용역 등에 대한 여러 가지 대체안을 탐색하는 활동",
-    "㉣",
-    "새롭거나 개선된 재료, 장치, 제품, 공정, 시스템, 용역 등에 대한 여러 가지 대체안을",
-    "제안, 설계, 평가 및 최종 선택하는 활동",
-    "2) 개발단계",
-    "㉠",
-    "생산이나 사용 전의 시제품과 모형을 설계, 제작, 시험하는 활동",
-    "㉡",
-    "새로운 기술과 관련된 공구, 지그, 주형, 금형 등을 설계하는 활동",
-    "㉢",
-    "상업적 생산 목적으로 실현가능한 경제적 규모가 아닌 시험공장을 설계, 건설, 가동하는 활동",
-    "㉣",
-    "신규 또는 개선된 재료, 장치, 제품, 공정, 시스템이나 용역에 대하여 최종적으로 선정된 안을",
-    "설계, 제작, 시험하는 활동"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 133,
-   "pageEnd": 133
-  },
-  {
-   "id": "T10-034",
-   "chapter": "제10장 무형자산 · 논점 10-2 영업권",
-   "title": "논점 10-2 영업권",
-   "lines": [
-    "1. 영업권의 인식, 상각 및 손상",
-    "구분 | 내  용",
-    "내부적으로 창출한 영업권 | 무형자산으로 인식 X",
-    "외부에서 구입한 영업권 | 무형자산으로 인식 O(합병, 영업 양수 등)",
-    "내용연수 | 내용연수가 비한정인 무형자산",
-    "상각 여부 | 상각하지 아니함",
-    "손상검사 | 손상징후에 관계없이 매년 회수가능액을 추정하여 손상검사 (매년 또는 손상징후가 있을 때 손상검사)",
-    "손상차손환입 | 인식 불가능",
-    "2. 영업권의 측정방법",
-    "1) 종합평가계정법",
-    "영업권 = 이전대가 - 피매수회사의 순자산 공정가치",
-    "2) 초과이익환원법",
-    "영업권 = 초과이익×연금 현재가치계수",
-    "* 주의 : 중단영업손익은 미래 예상이익 추정에서 제외하여야 함"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 139,
-   "pageEnd": 139
-  },
-  {
-   "id": "T11-035",
-   "chapter": "제11장 충당부채 · 논점 11-1 제품보증충당부채",
-   "title": "논점 11-1 제품보증충당부채",
-   "lines": [
-    "1. 보고기간 말 제품보증충당부채",
-    "기말 제품보증충당부채 = 보증기간내 전체 보증비용추정액 - 지출된 보증비용",
-    "2. 보증기간이 1년인 경우의 제품보증충당부채 계산",
-    "구  분 | 1차년도 말 충당부채 계산시 | 2차년도 말 충당부채 계산시",
-    "1차년도 판매분 | 고려 O | 고려 X",
-    "2차년도 판매분 | - | 고려 O",
-    "3. 보증기간이 2년 이상인 경우의 제품보증충당부채 계산",
-    "구  분 | 1차년도 말 충당부채 계산시 | 2차년도 말 충당부채 계산시",
-    "1차년도 판매분 | 고려 O | 고려 O",
-    "2차년도 판매분 | - | 고려 O"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 150,
-   "pageEnd": 150
-  },
-  {
-   "id": "T12-036",
-   "chapter": "제12장 종업원급여 · 논점 12-2 퇴직급여",
-   "title": "논점 12-2 퇴직급여",
-   "lines": [
-    "1. 확정급여채무와 사외적립자산의 증감분석",
-    "구분 | 기초 | + | 증가 | = | 감소 | + | 기말",
-    "확정급여채무 | XXX | + | ② 이자원가 당기근무원가 과거근무원가 재측정손실 | = | 퇴직금지급 ④ 재측정이익 | + | XXX",
-    "사외적립자산 | XXX | + | ③ 이자수익 기여금납부 재측정이익 | = | 퇴직금지급 ⑤ 재측정손실 | + | XXX",
-    "① 순확정급여부채 | XXX |  |  |  |  |  | XXX",
-    "① 순확정급여부채 = 확정급여채무 - 사외적립자산",
-    "② 확정급여채무에 대한 이자원가 : 기초 확정급여채무×할인율",
-    "③ 사외적립자산에 대한 이자수익 : 기초 사외적립자산×할인율",
-    "④ 확정급여채무의 재측정요소 : 보험수리적 가정의 변동으로 인한 손익",
-    "⑤ 사외적립자산의 재측정요소 : 실제 투자수익을 반영하여 재측정되는 공정가치 변동분",
-    "2. 당기손익으로 인식할 퇴직급여",
-    "당기근무원가 + 확정급여채무에 대한 이자원가 - 사외적립자산에 대한 이자수익",
-    "3. 기타포괄손익에 미치는 영향",
-    "확정급여채무의 재측정요소 + 사외적립자산의 재측정요소"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 158,
-   "pageEnd": 158
-  },
-  {
-   "id": "T13-037",
-   "chapter": "제13장 금융부채와 사채 · 논점 13-1 사채의 발행",
-   "title": "논점 13-1 사채의 발행",
-   "lines": [
-    "1. 사채발행의 기본적 사항",
-    "x1.1.1",
-    "x1.말",
-    "XXX",
-    "② 유효이자",
-    "③ 액면이자",
-    "① 사채 발행가액",
-    "④ 장부금액",
-    "① 사채발행가액 = (액면이자×연금의 현가합) + (액면금액×일시불의 현가)",
-    "② 유효이자 = 사채 발행가액×유효이자율 = 액면이자 + 사할차상각액",
-    "③ 액면이자 = 액면금액×액면이자율",
-    "④ 장부금액 = 사채 발행가액×(1 + 유효이자율) - 액면이자",
-    "2. 사채발행비가 있는 경우",
-    "x1.1.1",
-    "x1.말",
-    "XXX",
-    "액면이자",
-    "유효이자",
-    "사채 발행가액",
-    "장부금액",
-    "사채",
-    "발행비",
-    "① 사채 발행가액",
-    "① 사채발행가액 = 사채발행비 차감전 발행가액 - 사채발행비",
-    "② 사채발행비가 있는 경우 시장이자율 < 유효이자율이 된다.",
-    "③ 유효이자율 = 유효이자 / (사채발행비 차감후)사채발행가액",
-    "3. 총이자비용",
-    "총현금유출액 - 총현금유입액 = (총액면이자 + 액면가) - 사채발행가"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 168,
-   "pageEnd": 168
-  },
-  {
-   "id": "T13-038",
-   "chapter": "제13장 금융부채와 사채 · 논점 13-2 사채의 중도발행",
-   "title": "논점 13-2 사채의 중도발행",
-   "lines": [
-    "x1.1.1",
-    "x1.4.1",
-    "x1.말",
-    "XXX",
-    "④ 유효이자",
-    "(9月)",
-    "① 수취하는 현금",
-    "① 수취하는 현금",
-    "XXX",
-    "XXX",
-    "유효이자",
-    "② 경과이자",
-    "(3月)",
-    "③ 중도발행가액",
-    "권면상",
-    "사채발행가액",
-    "* 발행시점의 유효이자율 적용에 유의",
-    "① 사채발행일에 수취하는 현금 = 권면상 사채발행가액×(1 + 유효이자율×3/12)",
-    "② 경과이자 = 권면상 사채발행가액×액면이자율×3/12",
-    "③ 중도발행가액 = ① - ②",
-    "④ x1년도 이자비용(③) = 권면상 사채발행가액×액면이자율×9/12"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 173,
-   "pageEnd": 173
-  },
-  {
-   "id": "T13-039",
-   "chapter": "제13장 금융부채와 사채 · 논점 13-3 연속상환사채",
-   "title": "논점 13-3 연속상환사채",
-   "lines": [
-    "1. 만기 3년, 매년 1/3씩 상환하는 경우",
-    "x1.1.1",
-    "x1.말",
-    "x2.말",
-    "x3.말",
-    "액면이자(3/3)",
-    "액면이자(2/3)",
-    "액면이자(1/3)",
-    "원금상환(1/3)",
-    "원금상환(1/3)",
-    "원금상환(1/3)",
-    "XXX",
-    "XXX",
-    "XXX",
-    "액면",
-    "액면",
-    "액면",
-    "유효",
-    "유효",
-    "유효",
-    "이자",
-    "이자",
-    "이자",
-    "이자",
-    "이자",
-    "이자",
-    "XXX",
-    "XXX",
-    "XXX",
-    "원금",
-    "원금",
-    "원금",
-    "상환",
-    "상환",
-    "상환",
-    "사채발행가액",
-    "XXX",
-    "XXX",
-    "0",
-    "① x1년 액면이자 :  액면금액×3/3×액면이자율",
-    "② x2년 액면이자 :  액면금액×2/3×액면이자율",
-    "③ x3년 액면이자 :  액면금액×1/3×액면이자율",
-    "④ x2년말 장부금액 :  x1년말 장부금액×(1 + 유효이자율) - (액면이자 + 원금상환)"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 175,
-   "pageEnd": 175
-  },
-  {
-   "id": "T13-040",
-   "chapter": "제13장 금융부채와 사채 · 논점 13-4 사채의 조기상환",
-   "title": "논점 13-4 사채의 조기상환",
-   "lines": [
-    "1. 사채를 전액 조기상환하는 경우",
-    "x1.1.1",
-    "x1.말",
-    "x2.5.1",
-    "상환금액",
-    "② 사채상환손실",
-    "① 경과이자를 포함한",
-    "XXX",
-    "사채의 가치",
-    "유효이자",
-    "유효이자",
-    "(1年)",
-    "액면",
-    "(4月)",
-    "③ 사채상환이익",
-    "이자",
-    "사채발행가액",
-    "x1년말",
-    "상환금액",
-    "장부금액",
-    "① 경과이자를 포함한 사채의 가치 = x1년말 장부금액×(1 + 유효이자율×4/12)",
-    "② 경과이자를 포함한 사채의 가치 - 상환금액  <  0   →   사채상환손실",
-    "③ 경과이자를 포함한 사채의 가치 - 상환금액  >  0   →   사채상환이익",
-    "2. 사채를 일부 조기상환하는 경우",
-    "x1.1.1",
-    "x1.말",
-    "x2.5.1",
-    "x2.말",
-    "상환금액",
-    "XXX",
-    "④ 유효이자",
-    "(12月)",
-    "손실",
-    "⑤ 액면",
-    "이자",
-    "① 경과이자를 포함한",
-    "① 경과이자를 포함한",
-    "XXX",
-    "사채의 가치",
-    "사채의 가치",
-    "⑥ x2년말",
-    "유효이자",
-    "② 유효이자",
-    "장부금액",
-    "액면",
-    "(1年)",
-    "(4月)",
-    "③ 이익",
-    "이자",
-    "40%",
-    "60%",
-    "사채발행가액",
-    "x1년말",
-    "상환금액",
-    "장부금액",
-    "1) 중도상환되는 부분(40%상환 가정시)",
-    "① 경과이자를 포함한 사채의 가치 = [x1년말 장부금액×(1 + 유효이자율×4/12)]×0.4",
-    "② 유효이자(4月) = x1년말 장부금액×(1 + 유효이자율×4/12)×0.4",
-    "③ 사채상환손익(이익발생 가정) = 경과이자를 포함한 사채의 가치 - 상환금액",
-    "2) 미상환되는 부분(60%)",
-    "④ 유효이자(12月) = x1년말 장부금액×(1 + 유효이자율)×0.6",
-    "⑤ 액면이자 = x1년말 장부금액×액면이자율×0.6",
-    "⑥ x2년말 장부금액 = x1년말 장부금액×(1 + 유효이자율)×0.6",
-    "3) x2년 당기손익에 미치는 영향",
-    "사채상환손익 + 유효이자(4月) + 유효이자(12月)"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 179,
-   "pageEnd": 179
-  },
-  {
-   "id": "T13-041",
-   "chapter": "제13장 금융부채와 사채 · 논점 13-5 조건변경",
-   "title": "논점 13-5 조건변경",
-   "lines": [
-    "1. 사채의 조건변경",
-    "① 사채발행자와 투자자의 합의로 액면이자율, 만기 등의 조건을 변경하는 것을 채무조정이라고 한다.",
-    "( 예  만기 3년 → 4년, 액면이자율 10%→ 5%)",
-    "② 이러한 조건변경은 실질적 조건변경에 해당하는 경우와 실질적 조건변경에 해당하지 않는 경우로",
-    "구분할 수 있다.",
-    "2. 실질적 변경인지 판단기준",
-    "① (A)최초 금융부채의 잔여현금흐름의 현재가치와 (B)새로운 조건에 따른 현금흐름의 차이가 적어도",
-    "10% 이상이라면, 계약조건이 실질적으로 달라진 것이다.",
-    "② 현금흐름을 할인할 때에는 최초의 유효이자율을 사용한다.",
-    "(B-A)",
-    "≥0.1  →  실질적 변경",
-    "A",
-    "3. 실질적 변경인 경우 회계처리 방법",
-    "① 기존 금융부채의 조건이 실질적으로 변경된 경우에는 최초의 금융부채를 제거하고 새로운 금융부채를",
-    "인식한다.",
-    "② 새로운 금융부채의 장부금액 측정시 할인율은 조건변경시점의 유효이자율을 사용한다.",
-    "(주의 : 최초의 유효이자율 아님)",
-    "③ 기존사채의 장부금액과 새로운 사채의 장부금액의 차이는 당기손익으로 인식한다.",
-    "④ 만약 거래원가가 발생한 경우 거래원가는 조건변경으로 인한 이익에서 차감한다.",
-    "4. 실질적 변경이 아닌 경우 회계처리 방법",
-    "① 실질적 조건변경에 해당하지 않는다면 기존 금융부채를 제거하지 않는다.",
-    "② 따라서 변경된 미래현금흐름을 최초 유효이자율로 할인한 현재가치를 새로운 상각후원가로 재계산하며,",
-    "이 조정금액은 당기손익으로 인식한다.(주의 : 조건변경시점의 유효이자율 아님)",
-    "③ 만약 거래원가가 발생한 경우 금융부채장부금액에서 차감하여 회계처리한다."
-   ],
-   "source": "문제편 핵심요약",
-   "page": 185,
-   "pageEnd": 185
-  },
-  {
-   "id": "T14-042",
-   "chapter": "제14장 금융자산과 유가증권 · 논점 14-1 금융자산",
-   "title": "논점 14-1 금융자산",
-   "lines": [
-    "1. 금융자산의 범위",
-    "① 계약에 의해 돈을 받을 수 있는 권리",
-    "② 예시 : 매출채권, 미수금, 대여금, 투자채무상품 등",
-    "③ 금융자산이 아닌 것 : 선급비용, 선급금 등",
-    "2. 금융부채의 범위",
-    "① 계약에 의해 돈을 지급해야 하는 의무",
-    "② 예시 : 매입채무, 미지급금, 차입금, 사채 등",
-    "③ 금융부채가 아닌 것 : 선수수익, 선수금"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 188,
-   "pageEnd": 188
-  },
-  {
-   "id": "T14-043",
-   "chapter": "제14장 금융자산과 유가증권 · 논점 14-2 지분상품",
-   "title": "논점 14-2 지분상품",
-   "lines": [
-    "1. 지분상품 회계처리의 개요",
-    "구분 | 당기손익-공정가치 측정 금융자산 | 기타포괄손익-공정가치 측정 금융자산",
-    "취득원가 | 공정가치 | 공정가치",
-    "거래원가 | 당기비용 | 공정가치에 가산 (취득원가에 가산)",
-    "평가방법 | 공정가치법 | 공정가치법",
-    "평가손익 | 당기손익에 반영 | 기타포괄손익에 반영",
-    "누적평가손익(B/S) | - | 공정가치 - 취득원가",
-    "현금배당 수령시 | 배당금수익 | 배당금수익",
-    "주식배당 수령시 | 회계처리 없음 (주식수 증가) | 회계처리 없음 (주식수 증가)",
-    "처분손익(I/S) | 처분대가 - 직전 장부금액 | 0(영)",
-    "처분시 거래원가 | 처분대가에서 차감 | 처분대가에서 차감",
-    "손상차손 | - | -",
-    "손상차손환입 | - | -"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 191,
-   "pageEnd": 191
-  },
-  {
-   "id": "T14-044",
-   "chapter": "제14장 금융자산과 유가증권 · 논점 14-3 채무상품",
-   "title": "논점 14-3 채무상품",
-   "lines": [
-    "1. 채무증권 회계처리의 개요",
-    "구분 | 상각후원가 측정 금융자산 | 기타포괄손익-공정가치 측정 금융자산 | 당기손익-공정가치 측정 금융자산",
-    "거래원가 (취득부대비용) | 취득원가에 가산 | 취득원가에 가산 | 당기비용",
-    "현재가치 평가 | 현재가치 평가 O | 현재가치 평가 O | 현재가치 평가 X",
-    "이자수익 인식 | 유효이자율법으로 인식 | 유효이자율법으로 인식 | 액면금액",
-    "평가방법 | 상각후원가 | 공정가치법 | 공정가치법",
-    "평가손익 | - | 기타포괄손익에 반영 | 당기손익에 반영",
-    "처분손익 | 처분대가 - 상각후원가 | 처분대가 - 상각후원가 | 처분대가 - 장부금액",
-    "손상차손 | 인식 O | 인식 O | -",
-    "손상차손환입 | 인식 O | 인식 O | -"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 197,
-   "pageEnd": 197
-  },
-  {
-   "id": "T14-045",
-   "chapter": "제14장 금융자산과 유가증권 · 논점 14-4 금융부채의 손상",
-   "title": "논점 14-4 금융부채의 손상",
-   "lines": [
-    "1. 손상 회계처리",
-    "구 분 | 신용위험이 발생한 경우 | 신용이 손상된 경우",
-    "신용위험이",
-    "12개월",
-    "유의적으로",
-    "기대신용손실에",
-    "손상",
-    "증가 X",
-    "해당하는 금액",
-    "전체기간 기대신용손실에",
-    "차손",
-    "해당하는 금액",
-    "신용위험이",
-    "전체기간",
-    "인식",
-    "유의적으로",
-    "기대신용손실에",
-    "증가 O",
-    "해당하는 금액",
-    "분개 | (차) 금융자산손상차손 ××× (대) 손실충당금 ××× | (차) 금융자산손상차손  ××× (대) 금융자산  ×××",
-    "이자 수익 | 손상전 상각후원가 × 유효이자율 | 손상후 상각후원가 × 유효이자율",
-    "2. 손상차손",
-    "손상전 장부금액 - 회수가능액(최초 유효이자율로 할인한 현재가치)"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 203,
-   "pageEnd": 203
-  },
-  {
-   "id": "T14-046",
-   "chapter": "제14장 금융자산과 유가증권 · 논점 14-5 금융자산의 재분류",
-   "title": "논점 14-5 금융자산의 재분류",
-   "lines": [
-    "1. 유형#1 (AC → FVOCI)",
-    "x1초",
-    "x1말",
-    "x2초",
-    "x2말",
-    "XXX",
-    "유효",
-    "액면",
-    "이자",
-    "이자",
-    "XXX",
-    "AC1",
-    "AC1",
-    "XXX",
-    "평가손익",
-    "유효",
-    "FV2",
-    "액면",
-    "OCI",
-    "이자",
-    "이자",
-    "평가손익",
-    "OCI",
-    "FV1",
-    "AC2",
-    "AC  →  FVOCI",
-    "2. 유형#2 (AC → FVPL)",
-    "x1초",
-    "x1말",
-    "x2초",
-    "x2말",
-    "XXX",
-    "유효",
-    "액면",
-    "이자",
-    "이자",
-    "FV2",
-    "XXX",
-    "AC1",
-    "AC1",
-    "평가손익",
-    "평가손익",
-    "NI",
-    "NI",
-    "FV1",
-    "AC  →  FVOCI",
-    "3. 유형#3 (FVPL → FVOCI)",
-    "x1초",
-    "x1말",
-    "x2초",
-    "x2말",
-    "FV1",
-    "평가손익",
-    "XXX",
-    "유효",
-    "NI",
-    "이자",
-    "액면",
-    "이자",
-    "FV2",
-    "FV2",
-    "AC1",
-    "평가손익",
-    "OCI",
-    "FV3",
-    "FVPL  →  FVOCI",
-    "4. 유형#4 (FVPL → AC)",
-    "x1초",
-    "x1말",
-    "x2초",
-    "x2말",
-    "FV1",
-    "평가손익",
-    "XXX",
-    "유효",
-    "NI",
-    "이자",
-    "액면",
-    "이자",
-    "FV2",
-    "FV2",
-    "AC1",
-    "FVPL  →  AC",
-    "5. 유형#5 (FVOCI → AC)",
-    "x1초",
-    "x1말",
-    "x2초",
-    "x2말",
-    "XXX",
-    "XXX",
-    "유효",
-    "유효",
-    "액면",
-    "액면",
-    "이자",
-    "이자",
-    "이자",
-    "이자",
-    "XXX",
-    "XXX",
-    "AC1",
-    "AC2",
-    "평가손익",
-    "OCI",
-    "평가손익",
-    "OCI",
-    "FV",
-    "FVOCI  →  AC",
-    "6. 유형#6 (FVOCI → FVPL)",
-    "x1초",
-    "x1말",
-    "x2초",
-    "x2말",
-    "XXX",
-    "유효",
-    "액면",
-    "이자",
-    "이자",
-    "FV2",
-    "XXX",
-    "XXX",
-    "평가손익",
-    "평가손익",
-    "NI",
-    "OCI",
-    "(OCI  →  NI,",
-    "재분류조정)",
-    "FV1",
-    "FV1",
-    "FVOCI  →  FVPL",
-    "7. 평가손익이 발생하는 경우 정리",
-    "구분 | 분류변경 | 평가손익 발생 및 처리",
-    "1 | AC  →  FVOCI | OCI",
-    "2 | FVOCI  →  AC | OCI",
-    "3 | AC  →  FVPL | NI"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 209,
-   "pageEnd": 209
-  },
-  {
-   "id": "T14-047",
-   "chapter": "제14장 금융자산과 유가증권 · 논점 14-6 관계기업투자(지분법)",
-   "title": "논점 14-6 관계기업투자(지분법)",
-   "lines": [
-    "1. 지분법 회계처리",
-    "구분 | 관계기업투자주식 | 회계처리",
-    "취득 | 기초 장부금액 | 취득원가",
-    "당기손익 발생 | ± (당기손익 × 지분율) | 지분법 손익으로 처리",
-    "기타포괄손익 발생 | ± (기타포괄손익 × 지분율) | 관계기업기타포괄손익으로 처리",
-    "현금배당 | 현금배당액 × 지분율 | 배당금 현금수령",
-    "주식배당, 무상증자 | 회계처리 없음 | -",
-    "합계 | 기말 장부금액",
-    "2. 투자차액이 발생하는 경우",
-    "1) 취득원가와 순자산공정가치의 차이",
-    "① 취득원가 - 순자산공정가치  >  0   →   영업권으로 처리(상각하지 않음)",
-    "② 취득원가 - 순자산공정가치  <  0   →   염가매수차익으로 처리(지분법이익으로 처리)",
-    "2) 순자산공정가치와 장부금액의 차이",
-    "① 순자산공정가치 - 장부금액  >  0   →   비상각자산은 처분되는 시점에, 상각자산은 상각방법에 따라 상각",
-    "② 순자산공정가치 - 장부금액  <  0   →   위 방법대로 환입"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 216,
-   "pageEnd": 216
-  },
-  {
-   "id": "T15-048",
-   "chapter": "제15장 자본 · 논점 15-1 배당금",
-   "title": "논점 15-1 배당금",
-   "lines": [
-    "1. 우선주 배당금",
-    "1) 우선주 전기분 배당 : 우선주 자본금×배당률×미배당기간",
-    "2) x3년 당기분 배당",
-    "① 우선주 당기분 배당 :  우선주 자본금×우선주 배당률",
-    "② 보통주 당기분 배당 :  보통주 자본금×보통주 배당률",
-    "③ 합계 :  ① + ②",
-    "3) 잔여배당금 :  전체 배당가능이익 - 1) - 2)",
-    "4) x3년도 우선주 잔여배당금",
-    "① 완전참가적(한도) :  잔여배당금×(우선주 자본금 / 전체 자본금)",
-    "② 부분참가적 :  우선주 자본금×우선주 추가배당률",
-    "③ 결정 : min(①, ②)",
-    "5) x3년도 보통주 잔여배당금 :  잔여배당금 - 4)",
-    "6) 우선주 배당금 :  1) + 2)① + 4)"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 223,
-   "pageEnd": 223
-  },
-  {
-   "id": "T15-049",
-   "chapter": "제15장 자본 · 논점 15-2 증자·감자·출자",
-   "title": "논점 15-2 증자·감자·출자",
-   "lines": [
-    "1. 유상증자와 유상감자",
-    "구  분 | 자본금 | 자본 | 자본잉여금 | 자본조정",
-    "유상증자 | 증가 | 증가 | 액면가 < 발행가 → 주식발행초과금 | 액면가 > 발행가 → 주식할인발행차금",
-    "유상감자 | 감소 | 감소 | 취득가 < 액면가 → 감자차익 | 취득가 > 액면가 → 감자차손",
-    "2. 무상증자와 무상감자 |  |  | * 유상증자 주식발행비 : 주식발행가액에서 차감(당기비용X), 주할차에 가산, 주발초에서 차감",
-    "구분 | 자본금 | 자본 | 비고",
-    "무상증자 | 증가 | 불변 | 자본잉여금이나 법정적립금을 자본금에 전입",
-    "무상감자 | 감소 | 불변 | 감자차익으로 미처리결손금 상계 목적",
-    "3. 출자전환",
-    "채무조정이익 = 금융부채 장부금액 - 지분상품 공정가치"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 227,
-   "pageEnd": 227
-  },
-  {
-   "id": "T15-050",
-   "chapter": "제15장 자본 · 논점 15-3 자기주식",
-   "title": "논점 15-3 자기주식",
-   "lines": [
-    "1. 자기주식거래와 자본총계의 관계",
-    "① 자기주식 취득 : 수량 x 취득가 = 자본총계 감소(=현금유출액)",
-    "② 자기주식 처분 : 수량 x 처분가 = 자본총계 증가(=현금유입액)",
-    "③ 자기주식 소각 : 자본총계 불변(현금유출입X)"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 229,
-   "pageEnd": 229
-  },
-  {
-   "id": "T15-051",
-   "chapter": "제15장 자본 · 논점 15-4 상환우선주",
-   "title": "논점 15-4 상환우선주",
-   "lines": [
-    "1. 금융부채로 분류되는 상환우선주",
-    "① 우선주의 발행자가 우선주의 보유자에게 확정된 금액을 미래에 지급해야 할 의무가 있는 경우",
-    "② 우선주의 보유자가 발행자에게 확정된 금액을 미래에 청구할 권리가 있는 경우",
-    "구  분 | 부채요소 | 배당금의 회계처리 | 성 격",
-    "비누적적 우선주 | PV(상환원금) | 이익잉여금의 처분으로 인식 | 복합금융상품",
-    "누적적 우선주 | PV(상환원금+배당금) | 이자비용으로 인식 | 금융부채",
-    "2. 이자와 장부금액 계산",
-    "1) 비누적적 상환우선주",
-    "x1초",
-    "x1말",
-    "x2말",
-    "상환원금",
-    "×(1+유효)",
-    "XXX",
-    "×(1+유효)",
-    "상환원금",
-    "현가액",
-    "2) 누적적 상환우선주",
-    "x1초",
-    "x1말",
-    "x2말",
-    "XXX",
-    "XXX",
-    "×(1+유효)",
-    "이자",
-    "×(1+유효)",
-    "이자",
-    "상환원금",
-    "XXX",
-    "원리금",
-    "현가액"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 231,
-   "pageEnd": 231
-  },
-  {
-   "id": "T15-052",
-   "chapter": "제15장 자본 · 논점 15-5 이익잉여금",
-   "title": "논점 15-5 이익잉여금",
-   "lines": [
-    "1. 이익잉여금의 분류",
-    "구  분 |  |  |  |  |  | 내  용",
-    "법정적립금 |  | 상법의 규정에 의해 적립된 금액 종류 : 이익준비금",
-    "임의적립금 |  |  | 정관규정 또는 주주총회의 결의로 적립된 금액 | 종류 : 사업확장적립금, 감채적립금, 결손보전적립금 등",
-    "미처분이익잉여금 |  |  |  | 아직 이익잉여금 처분이 이루어지지 아니한 이익잉여금",
-    "2. 미처분이익잉여금의 처분",
-    "구 분 |  | 자본 |  |  | 납입자본 | 기타자본구성요소 |  | 이익잉여금",
-    "현금배당 |  | 감소 |  |  | 불변 | 불변 |  | 감소",
-    "주식배당 |  | 불변 |  |  | 증가 | 불변 |  | 감소",
-    "적립 |  | 불변 |  |  | 불변 | 불변 |  | 불변",
-    "상각(3가지) |  | 불변 |  |  | 불변 | 증가 |  | 감소",
-    "3. 미처분이익잉여금의 증감분석",
-    "기초 |  | 증가 |  | = |  | 감소 |  | 기말",
-    "① 현금·주식배당",
-    "② 법정·임의적립금의 적립",
-    "① 임의적립금의 이입",
-    "③ 주식할인발행차금 상각",
-    "XXX",
-    "XXX",
-    "② 당기순이익",
-    "④ 자기주식처분손실 상각",
-    "⑤ 감자차손 상각",
-    "⑥ 당기순손실"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 234,
-   "pageEnd": 234
-  },
-  {
-   "id": "T15-053",
-   "chapter": "제15장 자본 · 논점 15-6 자본의 증감분석",
-   "title": "논점 15-6 자본의 증감분석",
-   "lines": [
-    "1. 자본총계의 변동",
-    "자본총계 증가 거래 |  |  |  | 자본총계 감소 거래 |  | 자본총계 불변 거래",
-    "자본거래",
-    "유상증자 |  | 유상감자 |  |  | 무상증자, 무상감자",
-    "자기주식 처분 |  | 자기주식 취득 |  |  | 자기주식 소각",
-    "현금배당 |  |  | 주식배당",
-    "법정, 임의적립금 적립·이입",
-    "주식분할, 주식병합",
-    "손익거래",
-    "당기순이익 |  | 당기순손실",
-    "기타포괄이익 |  | 기타포괄손실",
-    "2. 자본의 증감분석",
-    "기초 | 증가 |  | = | 감소 |  | 기말",
-    "<자본거래>",
-    "<자본거래>",
-    "① 유상증자",
-    "① 유상감자",
-    "② 자기주식 처분",
-    "② 자기주식 취득",
-    "③ 현금배당",
-    "XXX",
-    "XXX",
-    "<손익거래>",
-    "<손익거래>",
-    "① 당기순이익",
-    "①당기순손실",
-    "② 기타포괄이익",
-    "②기타포괄손실"
-   ],
-   "source": "문제편 핵심요약",
-   "page": 237,
-   "pageEnd": 237
-  }
- ],
+ "theoryBlocks": [],
  "diagnostics": [],
  "warnings": [
   "이 책은 문제편(제1~15장, 16~24장)과 해설편 두 권을 1:1로 맞춰 합친 통합본입니다.",
   "원문 오기 3건을 바로잡았습니다: 14-2 06번 출처 2027→2026, 23-2 중복 번호 05→07, 제23장 논점 24-4→23-4.",
-  "page·pageEnd는 이 통합 PDF의 쪽 번호입니다."
+  "page·pageEnd는 이 통합 PDF의 쪽 번호입니다.",
+  "이론 블록 53개는 이론 전용 책 `theory-final-acc-2026-1-24`(「[파이널북] 26년도 재무회계 1~24장 통합본 (이론)」)으로 옮겼습니다.",
+  "문항 589개의 차례·번호·정답·해설은 그대로이고, 문항마다 theoryBookId·theorySectionKey·theoryChapterKey를 더했습니다."
  ],
  "chars": 338242,
  "readPages": 361,
@@ -20373,5 +19736,9 @@
    "unit": "제24장 재무회계의 기타사항 · 논점 24-6 기타주제 : 보험회계, 연결회계",
    "count": 8
   }
- ]
+ ],
+ "theoryBookId": "theory-final-acc-2026-1-24",
+ "pairedBookId": "theory-final-acc-2026-1-24",
+ "theoryMovedTo": "theory-final-acc-2026-1-24",
+ "originalTitle": "[파이널북] 26년도 재무회계 1~24장 통합본 [합본: 문제편 제1~15장 · 문제편 제16~24장 · 해설편]"
 }

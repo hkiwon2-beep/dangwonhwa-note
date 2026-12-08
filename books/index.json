@@ -1,15 +1,15 @@
 {
  "format": "dangwonhwa-books",
  "version": 1,
- "generatedAt": "2026-12-08T05:10:00.000Z",
+ "generatedAt": "2026-12-08T13:30:00+09:00",
  "source": {
   "fileName": "dangwonhwa-note-selective-backup.json",
   "sha256": "4990fe0965703f7cfdeef55cbae40bf00e5d596e7c46222328936f5750a417b5",
   "createdAt": "2026-12-03T23:25:08.999Z",
   "appVersion": "1.6.42"
  },
- "bookCount": 41,
- "totalBytes": 36995186,
+ "bookCount": 42,
+ "totalBytes": 37293777,
  "books": [
   {
    "id": "std-minbeop-past-merged",
@@ -372,17 +372,34 @@
   },
   {
    "id": "std-realestate-1421-merged",
-   "title": "부동산학원론 1,421문 통합문제집 [합본: 스피기준 기출 1,029 · 스터디파이터 1.5차 워크북 OX 392 · 1.5차 고유 245 추가 — 1,666문] (피클)",
+   "title": "부동산학원론 1,421문 통합문제집 (문제)",
    "fileName": "부동산학원론_스피기준+스터디파이터1.5차_1421문_통합_피클.pdf",
    "subjectId": "realestate",
    "pageCount": 1048,
    "questionCount": 1666,
    "withAnswer": 1665,
    "withExplanation": 1476,
-   "theoryBlockCount": 47,
+   "theoryBlockCount": 0,
    "createdAt": "2026-12-06T06:40:00.000Z",
-   "updatedAt": "2026-12-08T08:20:00.000Z",
-   "sizeBytes": 2078745
+   "updatedAt": "2026-12-08T13:30:00+09:00",
+   "sizeBytes": 2277111,
+   "pairedBookId": "theory-realestate-1421-merged"
+  },
+  {
+   "id": "theory-realestate-1421-merged",
+   "title": "부동산학원론 1,421문 통합문제집 (이론)",
+   "fileName": "부동산학원론_스피기준+스터디파이터1.5차_1421문_통합_피클.pdf",
+   "subjectId": "realestate",
+   "pageCount": 1048,
+   "questionCount": 0,
+   "withAnswer": 0,
+   "withExplanation": 0,
+   "theoryBlockCount": 47,
+   "createdAt": "2026-12-08T12:40:00+09:00",
+   "updatedAt": "2026-12-08T13:30:00+09:00",
+   "sizeBytes": 100225,
+   "pairedBookId": "std-realestate-1421-merged",
+   "shelf": "theory"
   },
   {
    "id": "bank-acc-basic-sd",
@@ -865,6 +882,12 @@
    "title": "감관법·공법 통합단권화(253문) (이론)",
    "at": "2026-12-08T03:53:19.452Z",
    "note": "std-1796488000001의 혼재 이론 99블록을 떼어 낸 이론 전용 책(v1.2.39)"
+  },
+  {
+   "id": "theory-realestate-1421-merged",
+   "title": "부동산학원론 1,421문 통합문제집 (이론)",
+   "from": "std-realestate-1421-merged의 워크북 빈칸 정리 이론 47블록(T001~T047)을 그대로 옮겨 세운 이론 전용 책 — 문항 0, 짝꿍 pairedBookId로 문제↔이론 점프(v1.2.41 · v1.2.39 규격)",
+   "addedAt": "2026-12-08T13:30:00+09:00"
   }
  ]
 }

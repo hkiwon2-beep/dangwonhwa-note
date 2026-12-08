@@ -9,6 +9,7 @@
  "formatVersion": 1,
  "textPdf": true,
  "looksScanned": true,
+ "pairedBookId": "bank-law-hangwon-sd",
  "edited": 0,
  "questionCount": 0,
  "withAnswer": 0,

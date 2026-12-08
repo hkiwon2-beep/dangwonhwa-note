@@ -65,7 +65,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch05",
+   "theorySectionKey": "re-ch05-s02",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s02",
+     "chapterKey": "re-ch05",
+     "label": "균형가격과 균형량의 결정"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s01",
+     "chapterKey": "re-ch05",
+     "label": "부동산 수요"
+    }
+   ]
   },
   {
    "number": "02",
@@ -132,7 +149,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch05",
+   "theorySectionKey": "re-ch05-s02",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s02",
+     "chapterKey": "re-ch05",
+     "label": "균형가격과 균형량의 결정"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s01",
+     "chapterKey": "re-ch05",
+     "label": "부동산 수요"
+    }
+   ]
   },
   {
    "number": "03",
@@ -227,7 +261,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch05",
+   "theorySectionKey": "re-ch05-s02",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s02",
+     "chapterKey": "re-ch05",
+     "label": "균형가격과 균형량의 결정"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s01",
+     "chapterKey": "re-ch05",
+     "label": "부동산 수요"
+    }
+   ]
   },
   {
    "number": "04",
@@ -282,7 +333,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch05",
+   "theorySectionKey": "re-ch05-s02",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s02",
+     "chapterKey": "re-ch05",
+     "label": "균형가격과 균형량의 결정"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s01",
+     "chapterKey": "re-ch05",
+     "label": "부동산 수요"
+    }
+   ]
   },
   {
    "number": "05",
@@ -377,7 +445,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch05",
+   "theorySectionKey": "re-ch05-s02",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s02",
+     "chapterKey": "re-ch05",
+     "label": "균형가격과 균형량의 결정"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s01",
+     "chapterKey": "re-ch05",
+     "label": "부동산 수요"
+    }
+   ]
   },
   {
    "number": "06",
@@ -448,7 +533,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch05",
+   "theorySectionKey": "re-ch05-s03",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s03",
+     "chapterKey": "re-ch05",
+     "label": "수요의 탄력성"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s01",
+     "chapterKey": "re-ch05",
+     "label": "부동산 수요"
+    }
+   ]
   },
   {
    "number": "07",
@@ -499,7 +601,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch05",
+   "theorySectionKey": "re-ch05-s03",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s03",
+     "chapterKey": "re-ch05",
+     "label": "수요의 탄력성"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s01",
+     "chapterKey": "re-ch05",
+     "label": "부동산 수요"
+    }
+   ]
   },
   {
    "number": "08",
@@ -594,7 +713,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch05",
+   "theorySectionKey": "re-ch05-s03",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s03",
+     "chapterKey": "re-ch05",
+     "label": "수요의 탄력성"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s01",
+     "chapterKey": "re-ch05",
+     "label": "부동산 수요"
+    }
+   ]
   },
   {
    "number": "09",
@@ -701,7 +837,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch05",
+   "theorySectionKey": "re-ch05-s03",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s03",
+     "chapterKey": "re-ch05",
+     "label": "수요의 탄력성"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s01",
+     "chapterKey": "re-ch05",
+     "label": "부동산 수요"
+    }
+   ]
   },
   {
    "number": "10",
@@ -784,7 +937,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch05",
+   "theorySectionKey": "re-ch05-s03",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s03",
+     "chapterKey": "re-ch05",
+     "label": "수요의 탄력성"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s01",
+     "chapterKey": "re-ch05",
+     "label": "부동산 수요"
+    }
+   ]
   },
   {
    "number": "11",
@@ -851,7 +1021,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch05",
+   "theorySectionKey": "re-ch05-s03",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s03",
+     "chapterKey": "re-ch05",
+     "label": "수요의 탄력성"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s01",
+     "chapterKey": "re-ch05",
+     "label": "부동산 수요"
+    }
+   ]
   },
   {
    "number": "01",
@@ -902,7 +1089,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch06",
+   "theorySectionKey": "re-ch06-s01",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s01",
+     "chapterKey": "re-ch06",
+     "label": "시장이론의 기초"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s03",
+     "chapterKey": "re-ch06",
+     "label": "효율적 시장과 유형"
+    }
+   ]
   },
   {
    "number": "02",
@@ -953,7 +1157,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch06",
+   "theorySectionKey": "re-ch06-s01",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s01",
+     "chapterKey": "re-ch06",
+     "label": "시장이론의 기초"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s03",
+     "chapterKey": "re-ch06",
+     "label": "효율적 시장과 유형"
+    }
+   ]
   },
   {
    "number": "03",
@@ -1016,7 +1237,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch06",
+   "theorySectionKey": "re-ch06-s01",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s01",
+     "chapterKey": "re-ch06",
+     "label": "시장이론의 기초"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s03",
+     "chapterKey": "re-ch06",
+     "label": "효율적 시장과 유형"
+    }
+   ]
   },
   {
    "number": "04",
@@ -1139,7 +1377,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch06",
+   "theorySectionKey": "re-ch06-s01",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s01",
+     "chapterKey": "re-ch06",
+     "label": "시장이론의 기초"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s03",
+     "chapterKey": "re-ch06",
+     "label": "효율적 시장과 유형"
+    }
+   ]
   },
   {
    "number": "01",
@@ -1186,7 +1441,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch07",
+   "theorySectionKey": "re-ch07-s02",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s02",
+     "chapterKey": "re-ch07",
+     "label": "정부의 시장개입 필요성*28,29, 32회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s03",
+     "chapterKey": "re-ch07",
+     "label": "토지정책의 수단9"
+    }
+   ]
   },
   {
    "number": "02",
@@ -1253,7 +1525,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch07",
+   "theorySectionKey": "re-ch07-s02",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s02",
+     "chapterKey": "re-ch07",
+     "label": "정부의 시장개입 필요성*28,29, 32회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s03",
+     "chapterKey": "re-ch07",
+     "label": "토지정책의 수단9"
+    }
+   ]
   },
   {
    "number": "03",
@@ -1360,7 +1649,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch07",
+   "theorySectionKey": "re-ch07-s02",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s02",
+     "chapterKey": "re-ch07",
+     "label": "정부의 시장개입 필요성*28,29, 32회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s03",
+     "chapterKey": "re-ch07",
+     "label": "토지정책의 수단9"
+    }
+   ]
   },
   {
    "number": "04",
@@ -1507,7 +1813,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch07",
+   "theorySectionKey": "re-ch07-s02",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s02",
+     "chapterKey": "re-ch07",
+     "label": "정부의 시장개입 필요성*28,29, 32회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s03",
+     "chapterKey": "re-ch07",
+     "label": "토지정책의 수단9"
+    }
+   ]
   },
   {
    "number": "01",
@@ -1666,7 +1989,18 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch08",
+   "theorySectionKey": "re-ch08-s01",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s01",
+     "chapterKey": "re-ch08",
+     "label": "부동산투자와 투기"
+    }
+   ]
   },
   {
    "number": "01",
@@ -1697,7 +2031,18 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch08",
+   "theorySectionKey": "re-ch08-s02",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s02",
+     "chapterKey": "re-ch08",
+     "label": "부동산투자의 위험*34회 기출*"
+    }
+   ]
   },
   {
    "number": "02",
@@ -1736,7 +2081,18 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch08",
+   "theorySectionKey": "re-ch08-s02",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s02",
+     "chapterKey": "re-ch08",
+     "label": "부동산투자의 위험*34회 기출*"
+    }
+   ]
   },
   {
    "number": "01",
@@ -1795,7 +2151,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch08",
+   "theorySectionKey": "re-ch08-s03-t02",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s03-t02",
+     "chapterKey": "re-ch08",
+     "label": "최적의 투자대안 선택"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s02",
+     "chapterKey": "re-ch08",
+     "label": "부동산투자의 위험*34회 기출*"
+    }
+   ]
   },
   {
    "number": "02",
@@ -1858,7 +2231,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch08",
+   "theorySectionKey": "re-ch08-s03-t02",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s03-t02",
+     "chapterKey": "re-ch08",
+     "label": "최적의 투자대안 선택"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s02",
+     "chapterKey": "re-ch08",
+     "label": "부동산투자의 위험*34회 기출*"
+    }
+   ]
   },
   {
    "number": "03",
@@ -1905,7 +2295,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch08",
+   "theorySectionKey": "re-ch08-s03-t02",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s03-t02",
+     "chapterKey": "re-ch08",
+     "label": "최적의 투자대안 선택"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s02",
+     "chapterKey": "re-ch08",
+     "label": "부동산투자의 위험*34회 기출*"
+    }
+   ]
   },
   {
    "number": "01",
@@ -1968,7 +2375,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch08",
+   "theorySectionKey": "re-ch08-s04",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s04",
+     "chapterKey": "re-ch08",
+     "label": "화폐의 시간가치*27,29, 31,32,33, 34회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s04-t02",
+     "chapterKey": "re-ch08",
+     "label": "연금의 현재가치 응용 3희 기술"
+    }
+   ]
   },
   {
    "number": "02",
@@ -2007,7 +2431,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch08",
+   "theorySectionKey": "re-ch08-s04",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s04",
+     "chapterKey": "re-ch08",
+     "label": "화폐의 시간가치*27,29, 31,32,33, 34회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s04-t02",
+     "chapterKey": "re-ch08",
+     "label": "연금의 현재가치 응용 3희 기술"
+    }
+   ]
   },
   {
    "number": "03",
@@ -2042,7 +2483,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch08",
+   "theorySectionKey": "re-ch08-s04",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s04",
+     "chapterKey": "re-ch08",
+     "label": "화폐의 시간가치*27,29, 31,32,33, 34회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s04-t02",
+     "chapterKey": "re-ch08",
+     "label": "연금의 현재가치 응용 3희 기술"
+    }
+   ]
   },
   {
    "number": "04",
@@ -2105,7 +2563,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch08",
+   "theorySectionKey": "re-ch08-s04",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s04",
+     "chapterKey": "re-ch08",
+     "label": "화폐의 시간가치*27,29, 31,32,33, 34회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s04-t02",
+     "chapterKey": "re-ch08",
+     "label": "연금의 현재가치 응용 3희 기술"
+    }
+   ]
   },
   {
    "number": "05",
@@ -2156,7 +2631,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch08",
+   "theorySectionKey": "re-ch08-s04",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s04",
+     "chapterKey": "re-ch08",
+     "label": "화폐의 시간가치*27,29, 31,32,33, 34회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s04-t02",
+     "chapterKey": "re-ch08",
+     "label": "연금의 현재가치 응용 3희 기술"
+    }
+   ]
   },
   {
    "number": "06",
@@ -2223,7 +2715,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch08",
+   "theorySectionKey": "re-ch08-s04",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s04",
+     "chapterKey": "re-ch08",
+     "label": "화폐의 시간가치*27,29, 31,32,33, 34회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s04-t02",
+     "chapterKey": "re-ch08",
+     "label": "연금의 현재가치 응용 3희 기술"
+    }
+   ]
   },
   {
    "number": "07",
@@ -2270,7 +2779,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch08",
+   "theorySectionKey": "re-ch08-s04",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s04",
+     "chapterKey": "re-ch08",
+     "label": "화폐의 시간가치*27,29, 31,32,33, 34회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s04-t02",
+     "chapterKey": "re-ch08",
+     "label": "연금의 현재가치 응용 3희 기술"
+    }
+   ]
   },
   {
    "number": "08",
@@ -2353,7 +2879,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch08",
+   "theorySectionKey": "re-ch08-s04",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s04",
+     "chapterKey": "re-ch08",
+     "label": "화폐의 시간가치*27,29, 31,32,33, 34회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s04-t02",
+     "chapterKey": "re-ch08",
+     "label": "연금의 현재가치 응용 3희 기술"
+    }
+   ]
   },
   {
    "number": "09",
@@ -2424,7 +2967,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch08",
+   "theorySectionKey": "re-ch08-s04",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s04",
+     "chapterKey": "re-ch08",
+     "label": "화폐의 시간가치*27,29, 31,32,33, 34회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s04-t02",
+     "chapterKey": "re-ch08",
+     "label": "연금의 현재가치 응용 3희 기술"
+    }
+   ]
   },
   {
    "number": "01",
@@ -2463,7 +3023,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch08",
+   "theorySectionKey": "re-ch08-s04-t05",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s04-t05",
+     "chapterKey": "re-ch08",
+     "label": "현금수지의 측정방법"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s04",
+     "chapterKey": "re-ch08",
+     "label": "화폐의 시간가치*27,29, 31,32,33, 34회 기출*"
+    }
+   ]
   },
   {
    "number": "02",
@@ -2502,7 +3079,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch08",
+   "theorySectionKey": "re-ch08-s04-t05",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s04-t05",
+     "chapterKey": "re-ch08",
+     "label": "현금수지의 측정방법"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s04",
+     "chapterKey": "re-ch08",
+     "label": "화폐의 시간가치*27,29, 31,32,33, 34회 기출*"
+    }
+   ]
   },
   {
    "number": "03",
@@ -2553,7 +3147,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch08",
+   "theorySectionKey": "re-ch08-s04-t05",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s04-t05",
+     "chapterKey": "re-ch08",
+     "label": "현금수지의 측정방법"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s04",
+     "chapterKey": "re-ch08",
+     "label": "화폐의 시간가치*27,29, 31,32,33, 34회 기출*"
+    }
+   ]
   },
   {
    "number": "04",
@@ -2592,7 +3203,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch08",
+   "theorySectionKey": "re-ch08-s04-t05",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s04-t05",
+     "chapterKey": "re-ch08",
+     "label": "현금수지의 측정방법"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s04",
+     "chapterKey": "re-ch08",
+     "label": "화폐의 시간가치*27,29, 31,32,33, 34회 기출*"
+    }
+   ]
   },
   {
    "number": "01",
@@ -2639,7 +3267,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch08",
+   "theorySectionKey": "re-ch08-s05",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s05",
+     "chapterKey": "re-ch08",
+     "label": "할인현금흐름분석법(DCF분석법:Discounted CashFl ow an"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s05-t04",
+     "chapterKey": "re-ch08",
+     "label": "순현가법과 내부수익률 계산"
+    }
+   ]
   },
   {
    "number": "02",
@@ -2682,7 +3327,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch08",
+   "theorySectionKey": "re-ch08-s05",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s05",
+     "chapterKey": "re-ch08",
+     "label": "할인현금흐름분석법(DCF분석법:Discounted CashFl ow an"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s05-t04",
+     "chapterKey": "re-ch08",
+     "label": "순현가법과 내부수익률 계산"
+    }
+   ]
   },
   {
    "number": "03",
@@ -2781,7 +3443,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch08",
+   "theorySectionKey": "re-ch08-s05",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s05",
+     "chapterKey": "re-ch08",
+     "label": "할인현금흐름분석법(DCF분석법:Discounted CashFl ow an"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s05-t04",
+     "chapterKey": "re-ch08",
+     "label": "순현가법과 내부수익률 계산"
+    }
+   ]
   },
   {
    "number": "04",
@@ -2840,7 +3519,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch08",
+   "theorySectionKey": "re-ch08-s05",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s05",
+     "chapterKey": "re-ch08",
+     "label": "할인현금흐름분석법(DCF분석법:Discounted CashFl ow an"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s05-t04",
+     "chapterKey": "re-ch08",
+     "label": "순현가법과 내부수익률 계산"
+    }
+   ]
   },
   {
    "number": "05",
@@ -2903,7 +3599,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch08",
+   "theorySectionKey": "re-ch08-s05",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s05",
+     "chapterKey": "re-ch08",
+     "label": "할인현금흐름분석법(DCF분석법:Discounted CashFl ow an"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s05-t04",
+     "chapterKey": "re-ch08",
+     "label": "순현가법과 내부수익률 계산"
+    }
+   ]
   },
   {
    "number": "06",
@@ -2942,7 +3655,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch08",
+   "theorySectionKey": "re-ch08-s05",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s05",
+     "chapterKey": "re-ch08",
+     "label": "할인현금흐름분석법(DCF분석법:Discounted CashFl ow an"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s05-t04",
+     "chapterKey": "re-ch08",
+     "label": "순현가법과 내부수익률 계산"
+    }
+   ]
   },
   {
    "number": "07",
@@ -2977,7 +3707,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch08",
+   "theorySectionKey": "re-ch08-s05",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s05",
+     "chapterKey": "re-ch08",
+     "label": "할인현금흐름분석법(DCF분석법:Discounted CashFl ow an"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s05-t04",
+     "chapterKey": "re-ch08",
+     "label": "순현가법과 내부수익률 계산"
+    }
+   ]
   },
   {
    "number": "08",
@@ -3048,7 +3795,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch08",
+   "theorySectionKey": "re-ch08-s05",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s05",
+     "chapterKey": "re-ch08",
+     "label": "할인현금흐름분석법(DCF분석법:Discounted CashFl ow an"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s05-t04",
+     "chapterKey": "re-ch08",
+     "label": "순현가법과 내부수익률 계산"
+    }
+   ]
   },
   {
    "number": "09",
@@ -3103,7 +3867,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch08",
+   "theorySectionKey": "re-ch08-s05",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s05",
+     "chapterKey": "re-ch08",
+     "label": "할인현금흐름분석법(DCF분석법:Discounted CashFl ow an"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s05-t04",
+     "chapterKey": "re-ch08",
+     "label": "순현가법과 내부수익률 계산"
+    }
+   ]
   },
   {
    "number": "10",
@@ -3218,7 +3999,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch08",
+   "theorySectionKey": "re-ch08-s05",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s05",
+     "chapterKey": "re-ch08",
+     "label": "할인현금흐름분석법(DCF분석법:Discounted CashFl ow an"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s05-t04",
+     "chapterKey": "re-ch08",
+     "label": "순현가법과 내부수익률 계산"
+    }
+   ]
   },
   {
    "number": "11",
@@ -3253,7 +4051,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch08",
+   "theorySectionKey": "re-ch08-s05",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s05",
+     "chapterKey": "re-ch08",
+     "label": "할인현금흐름분석법(DCF분석법:Discounted CashFl ow an"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s05-t04",
+     "chapterKey": "re-ch08",
+     "label": "순현가법과 내부수익률 계산"
+    }
+   ]
   },
   {
    "number": "01",
@@ -3332,7 +4147,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch09",
+   "theorySectionKey": "re-ch09-s02-t04",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch09-s02-t04",
+     "chapterKey": "re-ch09",
+     "label": "저당상환방법*27,28, 30,31,33, 34회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch09-s02-t06",
+     "chapterKey": "re-ch09",
+     "label": "원리금균등상환방식"
+    }
+   ]
   },
   {
    "number": "02",
@@ -3387,7 +4219,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch09",
+   "theorySectionKey": "re-ch09-s02-t04",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch09-s02-t04",
+     "chapterKey": "re-ch09",
+     "label": "저당상환방법*27,28, 30,31,33, 34회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch09-s02-t06",
+     "chapterKey": "re-ch09",
+     "label": "원리금균등상환방식"
+    }
+   ]
   },
   {
    "number": "03",
@@ -3446,7 +4295,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch09",
+   "theorySectionKey": "re-ch09-s02-t04",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch09-s02-t04",
+     "chapterKey": "re-ch09",
+     "label": "저당상환방법*27,28, 30,31,33, 34회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch09-s02-t06",
+     "chapterKey": "re-ch09",
+     "label": "원리금균등상환방식"
+    }
+   ]
   },
   {
    "number": "04",
@@ -3509,7 +4375,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch09",
+   "theorySectionKey": "re-ch09-s02-t04",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch09-s02-t04",
+     "chapterKey": "re-ch09",
+     "label": "저당상환방법*27,28, 30,31,33, 34회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch09-s02-t06",
+     "chapterKey": "re-ch09",
+     "label": "원리금균등상환방식"
+    }
+   ]
   },
   {
    "number": "05",
@@ -3552,7 +4435,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch09",
+   "theorySectionKey": "re-ch09-s02-t04",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch09-s02-t04",
+     "chapterKey": "re-ch09",
+     "label": "저당상환방법*27,28, 30,31,33, 34회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch09-s02-t06",
+     "chapterKey": "re-ch09",
+     "label": "원리금균등상환방식"
+    }
+   ]
   },
   {
    "number": "06",
@@ -3603,7 +4503,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch09",
+   "theorySectionKey": "re-ch09-s02-t04",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch09-s02-t04",
+     "chapterKey": "re-ch09",
+     "label": "저당상환방법*27,28, 30,31,33, 34회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch09-s02-t06",
+     "chapterKey": "re-ch09",
+     "label": "원리금균등상환방식"
+    }
+   ]
   },
   {
    "number": "07",
@@ -3702,7 +4619,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch09",
+   "theorySectionKey": "re-ch09-s02-t04",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch09-s02-t04",
+     "chapterKey": "re-ch09",
+     "label": "저당상환방법*27,28, 30,31,33, 34회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch09-s02-t06",
+     "chapterKey": "re-ch09",
+     "label": "원리금균등상환방식"
+    }
+   ]
   },
   {
    "number": "01",
@@ -3753,7 +4687,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch09",
+   "theorySectionKey": "re-ch09-s02-t03",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch09-s02-t03",
+     "chapterKey": "re-ch09",
+     "label": "융자비율과 총부채상환비율"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch09-s02-t04",
+     "chapterKey": "re-ch09",
+     "label": "저당상환방법*27,28, 30,31,33, 34회 기출*"
+    }
+   ]
   },
   {
    "number": "02",
@@ -3816,7 +4767,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch09",
+   "theorySectionKey": "re-ch09-s02-t03",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch09-s02-t03",
+     "chapterKey": "re-ch09",
+     "label": "융자비율과 총부채상환비율"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch09-s02-t04",
+     "chapterKey": "re-ch09",
+     "label": "저당상환방법*27,28, 30,31,33, 34회 기출*"
+    }
+   ]
   },
   {
    "number": "01",
@@ -3875,7 +4843,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch06",
+   "theorySectionKey": "re-ch06-s05",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s05",
+     "chapterKey": "re-ch06",
+     "label": "입지와 입지선정의 의의"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch10-s01",
+     "chapterKey": "re-ch10",
+     "label": "집약적 토지이용과 입지잉여15)"
+    }
+   ]
   },
   {
    "number": "02",
@@ -3942,7 +4927,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch06",
+   "theorySectionKey": "re-ch06-s05",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s05",
+     "chapterKey": "re-ch06",
+     "label": "입지와 입지선정의 의의"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch10-s01",
+     "chapterKey": "re-ch10",
+     "label": "집약적 토지이용과 입지잉여15)"
+    }
+   ]
   },
   {
    "number": "03",
@@ -3981,7 +4983,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch06",
+   "theorySectionKey": "re-ch06-s05",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s05",
+     "chapterKey": "re-ch06",
+     "label": "입지와 입지선정의 의의"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch10-s01",
+     "chapterKey": "re-ch10",
+     "label": "집약적 토지이용과 입지잉여15)"
+    }
+   ]
   },
   {
    "number": "04",
@@ -4092,7 +5111,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch06",
+   "theorySectionKey": "re-ch06-s05-t03",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s05-t03",
+     "chapterKey": "re-ch06",
+     "label": "상업입지"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s05",
+     "chapterKey": "re-ch06",
+     "label": "입지와 입지선정의 의의"
+    }
+   ]
   },
   {
    "number": "05",
@@ -4159,7 +5195,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch06",
+   "theorySectionKey": "re-ch06-s05-t03",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s05-t03",
+     "chapterKey": "re-ch06",
+     "label": "상업입지"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s05",
+     "chapterKey": "re-ch06",
+     "label": "입지와 입지선정의 의의"
+    }
+   ]
   },
   {
    "number": "06",
@@ -4214,7 +5267,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch06",
+   "theorySectionKey": "re-ch06-s05-t03",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s05-t03",
+     "chapterKey": "re-ch06",
+     "label": "상업입지"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s05",
+     "chapterKey": "re-ch06",
+     "label": "입지와 입지선정의 의의"
+    }
+   ]
   },
   {
    "number": "07",
@@ -4273,7 +5343,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch06",
+   "theorySectionKey": "re-ch06-s05-t03",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s05-t03",
+     "chapterKey": "re-ch06",
+     "label": "상업입지"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s05",
+     "chapterKey": "re-ch06",
+     "label": "입지와 입지선정의 의의"
+    }
+   ]
   },
   {
    "number": "08",
@@ -4364,7 +5451,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch06",
+   "theorySectionKey": "re-ch06-s05-t03",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s05-t03",
+     "chapterKey": "re-ch06",
+     "label": "상업입지"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s05",
+     "chapterKey": "re-ch06",
+     "label": "입지와 입지선정의 의의"
+    }
+   ]
   },
   {
    "number": "01",
@@ -4407,7 +5511,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch14",
+   "theorySectionKey": "re-ch14-s02",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s02",
+     "chapterKey": "re-ch14",
+     "label": "원가법"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s02-t05",
+     "chapterKey": "re-ch14",
+     "label": "적산법"
+    }
+   ]
   },
   {
    "number": "02",
@@ -4438,7 +5559,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch14",
+   "theorySectionKey": "re-ch14-s02",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s02",
+     "chapterKey": "re-ch14",
+     "label": "원가법"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s02-t05",
+     "chapterKey": "re-ch14",
+     "label": "적산법"
+    }
+   ]
   },
   {
    "number": "03",
@@ -4477,7 +5615,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch14",
+   "theorySectionKey": "re-ch14-s02",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s02",
+     "chapterKey": "re-ch14",
+     "label": "원가법"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s02-t05",
+     "chapterKey": "re-ch14",
+     "label": "적산법"
+    }
+   ]
   },
   {
    "number": "04",
@@ -4520,7 +5675,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch14",
+   "theorySectionKey": "re-ch14-s02",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s02",
+     "chapterKey": "re-ch14",
+     "label": "원가법"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s02-t05",
+     "chapterKey": "re-ch14",
+     "label": "적산법"
+    }
+   ]
   },
   {
    "number": "05",
@@ -4615,7 +5787,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch14",
+   "theorySectionKey": "re-ch14-s02",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s02",
+     "chapterKey": "re-ch14",
+     "label": "원가법"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s02-t05",
+     "chapterKey": "re-ch14",
+     "label": "적산법"
+    }
+   ]
   },
   {
    "number": "01",
@@ -4654,7 +5843,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch14",
+   "theorySectionKey": "re-ch14-s03",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s03",
+     "chapterKey": "re-ch14",
+     "label": "거래사례비교법*30, 3회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s03-t12",
+     "chapterKey": "re-ch14",
+     "label": "공시지가기준법*34회 기출*"
+    }
+   ]
   },
   {
    "number": "02",
@@ -4705,7 +5911,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch14",
+   "theorySectionKey": "re-ch14-s03",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s03",
+     "chapterKey": "re-ch14",
+     "label": "거래사례비교법*30, 3회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s03-t12",
+     "chapterKey": "re-ch14",
+     "label": "공시지가기준법*34회 기출*"
+    }
+   ]
   },
   {
    "number": "03",
@@ -4752,7 +5975,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch14",
+   "theorySectionKey": "re-ch14-s03",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s03",
+     "chapterKey": "re-ch14",
+     "label": "거래사례비교법*30, 3회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s03-t12",
+     "chapterKey": "re-ch14",
+     "label": "공시지가기준법*34회 기출*"
+    }
+   ]
   },
   {
    "number": "04",
@@ -4787,7 +6027,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch14",
+   "theorySectionKey": "re-ch14-s03",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s03",
+     "chapterKey": "re-ch14",
+     "label": "거래사례비교법*30, 3회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s03-t12",
+     "chapterKey": "re-ch14",
+     "label": "공시지가기준법*34회 기출*"
+    }
+   ]
   },
   {
    "number": "05",
@@ -4826,7 +6083,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch14",
+   "theorySectionKey": "re-ch14-s03",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s03",
+     "chapterKey": "re-ch14",
+     "label": "거래사례비교법*30, 3회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s03-t12",
+     "chapterKey": "re-ch14",
+     "label": "공시지가기준법*34회 기출*"
+    }
+   ]
   },
   {
    "number": "06",
@@ -4861,7 +6135,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch14",
+   "theorySectionKey": "re-ch14-s03",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s03",
+     "chapterKey": "re-ch14",
+     "label": "거래사례비교법*30, 3회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s03-t12",
+     "chapterKey": "re-ch14",
+     "label": "공시지가기준법*34회 기출*"
+    }
+   ]
   },
   {
    "number": "07",
@@ -4936,7 +6227,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch14",
+   "theorySectionKey": "re-ch14-s03",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s03",
+     "chapterKey": "re-ch14",
+     "label": "거래사례비교법*30, 3회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s03-t12",
+     "chapterKey": "re-ch14",
+     "label": "공시지가기준법*34회 기출*"
+    }
+   ]
   },
   {
    "number": "01",
@@ -4975,7 +6283,18 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch14",
+   "theorySectionKey": "re-ch14-s04",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s04",
+     "chapterKey": "re-ch14",
+     "label": "수익환원법*28, 30, 31, 32,34회 기출*"
+    }
+   ]
   },
   {
    "number": "02",
@@ -5038,7 +6357,18 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch14",
+   "theorySectionKey": "re-ch14-s04",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s04",
+     "chapterKey": "re-ch14",
+     "label": "수익환원법*28, 30, 31, 32,34회 기출*"
+    }
+   ]
   },
   {
    "number": "03",
@@ -5093,7 +6423,18 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch14",
+   "theorySectionKey": "re-ch14-s04",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s04",
+     "chapterKey": "re-ch14",
+     "label": "수익환원법*28, 30, 31, 32,34회 기출*"
+    }
+   ]
   },
   {
    "number": "04",
@@ -5172,7 +6513,18 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch14",
+   "theorySectionKey": "re-ch14-s04",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s04",
+     "chapterKey": "re-ch14",
+     "label": "수익환원법*28, 30, 31, 32,34회 기출*"
+    }
+   ]
   },
   {
    "number": "05",
@@ -5219,7 +6571,18 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch14",
+   "theorySectionKey": "re-ch14-s04",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s04",
+     "chapterKey": "re-ch14",
+     "label": "수익환원법*28, 30, 31, 32,34회 기출*"
+    }
+   ]
   },
   {
    "number": "06",
@@ -5282,7 +6645,18 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch14",
+   "theorySectionKey": "re-ch14-s04",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s04",
+     "chapterKey": "re-ch14",
+     "label": "수익환원법*28, 30, 31, 32,34회 기출*"
+    }
+   ]
   },
   {
    "number": "07",
@@ -5365,7 +6739,18 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch14",
+   "theorySectionKey": "re-ch14-s04",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s04",
+     "chapterKey": "re-ch14",
+     "label": "수익환원법*28, 30, 31, 32,34회 기출*"
+    }
+   ]
   },
   {
    "number": "08",
@@ -5452,7 +6837,18 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch14",
+   "theorySectionKey": "re-ch14-s04",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s04",
+     "chapterKey": "re-ch14",
+     "label": "수익환원법*28, 30, 31, 32,34회 기출*"
+    }
+   ]
   },
   {
    "number": "01",
@@ -5491,7 +6887,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch14",
+   "theorySectionKey": "re-ch14-s01-t02",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s01-t02",
+     "chapterKey": "re-ch14",
+     "label": "감정평가방법의 적용 및 시산가액 조정(제12조)"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s05-t10",
+     "chapterKey": "re-ch14",
+     "label": "임대료의 감정평가"
+    }
+   ]
   },
   {
    "number": "02",
@@ -5530,7 +6943,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch14",
+   "theorySectionKey": "re-ch14-s01-t02",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s01-t02",
+     "chapterKey": "re-ch14",
+     "label": "감정평가방법의 적용 및 시산가액 조정(제12조)"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s05-t10",
+     "chapterKey": "re-ch14",
+     "label": "임대료의 감정평가"
+    }
+   ]
   },
   {
    "number": "03",
@@ -5569,7 +6999,24 @@
    "source": "부동산학원론 계산문제집",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryBookId": "theory-realestate-hangwon-sd",
+   "theoryChapterKey": "re-ch14",
+   "theorySectionKey": "re-ch14-s01-t02",
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s01-t02",
+     "chapterKey": "re-ch14",
+     "label": "감정평가방법의 적용 및 시산가액 조정(제12조)"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s05-t10",
+     "chapterKey": "re-ch14",
+     "label": "임대료의 감정평가"
+    }
+   ]
   }
  ],
  "theoryBlocks": [],

@@ -1,7 +1,7 @@
 {
  "format": "dangwonhwa-books",
  "version": 1,
- "generatedAt": "2026-12-08T18:45:00+09:00",
+ "generatedAt": "2026-12-09T04:25:00+09:00",
  "source": {
   "fileName": "dangwonhwa-note-selective-backup.json",
   "sha256": "4990fe0965703f7cfdeef55cbae40bf00e5d596e7c46222328936f5750a417b5",
@@ -9,7 +9,7 @@
   "appVersion": "1.6.42"
  },
  "bookCount": 47,
- "totalBytes": 40918241,
+ "totalBytes": 41041402,
  "books": [
   {
    "id": "std-minbeop-past-merged",
@@ -53,7 +53,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-11-29T04:25:37.934Z",
    "updatedAt": "2026-12-08T08:30:00+09:00",
-   "sizeBytes": 1845505
+   "sizeBytes": 1852746
   },
   {
    "id": "std-1796192424414",
@@ -129,7 +129,8 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-07T03:40:00.000Z",
    "updatedAt": "2026-12-08T18:20:00+09:00",
-   "sizeBytes": 739596
+   "sizeBytes": 739635,
+   "pairedBookId": "theory-econ-basic-sd"
   },
   {
    "id": "theory-econ-basic-sd",
@@ -143,7 +144,8 @@
    "theoryBlockCount": 252,
    "createdAt": "2026-12-07T03:40:00.000Z",
    "updatedAt": "2026-12-06T19:59:38.000Z",
-   "sizeBytes": 609276
+   "sizeBytes": 609313,
+   "pairedBookId": "bank-econ-basic-sd"
   },
   {
    "id": "std-1796461800001",
@@ -168,14 +170,16 @@
    "questionCount": 1228,
    "withAnswer": 1227,
    "withExplanation": 1044,
-   "theoryBlockCount": 47,
+   "theoryBlockCount": 0,
    "createdAt": "2026-12-05T21:30:00.000Z",
-   "updatedAt": "2026-12-08T07:40:00.000Z",
-   "sizeBytes": 1128135,
+   "updatedAt": "2026-12-09T04:20:00+09:00",
+   "sizeBytes": 1034493,
    "duplicateOf": "std-realestate-1421-merged",
-   "duplicateNote": "문항 1,228개가 부동산학원론 1,666문 통합문제집에 모두 들어 있습니다(그중 고유 245문은 2026-12-08에 통합본 끝으로 옮겨 붙였고, 나머지는 같은 문항입니다). 워크북 이론 47블록도 통합본으로 옮겨 심었습니다. 중복 풀이를 피하려면 통합본을 쓰세요 — 문항별 대조표는 public/migrations/2026-12-08-realestate.json.",
+   "duplicateNote": "문항 1,228개가 부동산학원론 1,666문 통합문제집에 모두 들어 있습니다(그중 고유 245문은 2026-12-08에 통합본 끝으로 옮겨 붙였고, 나머지는 같은 문항입니다). 워크북 이론 47블록도 통합본으로 옮겨 심었습니다. 중복 풀이를 피하려면 통합본을 쓰세요 — 문항별 대조표는 public/migrations/2026-12-08-realestate.json. 이 책의 워크북 이론 47블록(T001~T047)은 이론 책 theory-realestate-1421-merged와 md5 5cbb31edf659로 같은 사본이라, 2026-12-09에 이 책의 이론 칸을 비웠습니다(앱 전체 혼재 책 0건).",
    "hidden": true,
-   "hiddenReason": "문항 1,228개가 모두 부동산학원론 1,666문 통합본(std-realestate-1421-merged)에 들어 있어 서재에서 내렸다(고유 245문은 2026-12-08에 통합본 끝으로 옮겨 붙였다) — 회독·오답 키는 public/migrations/2026-12-08-realestate.json 대조표로 옮긴다. 본문 파일은 남긴다."
+   "hiddenReason": "문항 1,228개가 모두 부동산학원론 1,666문 통합본(std-realestate-1421-merged)에 들어 있어 서재에서 내렸다(고유 245문은 2026-12-08에 통합본 끝으로 옮겨 붙였다) — 회독·오답 키는 public/migrations/2026-12-08-realestate.json 대조표로 옮긴다. 본문 파일은 남긴다.",
+   "theoryMovedTo": "theory-realestate-1421-merged",
+   "theoryBlocksMd5": "35b02d0089919bbdc39d28be1389544c"
   },
   {
    "id": "final-acc-2026-1-24",
@@ -381,7 +385,8 @@
    "theoryBlockCount": 335,
    "createdAt": "2026-12-08T07:30:00.000Z",
    "updatedAt": "2026-12-08T07:30:00.000Z",
-   "sizeBytes": 859449
+   "sizeBytes": 859485,
+   "pairedBookId": "bank-law2-basic-sf"
   },
   {
    "id": "theory-law-summary-sf",
@@ -480,11 +485,12 @@
    "pageCount": 565,
    "questionCount": 409,
    "withAnswer": 374,
-   "withExplanation": 405,
+   "withExplanation": 408,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-06T10:00:00.000Z",
-   "updatedAt": "2026-12-08T18:20:00+09:00",
-   "sizeBytes": 727984
+   "updatedAt": "2026-12-09T00:59:47+09:00",
+   "sizeBytes": 731091,
+   "pairedBookId": "theory-acc-basic-sd"
   },
   {
    "id": "theory-acc-basic-sd",
@@ -498,7 +504,8 @@
    "theoryBlockCount": 294,
    "createdAt": "2026-12-06T10:00:00.000Z",
    "updatedAt": "2026-12-06T13:40:00.000Z",
-   "sizeBytes": 463430
+   "sizeBytes": 463468,
+   "pairedBookId": "bank-acc-basic-sd"
   },
   {
    "id": "theory-minbeop-hangwon-sd",
@@ -512,7 +519,8 @@
    "theoryBlockCount": 885,
    "createdAt": "2026-12-07T01:40:00.000Z",
    "updatedAt": "2026-12-07T01:40:00.000Z",
-   "sizeBytes": 923233
+   "sizeBytes": 923277,
+   "pairedBookId": "bank-minbeop-hangwon-sd"
   },
   {
    "id": "bank-minbeop-hangwon-sd",
@@ -526,7 +534,8 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-07T01:40:00.000Z",
    "updatedAt": "2026-12-07T09:30:00.000Z",
-   "sizeBytes": 838911
+   "sizeBytes": 838957,
+   "pairedBookId": "theory-minbeop-hangwon-sd"
   },
   {
    "id": "theory-realestate-hangwon-sd",
@@ -539,8 +548,10 @@
    "withExplanation": 0,
    "theoryBlockCount": 298,
    "createdAt": "2026-12-07T01:40:00.000Z",
-   "updatedAt": "2026-12-07T01:40:00.000Z",
-   "sizeBytes": 738297
+   "updatedAt": "2026-12-09T04:25:00+09:00",
+   "sizeBytes": 738341,
+   "pairedBookId": "bank-realestate-hangwon-sd",
+   "shelf": "theory"
   },
   {
    "id": "bank-realestate-hangwon-sd",
@@ -553,8 +564,9 @@
    "withExplanation": 174,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-07T01:40:00.000Z",
-   "updatedAt": "2026-12-07T21:45:00.000Z",
-   "sizeBytes": 257972
+   "updatedAt": "2026-12-09T04:25:00+09:00",
+   "sizeBytes": 258018,
+   "pairedBookId": "theory-realestate-hangwon-sd"
   },
   {
    "id": "theory-econ-hangwon-sd",
@@ -568,7 +580,8 @@
    "theoryBlockCount": 3020,
    "createdAt": "2026-12-07T04:30:00.000Z",
    "updatedAt": "2026-12-07T21:45:00.000Z",
-   "sizeBytes": 1133025
+   "sizeBytes": 1133063,
+   "pairedBookId": "bank-econ-hangwon-sd"
   },
   {
    "id": "bank-econ-hangwon-sd",
@@ -582,7 +595,8 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-07T04:30:00.000Z",
    "updatedAt": "2026-12-08T18:20:00+09:00",
-   "sizeBytes": 688573
+   "sizeBytes": 688614,
+   "pairedBookId": "theory-econ-hangwon-sd"
   },
   {
    "id": "theory-acc-hangwon-sd",
@@ -596,7 +610,8 @@
    "theoryBlockCount": 73,
    "createdAt": "2026-12-06T13:00:00.000Z",
    "updatedAt": "2026-12-06T13:00:00.000Z",
-   "sizeBytes": 475077
+   "sizeBytes": 475117,
+   "pairedBookId": "bank-acc-hangwon-sd"
   },
   {
    "id": "bank-acc-hangwon-sd",
@@ -610,7 +625,8 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-06T13:00:00.000Z",
    "updatedAt": "2026-12-08T18:20:00+09:00",
-   "sizeBytes": 264512
+   "sizeBytes": 264554,
+   "pairedBookId": "theory-acc-hangwon-sd"
   },
   {
    "id": "std-sidae-acc-400",
@@ -638,7 +654,8 @@
    "theoryBlockCount": 414,
    "createdAt": "2026-12-07T01:55:00.000Z",
    "updatedAt": "2026-12-07T01:55:00.000Z",
-   "sizeBytes": 777543
+   "sizeBytes": 777583,
+   "pairedBookId": "bank-law-hangwon-sd"
   },
   {
    "id": "bank-law-hangwon-sd",
@@ -652,7 +669,8 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-07T01:55:00.000Z",
    "updatedAt": "2026-12-07T01:55:00.000Z",
-   "sizeBytes": 475543
+   "sizeBytes": 475585,
+   "pairedBookId": "theory-law-hangwon-sd"
   },
   {
    "id": "std-acc-gib10y-1200",
@@ -662,11 +680,11 @@
    "pageCount": 391,
    "questionCount": 1200,
    "withAnswer": 1200,
-   "withExplanation": 726,
+   "withExplanation": 759,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-08T06:10:00+09:00",
-   "updatedAt": "2026-12-08T18:20:00+09:00",
-   "sizeBytes": 2309192
+   "updatedAt": "2026-12-09T00:59:47+09:00",
+   "sizeBytes": 2334965
   },
   {
    "id": "calc-realestate-eduwill",
@@ -679,8 +697,8 @@
    "withExplanation": 89,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-08T07:00:00+09:00",
-   "updatedAt": "2026-12-08T07:00:00+09:00",
-   "sizeBytes": 208087
+   "updatedAt": "2026-12-09T04:25:00+09:00",
+   "sizeBytes": 250501
   },
   {
    "id": "year-realestate-2018-2025",
@@ -722,7 +740,8 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-08T07:00:00+09:00",
    "updatedAt": "2026-12-08T18:20:00+09:00",
-   "sizeBytes": 195726
+   "sizeBytes": 195766,
+   "pairedBookId": "theory-econ-yoon-core"
   },
   {
    "id": "theory-econ-yoon-core",
@@ -736,7 +755,8 @@
    "theoryBlockCount": 128,
    "createdAt": "2026-12-08T07:00:00+09:00",
    "updatedAt": "2026-12-08T07:00:00+09:00",
-   "sizeBytes": 235596
+   "sizeBytes": 235635,
+   "pairedBookId": "ox-econ-yoon-workbook"
   },
   {
    "id": "std-law-gichul-710",
@@ -760,11 +780,11 @@
    "pageCount": 173,
    "questionCount": 841,
    "withAnswer": 841,
-   "withExplanation": 241,
+   "withExplanation": 385,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-08T07:20:00+09:00",
    "updatedAt": "2026-12-08T07:20:00+09:00",
-   "sizeBytes": 1412543
+   "sizeBytes": 1550159
   }
  ],
  "added": [

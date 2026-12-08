@@ -8224,6 +8224,7 @@
  "chars": 128618,
  "readPages": 313,
  "looksScanned": false,
+ "pairedBookId": "bank-acc-basic-sd",
  "edited": 0,
  "kind": "theory",
  "inspection": {

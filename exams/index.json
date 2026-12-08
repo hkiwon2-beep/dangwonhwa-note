@@ -1,7 +1,7 @@
 {
  "format": "dangwonhwa-exams",
  "version": 1,
- "generatedAt": "2026-12-05T11:36:18.958Z",
+ "generatedAt": "2026-12-09T00:59:47+09:00",
  "examCount": 5,
  "totalQuestions": 4246,
  "exams": [
@@ -14,12 +14,12 @@
    "fileName": "민법 기출 단원별 통합본.json",
    "questionCount": 841,
    "withAnswer": 841,
-   "withExplanation": 0,
+   "withExplanation": 385,
    "unitCount": 17,
    "sourceLabel": "감정평가사 1차 민법 출제범위 = 제1편 민법총칙 + 제2편 물권법(질권 제외)",
    "createdAt": "2026-12-05T11:36:18.958Z",
    "updatedAt": "2026-12-06T02:30:00.000Z",
-   "sizeBytes": 1105091,
+   "sizeBytes": 1464381,
    "units": [
     {
      "unit": "01. 민법의 법원",
@@ -262,12 +262,12 @@
    "fileName": "회계학 기출 단원별 통합본.json",
    "questionCount": 1200,
    "withAnswer": 1200,
-   "withExplanation": 0,
+   "withExplanation": 759,
    "unitCount": 26,
    "sourceLabel": "감정평가사 2017~2026 / 세무사 2017~2026 / 관세사 2017~2026 (3자격증 10개년 30회차)",
    "createdAt": "2026-12-05T11:36:18.958Z",
-   "updatedAt": "2026-12-05T11:36:18.958Z",
-   "sizeBytes": 1292548,
+   "updatedAt": "2026-12-09T00:59:47+09:00",
+   "sizeBytes": 1998961,
    "units": [
     {
      "unit": "01. 재무회계 개념체계·재무제표 표시",

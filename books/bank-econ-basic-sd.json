@@ -1,5 +1,5 @@
 {
- "id": "bank-econ-basic-sd",
+ "id": "bank-econ-basic-sd","pairedBookId": "theory-econ-basic-sd",
  "title": "SD 경제학원론 기본서 문제 (확인학습 462)",
  "fileName": "SD_경제학_기본서_표준_피클.pdf",
  "subjectId": "econ",

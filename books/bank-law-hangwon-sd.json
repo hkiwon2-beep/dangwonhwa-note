@@ -9,6 +9,7 @@
  "formatVersion": 1,
  "textPdf": true,
  "looksScanned": true,
+ "pairedBookId": "theory-law-hangwon-sd",
  "edited": 0,
  "questionCount": 241,
  "withAnswer": 241,

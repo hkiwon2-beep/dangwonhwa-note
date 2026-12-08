@@ -1,15 +1,15 @@
 {
  "format": "dangwonhwa-books",
  "version": 1,
- "generatedAt": "2026-12-08T13:30:00+09:00",
+ "generatedAt": "2026-12-08T18:45:00+09:00",
  "source": {
   "fileName": "dangwonhwa-note-selective-backup.json",
   "sha256": "4990fe0965703f7cfdeef55cbae40bf00e5d596e7c46222328936f5750a417b5",
   "createdAt": "2026-12-03T23:25:08.999Z",
   "appVersion": "1.6.42"
  },
- "bookCount": 42,
- "totalBytes": 38037646,
+ "bookCount": 47,
+ "totalBytes": 40918241,
  "books": [
   {
    "id": "std-minbeop-past-merged",
@@ -85,6 +85,21 @@
    "sizeBytes": 210750,
    "hidden": true,
    "hiddenReason": "감관법1·2 워크북 통합본(1,189 OX)에 261지문을 그대로 이어 붙여 서재에서 내렸다 — 회독·오답 키는 통합본 929~1,189번으로 옮긴다."
+  },
+  {
+   "id": "bank-law2-basic-sf",
+   "title": "감관법2 기본서 문제집",
+   "fileName": "감관법2 기본서,문제집 [업데이트일_26.03.27]_원본.pdf",
+   "subjectId": "law",
+   "pageCount": 379,
+   "questionCount": 165,
+   "withAnswer": 165,
+   "withExplanation": 164,
+   "theoryBlockCount": 0,
+   "createdAt": "2026-12-08T07:30:00.000Z",
+   "updatedAt": "2026-12-08T07:30:00.000Z",
+   "sizeBytes": 383397,
+   "pairedBookId": "theory-law-basic-sf"
   },
   {
    "id": "std-1796105999730",
@@ -353,6 +368,62 @@
    "updatedAt": "2026-12-08T03:53:19Z",
    "sizeBytes": 225421,
    "pairedBookId": "std-1796488000001"
+  },
+  {
+   "id": "theory-law-basic-sf",
+   "title": "감관법1·2 기본서 (이론)",
+   "fileName": "감관법1 기본서 [업데이트일_26.02.17]_원본.pdf + 감관법2 기본서,문제집 [업데이트일_26.03.27]_원본.pdf",
+   "subjectId": "law",
+   "pageCount": 549,
+   "questionCount": 0,
+   "withAnswer": 0,
+   "withExplanation": 0,
+   "theoryBlockCount": 335,
+   "createdAt": "2026-12-08T07:30:00.000Z",
+   "updatedAt": "2026-12-08T07:30:00.000Z",
+   "sizeBytes": 859449
+  },
+  {
+   "id": "theory-law-summary-sf",
+   "title": "감관법1·2 핵심요약서 (이론)",
+   "fileName": "감관법1 핵심요약서_원본.pdf + 감관법2 핵심요약서_원본.pdf",
+   "subjectId": "law",
+   "pageCount": 183,
+   "questionCount": 0,
+   "withAnswer": 0,
+   "withExplanation": 0,
+   "theoryBlockCount": 234,
+   "createdAt": "2026-12-08T07:30:00.000Z",
+   "updatedAt": "2026-12-08T07:30:00.000Z",
+   "sizeBytes": 369978
+  },
+  {
+   "id": "theory-law-gosangcheol-core",
+   "title": "감관법 핵심정리 (고상철)",
+   "fileName": "스터디파이터 고상철 감관법 핵심정리_원본.pdf",
+   "subjectId": "law",
+   "pageCount": 187,
+   "questionCount": 0,
+   "withAnswer": 0,
+   "withExplanation": 0,
+   "theoryBlockCount": 168,
+   "createdAt": "2026-12-08T07:30:00.000Z",
+   "updatedAt": "2026-12-08T07:30:00.000Z",
+   "sizeBytes": 376319
+  },
+  {
+   "id": "theory-law-eduwill-core",
+   "title": "관계법규 핵심정리 (에듀윌)",
+   "fileName": "관계법규 핵심정리_통합_에듀윌.pdf",
+   "subjectId": "law",
+   "pageCount": 214,
+   "questionCount": 0,
+   "withAnswer": 0,
+   "withExplanation": 0,
+   "theoryBlockCount": 360,
+   "createdAt": "2026-12-08T07:30:00.000Z",
+   "updatedAt": "2026-12-08T07:30:00.000Z",
+   "sizeBytes": 891452
   },
   {
    "id": "std-accounting-sf-8y-2018-2025",

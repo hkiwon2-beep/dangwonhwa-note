@@ -5,7 +5,7 @@
  "subjectId": "law",
  "pageCount": 654,
  "createdAt": "2026-12-01T06:19:59.730Z",
- "updatedAt": "2026-12-06T09:00:00.000Z",
+ "updatedAt": "2026-12-08T08:30:00+09:00",
  "textPdf": true,
  "formatVersion": 1,
  "questions": [
@@ -14868,5 +14868,7 @@
  "missingAnswer": 0,
  "missingExplanation": 0,
  "missingEither": 0,
- "theoryBlockCount": 0
+ "theoryBlockCount": 0,
+ "hidden": true,
+ "hiddenReason": "감정평가관계법규 기출 단원별 통합본(710문)이 같은 기출을 확정정답으로 담고 있어 서재에서 내렸다 — 회독·오답 키는 public/migrations로 옮긴다."
 }

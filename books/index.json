@@ -9,7 +9,7 @@
   "appVersion": "1.6.42"
  },
  "bookCount": 61,
- "totalBytes": 56725557,
+ "totalBytes": 56763102,
  "books": [
   {
    "id": "std-minbeop-past-merged",
@@ -465,7 +465,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-06T06:40:00.000Z",
    "updatedAt": "2026-12-09T18:10:00+09:00",
-   "sizeBytes": 2504918,
+   "sizeBytes": 2505219,
    "pairedBookId": "theory-realestate-1421-merged"
   },
   {
@@ -480,7 +480,7 @@
    "theoryBlockCount": 47,
    "createdAt": "2026-12-08T12:40:00+09:00",
    "updatedAt": "2026-12-08T13:30:00+09:00",
-   "sizeBytes": 100225,
+   "sizeBytes": 100464,
    "pairedBookId": "std-realestate-1421-merged",
    "shelf": "theory"
   },
@@ -560,7 +560,7 @@
    "theoryBlockCount": 298,
    "createdAt": "2026-12-07T01:40:00.000Z",
    "updatedAt": "2026-12-07T01:40:00.000Z",
-   "sizeBytes": 738341,
+   "sizeBytes": 749461,
    "pairedBookId": "bank-realestate-hangwon-sd",
    "shelf": "theory"
   },
@@ -709,7 +709,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-08T07:00:00+09:00",
    "updatedAt": "2026-12-08T07:00:00+09:00",
-   "sizeBytes": 250501
+   "sizeBytes": 255709
   },
   {
    "id": "year-realestate-2018-2025",
@@ -723,7 +723,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-08T07:00:00+09:00",
    "updatedAt": "2026-12-08T07:00:00+09:00",
-   "sizeBytes": 450453
+   "sizeBytes": 453715
   },
   {
    "id": "year-econ-2018-2026",
@@ -812,8 +812,8 @@
    "withExplanation": 0,
    "theoryBlockCount": 413,
    "createdAt": "2026-12-09T12:30:00+09:00",
-   "updatedAt": "2026-12-09T12:30:00+09:00",
-   "sizeBytes": 351311,
+   "updatedAt": "2026-12-09T18:00:00+09:00",
+   "sizeBytes": 351767,
    "pairedBookId": "std-minbeop-summary-ox-sf"
   },
   {
@@ -877,7 +877,7 @@
    "theoryBlockCount": 292,
    "createdAt": "2026-12-09T03:30:00.000Z",
    "updatedAt": "2026-12-09T03:30:00.000Z",
-   "sizeBytes": 639995,
+   "sizeBytes": 646241,
    "shelf": "theory"
   },
   {
@@ -892,7 +892,7 @@
    "theoryBlockCount": 121,
    "createdAt": "2026-12-09T03:30:00.000Z",
    "updatedAt": "2026-12-09T03:30:00.000Z",
-   "sizeBytes": 196128,
+   "sizeBytes": 203307,
    "shelf": "theory"
   },
   {
@@ -994,7 +994,7 @@
    "theoryBlockCount": 67,
    "createdAt": "2026-12-09T19:30:00+09:00",
    "updatedAt": "2026-12-09T19:30:00+09:00",
-   "sizeBytes": 142741,
+   "sizeBytes": 143506,
    "shelf": "theory",
    "pairedBookId": "std-realestate-simhwa-26-q"
   },
@@ -1010,7 +1010,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-09T19:30:00+09:00",
    "updatedAt": "2026-12-09T19:30:00+09:00",
-   "sizeBytes": 271699
+   "sizeBytes": 274753
   },
   {
    "id": "std-realestate-simhwa-26-q",
@@ -1097,7 +1097,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-09T23:00:00.000Z",
    "updatedAt": "2026-12-09T23:00:00.000Z",
-   "sizeBytes": 570685,
+   "sizeBytes": 570400,
    "pairedBookId": "theory-realestate-park-therapy"
   }
  ],

@@ -8,8 +8,8 @@
   "createdAt": "2026-12-03T23:25:08.999Z",
   "appVersion": "1.6.42"
  },
- "bookCount": 46,
- "totalBytes": 41500504,
+ "bookCount": 48,
+ "totalBytes": 44665680,
  "books": [
   {
    "id": "std-minbeop-past-merged",
@@ -152,17 +152,17 @@
   },
   {
    "id": "std-1796461800001",
-   "title": "회계학_1차_통합단권화_문제해설집(1,815문) [합본: 재무회계 1~15장 단원별 문제집 · 원가관리회계 단원별 문제집 · 기출(감정평가사 2021~2026)] (표준1)",
+   "title": "회계학_1차_통합단권화_문제해설집(2,470문) [합본: 재무회계 1~15장 단원별 문제집 · 원가관리회계 단원별 문제집 · 기출(감정평가사 2021~2026) · 파이널북 5권 고유 655문 — 중복 1,003문은 해설·이론을 병기해 한 문항으로] (표준1)",
    "fileName": "회계학_1차_통합단권화_문제해설집(피클).pdf",
    "subjectId": "accounting",
    "pageCount": 998,
-   "questionCount": 1815,
-   "withAnswer": 1815,
-   "withExplanation": 1815,
+   "questionCount": 2470,
+   "withAnswer": 2470,
+   "withExplanation": 2470,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-05T00:00:00.000Z",
-   "updatedAt": "2026-12-08T09:00:00+09:00",
-   "sizeBytes": 3326201
+   "updatedAt": "2026-12-09T10:00:00.000Z",
+   "sizeBytes": 5583866
   },
   {
    "id": "final-realestate-sf15",
@@ -455,13 +455,13 @@
    "fileName": "부동산학원론_스피기준+스터디파이터1.5차_1421문_통합_피클.pdf",
    "subjectId": "realestate",
    "pageCount": 1048,
-   "questionCount": 1666,
-   "withAnswer": 1665,
-   "withExplanation": 1476,
+   "questionCount": 1831,
+   "withAnswer": 1830,
+   "withExplanation": 1641,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-06T06:40:00.000Z",
-   "updatedAt": "2026-12-08T13:30:00+09:00",
-   "sizeBytes": 2277111,
+   "updatedAt": "2026-12-09T12:00:00+09:00",
+   "sizeBytes": 2545094,
    "pairedBookId": "theory-realestate-1421-merged"
   },
   {
@@ -788,6 +788,36 @@
    "createdAt": "2026-12-08T07:20:00+09:00",
    "updatedAt": "2026-12-08T07:20:00+09:00",
    "sizeBytes": 1550159
+  },
+  {
+   "id": "theory-minbeop-summary-sf",
+   "title": "스파 민법 핵심요약서 (이론)",
+   "fileName": "민법 핵심요약서 [업데이트일_26.03.09]_원본.pdf",
+   "subjectId": "civil",
+   "pageCount": 162,
+   "questionCount": 0,
+   "withAnswer": 0,
+   "withExplanation": 0,
+   "theoryBlockCount": 413,
+   "createdAt": "2026-12-09T12:30:00+09:00",
+   "updatedAt": "2026-12-09T12:30:00+09:00",
+   "sizeBytes": 351311,
+   "pairedBookId": "std-minbeop-summary-ox-sf"
+  },
+  {
+   "id": "std-minbeop-summary-ox-sf",
+   "title": "스파 민법 핵심요약서 (OX)",
+   "fileName": "민법 핵심요약서 [업데이트일_26.03.09]_원본.pdf",
+   "subjectId": "civil",
+   "pageCount": 162,
+   "questionCount": 320,
+   "withAnswer": 320,
+   "withExplanation": 320,
+   "theoryBlockCount": 0,
+   "createdAt": "2026-12-09T12:30:00+09:00",
+   "updatedAt": "2026-12-09T12:30:00+09:00",
+   "sizeBytes": 288217,
+   "pairedBookId": "theory-minbeop-summary-sf"
   }
  ],
  "added": [
@@ -982,6 +1012,138 @@
    "title": "부동산학원론 1,421문 통합문제집 (이론)",
    "from": "std-realestate-1421-merged의 워크북 빈칸 정리 이론 47블록(T001~T047)을 그대로 옮겨 세운 이론 전용 책 — 문항 0, 짝꿍 pairedBookId로 문제↔이론 점프(v1.2.41 · v1.2.39 규격)",
    "addedAt": "2026-12-08T13:30:00+09:00"
+  },
+  {
+   "id": "theory-minbeop-summary-sf",
+   "title": "스파 민법 핵심요약서 (이론)",
+   "from": "스터디파이터 「민법 핵심요약서 [업데이트일_26.03.09]」(162쪽) — 이론 본문 128블록(절·소단원 단위) + 장 끝 「핵심 판례 정리」 285블록(판례 1건씩) = 413블록 · 문항 0인 이론 전용 책 · 짝꿍 OX 책(std-minbeop-summary-ox-sf)의 theoryChapterKey와 1:1",
+   "addedAt": "2026-12-09T12:30:00+09:00"
+  },
+  {
+   "id": "std-minbeop-summary-ox-sf",
+   "title": "스파 민법 핵심요약서 (OX)",
+   "from": "같은 PDF의 「중요 지문 정리」 14상자 320지문 — 왼쪽 단 지문 + 오른쪽 단 정답(O/X)·해설 그대로, 정답 320/320 · 해설 320/320 · 원서가 「4번지문과 중복으로 삭제」라 적은 1지문은 세우지 않음",
+   "addedAt": "2026-12-09T12:30:00+09:00"
+  },
+  {
+   "id": "theory-minbeop-summary-sf",
+   "title": "스파 민법 핵심요약서 (이론)",
+   "from": "스터디파이터 「민법 핵심요약서 [업데이트일_26.03.09]」(162쪽) — 이론 본문 128블록(절·소단원 단위) + 장 끝 「핵심 판례 정리」 285블록(판례 1건씩) = 413블록 · 문항 0인 이론 전용 책 · 짝꿍 OX 책(std-minbeop-summary-ox-sf)의 theoryChapterKey와 1:1",
+   "addedAt": "2026-12-09T12:30:00+09:00"
+  },
+  {
+   "id": "std-minbeop-summary-ox-sf",
+   "title": "스파 민법 핵심요약서 (OX)",
+   "from": "같은 PDF의 「중요 지문 정리」 14상자 320지문 — 왼쪽 단 지문 + 오른쪽 단 정답(O/X)·해설 그대로, 정답 320/320 · 해설 320/320 · 원서가 「4번지문과 중복으로 삭제」라 적은 1지문은 세우지 않음",
+   "addedAt": "2026-12-09T12:30:00+09:00"
+  },
+  {
+   "id": "theory-minbeop-summary-sf",
+   "title": "스파 민법 핵심요약서 (이론)",
+   "from": "스터디파이터 「민법 핵심요약서 [업데이트일_26.03.09]」(162쪽) — 이론 본문 128블록(절·소단원 단위) + 장 끝 「핵심 판례 정리」 285블록(판례 1건씩) = 413블록 · 문항 0인 이론 전용 책 · 짝꿍 OX 책(std-minbeop-summary-ox-sf)의 theoryChapterKey와 1:1",
+   "addedAt": "2026-12-09T12:30:00+09:00"
+  },
+  {
+   "id": "std-minbeop-summary-ox-sf",
+   "title": "스파 민법 핵심요약서 (OX)",
+   "from": "같은 PDF의 「중요 지문 정리」 14상자 320지문 — 왼쪽 단 지문 + 오른쪽 단 정답(O/X)·해설 그대로, 정답 320/320 · 해설 320/320 · 원서가 「4번지문과 중복으로 삭제」라 적은 1지문은 세우지 않음",
+   "addedAt": "2026-12-09T12:30:00+09:00"
+  },
+  {
+   "id": "theory-minbeop-summary-sf",
+   "title": "스파 민법 핵심요약서 (이론)",
+   "from": "스터디파이터 「민법 핵심요약서 [업데이트일_26.03.09]」(162쪽) — 이론 본문 128블록(절·소단원 단위) + 장 끝 「핵심 판례 정리」 285블록(판례 1건씩) = 413블록 · 문항 0인 이론 전용 책 · 짝꿍 OX 책(std-minbeop-summary-ox-sf)의 theoryChapterKey와 1:1",
+   "addedAt": "2026-12-09T12:30:00+09:00"
+  },
+  {
+   "id": "std-minbeop-summary-ox-sf",
+   "title": "스파 민법 핵심요약서 (OX)",
+   "from": "같은 PDF의 「중요 지문 정리」 14상자 320지문 — 왼쪽 단 지문 + 오른쪽 단 정답(O/X)·해설 그대로, 정답 320/320 · 해설 320/320 · 원서가 「4번지문과 중복으로 삭제」라 적은 1지문은 세우지 않음",
+   "addedAt": "2026-12-09T12:30:00+09:00"
+  },
+  {
+   "id": "theory-minbeop-summary-sf",
+   "title": "스파 민법 핵심요약서 (이론)",
+   "from": "스터디파이터 「민법 핵심요약서 [업데이트일_26.03.09]」(162쪽) — 이론 본문 128블록(절·소단원 단위) + 장 끝 「핵심 판례 정리」 285블록(판례 1건씩) = 413블록 · 문항 0인 이론 전용 책 · 짝꿍 OX 책(std-minbeop-summary-ox-sf)의 theoryChapterKey와 1:1",
+   "addedAt": "2026-12-09T12:30:00+09:00"
+  },
+  {
+   "id": "std-minbeop-summary-ox-sf",
+   "title": "스파 민법 핵심요약서 (OX)",
+   "from": "같은 PDF의 「중요 지문 정리」 14상자 320지문 — 왼쪽 단 지문 + 오른쪽 단 정답(O/X)·해설 그대로, 정답 320/320 · 해설 320/320 · 원서가 「4번지문과 중복으로 삭제」라 적은 1지문은 세우지 않음",
+   "addedAt": "2026-12-09T12:30:00+09:00"
+  },
+  {
+   "id": "theory-minbeop-summary-sf",
+   "title": "스파 민법 핵심요약서 (이론)",
+   "from": "스터디파이터 「민법 핵심요약서 [업데이트일_26.03.09]」(162쪽) — 이론 본문 128블록(절·소단원 단위) + 장 끝 「핵심 판례 정리」 285블록(판례 1건씩) = 413블록 · 문항 0인 이론 전용 책 · 짝꿍 OX 책(std-minbeop-summary-ox-sf)의 theoryChapterKey와 1:1",
+   "addedAt": "2026-12-09T12:30:00+09:00"
+  },
+  {
+   "id": "std-minbeop-summary-ox-sf",
+   "title": "스파 민법 핵심요약서 (OX)",
+   "from": "같은 PDF의 「중요 지문 정리」 14상자 320지문 — 왼쪽 단 지문 + 오른쪽 단 정답(O/X)·해설 그대로, 정답 320/320 · 해설 320/320 · 원서가 「4번지문과 중복으로 삭제」라 적은 1지문은 세우지 않음",
+   "addedAt": "2026-12-09T12:30:00+09:00"
+  },
+  {
+   "id": "theory-minbeop-summary-sf",
+   "title": "스파 민법 핵심요약서 (이론)",
+   "from": "스터디파이터 「민법 핵심요약서 [업데이트일_26.03.09]」(162쪽) — 이론 본문 128블록(절·소단원 단위) + 장 끝 「핵심 판례 정리」 285블록(판례 1건씩) = 413블록 · 문항 0인 이론 전용 책 · 짝꿍 OX 책(std-minbeop-summary-ox-sf)의 theoryChapterKey와 1:1",
+   "addedAt": "2026-12-09T12:30:00+09:00"
+  },
+  {
+   "id": "std-minbeop-summary-ox-sf",
+   "title": "스파 민법 핵심요약서 (OX)",
+   "from": "같은 PDF의 「중요 지문 정리」 14상자 320지문 — 왼쪽 단 지문 + 오른쪽 단 정답(O/X)·해설 그대로, 정답 320/320 · 해설 320/320 · 원서가 「4번지문과 중복으로 삭제」라 적은 1지문은 세우지 않음",
+   "addedAt": "2026-12-09T12:30:00+09:00"
+  },
+  {
+   "id": "theory-minbeop-summary-sf",
+   "title": "스파 민법 핵심요약서 (이론)",
+   "from": "스터디파이터 「민법 핵심요약서 [업데이트일_26.03.09]」(162쪽) — 이론 본문 128블록(절·소단원 단위) + 장 끝 「핵심 판례 정리」 285블록(판례 1건씩) = 413블록 · 문항 0인 이론 전용 책 · 짝꿍 OX 책(std-minbeop-summary-ox-sf)의 theoryChapterKey와 1:1",
+   "addedAt": "2026-12-09T12:30:00+09:00"
+  },
+  {
+   "id": "std-minbeop-summary-ox-sf",
+   "title": "스파 민법 핵심요약서 (OX)",
+   "from": "같은 PDF의 「중요 지문 정리」 14상자 320지문 — 왼쪽 단 지문 + 오른쪽 단 정답(O/X)·해설 그대로, 정답 320/320 · 해설 320/320 · 원서가 「4번지문과 중복으로 삭제」라 적은 1지문은 세우지 않음",
+   "addedAt": "2026-12-09T12:30:00+09:00"
+  },
+  {
+   "id": "theory-minbeop-summary-sf",
+   "title": "스파 민법 핵심요약서 (이론)",
+   "from": "스터디파이터 「민법 핵심요약서 [업데이트일_26.03.09]」(162쪽) — 이론 본문 128블록(절·소단원 단위) + 장 끝 「핵심 판례 정리」 285블록(판례 1건씩) = 413블록 · 문항 0인 이론 전용 책 · 짝꿍 OX 책(std-minbeop-summary-ox-sf)의 theoryChapterKey와 1:1",
+   "addedAt": "2026-12-09T12:30:00+09:00"
+  },
+  {
+   "id": "std-minbeop-summary-ox-sf",
+   "title": "스파 민법 핵심요약서 (OX)",
+   "from": "같은 PDF의 「중요 지문 정리」 14상자 320지문 — 왼쪽 단 지문 + 오른쪽 단 정답(O/X)·해설 그대로, 정답 320/320 · 해설 320/320 · 원서가 「4번지문과 중복으로 삭제」라 적은 1지문은 세우지 않음",
+   "addedAt": "2026-12-09T12:30:00+09:00"
+  },
+  {
+   "id": "theory-minbeop-summary-sf",
+   "title": "스파 민법 핵심요약서 (이론)",
+   "from": "스터디파이터 「민법 핵심요약서 [업데이트일_26.03.09]」(162쪽) — 이론 본문 128블록(절·소단원 단위) + 장 끝 「핵심 판례 정리」 285블록(판례 1건씩) = 413블록 · 문항 0인 이론 전용 책 · 짝꿍 OX 책(std-minbeop-summary-ox-sf)의 theoryChapterKey와 1:1",
+   "addedAt": "2026-12-09T12:30:00+09:00"
+  },
+  {
+   "id": "std-minbeop-summary-ox-sf",
+   "title": "스파 민법 핵심요약서 (OX)",
+   "from": "같은 PDF의 「중요 지문 정리」 14상자 320지문 — 왼쪽 단 지문 + 오른쪽 단 정답(O/X)·해설 그대로, 정답 320/320 · 해설 320/320 · 원서가 「4번지문과 중복으로 삭제」라 적은 1지문은 세우지 않음",
+   "addedAt": "2026-12-09T12:30:00+09:00"
+  },
+  {
+   "id": "theory-minbeop-summary-sf",
+   "title": "스파 민법 핵심요약서 (이론)",
+   "from": "스터디파이터 「민법 핵심요약서 [업데이트일_26.03.09]」(162쪽) — 이론 본문 128블록(절·소단원 단위) + 장 끝 「핵심 판례 정리」 285블록(판례 1건씩) = 413블록 · 문항 0인 이론 전용 책 · 짝꿍 OX 책(std-minbeop-summary-ox-sf)의 theoryChapterKey와 1:1",
+   "addedAt": "2026-12-09T12:30:00+09:00"
+  },
+  {
+   "id": "std-minbeop-summary-ox-sf",
+   "title": "스파 민법 핵심요약서 (OX)",
+   "from": "같은 PDF의 「중요 지문 정리」 14상자 320지문 — 왼쪽 단 지문 + 오른쪽 단 정답(O/X)·해설 그대로, 정답 320/320 · 해설 320/320 · 원서가 「4번지문과 중복으로 삭제」라 적은 1지문은 세우지 않음",
+   "addedAt": "2026-12-09T12:30:00+09:00"
   }
  ]
 }

@@ -1,15 +1,15 @@
 {
  "format": "dangwonhwa-books",
  "version": 1,
- "generatedAt": "2026-12-09T19:30:00+09:00",
+ "generatedAt": "2026-12-09T21:45:00+09:00",
  "source": {
   "fileName": "dangwonhwa-note-selective-backup.json",
   "sha256": "4990fe0965703f7cfdeef55cbae40bf00e5d596e7c46222328936f5750a417b5",
   "createdAt": "2026-12-03T23:25:08.999Z",
   "appVersion": "1.6.42"
  },
- "bookCount": 56,
- "totalBytes": 54561101,
+ "bookCount": 59,
+ "totalBytes": 55360248,
  "books": [
   {
    "id": "std-minbeop-past-merged",
@@ -322,7 +322,7 @@
   },
   {
    "id": "std-1796487157060",
-   "title": "[파이널북] 민법 문풀 + 김지원 객관식 통합본 [합본: 민법 문풀 통합 · 김지원 객관식(+25문항)]",
+   "title": "민법(김지원)",
    "fileName": "민법_문풀_통합_김지원_중복정리_피클.pdf",
    "subjectId": "civil",
    "pageCount": 189,
@@ -332,11 +332,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-05T16:12:37.055Z",
    "updatedAt": "2026-12-05T16:12:37.055Z",
-   "sizeBytes": 1211315,
-   "hidden": true,
-   "hiddenReason": "통합본으로 은퇴 — 771문 전부를 통합본에 넣었습니다(고유 602문 포함).",
-   "duplicateOf": "std-civil-full-merged",
-   "duplicateNote": "771문 전부를 통합본에 넣었습니다(고유 602문 포함)."
+   "sizeBytes": 1211207
   },
   {
    "id": "final-acc-cost-2026",
@@ -846,11 +842,11 @@
    "withExplanation": 2079,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-09T12:00:00+09:00",
-   "updatedAt": "2026-12-09T12:00:00+09:00",
-   "sizeBytes": 5824022,
+   "updatedAt": "2026-12-09T21:45:00+09:00",
+   "sizeBytes": 5769247,
    "finalBook": true,
    "finalOrder": 8,
-   "pairedBookId": "theory-minbeop-full-96"
+   "pairedBookId": "theory-minbeop-summary-sf"
   },
   {
    "id": "theory-minbeop-full-96",
@@ -865,7 +861,9 @@
    "createdAt": "2026-12-09T12:00:00+09:00",
    "updatedAt": "2026-12-09T12:00:00+09:00",
    "sizeBytes": 62721,
-   "pairedBookId": "std-civil-full-merged"
+   "pairedBookId": "std-civil-full-merged",
+   "hidden": true,
+   "hiddenReason": "이론 일원화(2026-12-09) — 민법 이론은 「스파 민법 핵심요약서 (이론)」 한 권으로 모았습니다. 통합문제집 2,743문의 이론 열쇠도 그 책으로 옮겼습니다. 파일과 학습 기록은 그대로 남습니다."
   },
   {
    "id": "theory-realestate-basic",
@@ -1028,6 +1026,48 @@
    "updatedAt": "2026-12-09T19:30:00+09:00",
    "sizeBytes": 7672,
    "pairedBookId": "theory-realestate-simhwa-26"
+  },
+  {
+   "id": "theory-law-sijalbu-12",
+   "title": "고상철 공법 시잘부 1+2 (2022) — 시험에 잘 나오는 부동산공법",
+   "fileName": "2022년 고상철 부동산공법 시잘부 교재 01.pdf + 02.pdf",
+   "subjectId": "law",
+   "pageCount": 130,
+   "questionCount": 0,
+   "withAnswer": 0,
+   "withExplanation": 0,
+   "theoryBlockCount": 130,
+   "createdAt": "2026-12-09T21:55:00.000Z",
+   "updatedAt": "2026-12-09T21:55:00.000Z",
+   "sizeBytes": 420975
+  },
+  {
+   "id": "theory-law-sikkokte",
+   "title": "고상철 공법 시꼭테 (2021) — 시험에 꼭 나오는 테마특강 108테마",
+   "fileName": "2021년_고상철_부동산공법_시꼭테 교재.pdf",
+   "subjectId": "law",
+   "pageCount": 108,
+   "questionCount": 0,
+   "withAnswer": 0,
+   "withExplanation": 0,
+   "theoryBlockCount": 135,
+   "createdAt": "2026-12-09T21:55:00.000Z",
+   "updatedAt": "2026-12-09T21:55:00.000Z",
+   "sizeBytes": 287647
+  },
+  {
+   "id": "theory-law-chegyedo",
+   "title": "고상철 공법 체계도 전체 (2022) — 하루에 끝내는 공법 체계도",
+   "fileName": "2022_고상철 공법 쳬계도_전체.pdf",
+   "subjectId": "law",
+   "pageCount": 24,
+   "questionCount": 0,
+   "withAnswer": 0,
+   "withExplanation": 0,
+   "theoryBlockCount": 23,
+   "createdAt": "2026-12-09T21:55:00.000Z",
+   "updatedAt": "2026-12-09T21:55:00.000Z",
+   "sizeBytes": 145408
   }
  ],
  "added": [

@@ -38,7 +38,8 @@
    "bookId": "exam-civil",
    "page": 1,
    "sourceRef": "2019 감정평가사 제30회 32번",
-   "section": "14. 소유권·공동소유·명의신탁"
+   "section": "14. 소유권·공동소유·명의신탁",
+   "sourceKey": "sb:exam-civil:557"
   },
   {
    "no": 2,
@@ -70,7 +71,8 @@
    "bookId": "exam-civil",
    "page": 1,
    "sourceRef": "2019 감정평가사 제30회 36번",
-   "section": "15. 지상권·지역권·전세권"
+   "section": "15. 지상권·지역권·전세권",
+   "sourceKey": "sb:exam-civil:665"
   },
   {
    "no": 3,
@@ -102,7 +104,8 @@
    "bookId": "exam-civil",
    "page": 1,
    "sourceRef": "2021 감정평가사 제32회 38번",
-   "section": "17. 저당권·근저당권"
+   "section": "17. 저당권·근저당권",
+   "sourceKey": "sb:exam-civil:798"
   },
   {
    "no": 4,
@@ -134,7 +137,8 @@
    "bookId": "exam-civil",
    "page": 1,
    "sourceRef": "2019 감정평가사 제30회 27번",
-   "section": "12. 물권법 총론·물권변동"
+   "section": "12. 물권법 총론·물권변동",
+   "sourceKey": "sb:exam-civil:417"
   },
   {
    "no": 5,
@@ -166,7 +170,8 @@
    "bookId": "exam-civil",
    "page": 1,
    "sourceRef": "2021 감정평가사 제32회 6번",
-   "section": "04. 법인"
+   "section": "04. 법인",
+   "sourceKey": "sb:exam-civil:66"
   },
   {
    "no": 6,
@@ -198,7 +203,8 @@
    "bookId": "exam-law",
    "page": 1,
    "sourceRef": "2021 감정평가사 제32회 1번",
-   "section": "01. 국토의 계획 및 이용에 관한 법률"
+   "section": "01. 국토의 계획 및 이용에 관한 법률",
+   "sourceKey": "sb:exam-law:52"
   },
   {
    "no": 7,
@@ -230,7 +236,8 @@
    "bookId": "exam-law",
    "page": 1,
    "sourceRef": "2021 감정평가사 제32회 24번",
-   "section": "03. 건축법"
+   "section": "03. 건축법",
+   "sourceKey": "sb:exam-law:426"
   },
   {
    "no": 8,
@@ -262,7 +269,8 @@
    "bookId": "exam-law",
    "page": 1,
    "sourceRef": "2019 감정평가사 제30회 38번",
-   "section": "02. 도시개발법·도시 및 주거환경정비법"
+   "section": "02. 도시개발법·도시 및 주거환경정비법",
+   "sourceKey": "sb:exam-law:259"
   },
   {
    "no": 9,
@@ -294,7 +302,8 @@
    "bookId": "exam-law",
    "page": 1,
    "sourceRef": "2021 감정평가사 제32회 23번",
-   "section": "06. 국유재산법"
+   "section": "06. 국유재산법",
+   "sourceKey": "sb:exam-law:599"
   },
   {
    "no": 10,
@@ -326,7 +335,8 @@
    "bookId": "exam-law",
    "page": 1,
    "sourceRef": "2019 감정평가사 제30회 29번",
-   "section": "07. 공간정보의 구축 및 관리 등에 관한 법률"
+   "section": "07. 공간정보의 구축 및 관리 등에 관한 법률",
+   "sourceKey": "sb:exam-law:629"
   },
   {
    "no": 11,
@@ -358,7 +368,8 @@
    "bookId": "exam-realestate",
    "page": 1,
    "sourceRef": "2019 감정평가사 제30회 115번",
-   "section": "07 부동산개발·관리·마케팅 — 개발사업·자산관리·중개·권리분석"
+   "section": "07 부동산개발·관리·마케팅 — 개발사업·자산관리·중개·권리분석",
+   "sourceKey": "sb:exam-realestate:606"
   },
   {
    "no": 12,
@@ -390,7 +401,8 @@
    "bookId": "exam-realestate",
    "page": 1,
    "sourceRef": "2019 감정평가사 제30회 102번",
-   "section": "08 감정평가론 기초 — 가격원칙·평가방식·공시지가"
+   "section": "08 감정평가론 기초 — 가격원칙·평가방식·공시지가",
+   "sourceKey": "sb:exam-realestate:709"
   },
   {
    "no": 13,
@@ -422,7 +434,8 @@
    "bookId": "exam-realestate",
    "page": 1,
    "sourceRef": "2019 감정평가사 제30회 87번",
-   "section": "05 부동산투자론 — 투자결정·현금수지·화폐시간가치·포트폴리오"
+   "section": "05 부동산투자론 — 투자결정·현금수지·화폐시간가치·포트폴리오",
+   "sourceKey": "sb:exam-realestate:371"
   },
   {
    "no": 14,
@@ -454,7 +467,8 @@
    "bookId": "exam-realestate",
    "page": 1,
    "sourceRef": "2019 감정평가사 제30회 94번",
-   "section": "06 부동산금융론 — 저당·상환·유동화·리츠·프로젝트금융"
+   "section": "06 부동산금융론 — 저당·상환·유동화·리츠·프로젝트금융",
+   "sourceKey": "sb:exam-realestate:493"
   },
   {
    "no": 15,
@@ -486,7 +500,8 @@
    "bookId": "exam-realestate",
    "page": 1,
    "sourceRef": "2019 감정평가사 제30회 81번",
-   "section": "01 부동산학 총론 — 부동산의 개념·특성·활동"
+   "section": "01 부동산학 총론 — 부동산의 개념·특성·활동",
+   "sourceKey": "sb:exam-realestate:16"
   },
   {
    "no": 16,
@@ -518,7 +533,8 @@
    "bookId": "exam-econ",
    "page": 1,
    "sourceRef": "2019 감정평가사 제30회 44번",
-   "section": "03. 생산자이론"
+   "section": "03. 생산자이론",
+   "sourceKey": "sb:exam-econ:146"
   },
   {
    "no": 17,
@@ -550,7 +566,8 @@
    "bookId": "exam-econ",
    "page": 1,
    "sourceRef": "2021 감정평가사 제32회 41번",
-   "section": "02. 소비자이론"
+   "section": "02. 소비자이론",
+   "sourceKey": "sb:exam-econ:94"
   },
   {
    "no": 18,
@@ -582,7 +599,8 @@
    "bookId": "exam-econ",
    "page": 1,
    "sourceRef": "2019 감정평가사 제30회 58번",
-   "section": "04. 완전경쟁·독점·과점·게임이론"
+   "section": "04. 완전경쟁·독점·과점·게임이론",
+   "sourceKey": "sb:exam-econ:233"
   },
   {
    "no": 19,
@@ -614,7 +632,8 @@
    "bookId": "exam-econ",
    "page": 1,
    "sourceRef": "2021 감정평가사 제32회 55번",
-   "section": "05. 생산요소시장·일반균형·후생·시장실패·정보경제학"
+   "section": "05. 생산요소시장·일반균형·후생·시장실패·정보경제학",
+   "sourceKey": "sb:exam-econ:323"
   },
   {
    "no": 20,
@@ -646,7 +665,8 @@
    "bookId": "exam-econ",
    "page": 1,
    "sourceRef": "2021 감정평가사 제32회 44번",
-   "section": "01. 수요·공급과 탄력성"
+   "section": "01. 수요·공급과 탄력성",
+   "sourceKey": "sb:exam-econ:23"
   },
   {
    "no": 21,
@@ -678,7 +698,8 @@
    "bookId": "exam-econ",
    "page": 1,
    "sourceRef": "2019 감정평가사 제30회 76번",
-   "section": "06. 국민소득·물가·실업"
+   "section": "06. 국민소득·물가·실업",
+   "sourceKey": "sb:exam-econ:408"
   },
   {
    "no": 22,
@@ -710,7 +731,8 @@
    "bookId": "exam-econ",
    "page": 1,
    "sourceRef": "2021 감정평가사 제32회 63번",
-   "section": "07. 화폐금융·IS-LM"
+   "section": "07. 화폐금융·IS-LM",
+   "sourceKey": "sb:exam-econ:515"
   },
   {
    "no": 23,
@@ -742,7 +764,8 @@
    "bookId": "exam-econ",
    "page": 1,
    "sourceRef": "2017 감정평가사 제28회 77번",
-   "section": "08. 총수요·총공급·인플레이션·필립스곡선"
+   "section": "08. 총수요·총공급·인플레이션·필립스곡선",
+   "sourceKey": "sb:exam-econ:567"
   },
   {
    "no": 24,
@@ -774,7 +797,8 @@
    "bookId": "exam-econ",
    "page": 1,
    "sourceRef": "2019 감정평가사 제30회 63번",
-   "section": "10. 국제무역·국제금융"
+   "section": "10. 국제무역·국제금융",
+   "sourceKey": "sb:exam-econ:663"
   },
   {
    "no": 25,
@@ -806,7 +830,8 @@
    "bookId": "exam-econ",
    "page": 1,
    "sourceRef": "2017 감정평가사 제28회 64번",
-   "section": "09. 경기변동·경제성장·학파별 비교"
+   "section": "09. 경기변동·경제성장·학파별 비교",
+   "sourceKey": "sb:exam-econ:619"
   },
   {
    "no": 26,
@@ -838,7 +863,8 @@
    "bookId": "exam-accounting",
    "page": 1,
    "sourceRef": "2019 감정평가사 제30회 47번",
-   "section": "03. 유형자산"
+   "section": "03. 유형자산",
+   "sourceKey": "sb:exam-accounting:206"
   },
   {
    "no": 27,
@@ -870,7 +896,8 @@
    "bookId": "exam-accounting",
    "page": 1,
    "sourceRef": "2019 감정평가사 제30회 55번",
-   "section": "09. 자본"
+   "section": "09. 자본",
+   "sourceKey": "sb:exam-accounting:607"
   },
   {
    "no": 28,
@@ -902,7 +929,8 @@
    "bookId": "exam-accounting",
    "page": 1,
    "sourceRef": "2021 감정평가사 제32회 50번",
-   "section": "02. 재고자산"
+   "section": "02. 재고자산",
+   "sourceKey": "sb:exam-accounting:119"
   },
   {
    "no": 29,
@@ -934,7 +962,8 @@
    "bookId": "exam-accounting",
    "page": 1,
    "sourceRef": "2019 감정평가사 제30회 69번",
-   "section": "06. 금융부채·사채"
+   "section": "06. 금융부채·사채",
+   "sourceKey": "sb:exam-accounting:428"
   },
   {
    "no": 30,
@@ -966,7 +995,8 @@
    "bookId": "exam-accounting",
    "page": 1,
    "sourceRef": "2021 감정평가사 제32회 41번",
-   "section": "01. 재무회계 개념체계·재무제표 표시"
+   "section": "01. 재무회계 개념체계·재무제표 표시",
+   "sourceKey": "sb:exam-accounting:37"
   },
   {
    "no": 31,
@@ -998,7 +1028,8 @@
    "bookId": "exam-accounting",
    "page": 1,
    "sourceRef": "2019 감정평가사 제30회 78번",
-   "section": "22. CVP·변동원가계산"
+   "section": "22. CVP·변동원가계산",
+   "sourceKey": "sb:exam-accounting:1069"
   },
   {
    "no": 32,
@@ -1030,7 +1061,8 @@
    "bookId": "exam-accounting",
    "page": 1,
    "sourceRef": "2021 감정평가사 제32회 75번",
-   "section": "16. 원가개념·원가배분(보조부문)"
+   "section": "16. 원가개념·원가배분(보조부문)",
+   "sourceKey": "sb:exam-accounting:878"
   },
   {
    "no": 33,
@@ -1062,7 +1094,8 @@
    "bookId": "exam-accounting",
    "page": 1,
    "sourceRef": "2021 감정평가사 제32회 80번",
-   "section": "24. 예산·책임회계·성과평가"
+   "section": "24. 예산·책임회계·성과평가",
+   "sourceKey": "sb:exam-accounting:1165"
   },
   {
    "no": 34,
@@ -1094,7 +1127,8 @@
    "bookId": "exam-accounting",
    "page": 1,
    "sourceRef": "2021 감정평가사 제32회 71번",
-   "section": "24. 예산·책임회계·성과평가"
+   "section": "24. 예산·책임회계·성과평가",
+   "sourceKey": "sb:exam-accounting:1164"
   },
   {
    "no": 35,
@@ -1126,7 +1160,8 @@
    "bookId": "exam-accounting",
    "page": 1,
    "sourceRef": "2019 감정평가사 제30회 76번",
-   "section": "21. 표준원가·차이분석"
+   "section": "21. 표준원가·차이분석",
+   "sourceKey": "sb:exam-accounting:1024"
   }
  ],
  "warnings": []

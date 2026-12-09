@@ -1,15 +1,15 @@
 {
  "format": "dangwonhwa-books",
  "version": 1,
- "generatedAt": "2026-12-09T21:45:00+09:00",
+ "generatedAt": "2026-12-09T23:30:00+09:00",
  "source": {
   "fileName": "dangwonhwa-note-selective-backup.json",
   "sha256": "4990fe0965703f7cfdeef55cbae40bf00e5d596e7c46222328936f5750a417b5",
   "createdAt": "2026-12-03T23:25:08.999Z",
   "appVersion": "1.6.42"
  },
- "bookCount": 59,
- "totalBytes": 55360248,
+ "bookCount": 61,
+ "totalBytes": 56248157,
  "books": [
   {
    "id": "std-minbeop-past-merged",
@@ -1068,6 +1068,37 @@
    "createdAt": "2026-12-09T21:55:00.000Z",
    "updatedAt": "2026-12-09T21:55:00.000Z",
    "sizeBytes": 145408
+  },
+  {
+   "id": "theory-realestate-park-therapy",
+   "title": "박수현 부동산학개론 합격테라피 (이론)",
+   "fileName": "200730 - 학개론(박수현) 합격테라피_이론.pdf + 부동산학개론 테라피 특강(박수현).pdf",
+   "subjectId": "realestate",
+   "pageCount": 34,
+   "questionCount": 0,
+   "withAnswer": 0,
+   "withExplanation": 0,
+   "theoryBlockCount": 204,
+   "createdAt": "2026-12-09T22:30:00.000Z",
+   "updatedAt": "2026-12-09T22:30:00.000Z",
+   "sizeBytes": 321887,
+   "shelf": "theory",
+   "pairedBookId": "bank-realestate-park-therapy"
+  },
+  {
+   "id": "bank-realestate-park-therapy",
+   "title": "박수현 부동산학개론 합격테라피 (문제)",
+   "fileName": "200730 - 학개론(박수현) 합격테라피_문제.pdf + 211021 - 학개론(박수현) 족집게문제특강 문제 인강 최종.pdf + 200608 - 학개론(박수현) 계산문제특강.pdf + 200608 - 학개론(박수현) 계산문제특강_PPT.pdf",
+   "subjectId": "realestate",
+   "pageCount": 245,
+   "questionCount": 678,
+   "withAnswer": 501,
+   "withExplanation": 183,
+   "theoryBlockCount": 0,
+   "createdAt": "2026-12-09T23:00:00.000Z",
+   "updatedAt": "2026-12-09T23:00:00.000Z",
+   "sizeBytes": 566022,
+   "pairedBookId": "theory-realestate-park-therapy"
   }
  ],
  "added": [

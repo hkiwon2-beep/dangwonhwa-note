@@ -1,11 +1,12 @@
 {
- "id": "theory-econ-basic-sd","pairedBookId": "bank-econ-basic-sd",
+ "id": "theory-econ-basic-sd",
+ "pairedBookId": "bank-econ-hangwon-sd",
  "title": "SD 경제학원론 기본서 이론 (미시 10장 + 거시 9장 + 국제 2장)",
  "fileName": "SD_경제학_기본서_표준_피클.pdf",
  "subjectId": "econ",
  "pageCount": 387,
  "createdAt": "2026-12-06T23:10:00.000Z",
- "updatedAt": "2026-12-06T19:59:38.000Z",
+ "updatedAt": "2026-12-09T12:45:00+09:00",
  "formatVersion": 1,
  "questionCount": 0,
  "withAnswer": 0,
@@ -21,7 +22,7 @@
    "id": "mic-ch01-s01",
    "sectionKey": "mic-ch01-s01",
    "unit": "mic-ch01",
-   "chapter": "CHAPTER 01 경제학의 기초",
+   "chapter": "제1편 미시경제학 · CHAPTER 01 경제학의 기초",
    "title": "CHAPTER 01 경제학의 기초",
    "lines": [
     "(4) 경제원칙",
@@ -39,13 +40,15 @@
    ],
    "page": 4,
    "pageEnd": 4,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 01"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 01",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch01-s02",
    "sectionKey": "mic-ch01-s02",
    "unit": "mic-ch01",
-   "chapter": "CHAPTER 01 경제학의 기초",
+   "chapter": "제1편 미시경제학 · CHAPTER 01 경제학의 기초",
    "title": "2. 경제활동",
    "lines": [
     "(1) 뜻",
@@ -92,13 +95,15 @@
    ],
    "page": 4,
    "pageEnd": 5,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 01"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 01",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch01-s03",
    "sectionKey": "mic-ch01-s03",
    "unit": "mic-ch01",
-   "chapter": "CHAPTER 01 경제학의 기초",
+   "chapter": "제1편 미시경제학 · CHAPTER 01 경제학의 기초",
    "title": "3. 재화의 종류",
    "lines": [
     "(1) 재화의 사용목적(용도)에 따른 분류",
@@ -134,13 +139,15 @@
    ],
    "page": 5,
    "pageEnd": 6,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 01"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 01",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch01-s04",
    "sectionKey": "mic-ch01-s04",
    "unit": "mic-ch01",
-   "chapter": "CHAPTER 01 경제학의 기초 · 제2절 경제학의 분야",
+   "chapter": "제1편 미시경제학 · CHAPTER 01 경제학의 기초 · 제2절 경제학의 분야",
    "title": "1. 미시경제학과 거시경제학",
    "lines": [
     "(1) 미시경제학(microeconomics)",
@@ -165,13 +172,15 @@
    ],
    "page": 6,
    "pageEnd": 6,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 01"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 01",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch01-s05",
    "sectionKey": "mic-ch01-s05",
    "unit": "mic-ch01",
-   "chapter": "CHAPTER 01 경제학의 기초 · 제2절 경제학의 분야",
+   "chapter": "제1편 미시경제학 · CHAPTER 01 경제학의 기초 · 제2절 경제학의 분야",
    "title": "2. 경제정책",
    "lines": [
     "경제이론을 현실의 경제문제에 적용하여 국민경제를 바람직한 방향으로 이끌기 위해 취하는 조치를 경제정",
@@ -194,13 +203,15 @@
    ],
    "page": 7,
    "pageEnd": 7,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 01"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 01",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch01-s06",
    "sectionKey": "mic-ch01-s06",
    "unit": "mic-ch01",
-   "chapter": "CHAPTER 01 경제학의 기초 · 제2절 경제학의 분야",
+   "chapter": "제1편 미시경제학 · CHAPTER 01 경제학의 기초 · 제2절 경제학의 분야",
    "title": "3. 실증경제학과 규범경제학",
    "lines": [
     "(1) 실증경제학(positive economics)",
@@ -211,13 +222,15 @@
    ],
    "page": 7,
    "pageEnd": 7,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 01"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 01",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch01-s07",
    "sectionKey": "mic-ch01-s07",
    "unit": "mic-ch01",
-   "chapter": "CHAPTER 01 경제학의 기초 · 제3절 경제학의 발달",
+   "chapter": "제1편 미시경제학 · CHAPTER 01 경제학의 기초 · 제3절 경제학의 발달",
    "title": "1. 자본주의의 성립과 고전학파 경제학",
    "lines": [
     "(1) 중상주의",
@@ -239,13 +252,15 @@
    ],
    "page": 7,
    "pageEnd": 8,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 01"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 01",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch01-s08",
    "sectionKey": "mic-ch01-s08",
    "unit": "mic-ch01",
-   "chapter": "CHAPTER 01 경제학의 기초 · 제3절 경제학의 발달",
+   "chapter": "제1편 미시경제학 · CHAPTER 01 경제학의 기초 · 제3절 경제학의 발달",
    "title": "2. 신고전학파의 등장",
    "lines": [
     "(1) 한계효용학파",
@@ -264,13 +279,15 @@
    ],
    "page": 8,
    "pageEnd": 8,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 01"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 01",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch01-s09",
    "sectionKey": "mic-ch01-s09",
    "unit": "mic-ch01",
-   "chapter": "CHAPTER 01 경제학의 기초 · 제3절 경제학의 발달",
+   "chapter": "제1편 미시경제학 · CHAPTER 01 경제학의 기초 · 제3절 경제학의 발달",
    "title": "3. 세계 대공황과 케인즈의 등장",
    "lines": [
     "(1) 세계 대공황",
@@ -285,13 +302,15 @@
    ],
    "page": 8,
    "pageEnd": 8,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 01"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 01",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch01-s10",
    "sectionKey": "mic-ch01-s10",
    "unit": "mic-ch01",
-   "chapter": "CHAPTER 01 경제학의 기초 · 제3절 경제학의 발달",
+   "chapter": "제1편 미시경제학 · CHAPTER 01 경제학의 기초 · 제3절 경제학의 발달",
    "title": "4. 경제학의 위기와 새로운 경제학의 등장",
    "lines": [
     "(1) 케인즈 경제학의 위기",
@@ -308,13 +327,15 @@
    ],
    "page": 8,
    "pageEnd": 8,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 01"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 01",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch01-s11",
    "sectionKey": "mic-ch01-s11",
    "unit": "mic-ch01",
-   "chapter": "CHAPTER 01 경제학의 기초 · 제4절 생산가능곡선",
+   "chapter": "제1편 미시경제학 · CHAPTER 01 경제학의 기초 · 제4절 생산가능곡선",
    "title": "1. 생산가능곡선의 의의",
    "lines": [
     "(1) PPC의 뜻",
@@ -330,13 +351,15 @@
    ],
    "page": 9,
    "pageEnd": 9,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 01"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 01",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch01-s12",
    "sectionKey": "mic-ch01-s12",
    "unit": "mic-ch01",
-   "chapter": "CHAPTER 01 경제학의 기초 · 제4절 생산가능곡선",
+   "chapter": "제1편 미시경제학 · CHAPTER 01 경제학의 기초 · 제4절 생산가능곡선",
    "title": "2. 생산가능곡선의 특징 가 32회 28회 27회",
    "lines": [
     "(1) 기술적 효율성",
@@ -364,13 +387,15 @@
    ],
    "page": 9,
    "pageEnd": 9,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 01"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 01",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch02-s01",
    "sectionKey": "mic-ch02-s01",
    "unit": "mic-ch02",
-   "chapter": "CHAPTER 02 수요·공급 이론",
+   "chapter": "제1편 미시경제학 · CHAPTER 02 수요·공급 이론",
    "title": "CHAPTER 02 수요·공급 이론",
    "lines": [
     "02 수요·공급 이론",
@@ -389,13 +414,15 @@
    ],
    "page": 15,
    "pageEnd": 15,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 02"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 02",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch02-s02",
    "sectionKey": "mic-ch02-s02",
    "unit": "mic-ch02",
-   "chapter": "CHAPTER 02 수요·공급 이론 · 제1절 수요",
+   "chapter": "제1편 미시경제학 · CHAPTER 02 수요·공급 이론 · 제1절 수요",
    "title": "1. 수요의 개념과 결정요인",
    "lines": [
     "(1) 수요의 개념",
@@ -434,13 +461,15 @@
    ],
    "page": 15,
    "pageEnd": 16,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 02"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 02",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch02-s03",
    "sectionKey": "mic-ch02-s03",
    "unit": "mic-ch02",
-   "chapter": "CHAPTER 02 수요·공급 이론 · 제1절 수요",
+   "chapter": "제1편 미시경제학 · CHAPTER 02 수요·공급 이론 · 제1절 수요",
    "title": "2. 수요함수와 수요곡선",
    "lines": [
     "(1) 수요함수(demand function)",
@@ -481,13 +510,15 @@
    ],
    "page": 16,
    "pageEnd": 17,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 02"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 02",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch02-s04",
    "sectionKey": "mic-ch02-s04",
    "unit": "mic-ch02",
-   "chapter": "CHAPTER 02 수요·공급 이론 · 제1절 수요",
+   "chapter": "제1편 미시경제학 · CHAPTER 02 수요·공급 이론 · 제1절 수요",
    "title": "3. 수요의 변화와 수요량의 변화",
    "lines": [
     "(1) 수요의 변화가 32회",
@@ -521,13 +552,15 @@
    ],
    "page": 17,
    "pageEnd": 17,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 02"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 02",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch02-s05",
    "sectionKey": "mic-ch02-s05",
    "unit": "mic-ch02",
-   "chapter": "CHAPTER 02 수요·공급 이론 · 제1절 수요",
+   "chapter": "제1편 미시경제학 · CHAPTER 02 수요·공급 이론 · 제1절 수요",
    "title": "4. 수요의 가격탄력성(elasticity)",
    "lines": [
     "(1) 탄력성의 뜻",
@@ -607,13 +640,15 @@
    ],
    "page": 17,
    "pageEnd": 18,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 02"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 02",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch02-s06",
    "sectionKey": "mic-ch02-s06",
    "unit": "mic-ch02",
-   "chapter": "CHAPTER 02 수요·공급 이론 · 제1절 수요",
+   "chapter": "제1편 미시경제학 · CHAPTER 02 수요·공급 이론 · 제1절 수요",
    "title": "5. 수요의 소득탄력성과 교차탄력성",
    "lines": [
     "\"",
@@ -644,13 +679,15 @@
    ],
    "page": 19,
    "pageEnd": 20,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 02"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 02",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch02-s07",
    "sectionKey": "mic-ch02-s07",
    "unit": "mic-ch02",
-   "chapter": "CHAPTER 02 수요·공급 이론 · 제2절 공급",
+   "chapter": "제1편 미시경제학 · CHAPTER 02 수요·공급 이론 · 제2절 공급",
    "title": "1. 공급의 개념과 결정요인",
    "lines": [
     "(1) 공급의 개념",
@@ -675,13 +712,15 @@
    ],
    "page": 20,
    "pageEnd": 20,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 02"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 02",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch02-s08",
    "sectionKey": "mic-ch02-s08",
    "unit": "mic-ch02",
-   "chapter": "CHAPTER 02 수요·공급 이론 · 제2절 공급",
+   "chapter": "제1편 미시경제학 · CHAPTER 02 수요·공급 이론 · 제2절 공급",
    "title": "2. 공급함수와 공급곡선",
    "lines": [
     "(1) 공급함수",
@@ -707,13 +746,15 @@
    ],
    "page": 20,
    "pageEnd": 20,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 02"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 02",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch02-s09",
    "sectionKey": "mic-ch02-s09",
    "unit": "mic-ch02",
-   "chapter": "CHAPTER 02 수요·공급 이론 · 제2절 공급",
+   "chapter": "제1편 미시경제학 · CHAPTER 02 수요·공급 이론 · 제2절 공급",
    "title": "3. 공급의 변화와 공급량의 변화",
    "lines": [
     "(1) 공급의 변화",
@@ -741,13 +782,15 @@
    ],
    "page": 21,
    "pageEnd": 21,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 02"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 02",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch02-s10",
    "sectionKey": "mic-ch02-s10",
    "unit": "mic-ch02",
-   "chapter": "CHAPTER 02 수요·공급 이론 · 제2절 공급",
+   "chapter": "제1편 미시경제학 · CHAPTER 02 수요·공급 이론 · 제2절 공급",
    "title": "4. 공급의 탄력성",
    "lines": [
     "(1) 뜻",
@@ -827,13 +870,15 @@
    ],
    "page": 21,
    "pageEnd": 22,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 02"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 02",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch02-s11",
    "sectionKey": "mic-ch02-s11",
    "unit": "mic-ch02",
-   "chapter": "CHAPTER 02 수요·공급 이론 · 제3절 가격의 결정",
+   "chapter": "제1편 미시경제학 · CHAPTER 02 수요·공급 이론 · 제3절 가격의 결정",
    "title": "1. 균형가격의 결정과 변동",
    "lines": [
     "(1) 균형가격의 결정 기준 33회",
@@ -890,13 +935,15 @@
    ],
    "page": 23,
    "pageEnd": 24,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 02"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 02",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch02-s12",
    "sectionKey": "mic-ch02-s12",
    "unit": "mic-ch02",
-   "chapter": "CHAPTER 02 수요·공급 이론 · 제3절 가격의 결정",
+   "chapter": "제1편 미시경제학 · CHAPTER 02 수요·공급 이론 · 제3절 가격의 결정",
    "title": "2. 소비자잉여와 생산자잉여",
    "lines": [
     "(1) 소비자잉여의 뜻 가 34회. 33회. 30회. 28회 27회",
@@ -937,13 +984,20 @@
    ],
    "page": 24,
    "pageEnd": 25,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 02"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 02",
+   "images": [
+    "images/econ-sdth-mic-ch02-s12-0.jpg"
+   ],
+   "image": "images/econ-sdth-mic-ch02-s12-0.jpg",
+   "imageCaption": "(1) 소비자잉여의 뜻 가 34회. 33회. 30회. ",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch02-s13",
    "sectionKey": "mic-ch02-s13",
    "unit": "mic-ch02",
-   "chapter": "CHAPTER 02 수요·공급 이론 · 제4절 수요·공급이론의 적용",
+   "chapter": "제1편 미시경제학 · CHAPTER 02 수요·공급 이론 · 제4절 수요·공급이론의 적용",
    "title": "1. 가격 및 임금의 통제(가격정책)",
    "lines": [
     "(1) 최고가격제(상한가격제) [기출] 26회·25회",
@@ -1009,13 +1063,15 @@
    ],
    "page": 25,
    "pageEnd": 26,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 02"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 02",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch02-s14",
    "sectionKey": "mic-ch02-s14",
    "unit": "mic-ch02",
-   "chapter": "CHAPTER 02 수요·공급 이론 · 제4절 수요·공급이론의 적용",
+   "chapter": "제1편 미시경제학 · CHAPTER 02 수요·공급 이론 · 제4절 수요·공급이론의 적용",
    "title": "2. 조세부담의 귀착",
    "lines": [
     "(1) 의의",
@@ -1056,13 +1112,15 @@
    ],
    "page": 26,
    "pageEnd": 27,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 02"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 02",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch03-s01",
    "sectionKey": "mic-ch03-s01",
    "unit": "mic-ch03",
-   "chapter": "CHAPTER 03 소비자선택이론",
+   "chapter": "제1편 미시경제학 · CHAPTER 03 소비자선택이론",
    "title": "CHAPTER 03 소비자선택이론",
    "lines": [
     "03 소비자선택이론",
@@ -1080,13 +1138,15 @@
    ],
    "page": 43,
    "pageEnd": 43,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 03"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 03",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch03-s02",
    "sectionKey": "mic-ch03-s02",
    "unit": "mic-ch03",
-   "chapter": "CHAPTER 03 소비자선택이론 · 제1절 한계효용이론(기수적 효용이론)",
+   "chapter": "제1편 미시경제학 · CHAPTER 03 소비자선택이론 · 제1절 한계효용이론(기수적 효용이론)",
    "title": "1. 소비자선택의 의의와 접근방법",
    "lines": [
     "(1) 소비자선택이론의 의의",
@@ -1113,13 +1173,15 @@
    ],
    "page": 43,
    "pageEnd": 43,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 03"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 03",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch03-s03",
    "sectionKey": "mic-ch03-s03",
    "unit": "mic-ch03",
-   "chapter": "CHAPTER 03 소비자선택이론 · 제1절 한계효용이론(기수적 효용이론)",
+   "chapter": "제1편 미시경제학 · CHAPTER 03 소비자선택이론 · 제1절 한계효용이론(기수적 효용이론)",
    "title": "2. 총효용과 한계효용",
    "lines": [
     "(1) 총효용",
@@ -1151,13 +1213,15 @@
    ],
    "page": 44,
    "pageEnd": 44,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 03"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 03",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch03-s04",
    "sectionKey": "mic-ch03-s04",
    "unit": "mic-ch03",
-   "chapter": "CHAPTER 03 소비자선택이론 · 제1절 한계효용이론(기수적 효용이론)",
+   "chapter": "제1편 미시경제학 · CHAPTER 03 소비자선택이론 · 제1절 한계효용이론(기수적 효용이론)",
    "title": "3. 효용극대화와 그 조건",
    "lines": [
     "(1) 한계효용 균등의 법칙 기 27회",
@@ -1182,13 +1246,15 @@
    ],
    "page": 44,
    "pageEnd": 45,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 03"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 03",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch03-s05",
    "sectionKey": "mic-ch03-s05",
    "unit": "mic-ch03",
-   "chapter": "CHAPTER 03 소비자선택이론 · 제1절 한계효용이론(기수적 효용이론)",
+   "chapter": "제1편 미시경제학 · CHAPTER 03 소비자선택이론 · 제1절 한계효용이론(기수적 효용이론)",
    "title": "4. 가치의 역설(스미스의 역설)",
    "lines": [
     "(1) 가치의 역설",
@@ -1208,13 +1274,15 @@
    ],
    "page": 45,
    "pageEnd": 45,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 03"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 03",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch03-s06",
    "sectionKey": "mic-ch03-s06",
    "unit": "mic-ch03",
-   "chapter": "CHAPTER 03 소비자선택이론 · 제1절 한계효용이론(기수적 효용이론)",
+   "chapter": "제1편 미시경제학 · CHAPTER 03 소비자선택이론 · 제1절 한계효용이론(기수적 효용이론)",
    "title": "5. 한계효용이론의 평가",
    "lines": [
     "(1) 비현실적인 가정",
@@ -1230,13 +1298,15 @@
    ],
    "page": 45,
    "pageEnd": 46,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 03"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 03",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch03-s07",
    "sectionKey": "mic-ch03-s07",
    "unit": "mic-ch03",
-   "chapter": "CHAPTER 03 소비자선택이론 · 제2절 무차별곡선 이론",
+   "chapter": "제1편 미시경제학 · CHAPTER 03 소비자선택이론 · 제2절 무차별곡선 이론",
    "title": "1. 선호서열과 선호서열의 공리",
    "lines": [
     "(1) 선호서열",
@@ -1281,13 +1351,15 @@
    ],
    "page": 46,
    "pageEnd": 47,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 03"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 03",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch03-s08",
    "sectionKey": "mic-ch03-s08",
    "unit": "mic-ch03",
-   "chapter": "CHAPTER 03 소비자선택이론 · 제2절 무차별곡선 이론",
+   "chapter": "제1편 미시경제학 · CHAPTER 03 소비자선택이론 · 제2절 무차별곡선 이론",
    "title": "2. 무차별곡선의 개념과 특성 기술 34회 · 32회",
    "lines": [
     "(1) 무차별곡선의 뜻",
@@ -1364,13 +1436,15 @@
    ],
    "page": 47,
    "pageEnd": 48,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 03"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 03",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch03-s09",
    "sectionKey": "mic-ch03-s09",
    "unit": "mic-ch03",
-   "chapter": "CHAPTER 03 소비자선택이론 · 제2절 무차별곡선 이론",
+   "chapter": "제1편 미시경제학 · CHAPTER 03 소비자선택이론 · 제2절 무차별곡선 이론",
    "title": "3. 예산선의 의의와 특성",
    "lines": [
     "(1) 예산선의 뜻 기준 28회",
@@ -1411,13 +1485,15 @@
    ],
    "page": 49,
    "pageEnd": 49,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 03"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 03",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch03-s10",
    "sectionKey": "mic-ch03-s10",
    "unit": "mic-ch03",
-   "chapter": "CHAPTER 03 소비자선택이론 · 제2절 무차별곡선 이론",
+   "chapter": "제1편 미시경제학 · CHAPTER 03 소비자선택이론 · 제2절 무차별곡선 이론",
    "title": "4. 소비자 균형점: 합리적 소비",
    "lines": [
     "(1) 소비자 균형점의 의의와 조건 기타 34회 · 33회 31회 30회 29회 28회 27회",
@@ -1578,26 +1654,30 @@
    ],
    "page": 50,
    "pageEnd": 52,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 03"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 03",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch03-s11",
    "sectionKey": "mic-ch03-s11",
    "unit": "mic-ch03",
-   "chapter": "CHAPTER 03 소비자선택이론 · 제3절",
+   "chapter": "제1편 미시경제학 · CHAPTER 03 소비자선택이론 · 제3절",
    "title": "제3절",
    "lines": [
     "현시선호이론(theory of revealed preference)"
    ],
    "page": 53,
    "pageEnd": 53,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 03"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 03",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch03-s12",
    "sectionKey": "mic-ch03-s12",
    "unit": "mic-ch03",
-   "chapter": "CHAPTER 03 소비자선택이론 · 제3절",
+   "chapter": "제1편 미시경제학 · CHAPTER 03 소비자선택이론 · 제3절",
    "title": "1. 현시선호의 의의",
    "lines": [
     "(1) 의의",
@@ -1620,13 +1700,20 @@
    ],
    "page": 53,
    "pageEnd": 54,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 03"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 03",
+   "images": [
+    "images/econ-sdth-mic-ch03-s12-0.jpg"
+   ],
+   "image": "images/econ-sdth-mic-ch03-s12-0.jpg",
+   "imageCaption": "(1) 의의",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch03-s13",
    "sectionKey": "mic-ch03-s13",
    "unit": "mic-ch03",
-   "chapter": "CHAPTER 03 소비자선택이론 · 제3절",
+   "chapter": "제1편 미시경제학 · CHAPTER 03 소비자선택이론 · 제3절",
    "title": "2. 기본 가정",
    "lines": [
     "(1) 현시선호의 약공리(weak axiom)",
@@ -1643,13 +1730,15 @@
    ],
    "page": 54,
    "pageEnd": 54,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 03"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 03",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch03-s14",
    "sectionKey": "mic-ch03-s14",
    "unit": "mic-ch03",
-   "chapter": "CHAPTER 03 소비자선택이론 · 제4절 소비자 간의 상호영향이 주는 효과 : 네트워크 효과",
+   "chapter": "제1편 미시경제학 · CHAPTER 03 소비자선택이론 · 제4절 소비자 간의 상호영향이 주는 효과 : 네트워크 효과",
    "title": "1. 네트워크 효과의 의의",
    "lines": [
     "(1) 라이벤스타인(H. Leibenstein)은 수요를 전통적인 소비자이론에서 다루는 수요인 기능적 수요와 전통적인 소비자 선택원리를 벗어나는 비기능적 수요(nonfunctional demand)로 구분하였다. 여기서 비기능적 수요",
@@ -1659,13 +1748,15 @@
    ],
    "page": 54,
    "pageEnd": 54,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 03"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 03",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch03-s15",
    "sectionKey": "mic-ch03-s15",
    "unit": "mic-ch03",
-   "chapter": "CHAPTER 03 소비자선택이론 · 제4절 소비자 간의 상호영향이 주는 효과 : 네트워크 효과",
+   "chapter": "제1편 미시경제학 · CHAPTER 03 소비자선택이론 · 제4절 소비자 간의 상호영향이 주는 효과 : 네트워크 효과",
    "title": "2. 밴드웨건효과(bandwagon effect) 기준 34회",
    "lines": [
     "(1) 많은 소비자들이 소비하는 재화를 보고 질이 좋은 재화일 것이라고 생각하고 따라서 구입하는 현상으로,",
@@ -1677,13 +1768,15 @@
    ],
    "page": 54,
    "pageEnd": 54,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 03"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 03",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch03-s16",
    "sectionKey": "mic-ch03-s16",
    "unit": "mic-ch03",
-   "chapter": "CHAPTER 03 소비자선택이론 · 제4절 소비자 간의 상호영향이 주는 효과 : 네트워크 효과",
+   "chapter": "제1편 미시경제학 · CHAPTER 03 소비자선택이론 · 제4절 소비자 간의 상호영향이 주는 효과 : 네트워크 효과",
    "title": "3. 속물효과(snob effect)",
    "lines": [
     "(1) 다른 사람과 다르다는 점을 과시하기 위해 다른 사람이 많이 구입하는 재화를 구입하지 않는(구입량을 줄이",
@@ -1692,13 +1785,15 @@
    ],
    "page": 54,
    "pageEnd": 54,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 03"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 03",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch03-s17",
    "sectionKey": "mic-ch03-s17",
    "unit": "mic-ch03",
-   "chapter": "CHAPTER 03 소비자선택이론 · 제4절 소비자 간의 상호영향이 주는 효과 : 네트워크 효과",
+   "chapter": "제1편 미시경제학 · CHAPTER 03 소비자선택이론 · 제4절 소비자 간의 상호영향이 주는 효과 : 네트워크 효과",
    "title": "4. 과시효과(Veblen effect)",
    "lines": [
     "(1) 상류층 소비자들이 자신의 부를 과시하거나 허영심을 채우기 위해 어떤 재화의 가격이 상승함에도 그 상품의",
@@ -1708,13 +1803,15 @@
    ],
    "page": 54,
    "pageEnd": 55,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 03"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 03",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch04-s01",
    "sectionKey": "mic-ch04-s01",
    "unit": "mic-ch04",
-   "chapter": "CHAPTER 04 생산과 생산함수, 생산비",
+   "chapter": "제1편 미시경제학 · CHAPTER 04 생산과 생산함수, 생산비",
    "title": "CHAPTER 04 생산과 생산함수, 생산비",
    "lines": [
     "제1편 미시경제학",
@@ -1729,13 +1826,15 @@
    ],
    "page": 72,
    "pageEnd": 72,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 04"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 04",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch04-s02",
    "sectionKey": "mic-ch04-s02",
    "unit": "mic-ch04",
-   "chapter": "CHAPTER 04 생산과 생산함수, 생산비 · 제1절 생산과 생산함수",
+   "chapter": "제1편 미시경제학 · CHAPTER 04 생산과 생산함수, 생산비 · 제1절 생산과 생산함수",
    "title": "1. 생산의 의의",
    "lines": [
     "(1) 생산의 뜻",
@@ -1750,13 +1849,15 @@
    ],
    "page": 72,
    "pageEnd": 72,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 04"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 04",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch04-s03",
    "sectionKey": "mic-ch04-s03",
    "unit": "mic-ch04",
-   "chapter": "CHAPTER 04 생산과 생산함수, 생산비 · 제1절 생산과 생산함수",
+   "chapter": "제1편 미시경제학 · CHAPTER 04 생산과 생산함수, 생산비 · 제1절 생산과 생산함수",
    "title": "2. 생산함수와 생산방법",
    "lines": [
     "(1) 생산함수의 뜻",
@@ -1775,13 +1876,15 @@
    ],
    "page": 72,
    "pageEnd": 72,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 04"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 04",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch04-s04",
    "sectionKey": "mic-ch04-s04",
    "unit": "mic-ch04",
-   "chapter": "CHAPTER 04 생산과 생산함수, 생산비 · 제2절 특수한 생산함수가 31회 30회 - 29회 28회 27회",
+   "chapter": "제1편 미시경제학 · CHAPTER 04 생산과 생산함수, 생산비 · 제2절 특수한 생산함수가 31회 30회 - 29회 28회 27회",
    "title": "1. 규모에 대한 수익",
    "lines": [
     "(1) 규모에 대한 수익의 뜻",
@@ -1804,13 +1907,15 @@
    ],
    "page": 72,
    "pageEnd": 73,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 04"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 04",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch04-s05",
    "sectionKey": "mic-ch04-s05",
    "unit": "mic-ch04",
-   "chapter": "CHAPTER 04 생산과 생산함수, 생산비 · 제2절 특수한 생산함수가 31회 30회 - 29회 28회 27회",
+   "chapter": "제1편 미시경제학 · CHAPTER 04 생산과 생산함수, 생산비 · 제2절 특수한 생산함수가 31회 30회 - 29회 28회 27회",
    "title": "2. 동차 생산함수(homogeneous production function)",
    "lines": [
     "(1) 의미",
@@ -1833,13 +1938,15 @@
    ],
    "page": 73,
    "pageEnd": 73,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 04"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 04",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch04-s06",
    "sectionKey": "mic-ch04-s06",
    "unit": "mic-ch04",
-   "chapter": "CHAPTER 04 생산과 생산함수, 생산비 · 제2절 특수한 생산함수가 31회 30회 - 29회 28회 27회",
+   "chapter": "제1편 미시경제학 · CHAPTER 04 생산과 생산함수, 생산비 · 제2절 특수한 생산함수가 31회 30회 - 29회 28회 27회",
    "title": "3. 생산요소의 완전보완관계, 완전대체관계 33회.31회 29회 28회 27회",
    "lines": [
     "(1) 생산요소 간의 완전보완관계",
@@ -1860,13 +1967,15 @@
    ],
    "page": 73,
    "pageEnd": 73,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 04"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 04",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch04-s07",
    "sectionKey": "mic-ch04-s07",
    "unit": "mic-ch04",
-   "chapter": "CHAPTER 04 생산과 생산함수, 생산비 · 제2절 특수한 생산함수가 31회 30회 - 29회 28회 27회",
+   "chapter": "제1편 미시경제학 · CHAPTER 04 생산과 생산함수, 생산비 · 제2절 특수한 생산함수가 31회 30회 - 29회 28회 27회",
    "title": "4. 콥-더글러스(Cobb-Douglas) 생산함수 31회 • 30회 29회 28회 27회",
    "lines": [
     "(1) 의의",
@@ -1892,26 +2001,30 @@
    ],
    "page": 73,
    "pageEnd": 74,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 04"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 04",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch04-s08",
    "sectionKey": "mic-ch04-s08",
    "unit": "mic-ch04",
-   "chapter": "CHAPTER 04 생산과 생산함수, 생산비 · 제2절 특수한 생산함수가 31회 30회 - 29회 28회 27회",
+   "chapter": "제1편 미시경제학 · CHAPTER 04 생산과 생산함수, 생산비 · 제2절 특수한 생산함수가 31회 30회 - 29회 28회 27회",
    "title": "1. Q=f(L, K)가 차 동차함수이면 If+Kfx=kf(L, K)가 성립한다. 여기서 은 생산함수를 노동으로 미분한 값,",
    "lines": [
     "즉 노동의 한계생산이고는 자본의 한계생산이다."
    ],
    "page": 74,
    "pageEnd": 74,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 04"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 04",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch04-s09",
    "sectionKey": "mic-ch04-s09",
    "unit": "mic-ch04",
-   "chapter": "CHAPTER 04 생산과 생산함수, 생산비 · 제2절 특수한 생산함수가 31회 30회 - 29회 28회 27회",
+   "chapter": "제1편 미시경제학 · CHAPTER 04 생산과 생산함수, 생산비 · 제2절 특수한 생산함수가 31회 30회 - 29회 28회 27회",
    "title": "2. 따라서 f가 1차 동차함수이면 LS+Kfx=f(LK)=Q이고, 각 생산요소의 보수가 그들의 한계생산물ff에 의해",
    "lines": [
     "결정되면 총생산량은 생산요소의 총보수와 동일하다. 여기서 LJ 은 노동에 지급된 총보수, KJ는 자본에 지급된 총보수를",
@@ -1920,13 +2033,15 @@
    ],
    "page": 74,
    "pageEnd": 74,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 04"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 04",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch04-s10",
    "sectionKey": "mic-ch04-s10",
    "unit": "mic-ch04",
-   "chapter": "CHAPTER 04 생산과 생산함수, 생산비 · 제2절 특수한 생산함수가 31회 30회 - 29회 28회 27회",
+   "chapter": "제1편 미시경제학 · CHAPTER 04 생산과 생산함수, 생산비 · 제2절 특수한 생산함수가 31회 30회 - 29회 28회 27회",
    "title": "5. 생산요소의 대체탄력성기 29회",
    "lines": [
     "(1) 생산요소의 대체탄력성의 의미",
@@ -1958,13 +2073,15 @@
    ],
    "page": 74,
    "pageEnd": 74,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 04"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 04",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch04-s11",
    "sectionKey": "mic-ch04-s11",
    "unit": "mic-ch04",
-   "chapter": "CHAPTER 04 생산과 생산함수, 생산비 · 제3절 단기와 장기 생산함수",
+   "chapter": "제1편 미시경제학 · CHAPTER 04 생산과 생산함수, 생산비 · 제3절 단기와 장기 생산함수",
    "title": "1. 단기 생산함수",
    "lines": [
     "(1) 의의",
@@ -2023,13 +2140,15 @@
    ],
    "page": 74,
    "pageEnd": 75,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 04"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 04",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch04-s12",
    "sectionKey": "mic-ch04-s12",
    "unit": "mic-ch04",
-   "chapter": "CHAPTER 04 생산과 생산함수, 생산비 · 제3절 단기와 장기 생산함수",
+   "chapter": "제1편 미시경제학 · CHAPTER 04 생산과 생산함수, 생산비 · 제3절 단기와 장기 생산함수",
    "title": "2. 장기 생산함수",
    "lines": [
     "(1) 장기 생산함수의 의의가 32회",
@@ -2048,13 +2167,15 @@
    ],
    "page": 76,
    "pageEnd": 76,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 04"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 04",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch04-s13",
    "sectionKey": "mic-ch04-s13",
    "unit": "mic-ch04",
-   "chapter": "CHAPTER 04 생산과 생산함수, 생산비 · 제4절 생산자의 균형",
+   "chapter": "제1편 미시경제학 · CHAPTER 04 생산과 생산함수, 생산비 · 제4절 생산자의 균형",
    "title": "1. 생산자 균형의 의의",
    "lines": [
     "생산자의 균형은 합리적 생산, 즉 생산요소의 최적결합방법을 등량곡선과 등비용선을 이용하여 설명한다.",
@@ -2063,13 +2184,15 @@
    ],
    "page": 76,
    "pageEnd": 76,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 04"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 04",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch04-s14",
    "sectionKey": "mic-ch04-s14",
    "unit": "mic-ch04",
-   "chapter": "CHAPTER 04 생산과 생산함수, 생산비 · 제4절 생산자의 균형",
+   "chapter": "제1편 미시경제학 · CHAPTER 04 생산과 생산함수, 생산비 · 제4절 생산자의 균형",
    "title": "2. 등량곡선",
    "lines": [
     "(1) 등량곡선의 의미",
@@ -2117,13 +2240,20 @@
    ],
    "page": 76,
    "pageEnd": 77,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 04"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 04",
+   "images": [
+    "images/econ-sdth-mic-ch04-s14-0.jpg"
+   ],
+   "image": "images/econ-sdth-mic-ch04-s14-0.jpg",
+   "imageCaption": "(1) 등량곡선의 의미",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch04-s15",
    "sectionKey": "mic-ch04-s15",
    "unit": "mic-ch04",
-   "chapter": "CHAPTER 04 생산과 생산함수, 생산비 · 제4절 생산자의 균형",
+   "chapter": "제1편 미시경제학 · CHAPTER 04 생산과 생산함수, 생산비 · 제4절 생산자의 균형",
    "title": "3. 등비용선",
    "lines": [
     "(1) 등비용선의 의미가 29회 - 27회 26회",
@@ -2144,13 +2274,15 @@
    ],
    "page": 77,
    "pageEnd": 78,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 04"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 04",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch04-s16",
    "sectionKey": "mic-ch04-s16",
    "unit": "mic-ch04",
-   "chapter": "CHAPTER 04 생산과 생산함수, 생산비 · 제4절 생산자의 균형",
+   "chapter": "제1편 미시경제학 · CHAPTER 04 생산과 생산함수, 생산비 · 제4절 생산자의 균형",
    "title": "4. 생산자 균형의 결정",
    "lines": [
     "(1) 생산요소의 최적결합",
@@ -2178,13 +2310,15 @@
    ],
    "page": 78,
    "pageEnd": 78,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 04"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 04",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch04-s17",
    "sectionKey": "mic-ch04-s17",
    "unit": "mic-ch04",
-   "chapter": "CHAPTER 04 생산과 생산함수, 생산비 · 제4절 생산자의 균형",
+   "chapter": "제1편 미시경제학 · CHAPTER 04 생산과 생산함수, 생산비 · 제4절 생산자의 균형",
    "title": "5. 생산자 균형점의 이동",
    "lines": [
     "(1) 확장경로",
@@ -2228,13 +2362,20 @@
    ],
    "page": 79,
    "pageEnd": 80,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 04"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 04",
+   "images": [
+    "images/econ-sdth-mic-ch04-s17-0.jpg"
+   ],
+   "image": "images/econ-sdth-mic-ch04-s17-0.jpg",
+   "imageCaption": "(1) 확장경로",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch04-s18",
    "sectionKey": "mic-ch04-s18",
    "unit": "mic-ch04",
-   "chapter": "CHAPTER 04 생산과 생산함수, 생산비 · 제4절 생산자의 균형",
+   "chapter": "제1편 미시경제학 · CHAPTER 04 생산과 생산함수, 생산비 · 제4절 생산자의 균형",
    "title": "6. 기술진보와 생산자 균형점의 이동",
    "lines": [
     "(1) 기술진보의 개념",
@@ -2258,13 +2399,15 @@
    ],
    "page": 80,
    "pageEnd": 80,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 04"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 04",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch04-s19",
    "sectionKey": "mic-ch04-s19",
    "unit": "mic-ch04",
-   "chapter": "CHAPTER 04 생산과 생산함수, 생산비 · 제5절 단기비용함수",
+   "chapter": "제1편 미시경제학 · CHAPTER 04 생산과 생산함수, 생산비 · 제5절 단기비용함수",
    "title": "1. 생산비, 기회비용, 매몰비용",
    "lines": [
     "(1) 생산비의 의의",
@@ -2306,13 +2449,15 @@
    ],
    "page": 80,
    "pageEnd": 81,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 04"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 04",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch04-s20",
    "sectionKey": "mic-ch04-s20",
    "unit": "mic-ch04",
-   "chapter": "CHAPTER 04 생산과 생산함수, 생산비 · 제5절 단기비용함수",
+   "chapter": "제1편 미시경제학 · CHAPTER 04 생산과 생산함수, 생산비 · 제5절 단기비용함수",
    "title": "2. 단기 비용함수가 31회 - 30회 29회 28회 27회",
    "lines": [
     "(1) 기간과 기업의 의사결정: 단기와 장기",
@@ -2364,13 +2509,15 @@
    ],
    "page": 81,
    "pageEnd": 82,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 04"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 04",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch04-s21",
    "sectionKey": "mic-ch04-s21",
    "unit": "mic-ch04",
-   "chapter": "CHAPTER 04 생산과 생산함수, 생산비 · 제6절 장기비용함수",
+   "chapter": "제1편 미시경제학 · CHAPTER 04 생산과 생산함수, 생산비 · 제6절 장기비용함수",
    "title": "1. 장기비용함수의 의미가 31회 30회 29회 28회",
    "lines": [
     "(1) 장기비용함수",
@@ -2392,13 +2539,15 @@
    ],
    "page": 82,
    "pageEnd": 83,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 04"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 04",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch04-s22",
    "sectionKey": "mic-ch04-s22",
    "unit": "mic-ch04",
-   "chapter": "CHAPTER 04 생산과 생산함수, 생산비 · 제6절 장기비용함수",
+   "chapter": "제1편 미시경제학 · CHAPTER 04 생산과 생산함수, 생산비 · 제6절 장기비용함수",
    "title": "2. 장기평균비용 곡선의 형태",
    "lines": [
     "(1) 규모에 대한 수익 증가",
@@ -2420,13 +2569,15 @@
    ],
    "page": 83,
    "pageEnd": 83,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 04"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 04",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch05-s01",
    "sectionKey": "mic-ch05-s01",
    "unit": "mic-ch05",
-   "chapter": "CHAPTER 05 완전경쟁시장",
+   "chapter": "제1편 미시경제학 · CHAPTER 05 완전경쟁시장",
    "title": "CHAPTER 05 완전경쟁시장",
    "lines": [
     "05 완전경쟁시장",
@@ -2441,13 +2592,15 @@
    ],
    "page": 99,
    "pageEnd": 99,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 05"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 05",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch05-s02",
    "sectionKey": "mic-ch05-s02",
    "unit": "mic-ch05",
-   "chapter": "CHAPTER 05 완전경쟁시장 · 제1절 완전경쟁시장의 가격과 산출량",
+   "chapter": "제1편 미시경제학 · CHAPTER 05 완전경쟁시장 · 제1절 완전경쟁시장의 가격과 산출량",
    "title": "1. 완전경쟁 시장의 조건",
    "lines": [
     "(1) 완전경쟁시장의 조건",
@@ -2477,13 +2630,15 @@
    ],
    "page": 99,
    "pageEnd": 99,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 05"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 05",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch05-s03",
    "sectionKey": "mic-ch05-s03",
    "unit": "mic-ch05",
-   "chapter": "CHAPTER 05 완전경쟁시장 · 제1절 완전경쟁시장의 가격과 산출량",
+   "chapter": "제1편 미시경제학 · CHAPTER 05 완전경쟁시장 · 제1절 완전경쟁시장의 가격과 산출량",
    "title": "2. 완전경쟁 기업의 단기균형 기술 33회 • 30회 • 28회 - 26회 . 25회",
    "lines": [
     "(1) 이윤극대화 조건",
@@ -2531,13 +2686,15 @@
    ],
    "page": 99,
    "pageEnd": 100,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 05"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 05",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch05-s04",
    "sectionKey": "mic-ch05-s04",
    "unit": "mic-ch05",
-   "chapter": "CHAPTER 05 완전경쟁시장 · 제1절 완전경쟁시장의 가격과 산출량",
+   "chapter": "제1편 미시경제학 · CHAPTER 05 완전경쟁시장 · 제1절 완전경쟁시장의 가격과 산출량",
    "title": "3. 완전경쟁 시장의 장기균형 가 34회 • 29회 . 28회-26회",
    "lines": [
     "(1) 단기에서 장기로",
@@ -2557,13 +2714,15 @@
    ],
    "page": 101,
    "pageEnd": 101,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 05"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 05",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch06-s01",
    "sectionKey": "mic-ch06-s01",
    "unit": "mic-ch06",
-   "chapter": "CHAPTER 06 독점시장",
+   "chapter": "제1편 미시경제학 · CHAPTER 06 독점시장",
    "title": "CHAPTER 06 독점시장",
    "lines": [
     "06 독점시장",
@@ -2576,13 +2735,15 @@
    ],
    "page": 109,
    "pageEnd": 109,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 06"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 06",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch06-s02",
    "sectionKey": "mic-ch06-s02",
    "unit": "mic-ch06",
-   "chapter": "CHAPTER 06 독점시장 · 제1절 독점의 유형과 발생원인",
+   "chapter": "제1편 미시경제학 · CHAPTER 06 독점시장 · 제1절 독점의 유형과 발생원인",
    "title": "1. 독점의 의미와 유형",
    "lines": [
     "(1) 독점의 뜻",
@@ -2596,13 +2757,15 @@
    ],
    "page": 109,
    "pageEnd": 109,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 06"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 06",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch06-s03",
    "sectionKey": "mic-ch06-s03",
    "unit": "mic-ch06",
-   "chapter": "CHAPTER 06 독점시장 · 제1절 독점의 유형과 발생원인",
+   "chapter": "제1편 미시경제학 · CHAPTER 06 독점시장 · 제1절 독점의 유형과 발생원인",
    "title": "2. 독점의 발생원인",
    "lines": [
     "(1) 원료 공급을 독점하는 경우",
@@ -2623,13 +2786,15 @@
    ],
    "page": 109,
    "pageEnd": 109,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 06"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 06",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch06-s04",
    "sectionKey": "mic-ch06-s04",
    "unit": "mic-ch06",
-   "chapter": "CHAPTER 06 독점시장 · 제2절 독점기업의 가격과 산출량",
+   "chapter": "제1편 미시경제학 · CHAPTER 06 독점시장 · 제2절 독점기업의 가격과 산출량",
    "title": "1. 독점기업의 수요곡선과 공급곡선",
    "lines": [
     "(1) 독점기업의 수요곡선 기출 31회 30회 29회 28회",
@@ -2676,13 +2841,15 @@
    ],
    "page": 110,
    "pageEnd": 110,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 06"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 06",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch06-s05",
    "sectionKey": "mic-ch06-s05",
    "unit": "mic-ch06",
-   "chapter": "CHAPTER 06 독점시장 · 제2절 독점기업의 가격과 산출량",
+   "chapter": "제1편 미시경제학 · CHAPTER 06 독점시장 · 제2절 독점기업의 가격과 산출량",
    "title": "2. 독점기업의 단기균형",
    "lines": [
     "(1) 단기균형 가 34회 33회 • 28회",
@@ -2715,13 +2882,20 @@
    ],
    "page": 111,
    "pageEnd": 111,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 06"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 06",
+   "images": [
+    "images/econ-sdth-mic-ch06-s05-0.jpg"
+   ],
+   "image": "images/econ-sdth-mic-ch06-s05-0.jpg",
+   "imageCaption": "(1) 단기균형 가 34회 33회 • 28회",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch06-s06",
    "sectionKey": "mic-ch06-s06",
    "unit": "mic-ch06",
-   "chapter": "CHAPTER 06 독점시장 · 제2절 독점기업의 가격과 산출량",
+   "chapter": "제1편 미시경제학 · CHAPTER 06 독점시장 · 제2절 독점기업의 가격과 산출량",
    "title": "3. 독점도",
    "lines": [
     "(1) 독점도의 의의",
@@ -2741,13 +2915,15 @@
    ],
    "page": 111,
    "pageEnd": 112,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 06"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 06",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch06-s07",
    "sectionKey": "mic-ch06-s07",
    "unit": "mic-ch06",
-   "chapter": "CHAPTER 06 독점시장 · 제2절 독점기업의 가격과 산출량",
+   "chapter": "제1편 미시경제학 · CHAPTER 06 독점시장 · 제2절 독점기업의 가격과 산출량",
    "title": "4. 가격차별",
    "lines": [
     "(1) 가격차별의 의미",
@@ -2784,13 +2960,15 @@
    ],
    "page": 112,
    "pageEnd": 112,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 06"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 06",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch06-s08",
    "sectionKey": "mic-ch06-s08",
    "unit": "mic-ch06",
-   "chapter": "CHAPTER 06 독점시장 · 제3절 독점의 경제적 효과와 독점 규제",
+   "chapter": "제1편 미시경제학 · CHAPTER 06 독점시장 · 제3절 독점의 경제적 효과와 독점 규제",
    "title": "1. 독점의 경제적 효과 기 27회",
    "lines": [
     "(1) 유휴시설 보유",
@@ -2807,13 +2985,15 @@
    ],
    "page": 113,
    "pageEnd": 113,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 06"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 06",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch06-s09",
    "sectionKey": "mic-ch06-s09",
    "unit": "mic-ch06",
-   "chapter": "CHAPTER 06 독점시장 · 제3절 독점의 경제적 효과와 독점 규제",
+   "chapter": "제1편 미시경제학 · CHAPTER 06 독점시장 · 제3절 독점의 경제적 효과와 독점 규제",
    "title": "2. 독점의 규제 기준 28회",
    "lines": [
     "(1) 최고가격 설정",
@@ -2839,13 +3019,15 @@
    ],
    "page": 113,
    "pageEnd": 113,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 06"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 06",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch07-s01",
    "sectionKey": "mic-ch07-s01",
    "unit": "mic-ch07",
-   "chapter": "CHAPTER 07 독점적 경쟁시장과 과점시장",
+   "chapter": "제1편 미시경제학 · CHAPTER 07 독점적 경쟁시장과 과점시장",
    "title": "CHAPTER 07 독점적 경쟁시장과 과점시장",
    "lines": [
     "제1편 미시경제학",
@@ -2859,13 +3041,15 @@
    ],
    "page": 127,
    "pageEnd": 127,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 07"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 07",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch07-s02",
    "sectionKey": "mic-ch07-s02",
    "unit": "mic-ch07",
-   "chapter": "CHAPTER 07 독점적 경쟁시장과 과점시장 · 제1절 독점적 경쟁시장",
+   "chapter": "제1편 미시경제학 · CHAPTER 07 독점적 경쟁시장과 과점시장 · 제1절 독점적 경쟁시장",
    "title": "1. 독점적 경쟁시장의 특징",
    "lines": [
     "(1) 독점적 경쟁시장의 특징 기출 34회 · 27회",
@@ -2884,13 +3068,15 @@
    ],
    "page": 127,
    "pageEnd": 127,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 07"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 07",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch07-s03",
    "sectionKey": "mic-ch07-s03",
    "unit": "mic-ch07",
-   "chapter": "CHAPTER 07 독점적 경쟁시장과 과점시장 · 제1절 독점적 경쟁시장",
+   "chapter": "제1편 미시경제학 · CHAPTER 07 독점적 경쟁시장과 과점시장 · 제1절 독점적 경쟁시장",
    "title": "2. 독점적 경쟁기업의 균형",
    "lines": [
     "(1) 단기균형 기출 33회",
@@ -2916,13 +3102,15 @@
    ],
    "page": 127,
    "pageEnd": 127,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 07"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 07",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch07-s04",
    "sectionKey": "mic-ch07-s04",
    "unit": "mic-ch07",
-   "chapter": "CHAPTER 07 독점적 경쟁시장과 과점시장 · 제1절 독점적 경쟁시장",
+   "chapter": "제1편 미시경제학 · CHAPTER 07 독점적 경쟁시장과 과점시장 · 제1절 독점적 경쟁시장",
    "title": "3. 독점적 경쟁의 경제적 효과",
    "lines": [
     "(1) 초과생산능력 존재",
@@ -2939,13 +3127,15 @@
    ],
    "page": 128,
    "pageEnd": 128,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 07"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 07",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch07-s05",
    "sectionKey": "mic-ch07-s05",
    "unit": "mic-ch07",
-   "chapter": "CHAPTER 07 독점적 경쟁시장과 과점시장 · 제2절 과점시장",
+   "chapter": "제1편 미시경제학 · CHAPTER 07 독점적 경쟁시장과 과점시장 · 제2절 과점시장",
    "title": "1. 과점의 발생원인",
    "lines": [
     "(1) 과점의 뜻",
@@ -2964,13 +3154,15 @@
    ],
    "page": 128,
    "pageEnd": 128,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 07"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 07",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch07-s06",
    "sectionKey": "mic-ch07-s06",
    "unit": "mic-ch07",
-   "chapter": "CHAPTER 07 독점적 경쟁시장과 과점시장 · 제2절 과점시장",
+   "chapter": "제1편 미시경제학 · CHAPTER 07 독점적 경쟁시장과 과점시장 · 제2절 과점시장",
    "title": "2. 과점시장의 특징",
    "lines": [
     "(1) 기업 간의 상호의존성(mutual interdependence)",
@@ -2992,13 +3184,15 @@
    ],
    "page": 129,
    "pageEnd": 129,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 07"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 07",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch07-s07",
    "sectionKey": "mic-ch07-s07",
    "unit": "mic-ch07",
-   "chapter": "CHAPTER 07 독점적 경쟁시장과 과점시장 · 제2절 과점시장",
+   "chapter": "제1편 미시경제학 · CHAPTER 07 독점적 경쟁시장과 과점시장 · 제2절 과점시장",
    "title": "3. 과점시장의 수요곡선: 굴절 수요곡선기 32회",
    "lines": [
     "(1) 의의",
@@ -3024,13 +3218,15 @@
    ],
    "page": 129,
    "pageEnd": 129,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 07"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 07",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch07-s08",
    "sectionKey": "mic-ch07-s08",
    "unit": "mic-ch07",
-   "chapter": "CHAPTER 07 독점적 경쟁시장과 과점시장 · 제2절 과점시장",
+   "chapter": "제1편 미시경제학 · CHAPTER 07 독점적 경쟁시장과 과점시장 · 제2절 과점시장",
    "title": "4. 과점시장 이론: 이윤 극대화를 목표로 하는 경우",
    "lines": [
     "과점시장의 가격과 산출량 결정에 관한 이론은 과점시장의 상호의존성으로 인한 경쟁기업의 다양한 행동(반",
@@ -3070,13 +3266,15 @@
    ],
    "page": 130,
    "pageEnd": 130,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 07"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 07",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch07-s09",
    "sectionKey": "mic-ch07-s09",
    "unit": "mic-ch07",
-   "chapter": "CHAPTER 07 독점적 경쟁시장과 과점시장 · 제2절 과점시장",
+   "chapter": "제1편 미시경제학 · CHAPTER 07 독점적 경쟁시장과 과점시장 · 제2절 과점시장",
    "title": "5. 과점시장 이론: 기업의 목표가 이윤 극대화가 아닌 경우",
    "lines": [
     "(1) 진입저지 가격설정 이론(limit price theory)",
@@ -3093,13 +3291,15 @@
    ],
    "page": 130,
    "pageEnd": 131,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 07"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 07",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch07-s10",
    "sectionKey": "mic-ch07-s10",
    "unit": "mic-ch07",
-   "chapter": "CHAPTER 07 독점적 경쟁시장과 과점시장 · 제2절 과점시장",
+   "chapter": "제1편 미시경제학 · CHAPTER 07 독점적 경쟁시장과 과점시장 · 제2절 과점시장",
    "title": "6. 게임(game)이론",
    "lines": [
     "(1) 게임이론의 의의",
@@ -3159,13 +3359,15 @@
    ],
    "page": 131,
    "pageEnd": 132,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 07"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 07",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch07-s11",
    "sectionKey": "mic-ch07-s11",
    "unit": "mic-ch07",
-   "chapter": "CHAPTER 07 독점적 경쟁시장과 과점시장 · 제2절 과점시장",
+   "chapter": "제1편 미시경제학 · CHAPTER 07 독점적 경쟁시장과 과점시장 · 제2절 과점시장",
    "title": "7. 과점의 경제적 효과",
    "lines": [
     "(1) 완전담합",
@@ -3176,13 +3378,15 @@
    ],
    "page": 132,
    "pageEnd": 132,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 07"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 07",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch08-s01",
    "sectionKey": "mic-ch08-s01",
    "unit": "mic-ch08",
-   "chapter": "CHAPTER 08 소득분배",
+   "chapter": "제1편 미시경제학 · CHAPTER 08 소득분배",
    "title": "CHAPTER 08 소득분배",
    "lines": [
     "08 소득분배",
@@ -3196,26 +3400,30 @@
    ],
    "page": 143,
    "pageEnd": 143,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 08"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 08",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch08-s02",
    "sectionKey": "mic-ch08-s02",
    "unit": "mic-ch08",
-   "chapter": "CHAPTER 08 소득분배 · 제1절 인적 소득분배",
+   "chapter": "제1편 미시경제학 · CHAPTER 08 소득분배 · 제1절 인적 소득분배",
    "title": "1. 소득분배와 인적 소득분배",
    "lines": [
     "분배(distribution)는 인적(계층별) 소득분배와 기능적 소득분배로 구분한다. 인적 소득분배는 소득계층간 소득분배의 불평등 문제를 말하고, 기능적 소득분배는 생산요소에 대한 소득분배를 말한다."
    ],
    "page": 143,
    "pageEnd": 143,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 08"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 08",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch08-s03",
    "sectionKey": "mic-ch08-s03",
    "unit": "mic-ch08",
-   "chapter": "CHAPTER 08 소득분배 · 제1절 인적 소득분배",
+   "chapter": "제1편 미시경제학 · CHAPTER 08 소득분배 · 제1절 인적 소득분배",
    "title": "2. 인적 소득분배의 측정수단 기술 34회 • 27회",
    "lines": [
     "(1) 로렌츠 곡선",
@@ -3287,13 +3495,15 @@
    ],
    "page": 143,
    "pageEnd": 144,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 08"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 08",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch08-s04",
    "sectionKey": "mic-ch08-s04",
    "unit": "mic-ch08",
-   "chapter": "CHAPTER 08 소득분배 · 제2절 기능적 소득분배",
+   "chapter": "제1편 미시경제학 · CHAPTER 08 소득분배 · 제2절 기능적 소득분배",
    "title": "1. 신고전학파의 한계생산력설의 의의",
    "lines": [
     "(1) 신고전학파의 분배이론",
@@ -3308,13 +3518,15 @@
    ],
    "page": 144,
    "pageEnd": 145,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 08"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 08",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch08-s05",
    "sectionKey": "mic-ch08-s05",
    "unit": "mic-ch08",
-   "chapter": "CHAPTER 08 소득분배 · 제2절 기능적 소득분배",
+   "chapter": "제1편 미시경제학 · CHAPTER 08 소득분배 · 제2절 기능적 소득분배",
    "title": "2. 생산요소에 대한 수요: 가변요소가 하나인 경우 단기 요소수요곡선",
    "lines": [
     "(1) 생산요소에 대한 수요",
@@ -3352,13 +3564,15 @@
    ],
    "page": 145,
    "pageEnd": 145,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 08"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 08",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch08-s06",
    "sectionKey": "mic-ch08-s06",
    "unit": "mic-ch08",
-   "chapter": "CHAPTER 08 소득분배 · 제2절 기능적 소득분배",
+   "chapter": "제1편 미시경제학 · CHAPTER 08 소득분배 · 제2절 기능적 소득분배",
    "title": "3. 생산요소에 대한 수요: 가변요소가 둘인 경우 장기요소수요곡선",
    "lines": [
     "(1) 가변요소가 둘인 경우 이윤극대화 조건",
@@ -3380,13 +3594,15 @@
    ],
    "page": 145,
    "pageEnd": 146,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 08"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 08",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch08-s07",
    "sectionKey": "mic-ch08-s07",
    "unit": "mic-ch08",
-   "chapter": "CHAPTER 08 소득분배 · 제2절 기능적 소득분배",
+   "chapter": "제1편 미시경제학 · CHAPTER 08 소득분배 · 제2절 기능적 소득분배",
    "title": "4. 생산요소에 대한 시장수요와 공급",
    "lines": [
     "(1) 생산요소에 대한 시장수요",
@@ -3396,13 +3612,15 @@
    ],
    "page": 146,
    "pageEnd": 146,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 08"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 08",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch08-s08",
    "sectionKey": "mic-ch08-s08",
    "unit": "mic-ch08",
-   "chapter": "CHAPTER 08 소득분배 · 제2절 기능적 소득분배",
+   "chapter": "제1편 미시경제학 · CHAPTER 08 소득분배 · 제2절 기능적 소득분배",
    "title": "5. 생산요소의 가격결정",
    "lines": [
     "(1) 생산요소의 가격결정",
@@ -3421,13 +3639,15 @@
    ],
    "page": 146,
    "pageEnd": 146,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 08"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 08",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch09-s01",
    "sectionKey": "mic-ch09-s01",
    "unit": "mic-ch09",
-   "chapter": "CHAPTER 09 임금, 이자, 지대",
+   "chapter": "제1편 미시경제학 · CHAPTER 09 임금, 이자, 지대",
    "title": "CHAPTER 09 임금, 이자, 지대",
    "lines": [
     "09 임금, 이자, 지대",
@@ -3440,13 +3660,15 @@
    ],
    "page": 151,
    "pageEnd": 151,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 09"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 09",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch09-s02",
    "sectionKey": "mic-ch09-s02",
    "unit": "mic-ch09",
-   "chapter": "CHAPTER 09 임금, 이자, 지대 · 제1절 노동과 임금",
+   "chapter": "제1편 미시경제학 · CHAPTER 09 임금, 이자, 지대 · 제1절 노동과 임금",
    "title": "1. 임금(wage)",
    "lines": [
     "(1) 임금과 임금률",
@@ -3460,13 +3682,15 @@
    ],
    "page": 151,
    "pageEnd": 151,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 09"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 09",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch09-s03",
    "sectionKey": "mic-ch09-s03",
    "unit": "mic-ch09",
-   "chapter": "CHAPTER 09 임금, 이자, 지대 · 제1절 노동과 임금",
+   "chapter": "제1편 미시경제학 · CHAPTER 09 임금, 이자, 지대 · 제1절 노동과 임금",
    "title": "2. 임금학설",
    "lines": [
     "(1) 고전학파의 생존비설(subsistence theory)",
@@ -3499,13 +3723,15 @@
    ],
    "page": 151,
    "pageEnd": 151,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 09"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 09",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch09-s04",
    "sectionKey": "mic-ch09-s04",
    "unit": "mic-ch09",
-   "chapter": "CHAPTER 09 임금, 이자, 지대 · 제1절 노동과 임금",
+   "chapter": "제1편 미시경제학 · CHAPTER 09 임금, 이자, 지대 · 제1절 노동과 임금",
    "title": "3. 신고전학파의 임금결정이론",
    "lines": [
     "(1) 신고전학파 이론의 의의",
@@ -3604,13 +3830,15 @@
    ],
    "page": 151,
    "pageEnd": 153,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 09"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 09",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch09-s05",
    "sectionKey": "mic-ch09-s05",
    "unit": "mic-ch09",
-   "chapter": "CHAPTER 09 임금, 이자, 지대 · 제1절 노동과 임금",
+   "chapter": "제1편 미시경제학 · CHAPTER 09 임금, 이자, 지대 · 제1절 노동과 임금",
    "title": "4. 임금격차와 그 원인",
    "lines": [
     "(1) 균등화 격차",
@@ -3624,13 +3852,15 @@
    ],
    "page": 154,
    "pageEnd": 154,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 09"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 09",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch09-s06",
    "sectionKey": "mic-ch09-s06",
    "unit": "mic-ch09",
-   "chapter": "CHAPTER 09 임금, 이자, 지대 · 제2절 자본과 이자",
+   "chapter": "제1편 미시경제학 · CHAPTER 09 임금, 이자, 지대 · 제2절 자본과 이자",
    "title": "1. 자본",
    "lines": [
     "(1) 자본의 뜻",
@@ -3642,13 +3872,15 @@
    ],
    "page": 154,
    "pageEnd": 154,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 09"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 09",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch09-s07",
    "sectionKey": "mic-ch09-s07",
    "unit": "mic-ch09",
-   "chapter": "CHAPTER 09 임금, 이자, 지대 · 제2절 자본과 이자",
+   "chapter": "제1편 미시경제학 · CHAPTER 09 임금, 이자, 지대 · 제2절 자본과 이자",
    "title": "2. 이자와 이자율",
    "lines": [
     "(1) 이자와 이자율",
@@ -3665,13 +3897,15 @@
    ],
    "page": 154,
    "pageEnd": 154,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 09"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 09",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch09-s08",
    "sectionKey": "mic-ch09-s08",
    "unit": "mic-ch09",
-   "chapter": "CHAPTER 09 임금, 이자, 지대 · 제2절 자본과 이자",
+   "chapter": "제1편 미시경제학 · CHAPTER 09 임금, 이자, 지대 · 제2절 자본과 이자",
    "title": "3. 이자율 결정이론",
    "lines": [
     "(1) 고전학파의 실물적 이자론",
@@ -3708,13 +3942,15 @@
    ],
    "page": 155,
    "pageEnd": 155,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 09"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 09",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch09-s09",
    "sectionKey": "mic-ch09-s09",
    "unit": "mic-ch09",
-   "chapter": "CHAPTER 09 임금, 이자, 지대 · 제3절 XICH(rent)",
+   "chapter": "제1편 미시경제학 · CHAPTER 09 임금, 이자, 지대 · 제3절 XICH(rent)",
    "title": "1. 지대와 지대이론",
    "lines": [
     "(1) 지대",
@@ -3725,13 +3961,15 @@
    ],
    "page": 156,
    "pageEnd": 156,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 09"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 09",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch09-s10",
    "sectionKey": "mic-ch09-s10",
    "unit": "mic-ch09",
-   "chapter": "CHAPTER 09 임금, 이자, 지대 · 제3절 XICH(rent)",
+   "chapter": "제1편 미시경제학 · CHAPTER 09 임금, 이자, 지대 · 제3절 XICH(rent)",
    "title": "2. 지대의 결정이론",
    "lines": [
     "(1) 리카도의 차액지대설",
@@ -3758,13 +3996,15 @@
    ],
    "page": 156,
    "pageEnd": 156,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 09"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 09",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch09-s11",
    "sectionKey": "mic-ch09-s11",
    "unit": "mic-ch09",
-   "chapter": "CHAPTER 09 임금, 이자, 지대 · 제3절 XICH(rent)",
+   "chapter": "제1편 미시경제학 · CHAPTER 09 임금, 이자, 지대 · 제3절 XICH(rent)",
    "title": "3. 전용수입과 렌트 기술 34회 · 30회 26회",
    "lines": [
     "(1) 전용수입(transfer earnings)",
@@ -3811,13 +4051,15 @@
    ],
    "page": 156,
    "pageEnd": 167,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 09"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 09",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch10-s01",
    "sectionKey": "mic-ch10-s01",
    "unit": "mic-ch10",
-   "chapter": "CHAPTER 10 일반균형과 후생경제학",
+   "chapter": "제1편 미시경제학 · CHAPTER 10 일반균형과 후생경제학",
    "title": "CHAPTER 10 일반균형과 후생경제학",
    "lines": [
     "10 일반균형과 후생경제학",
@@ -3832,13 +4074,15 @@
    ],
    "page": 168,
    "pageEnd": 168,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 10"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 10",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch10-s02",
    "sectionKey": "mic-ch10-s02",
    "unit": "mic-ch10",
-   "chapter": "CHAPTER 10 일반균형과 후생경제학 · 제1절 가격의 기능과 균형",
+   "chapter": "제1편 미시경제학 · CHAPTER 10 일반균형과 후생경제학 · 제1절 가격의 기능과 균형",
    "title": "1. 시장의 기능",
    "lines": [
     "(1) 경쟁시장에서 성립하는 균형가격은 재화의 기회비용을 반영하는 가격으로, 경쟁시장에서 가격이 형성되면",
@@ -3848,13 +4092,15 @@
    ],
    "page": 168,
    "pageEnd": 168,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 10"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 10",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch10-s03",
    "sectionKey": "mic-ch10-s03",
    "unit": "mic-ch10",
-   "chapter": "CHAPTER 10 일반균형과 후생경제학 · 제1절 가격의 기능과 균형",
+   "chapter": "제1편 미시경제학 · CHAPTER 10 일반균형과 후생경제학 · 제1절 가격의 기능과 균형",
    "title": "2. 균형분석",
    "lines": [
     "가격의 결정과 자원배분 등 가격기구의 역할을 분석하는 데는 두 가지 접근방법, 즉 부분균형분석과 일반균",
@@ -3881,13 +4127,15 @@
    ],
    "page": 168,
    "pageEnd": 168,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 10"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 10",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch10-s04",
    "sectionKey": "mic-ch10-s04",
    "unit": "mic-ch10",
-   "chapter": "CHAPTER 10 일반균형과 후생경제학 · 제2절 자원배분과 파레토 최적성",
+   "chapter": "제1편 미시경제학 · CHAPTER 10 일반균형과 후생경제학 · 제2절 자원배분과 파레토 최적성",
    "title": "1. 파레토 최적의 의의",
    "lines": [
     "(1) 후생경제학",
@@ -3933,13 +4181,15 @@
    ],
    "page": 168,
    "pageEnd": 169,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 10"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 10",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch10-s05",
    "sectionKey": "mic-ch10-s05",
    "unit": "mic-ch10",
-   "chapter": "CHAPTER 10 일반균형과 후생경제학 · 제3절 시장의 실패",
+   "chapter": "제1편 미시경제학 · CHAPTER 10 일반균형과 후생경제학 · 제3절 시장의 실패",
    "title": "1. 일반경쟁균형의 파레토 최적성 정리가 성립하기 위한 조건",
    "lines": [
     "(1) 시장의 실패",
@@ -3950,13 +4200,15 @@
    ],
    "page": 169,
    "pageEnd": 170,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 10"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 10",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch10-s06",
    "sectionKey": "mic-ch10-s06",
    "unit": "mic-ch10",
-   "chapter": "CHAPTER 10 일반균형과 후생경제학 · 제3절 시장의 실패",
+   "chapter": "제1편 미시경제학 · CHAPTER 10 일반균형과 후생경제학 · 제3절 시장의 실패",
    "title": "2. 교환에서의 파레토 최적성",
    "lines": [
     "(1) 교환에서의 파레토 최적성의 의의",
@@ -3982,13 +4234,15 @@
    ],
    "page": 170,
    "pageEnd": 170,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 10"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 10",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch10-s07",
    "sectionKey": "mic-ch10-s07",
    "unit": "mic-ch10",
-   "chapter": "CHAPTER 10 일반균형과 후생경제학 · 제3절 시장의 실패",
+   "chapter": "제1편 미시경제학 · CHAPTER 10 일반균형과 후생경제학 · 제3절 시장의 실패",
    "title": "3. 생산에서의 파레토 최적성",
    "lines": [
     "(1) 생산에서의 파레토 효율성의 의의",
@@ -4016,13 +4270,15 @@
    ],
    "page": 170,
    "pageEnd": 171,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 10"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 10",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch10-s08",
    "sectionKey": "mic-ch10-s08",
    "unit": "mic-ch10",
-   "chapter": "CHAPTER 10 일반균형과 후생경제학 · 제3절 시장의 실패",
+   "chapter": "제1편 미시경제학 · CHAPTER 10 일반균형과 후생경제학 · 제3절 시장의 실패",
    "title": "4. 생산물 구성에서의 파레토 최적성",
    "lines": [
     "(1) 의의",
@@ -4061,13 +4317,20 @@
    ],
    "page": 171,
    "pageEnd": 172,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 10"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 10",
+   "images": [
+    "images/econ-sdth-mic-ch10-s08-0.jpg"
+   ],
+   "image": "images/econ-sdth-mic-ch10-s08-0.jpg",
+   "imageCaption": "(1) 의의",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch10-s09",
    "sectionKey": "mic-ch10-s09",
    "unit": "mic-ch10",
-   "chapter": "CHAPTER 10 일반균형과 후생경제학 · 제3절 시장의 실패",
+   "chapter": "제1편 미시경제학 · CHAPTER 10 일반균형과 후생경제학 · 제3절 시장의 실패",
    "title": "5. 경쟁시장에서의 파레토 최적성 기타 34회 · 33회 • 27회",
    "lines": [
     "(1) 생산물의 교환조건",
@@ -4107,13 +4370,15 @@
    ],
    "page": 172,
    "pageEnd": 173,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 10"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 10",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch10-s10",
    "sectionKey": "mic-ch10-s10",
    "unit": "mic-ch10",
-   "chapter": "CHAPTER 10 일반균형과 후생경제학 · 제3절 시장의 실패",
+   "chapter": "제1편 미시경제학 · CHAPTER 10 일반균형과 후생경제학 · 제3절 시장의 실패",
    "title": "1. 일반경쟁균형의 파레토 최적성 정리가 성립하기 위한 조건",
    "lines": [
     "(1) 시장의 실패",
@@ -4131,13 +4396,15 @@
    ],
    "page": 173,
    "pageEnd": 173,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 10"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 10",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch10-s11",
    "sectionKey": "mic-ch10-s11",
    "unit": "mic-ch10",
-   "chapter": "CHAPTER 10 일반균형과 후생경제학 · 제3절 시장의 실패",
+   "chapter": "제1편 미시경제학 · CHAPTER 10 일반균형과 후생경제학 · 제3절 시장의 실패",
    "title": "3. 정부의 실패",
    "lines": [
     "(1) 정부의 시장개입",
@@ -4164,13 +4431,15 @@
    ],
    "page": 173,
    "pageEnd": 174,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 10"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 10",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch10-s12",
    "sectionKey": "mic-ch10-s12",
    "unit": "mic-ch10",
-   "chapter": "CHAPTER 10 일반균형과 후생경제학 · 제3절 시장의 실패",
+   "chapter": "제1편 미시경제학 · CHAPTER 10 일반균형과 후생경제학 · 제3절 시장의 실패",
    "title": "2. 시장의 실패 원인",
    "lines": [
     "(1) 규모의 경제(economies to scale)",
@@ -4320,13 +4589,15 @@
    ],
    "page": 174,
    "pageEnd": 176,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 10"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 10",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mic-ch10-s13",
    "sectionKey": "mic-ch10-s13",
    "unit": "mic-ch10",
-   "chapter": "CHAPTER 10 일반균형과 후생경제학 · 제3절 시장의 실패",
+   "chapter": "제1편 미시경제학 · CHAPTER 10 일반균형과 후생경제학 · 제3절 시장의 실패",
    "title": "3. 정부의 실패",
    "lines": [
     "(1) 정부의 시장개입",
@@ -4346,13 +4617,15 @@
    ],
    "page": 176,
    "pageEnd": 176,
-   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 10"
+   "source": "SD 경제학원론 기본서 · 제1편 미시경제학 CHAPTER 10",
+   "part": "미시경제학",
+   "partKey": "mic"
   },
   {
    "id": "mac-ch01-s01",
    "sectionKey": "mac-ch01-s01",
    "unit": "mac-ch01",
-   "chapter": "CHAPTER 01 거시경제학과 거시경제지표",
+   "chapter": "제2편 거시경제학 · CHAPTER 01 거시경제학과 거시경제지표",
    "title": "CHAPTER 01 거시경제학과 거시경제지표",
    "lines": [
     "(4) 거시경제학의 두 조류",
@@ -4366,13 +4639,15 @@
    ],
    "page": 191,
    "pageEnd": 191,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 01"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 01",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch01-s02",
    "sectionKey": "mac-ch01-s02",
    "unit": "mac-ch01",
-   "chapter": "CHAPTER 01 거시경제학과 거시경제지표",
+   "chapter": "제2편 거시경제학 · CHAPTER 01 거시경제학과 거시경제지표",
    "title": "2. 고전학파의 거시경제학",
    "lines": [
     "(1) 고전학파 경제학의 기본전제",
@@ -4461,13 +4736,15 @@
    ],
    "page": 191,
    "pageEnd": 192,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 01"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 01",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch01-s03",
    "sectionKey": "mac-ch01-s03",
    "unit": "mac-ch01",
-   "chapter": "CHAPTER 01 거시경제학과 거시경제지표 · 제1절 거시경제학의 과제와 흐름",
+   "chapter": "제2편 거시경제학 · CHAPTER 01 거시경제학과 거시경제지표 · 제1절 거시경제학의 과제와 흐름",
    "title": "1. 거시경제학의 과제",
    "lines": [
     "(1) 거시경제학의 의미",
@@ -4496,13 +4773,15 @@
    ],
    "page": 192,
    "pageEnd": 193,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 01"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 01",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch01-s04",
    "sectionKey": "mac-ch01-s04",
    "unit": "mac-ch01",
-   "chapter": "CHAPTER 01 거시경제학과 거시경제지표 · 제1절 거시경제학의 과제와 흐름",
+   "chapter": "제2편 거시경제학 · CHAPTER 01 거시경제학과 거시경제지표 · 제1절 거시경제학의 과제와 흐름",
    "title": "2. 고전학파의 거시경제학",
    "lines": [
     "(1) 고전학파 경제학의 기본전제",
@@ -4569,13 +4848,15 @@
    ],
    "page": 193,
    "pageEnd": 195,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 01"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 01",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch01-s05",
    "sectionKey": "mac-ch01-s05",
    "unit": "mac-ch01",
-   "chapter": "CHAPTER 01 거시경제학과 거시경제지표 · 제1절 거시경제학의 과제와 흐름",
+   "chapter": "제2편 거시경제학 · CHAPTER 01 거시경제학과 거시경제지표 · 제1절 거시경제학의 과제와 흐름",
    "title": "3. 케인즈의 거시경제학",
    "lines": [
     "(1) 케인즈 경제학의 등장배경",
@@ -4606,13 +4887,15 @@
    ],
    "page": 195,
    "pageEnd": 195,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 01"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 01",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch01-s06",
    "sectionKey": "mac-ch01-s06",
    "unit": "mac-ch01",
-   "chapter": "CHAPTER 01 거시경제학과 거시경제지표 · 제1절 거시경제학의 과제와 흐름",
+   "chapter": "제2편 거시경제학 · CHAPTER 01 거시경제학과 거시경제지표 · 제1절 거시경제학의 과제와 흐름",
    "title": "4. 케인즈 경제학의 위기",
    "lines": [
     "(1) 케인즈 경제학의 확산",
@@ -4628,13 +4911,15 @@
    ],
    "page": 195,
    "pageEnd": 196,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 01"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 01",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch01-s07",
    "sectionKey": "mac-ch01-s07",
    "unit": "mac-ch01",
-   "chapter": "CHAPTER 01 거시경제학과 거시경제지표 · 제1절 거시경제학의 과제와 흐름",
+   "chapter": "제2편 거시경제학 · CHAPTER 01 거시경제학과 거시경제지표 · 제1절 거시경제학의 과제와 흐름",
    "title": "5. 새로운 학파의 등장",
    "lines": [
     "1970년대 이후 케인즈 경제학이 무력해짐에 따라 통화주의와 새고전학파, 공급측 경제학 및 새케인즈학파",
@@ -4664,13 +4949,15 @@
    ],
    "page": 196,
    "pageEnd": 196,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 01"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 01",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch01-s08",
    "sectionKey": "mac-ch01-s08",
    "unit": "mac-ch01",
-   "chapter": "CHAPTER 01 거시경제학과 거시경제지표 · 제2절 국내총생산(GDP)과 국민총소득(GNI)",
+   "chapter": "제2편 거시경제학 · CHAPTER 01 거시경제학과 거시경제지표 · 제2절 국내총생산(GDP)과 국민총소득(GNI)",
    "title": "1. 국내총생산의 정의가 34회. 30회 26회",
    "lines": [
     "(1) 국내총생산의 일반적인 의미",
@@ -4718,13 +5005,15 @@
    ],
    "page": 196,
    "pageEnd": 197,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 01"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 01",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch01-s09",
    "sectionKey": "mac-ch01-s09",
    "unit": "mac-ch01",
-   "chapter": "CHAPTER 01 거시경제학과 거시경제지표 · 제2절 국내총생산(GDP)과 국민총소득(GNI)",
+   "chapter": "제2편 거시경제학 · CHAPTER 01 거시경제학과 거시경제지표 · 제2절 국내총생산(GDP)과 국민총소득(GNI)",
    "title": "2. 국내총생산의 분류",
    "lines": [
     "(1) 명목 GDP와 실질 GDP 기준 30회. 27회",
@@ -4755,13 +5044,15 @@
    ],
    "page": 197,
    "pageEnd": 198,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 01"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 01",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch01-s10",
    "sectionKey": "mac-ch01-s10",
    "unit": "mac-ch01",
-   "chapter": "CHAPTER 01 거시경제학과 거시경제지표 · 제2절 국내총생산(GDP)과 국민총소득(GNI)",
+   "chapter": "제2편 거시경제학 · CHAPTER 01 거시경제학과 거시경제지표 · 제2절 국내총생산(GDP)과 국민총소득(GNI)",
    "title": "3. 국민소득 3면 등가의 법칙",
    "lines": [
     "(1) 국민소득 3면 등가의 법칙 기술 34회 · 32회",
@@ -4798,13 +5089,15 @@
    ],
    "page": 198,
    "pageEnd": 199,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 01"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 01",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch01-s11",
    "sectionKey": "mac-ch01-s11",
    "unit": "mac-ch01",
-   "chapter": "CHAPTER 01 거시경제학과 거시경제지표 · 제2절 국내총생산(GDP)과 국민총소득(GNI)",
+   "chapter": "제2편 거시경제학 · CHAPTER 01 거시경제학과 거시경제지표 · 제2절 국내총생산(GDP)과 국민총소득(GNI)",
    "title": "4. GDP 개념의 유용성과 한계",
    "lines": [
     "(1) GDP 개념의 유용성",
@@ -4837,13 +5130,15 @@
    ],
    "page": 199,
    "pageEnd": 199,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 01"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 01",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch01-s12",
    "sectionKey": "mac-ch01-s12",
    "unit": "mac-ch01",
-   "chapter": "CHAPTER 01 거시경제학과 거시경제지표 · 제2절 국내총생산(GDP)과 국민총소득(GNI)",
+   "chapter": "제2편 거시경제학 · CHAPTER 01 거시경제학과 거시경제지표 · 제2절 국내총생산(GDP)과 국민총소득(GNI)",
    "title": "5. 국민소득의 다른 지표가 34회 25회",
    "lines": [
     "(1) 국민총소득(Gross National Income, GNI)",
@@ -4874,13 +5169,15 @@
    ],
    "page": 199,
    "pageEnd": 200,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 01"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 01",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch01-s13",
    "sectionKey": "mac-ch01-s13",
    "unit": "mac-ch01",
-   "chapter": "CHAPTER 01 거시경제학과 거시경제지표 · 제2절 국내총생산(GDP)과 국민총소득(GNI)",
+   "chapter": "제2편 거시경제학 · CHAPTER 01 거시경제학과 거시경제지표 · 제2절 국내총생산(GDP)과 국민총소득(GNI)",
    "title": "6. 국민계정",
    "lines": [
     "(1) 국민계정의 뜻",
@@ -4892,13 +5189,15 @@
    ],
    "page": 200,
    "pageEnd": 200,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 01"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 01",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch02-s01",
    "sectionKey": "mac-ch02-s01",
    "unit": "mac-ch02",
-   "chapter": "CHAPTER 02 균형국민소득의 결정",
+   "chapter": "제2편 거시경제학 · CHAPTER 02 균형국민소득의 결정",
    "title": "CHAPTER 02 균형국민소득의 결정",
    "lines": [
     "02 균형국민소득의 결정",
@@ -4913,13 +5212,15 @@
    ],
    "page": 207,
    "pageEnd": 207,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 02"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 02",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch02-s02",
    "sectionKey": "mac-ch02-s02",
    "unit": "mac-ch02",
-   "chapter": "CHAPTER 02 균형국민소득의 결정 · 제1절 국민경제의 순환",
+   "chapter": "제2편 거시경제학 · CHAPTER 02 균형국민소득의 결정 · 제1절 국민경제의 순환",
    "title": "1. 국민소득의 순환",
    "lines": [
     "(1) 국민소득의 순환모형",
@@ -4962,13 +5263,20 @@
    ],
    "page": 207,
    "pageEnd": 208,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 02"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 02",
+   "images": [
+    "images/econ-sdth-mac-ch02-s02-0.jpg"
+   ],
+   "image": "images/econ-sdth-mac-ch02-s02-0.jpg",
+   "imageCaption": "(1) 국민소득의 순환모형",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch02-s03",
    "sectionKey": "mac-ch02-s03",
    "unit": "mac-ch02",
-   "chapter": "CHAPTER 02 균형국민소득의 결정 · 제1절 국민경제의 순환",
+   "chapter": "제2편 거시경제학 · CHAPTER 02 균형국민소득의 결정 · 제1절 국민경제의 순환",
    "title": "2. 국민소득의 창출과 처분",
    "lines": [
     "(1) 국민소득의 처분",
@@ -4992,13 +5300,15 @@
    ],
    "page": 208,
    "pageEnd": 208,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 02"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 02",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch02-s04",
    "sectionKey": "mac-ch02-s04",
    "unit": "mac-ch02",
-   "chapter": "CHAPTER 02 균형국민소득의 결정 · 제2절 국민소득 결정이론",
+   "chapter": "제2편 거시경제학 · CHAPTER 02 균형국민소득의 결정 · 제2절 국민소득 결정이론",
    "title": "1. 고전학파의 국민소득 결정",
    "lines": [
     "(1) 국민소득의 결정",
@@ -5020,13 +5330,15 @@
    ],
    "page": 209,
    "pageEnd": 209,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 02"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 02",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch02-s05",
    "sectionKey": "mac-ch02-s05",
    "unit": "mac-ch02",
-   "chapter": "CHAPTER 02 균형국민소득의 결정 · 제2절 국민소득 결정이론",
+   "chapter": "제2편 거시경제학 · CHAPTER 02 균형국민소득의 결정 · 제2절 국민소득 결정이론",
    "title": "2. 케인즈의 국민소득 결정",
    "lines": [
     "(1) 케인즈 이론의 등장",
@@ -5045,13 +5357,15 @@
    ],
    "page": 209,
    "pageEnd": 210,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 02"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 02",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch02-s06",
    "sectionKey": "mac-ch02-s06",
    "unit": "mac-ch02",
-   "chapter": "CHAPTER 02 균형국민소득의 결정 · 제3절 균형국민소득의 결정(단순모형)",
+   "chapter": "제2편 거시경제학 · CHAPTER 02 균형국민소득의 결정 · 제3절 균형국민소득의 결정(단순모형)",
    "title": "1. 소비와 저축",
    "lines": [
     "(1) 소비와 저축은 소득의 증가함수",
@@ -5079,13 +5393,15 @@
    ],
    "page": 210,
    "pageEnd": 210,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 02"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 02",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch02-s07",
    "sectionKey": "mac-ch02-s07",
    "unit": "mac-ch02",
-   "chapter": "CHAPTER 02 균형국민소득의 결정 · 제3절 균형국민소득의 결정(단순모형)",
+   "chapter": "제2편 거시경제학 · CHAPTER 02 균형국민소득의 결정 · 제3절 균형국민소득의 결정(단순모형)",
    "title": "2. 투자",
    "lines": [
     "(1) 독립투자만을 가정",
@@ -5100,13 +5416,15 @@
    ],
    "page": 210,
    "pageEnd": 211,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 02"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 02",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch02-s08",
    "sectionKey": "mac-ch02-s08",
    "unit": "mac-ch02",
-   "chapter": "CHAPTER 02 균형국민소득의 결정 · 제3절 균형국민소득의 결정(단순모형)",
+   "chapter": "제2편 거시경제학 · CHAPTER 02 균형국민소득의 결정 · 제3절 균형국민소득의 결정(단순모형)",
    "title": "3. 균형국민소득의 결정 기준 30회 28회 27회",
    "lines": [
     "(1) 균형국민소득의 조건",
@@ -5149,13 +5467,20 @@
    ],
    "page": 211,
    "pageEnd": 212,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 02"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 02",
+   "images": [
+    "images/econ-sdth-mac-ch02-s08-0.jpg"
+   ],
+   "image": "images/econ-sdth-mac-ch02-s08-0.jpg",
+   "imageCaption": "(1) 균형국민소득의 조건",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch02-s09",
    "sectionKey": "mac-ch02-s09",
    "unit": "mac-ch02",
-   "chapter": "CHAPTER 02 균형국민소득의 결정 · 제3절 균형국민소득의 결정(단순모형)",
+   "chapter": "제2편 거시경제학 · CHAPTER 02 균형국민소득의 결정 · 제3절 균형국민소득의 결정(단순모형)",
    "title": "4. 균형국민소득의 변화와 승수효과",
    "lines": [
     "(1) 승수효과(multiplier effect) 기준 29회 28회",
@@ -5180,13 +5505,15 @@
    ],
    "page": 212,
    "pageEnd": 213,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 02"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 02",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch02-s10",
    "sectionKey": "mac-ch02-s10",
    "unit": "mac-ch02",
-   "chapter": "CHAPTER 02 균형국민소득의 결정 · 제3절 균형국민소득의 결정(단순모형)",
+   "chapter": "제2편 거시경제학 · CHAPTER 02 균형국민소득의 결정 · 제3절 균형국민소득의 결정(단순모형)",
    "title": "5. 모형의 확장(확장모형)",
    "lines": [
     "(1) 확장모형의 의의",
@@ -5259,13 +5586,20 @@
    ],
    "page": 213,
    "pageEnd": 214,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 02"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 02",
+   "images": [
+    "images/econ-sdth-mac-ch02-s10-0.jpg"
+   ],
+   "image": "images/econ-sdth-mac-ch02-s10-0.jpg",
+   "imageCaption": "(1) 확장모형의 의의",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch02-s11",
    "sectionKey": "mac-ch02-s11",
    "unit": "mac-ch02",
-   "chapter": "CHAPTER 02 균형국민소득의 결정 · 제3절 균형국민소득의 결정(단순모형)",
+   "chapter": "제2편 거시경제학 · CHAPTER 02 균형국민소득의 결정 · 제3절 균형국민소득의 결정(단순모형)",
    "title": "6. 완전고용 국민소득",
    "lines": [
     "(1) 균형국민소득(Ye)",
@@ -5291,13 +5625,20 @@
    ],
    "page": 215,
    "pageEnd": 215,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 02"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 02",
+   "images": [
+    "images/econ-sdth-mac-ch02-s11-0.jpg"
+   ],
+   "image": "images/econ-sdth-mac-ch02-s11-0.jpg",
+   "imageCaption": "(1) 균형국민소득(Ye)",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch02-s12",
    "sectionKey": "mac-ch02-s12",
    "unit": "mac-ch02",
-   "chapter": "CHAPTER 02 균형국민소득의 결정 · 제3절 균형국민소득의 결정(단순모형)",
+   "chapter": "제2편 거시경제학 · CHAPTER 02 균형국민소득의 결정 · 제3절 균형국민소득의 결정(단순모형)",
    "title": "7. 절약의 역설",
    "lines": [
     "(1) 절약의 역설의 의미",
@@ -5312,13 +5653,20 @@
    ],
    "page": 215,
    "pageEnd": 216,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 02"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 02",
+   "images": [
+    "images/econ-sdth-mac-ch02-s12-0.jpg"
+   ],
+   "image": "images/econ-sdth-mac-ch02-s12-0.jpg",
+   "imageCaption": "(1) 절약의 역설의 의미",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch03-s01",
    "sectionKey": "mac-ch03-s01",
    "unit": "mac-ch03",
-   "chapter": "CHAPTER 03 소비, 투자",
+   "chapter": "제2편 거시경제학 · CHAPTER 03 소비, 투자",
    "title": "CHAPTER 03 소비, 투자",
    "lines": [
     "03 소비, 투자",
@@ -5336,13 +5684,15 @@
    ],
    "page": 222,
    "pageEnd": 222,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 03"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 03",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch03-s02",
    "sectionKey": "mac-ch03-s02",
    "unit": "mac-ch03",
-   "chapter": "CHAPTER 03 소비, 투자 · 제1절",
+   "chapter": "제2편 거시경제학 · CHAPTER 03 소비, 투자 · 제1절",
    "title": "1. 소비함수",
    "lines": [
     "소비",
@@ -5358,13 +5708,15 @@
    ],
    "page": 222,
    "pageEnd": 222,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 03"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 03",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch03-s03",
    "sectionKey": "mac-ch03-s03",
    "unit": "mac-ch03",
-   "chapter": "CHAPTER 03 소비, 투자 · 제1절",
+   "chapter": "제2편 거시경제학 · CHAPTER 03 소비, 투자 · 제1절",
    "title": "2. 케인즈의 절대소득가설 기 31회 29회",
    "lines": [
     "(1) 절대소득가설의 의의",
@@ -5383,13 +5735,15 @@
    ],
    "page": 222,
    "pageEnd": 222,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 03"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 03",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch03-s04",
    "sectionKey": "mac-ch03-s04",
    "unit": "mac-ch03",
-   "chapter": "CHAPTER 03 소비, 투자 · 제1절",
+   "chapter": "제2편 거시경제학 · CHAPTER 03 소비, 투자 · 제1절",
    "title": "3. 소비함수에 대한 실증연구",
    "lines": [
     "(1) 쿠즈네츠의 실증연구 결과",
@@ -5416,13 +5770,15 @@
    ],
    "page": 222,
    "pageEnd": 223,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 03"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 03",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch03-s05",
    "sectionKey": "mac-ch03-s05",
    "unit": "mac-ch03",
-   "chapter": "CHAPTER 03 소비, 투자 · 제1절",
+   "chapter": "제2편 거시경제학 · CHAPTER 03 소비, 투자 · 제1절",
    "title": "4. 소비함수에 관한 이론가 33회 31회 29회",
    "lines": [
     "(1) 프리드먼의 항상소득가설",
@@ -5485,13 +5841,15 @@
    ],
    "page": 223,
    "pageEnd": 224,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 03"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 03",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch03-s06",
    "sectionKey": "mac-ch03-s06",
    "unit": "mac-ch03",
-   "chapter": "CHAPTER 03 소비, 투자 · 제2절 투자",
+   "chapter": "제2편 거시경제학 · CHAPTER 03 소비, 투자 · 제2절 투자",
    "title": "1. 투자의 개념과 성격",
    "lines": [
     "(1) 투자의 뜻",
@@ -5510,13 +5868,15 @@
    ],
    "page": 225,
    "pageEnd": 225,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 03"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 03",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch03-s07",
    "sectionKey": "mac-ch03-s07",
    "unit": "mac-ch03",
-   "chapter": "CHAPTER 03 소비, 투자 · 제2절 투자",
+   "chapter": "제2편 거시경제학 · CHAPTER 03 소비, 투자 · 제2절 투자",
    "title": "2. 투자수준의 결정",
    "lines": [
     "(1) 투자의 동기",
@@ -5553,13 +5913,15 @@
    ],
    "page": 225,
    "pageEnd": 226,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 03"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 03",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch03-s08",
    "sectionKey": "mac-ch03-s08",
    "unit": "mac-ch03",
-   "chapter": "CHAPTER 03 소비, 투자 · 제2절 투자",
+   "chapter": "제2편 거시경제학 · CHAPTER 03 소비, 투자 · 제2절 투자",
    "title": "3. 기대수익에 의한 투자결정이론",
    "lines": [
     "(1) 고전학파의 현재가치 접근법",
@@ -5587,13 +5949,15 @@
    ],
    "page": 227,
    "pageEnd": 227,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 03"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 03",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch03-s09",
    "sectionKey": "mac-ch03-s09",
    "unit": "mac-ch03",
-   "chapter": "CHAPTER 03 소비, 투자 · 제2절 투자",
+   "chapter": "제2편 거시경제학 · CHAPTER 03 소비, 투자 · 제2절 투자",
    "title": "4. 가속도원리에 의한 투자 결정",
    "lines": [
     "(1) 고전적 가속도원리",
@@ -5632,13 +5996,15 @@
    ],
    "page": 227,
    "pageEnd": 237,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 03"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 03",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch04-s01",
    "sectionKey": "mac-ch04-s01",
    "unit": "mac-ch04",
-   "chapter": "CHAPTER 04 재정과 재정정책",
+   "chapter": "제2편 거시경제학 · CHAPTER 04 재정과 재정정책",
    "title": "CHAPTER 04 재정과 재정정책",
    "lines": [
     "04 재정과 재정정책",
@@ -5651,13 +6017,15 @@
    ],
    "page": 240,
    "pageEnd": 240,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 04"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 04",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch04-s02",
    "sectionKey": "mac-ch04-s02",
    "unit": "mac-ch04",
-   "chapter": "CHAPTER 04 재정과 재정정책 · 제1절 재정의 의의와 기능",
+   "chapter": "제2편 거시경제학 · CHAPTER 04 재정과 재정정책 · 제1절 재정의 의의와 기능",
    "title": "1. 정부의 경제적 역할",
    "lines": [
     "(1) 고전학파",
@@ -5678,13 +6046,15 @@
    ],
    "page": 240,
    "pageEnd": 240,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 04"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 04",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch04-s03",
    "sectionKey": "mac-ch04-s03",
    "unit": "mac-ch04",
-   "chapter": "CHAPTER 04 재정과 재정정책 · 제1절 재정의 의의와 기능",
+   "chapter": "제2편 거시경제학 · CHAPTER 04 재정과 재정정책 · 제1절 재정의 의의와 기능",
    "title": "2. 재정의 의의와 기능",
    "lines": [
     "(1) 재정의 의의",
@@ -5702,13 +6072,15 @@
    ],
    "page": 240,
    "pageEnd": 240,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 04"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 04",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch04-s04",
    "sectionKey": "mac-ch04-s04",
    "unit": "mac-ch04",
-   "chapter": "CHAPTER 04 재정과 재정정책 · 제2절 재정정책",
+   "chapter": "제2편 거시경제학 · CHAPTER 04 재정과 재정정책 · 제2절 재정정책",
    "title": "1. 재정정책의 의의",
    "lines": [
     "(1) 재정정책의 뜻",
@@ -5721,13 +6093,15 @@
    ],
    "page": 240,
    "pageEnd": 241,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 04"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 04",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch04-s05",
    "sectionKey": "mac-ch04-s05",
    "unit": "mac-ch04",
-   "chapter": "CHAPTER 04 재정과 재정정책 · 제2절 재정정책",
+   "chapter": "제2편 거시경제학 · CHAPTER 04 재정과 재정정책 · 제2절 재정정책",
    "title": "2. 조세",
    "lines": [
     "(1) 조세의 의의",
@@ -5754,13 +6128,15 @@
    ],
    "page": 241,
    "pageEnd": 241,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 04"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 04",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch04-s06",
    "sectionKey": "mac-ch04-s06",
    "unit": "mac-ch04",
-   "chapter": "CHAPTER 04 재정과 재정정책 · 제2절 재정정책",
+   "chapter": "제2편 거시경제학 · CHAPTER 04 재정과 재정정책 · 제2절 재정정책",
    "title": "3. 정부지출",
    "lines": [
     "(1) 경제적 성격에 따른 분류",
@@ -5780,13 +6156,15 @@
    ],
    "page": 241,
    "pageEnd": 242,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 04"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 04",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch04-s07",
    "sectionKey": "mac-ch04-s07",
    "unit": "mac-ch04",
-   "chapter": "CHAPTER 04 재정과 재정정책 · 제3절 재정정책과 국민소득",
+   "chapter": "제2편 거시경제학 · CHAPTER 04 재정과 재정정책 · 제3절 재정정책과 국민소득",
    "title": "1. 재량적 재정정책",
    "lines": [
     "(1) 재량적 재정정책의 의의가 29회",
@@ -5806,13 +6184,15 @@
    ],
    "page": 242,
    "pageEnd": 242,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 04"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 04",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch04-s08",
    "sectionKey": "mac-ch04-s08",
    "unit": "mac-ch04",
-   "chapter": "CHAPTER 04 재정과 재정정책 · 제3절 재정정책과 국민소득",
+   "chapter": "제2편 거시경제학 · CHAPTER 04 재정과 재정정책 · 제3절 재정정책과 국민소득",
    "title": "2. 재정의 자동안정화 장치",
    "lines": [
     "(1) 재정의 자동안정화 장치의 의미 기준 29회",
@@ -5831,13 +6211,15 @@
    ],
    "page": 242,
    "pageEnd": 242,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 04"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 04",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch04-s09",
    "sectionKey": "mac-ch04-s09",
    "unit": "mac-ch04",
-   "chapter": "CHAPTER 04 재정과 재정정책 · 제4절 재정정책의 효과",
+   "chapter": "제2편 거시경제학 · CHAPTER 04 재정과 재정정책 · 제4절 재정정책의 효과",
    "title": "1. 구축효과 기술 30회",
    "lines": [
     "(1) 구축효과의 뜻",
@@ -5878,13 +6260,15 @@
    ],
    "page": 242,
    "pageEnd": 243,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 04"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 04",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch04-s10",
    "sectionKey": "mac-ch04-s10",
    "unit": "mac-ch04",
-   "chapter": "CHAPTER 04 재정과 재정정책 · 제4절 재정정책의 효과",
+   "chapter": "제2편 거시경제학 · CHAPTER 04 재정과 재정정책 · 제4절 재정정책의 효과",
    "title": "2. 정책의 시차",
    "lines": [
     "(1) 시차의 의의",
@@ -5902,13 +6286,15 @@
    ],
    "page": 243,
    "pageEnd": 244,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 04"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 04",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch04-s11",
    "sectionKey": "mac-ch04-s11",
    "unit": "mac-ch04",
-   "chapter": "CHAPTER 04 재정과 재정정책 · 제4절 재정정책의 효과",
+   "chapter": "제2편 거시경제학 · CHAPTER 04 재정과 재정정책 · 제4절 재정정책의 효과",
    "title": "3. 리카도 동등성 정리 기 31회 30회 - 28회",
    "lines": [
     "(1) 리카도 동등성 정리의 의의",
@@ -5935,13 +6321,15 @@
    ],
    "page": 244,
    "pageEnd": 248,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 04"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 04",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch05-s01",
    "sectionKey": "mac-ch05-s01",
    "unit": "mac-ch05",
-   "chapter": "CHAPTER 05 화폐와 금융",
+   "chapter": "제2편 거시경제학 · CHAPTER 05 화폐와 금융",
    "title": "CHAPTER 05 화폐와 금융",
    "lines": [
     "05 화폐와 금융",
@@ -5961,13 +6349,15 @@
    ],
    "page": 252,
    "pageEnd": 252,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 05"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 05",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch05-s02",
    "sectionKey": "mac-ch05-s02",
    "unit": "mac-ch05",
-   "chapter": "CHAPTER 05 화폐와 금융 · 제1절 화폐의 공급",
+   "chapter": "제2편 거시경제학 · CHAPTER 05 화폐와 금융 · 제1절 화폐의 공급",
    "title": "1. 화폐의 기능",
    "lines": [
     "(1) 교환의 매개수단",
@@ -5984,13 +6374,15 @@
    ],
    "page": 252,
    "pageEnd": 252,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 05"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 05",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch05-s03",
    "sectionKey": "mac-ch05-s03",
    "unit": "mac-ch05",
-   "chapter": "CHAPTER 05 화폐와 금융 · 제1절 화폐의 공급",
+   "chapter": "제2편 거시경제학 · CHAPTER 05 화폐와 금융 · 제1절 화폐의 공급",
    "title": "2. 본원통화의 공급",
    "lines": [
     "화폐의 공급은 두 가지 경로를 통해 이루어진다. 중앙은행은 중앙은행의 기능을 통해 본원통화(현금통화)를",
@@ -6017,13 +6409,15 @@
    ],
    "page": 252,
    "pageEnd": 252,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 05"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 05",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch05-s04",
    "sectionKey": "mac-ch05-s04",
    "unit": "mac-ch05",
-   "chapter": "CHAPTER 05 화폐와 금융 · 제1절 화폐의 공급",
+   "chapter": "제2편 거시경제학 · CHAPTER 05 화폐와 금융 · 제1절 화폐의 공급",
    "title": "3. 예금은행의 신용창조와 예금통화의 공급",
    "lines": [
     "(1) 신용창조의 뜻",
@@ -6046,13 +6440,15 @@
    ],
    "page": 253,
    "pageEnd": 253,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 05"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 05",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch05-s05",
    "sectionKey": "mac-ch05-s05",
    "unit": "mac-ch05",
-   "chapter": "CHAPTER 05 화폐와 금융 · 제1절 화폐의 공급",
+   "chapter": "제2편 거시경제학 · CHAPTER 05 화폐와 금융 · 제1절 화폐의 공급",
    "title": "4. 통화량의 결정",
    "lines": [
     "지급준비금=법정지급준비금+초과지급준비금",
@@ -6072,13 +6468,15 @@
    ],
    "page": 253,
    "pageEnd": 253,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 05"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 05",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch05-s06",
    "sectionKey": "mac-ch05-s06",
    "unit": "mac-ch05",
-   "chapter": "CHAPTER 05 화폐와 금융 · 제2절 화폐수요",
+   "chapter": "제2편 거시경제학 · CHAPTER 05 화폐와 금융 · 제2절 화폐수요",
    "title": "1. 화폐수요이론",
    "lines": [
     "(1) 화폐수요의 뜻",
@@ -6090,13 +6488,15 @@
    ],
    "page": 253,
    "pageEnd": 253,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 05"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 05",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch05-s07",
    "sectionKey": "mac-ch05-s07",
    "unit": "mac-ch05",
-   "chapter": "CHAPTER 05 화폐와 금융 · 제2절 화폐수요",
+   "chapter": "제2편 거시경제학 · CHAPTER 05 화폐와 금융 · 제2절 화폐수요",
    "title": "2. 화폐수량설",
    "lines": [
     "(1) 화폐수량설의 의의",
@@ -6136,13 +6536,15 @@
    ],
    "page": 253,
    "pageEnd": 254,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 05"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 05",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch05-s08",
    "sectionKey": "mac-ch05-s08",
    "unit": "mac-ch05",
-   "chapter": "CHAPTER 05 화폐와 금융 · 제2절 화폐수요",
+   "chapter": "제2편 거시경제학 · CHAPTER 05 화폐와 금융 · 제2절 화폐수요",
    "title": "3. 유동성 선호이론",
    "lines": [
     "(1) 유동성 선호",
@@ -6188,13 +6590,15 @@
    ],
    "page": 254,
    "pageEnd": 255,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 05"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 05",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch05-s09",
    "sectionKey": "mac-ch05-s09",
    "unit": "mac-ch05",
-   "chapter": "CHAPTER 05 화폐와 금융 · 제2절 화폐수요",
+   "chapter": "제2편 거시경제학 · CHAPTER 05 화폐와 금융 · 제2절 화폐수요",
    "title": "4. 신화폐수량설",
    "lines": [
     "(1) 의의",
@@ -6215,13 +6619,15 @@
    ],
    "page": 256,
    "pageEnd": 256,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 05"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 05",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch05-s10",
    "sectionKey": "mac-ch05-s10",
    "unit": "mac-ch05",
-   "chapter": "CHAPTER 05 화폐와 금융 · 제2절 화폐수요",
+   "chapter": "제2편 거시경제학 · CHAPTER 05 화폐와 금융 · 제2절 화폐수요",
    "title": "5. 자산선택이론",
    "lines": [
     "(1) 의의",
@@ -6235,13 +6641,15 @@
    ],
    "page": 256,
    "pageEnd": 256,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 05"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 05",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch05-s11",
    "sectionKey": "mac-ch05-s11",
    "unit": "mac-ch05",
-   "chapter": "CHAPTER 05 화폐와 금융 · 제3절 이자율",
+   "chapter": "제2편 거시경제학 · CHAPTER 05 화폐와 금융 · 제3절 이자율",
    "title": "1. 이자율의 뜻과 의의",
    "lines": [
     "(1) 이자율의 뜻",
@@ -6264,13 +6672,15 @@
    ],
    "page": 256,
    "pageEnd": 257,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 05"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 05",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch05-s12",
    "sectionKey": "mac-ch05-s12",
    "unit": "mac-ch05",
-   "chapter": "CHAPTER 05 화폐와 금융 · 제3절 이자율",
+   "chapter": "제2편 거시경제학 · CHAPTER 05 화폐와 금융 · 제3절 이자율",
    "title": "2. 이자율의 종류",
    "lines": [
     "(1) 명목이자율과 실질이자율 가 31회 30회 29회 28회 27회",
@@ -6295,13 +6705,15 @@
    ],
    "page": 257,
    "pageEnd": 257,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 05"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 05",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch05-s13",
    "sectionKey": "mac-ch05-s13",
    "unit": "mac-ch05",
-   "chapter": "CHAPTER 05 화폐와 금융 · 제4절 통화정책",
+   "chapter": "제2편 거시경제학 · CHAPTER 05 화폐와 금융 · 제4절 통화정책",
    "title": "1. 통화정책의 의의",
    "lines": [
     "(1) 통화정책의 뜻",
@@ -6353,13 +6765,15 @@
    ],
    "page": 257,
    "pageEnd": 258,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 05"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 05",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch05-s14",
    "sectionKey": "mac-ch05-s14",
    "unit": "mac-ch05",
-   "chapter": "CHAPTER 05 화폐와 금융 · 제4절 통화정책",
+   "chapter": "제2편 거시경제학 · CHAPTER 05 화폐와 금융 · 제4절 통화정책",
    "title": "2. 통화정책의 수단",
    "lines": [
     "(1) 일반적 정책수단",
@@ -6397,13 +6811,15 @@
    ],
    "page": 258,
    "pageEnd": 269,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 05"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 05",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch06-s01",
    "sectionKey": "mac-ch06-s01",
    "unit": "mac-ch06",
-   "chapter": "CHAPTER 06 총수요·총공급 이론",
+   "chapter": "제2편 거시경제학 · CHAPTER 06 총수요·총공급 이론",
    "title": "CHAPTER 06 총수요·총공급 이론",
    "lines": [
     "06 총수요 · 총공급 이론",
@@ -6419,13 +6835,15 @@
    ],
    "page": 273,
    "pageEnd": 273,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch06-s02",
    "sectionKey": "mac-ch06-s02",
    "unit": "mac-ch06",
-   "chapter": "CHAPTER 06 총수요·총공급 이론 · 제1절 생산물시장의 균형과 IS곡선",
+   "chapter": "제2편 거시경제학 · CHAPTER 06 총수요·총공급 이론 · 제1절 생산물시장의 균형과 IS곡선",
    "title": "1. IS-LM 모형의 의의",
    "lines": [
     "(1) 생산물시장의 분석",
@@ -6459,13 +6877,15 @@
    ],
    "page": 273,
    "pageEnd": 273,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch06-s03",
    "sectionKey": "mac-ch06-s03",
    "unit": "mac-ch06",
-   "chapter": "CHAPTER 06 총수요·총공급 이론 · 제1절 생산물시장의 균형과 IS곡선",
+   "chapter": "제2편 거시경제학 · CHAPTER 06 총수요·총공급 이론 · 제1절 생산물시장의 균형과 IS곡선",
    "title": "2. IS곡선의 도출",
    "lines": [
     "(1) IS곡선의 뜻",
@@ -6495,13 +6915,15 @@
    ],
    "page": 274,
    "pageEnd": 274,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch06-s04",
    "sectionKey": "mac-ch06-s04",
    "unit": "mac-ch06",
-   "chapter": "CHAPTER 06 총수요·총공급 이론 · 제1절 생산물시장의 균형과 IS곡선",
+   "chapter": "제2편 거시경제학 · CHAPTER 06 총수요·총공급 이론 · 제1절 생산물시장의 균형과 IS곡선",
    "title": "3. IS곡선의 기울기 가 34회",
    "lines": [
     "(1) IS곡선의 기울기의 결정요인",
@@ -6515,13 +6937,20 @@
    ],
    "page": 274,
    "pageEnd": 275,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06",
+   "images": [
+    "images/econ-sdth-mac-ch06-s04-0.jpg"
+   ],
+   "image": "images/econ-sdth-mac-ch06-s04-0.jpg",
+   "imageCaption": "(1) IS곡선의 기울기의 결정요인",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch06-s05",
    "sectionKey": "mac-ch06-s05",
    "unit": "mac-ch06",
-   "chapter": "CHAPTER 06 총수요·총공급 이론 · 제1절 생산물시장의 균형과 IS곡선",
+   "chapter": "제2편 거시경제학 · CHAPTER 06 총수요·총공급 이론 · 제1절 생산물시장의 균형과 IS곡선",
    "title": "4. IS곡선의 이동",
    "lines": [
     "▶고전학파와 케인즈학파의 IS곡선",
@@ -6534,13 +6963,15 @@
    ],
    "page": 275,
    "pageEnd": 275,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch06-s06",
    "sectionKey": "mac-ch06-s06",
    "unit": "mac-ch06",
-   "chapter": "CHAPTER 06 총수요·총공급 이론 · 제1절 생산물시장의 균형과 IS곡선",
+   "chapter": "제2편 거시경제학 · CHAPTER 06 총수요·총공급 이론 · 제1절 생산물시장의 균형과 IS곡선",
    "title": "5. 생산물시장의 불균형",
    "lines": [
     "(1) IS곡선은 생산물시장의 균형을 보장하는 이자율과 국민소득의 조합점을 연결한 선이므로 IS 곡선 위에서는",
@@ -6553,13 +6984,15 @@
    ],
    "page": 275,
    "pageEnd": 275,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch06-s07",
    "sectionKey": "mac-ch06-s07",
    "unit": "mac-ch06",
-   "chapter": "CHAPTER 06 총수요·총공급 이론 · 제2절 화폐시장의 균형과 LM곡선",
+   "chapter": "제2편 거시경제학 · CHAPTER 06 총수요·총공급 이론 · 제2절 화폐시장의 균형과 LM곡선",
    "title": "1. LM 곡선의 도출",
    "lines": [
     "(1) LM곡선의 뜻",
@@ -6584,13 +7017,20 @@
    ],
    "page": 275,
    "pageEnd": 275,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06",
+   "images": [
+    "images/econ-sdth-mac-ch06-s07-0.jpg"
+   ],
+   "image": "images/econ-sdth-mac-ch06-s07-0.jpg",
+   "imageCaption": "(1) LM곡선의 뜻",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch06-s08",
    "sectionKey": "mac-ch06-s08",
    "unit": "mac-ch06",
-   "chapter": "CHAPTER 06 총수요·총공급 이론 · 제2절 화폐시장의 균형과 LM곡선",
+   "chapter": "제2편 거시경제학 · CHAPTER 06 총수요·총공급 이론 · 제2절 화폐시장의 균형과 LM곡선",
    "title": "2. LM곡선의 기울기 가 34회",
    "lines": [
     "(1) 기울기의 결정요인",
@@ -6618,13 +7058,15 @@
    ],
    "page": 276,
    "pageEnd": 276,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch06-s09",
    "sectionKey": "mac-ch06-s09",
    "unit": "mac-ch06",
-   "chapter": "CHAPTER 06 총수요·총공급 이론 · 제2절 화폐시장의 균형과 LM곡선",
+   "chapter": "제2편 거시경제학 · CHAPTER 06 총수요·총공급 이론 · 제2절 화폐시장의 균형과 LM곡선",
    "title": "3. LM곡선의 이동",
    "lines": [
     "화폐시장의 균형이 변화하면 LM 곡선이 이동한다. 따라서 화폐공급(통화량)의 증가, 화폐수요의 감소, 물가",
@@ -6632,13 +7074,15 @@
    ],
    "page": 276,
    "pageEnd": 276,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch06-s10",
    "sectionKey": "mac-ch06-s10",
    "unit": "mac-ch06",
-   "chapter": "CHAPTER 06 총수요·총공급 이론 · 제2절 화폐시장의 균형과 LM곡선",
+   "chapter": "제2편 거시경제학 · CHAPTER 06 총수요·총공급 이론 · 제2절 화폐시장의 균형과 LM곡선",
    "title": "4. 화폐시장의 불균형",
    "lines": [
     "(1) LM곡선은 화폐시장의 균형을 보장하는 이자율과 국민소득의 조합점을 연결한 선이므로 LM 곡선 위에서는",
@@ -6650,13 +7094,15 @@
    ],
    "page": 277,
    "pageEnd": 277,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch06-s11",
    "sectionKey": "mac-ch06-s11",
    "unit": "mac-ch06",
-   "chapter": "CHAPTER 06 총수요·총공급 이론 · 제3절 IS-LM의 균형",
+   "chapter": "제2편 거시경제학 · CHAPTER 06 총수요·총공급 이론 · 제3절 IS-LM의 균형",
    "title": "1. 두 시장의 동시균형 기 33회. 31회 28회",
    "lines": [
     "생산물시장과 화폐시장의 동시균형은 IS곡선과 LM 곡선이 교차하는 점에서 이루어진다. 즉 E(ro, Yo)는 양시장의",
@@ -6669,13 +7115,15 @@
    ],
    "page": 277,
    "pageEnd": 277,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch06-s12",
    "sectionKey": "mac-ch06-s12",
    "unit": "mac-ch06",
-   "chapter": "CHAPTER 06 총수요·총공급 이론 · 제3절 IS-LM의 균형",
+   "chapter": "제2편 거시경제학 · CHAPTER 06 총수요·총공급 이론 · 제3절 IS-LM의 균형",
    "title": "2. 균형이자율과 균형국민소득의 변화 가 34회 33회 27회",
    "lines": [
     "(1) 균형의 변화요인",
@@ -6728,13 +7176,15 @@
    ],
    "page": 277,
    "pageEnd": 278,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch06-s13",
    "sectionKey": "mac-ch06-s13",
    "unit": "mac-ch06",
-   "chapter": "CHAPTER 06 총수요·총공급 이론 · 제3절 IS-LM의 균형",
+   "chapter": "제2편 거시경제학 · CHAPTER 06 총수요·총공급 이론 · 제3절 IS-LM의 균형",
    "title": "3. 재정정책과 통화정책의 유효성가 33회 · 32회 - 27회",
    "lines": [
     "재정정책과 통화정책의 목표를 국민소득(Y)의 증가라고 하면 정책의 효과는 IS 곡선과 LM 곡선의 기울기에",
@@ -6815,13 +7265,15 @@
    ],
    "page": 279,
    "pageEnd": 280,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch06-s14",
    "sectionKey": "mac-ch06-s14",
    "unit": "mac-ch06",
-   "chapter": "CHAPTER 06 총수요·총공급 이론 · 제3절 IS-LM의 균형",
+   "chapter": "제2편 거시경제학 · CHAPTER 06 총수요·총공급 이론 · 제3절 IS-LM의 균형",
    "title": "4. 피구효과 기술 29회",
    "lines": [
     "(1) 피구효과의 의의",
@@ -6857,13 +7309,15 @@
    ],
    "page": 280,
    "pageEnd": 281,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch06-s15",
    "sectionKey": "mac-ch06-s15",
    "unit": "mac-ch06",
-   "chapter": "CHAPTER 06 총수요·총공급 이론 · 제3절 IS-LM의 균형",
+   "chapter": "제2편 거시경제학 · CHAPTER 06 총수요·총공급 이론 · 제3절 IS-LM의 균형",
    "title": "5. IS-LM모형의 한계",
    "lines": [
     "IS-LM 모형은 재정정책과 통화정책의 효과를 분석하는 데 매우 유용한 도구로 이용된다. 그러나 다음과",
@@ -6878,13 +7332,15 @@
    ],
    "page": 281,
    "pageEnd": 281,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch06-s16",
    "sectionKey": "mac-ch06-s16",
    "unit": "mac-ch06",
-   "chapter": "CHAPTER 06 총수요·총공급 이론 · 제4절 총수요곡선",
+   "chapter": "제2편 거시경제학 · CHAPTER 06 총수요·총공급 이론 · 제4절 총수요곡선",
    "title": "1. 총수요곡선의 의의",
    "lines": [
     "(1) 총수요곡선의 뜻",
@@ -6904,13 +7360,15 @@
    ],
    "page": 281,
    "pageEnd": 282,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch06-s17",
    "sectionKey": "mac-ch06-s17",
    "unit": "mac-ch06",
-   "chapter": "CHAPTER 06 총수요·총공급 이론 · 제4절 총수요곡선",
+   "chapter": "제2편 거시경제학 · CHAPTER 06 총수요·총공급 이론 · 제4절 총수요곡선",
    "title": "2. 케인즈학파의 총수요곡선",
    "lines": [
     "(1) 총수요곡선(AD)의 유도",
@@ -6942,13 +7400,20 @@
    ],
    "page": 282,
    "pageEnd": 282,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06",
+   "images": [
+    "images/econ-sdth-mac-ch06-s17-0.jpg"
+   ],
+   "image": "images/econ-sdth-mac-ch06-s17-0.jpg",
+   "imageCaption": "(1) 총수요곡선(AD)의 유도",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch06-s18",
    "sectionKey": "mac-ch06-s18",
    "unit": "mac-ch06",
-   "chapter": "CHAPTER 06 총수요·총공급 이론 · 제4절 총수요곡선",
+   "chapter": "제2편 거시경제학 · CHAPTER 06 총수요·총공급 이론 · 제4절 총수요곡선",
    "title": "3. AD 곡선이 우하향하는 이유 기출 27회",
    "lines": [
     "(1) 총수요의 구성",
@@ -6971,13 +7436,15 @@
    ],
    "page": 282,
    "pageEnd": 283,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch06-s19",
    "sectionKey": "mac-ch06-s19",
    "unit": "mac-ch06",
-   "chapter": "CHAPTER 06 총수요·총공급 이론 · 제5절 총공급곡선",
+   "chapter": "제2편 거시경제학 · CHAPTER 06 총수요·총공급 이론 · 제5절 총공급곡선",
    "title": "1. 총공급곡선의 의의",
    "lines": [
     "(1) 총공급곡선의 뜻",
@@ -6994,13 +7461,15 @@
    ],
    "page": 283,
    "pageEnd": 283,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch06-s20",
    "sectionKey": "mac-ch06-s20",
    "unit": "mac-ch06",
-   "chapter": "CHAPTER 06 총수요·총공급 이론 · 제5절 총공급곡선",
+   "chapter": "제2편 거시경제학 · CHAPTER 06 총수요·총공급 이론 · 제5절 총공급곡선",
    "title": "2. 고전학파의 AS곡선: 장기 AS곡선",
    "lines": [
     "(1) 장기 총공급의 결정",
@@ -7025,13 +7494,15 @@
    ],
    "page": 283,
    "pageEnd": 284,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch06-s21",
    "sectionKey": "mac-ch06-s21",
    "unit": "mac-ch06",
-   "chapter": "CHAPTER 06 총수요·총공급 이론 · 제5절 총공급곡선",
+   "chapter": "제2편 거시경제학 · CHAPTER 06 총수요·총공급 이론 · 제5절 총공급곡선",
    "title": "3. 단기 AS곡선",
    "lines": [
     "(1) 케인즈학파의 AS곡선",
@@ -7083,13 +7554,15 @@
    ],
    "page": 284,
    "pageEnd": 285,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch06-s22",
    "sectionKey": "mac-ch06-s22",
    "unit": "mac-ch06",
-   "chapter": "CHAPTER 06 총수요·총공급 이론 · 제6절 AD-AS에 의한 국민경제의 균형",
+   "chapter": "제2편 거시경제학 · CHAPTER 06 총수요·총공급 이론 · 제6절 AD-AS에 의한 국민경제의 균형",
    "title": "1. 국민경제의 일반균형",
    "lines": [
     "(1) 일반균형의 의의",
@@ -7106,13 +7579,15 @@
    ],
    "page": 285,
    "pageEnd": 285,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch06-s23",
    "sectionKey": "mac-ch06-s23",
    "unit": "mac-ch06",
-   "chapter": "CHAPTER 06 총수요·총공급 이론 · 제6절 AD-AS에 의한 국민경제의 균형",
+   "chapter": "제2편 거시경제학 · CHAPTER 06 총수요·총공급 이론 · 제6절 AD-AS에 의한 국민경제의 균형",
    "title": "2. 각 학파의 견해",
    "lines": [
     "(1) 고전학파",
@@ -7147,13 +7622,15 @@
    ],
    "page": 286,
    "pageEnd": 287,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 06",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch07-s01",
    "sectionKey": "mac-ch07-s01",
    "unit": "mac-ch07",
-   "chapter": "CHAPTER 07 실업과 인플레이션",
+   "chapter": "제2편 거시경제학 · CHAPTER 07 실업과 인플레이션",
    "title": "CHAPTER 07 실업과 인플레이션",
    "lines": [
     "07 실업과 인플레이션",
@@ -7171,13 +7648,15 @@
    ],
    "page": 305,
    "pageEnd": 305,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 07"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 07",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch07-s02",
    "sectionKey": "mac-ch07-s02",
    "unit": "mac-ch07",
-   "chapter": "CHAPTER 07 실업과 인플레이션 · 제1절 실업",
+   "chapter": "제2편 거시경제학 · CHAPTER 07 실업과 인플레이션 · 제1절 실업",
    "title": "1. 실업의 의의",
    "lines": [
     "(1) 실업의 뜻 가 28회",
@@ -7195,13 +7674,15 @@
    ],
    "page": 305,
    "pageEnd": 305,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 07"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 07",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch07-s03",
    "sectionKey": "mac-ch07-s03",
    "unit": "mac-ch07",
-   "chapter": "CHAPTER 07 실업과 인플레이션 · 제1절 실업",
+   "chapter": "제2편 거시경제학 · CHAPTER 07 실업과 인플레이션 · 제1절 실업",
    "title": "2. 실업의 측정 가 33회 • 32회 30회 29회 28회 27회",
    "lines": [
     "•",
@@ -7232,13 +7713,15 @@
    ],
    "page": 305,
    "pageEnd": 305,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 07"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 07",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch07-s04",
    "sectionKey": "mac-ch07-s04",
    "unit": "mac-ch07",
-   "chapter": "CHAPTER 07 실업과 인플레이션 · 제1절 실업",
+   "chapter": "제2편 거시경제학 · CHAPTER 07 실업과 인플레이션 · 제1절 실업",
    "title": "3. 실업의 형태",
    "lines": [
     "(1) 마찰적 실업",
@@ -7274,13 +7757,15 @@
    ],
    "page": 305,
    "pageEnd": 306,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 07"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 07",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch07-s05",
    "sectionKey": "mac-ch07-s05",
    "unit": "mac-ch07",
-   "chapter": "CHAPTER 07 실업과 인플레이션 · 제1절 실업",
+   "chapter": "제2편 거시경제학 · CHAPTER 07 실업과 인플레이션 · 제1절 실업",
    "title": "4. 실업대책",
    "lines": [
     "완전고용은 마찰적 실업을 제외하고는 실업자가 없는 상태, 즉 경제가 자연실업률에 있는 상태를 의미하므로 정부의 고용정책은 경기적 실업과 구조적 실업을 제거하고자 하는 것으로 볼 수 있다.",
@@ -7297,13 +7782,15 @@
    ],
    "page": 306,
    "pageEnd": 307,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 07"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 07",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch07-s06",
    "sectionKey": "mac-ch07-s06",
    "unit": "mac-ch07",
-   "chapter": "CHAPTER 07 실업과 인플레이션 · 제1절 실업",
+   "chapter": "제2편 거시경제학 · CHAPTER 07 실업과 인플레이션 · 제1절 실업",
    "title": "5. 실업의 존재이유",
    "lines": [
     "(1) 구조적 실업에 대한 새로운 설명",
@@ -7328,26 +7815,30 @@
    ],
    "page": 307,
    "pageEnd": 307,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 07"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 07",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch07-s07",
    "sectionKey": "mac-ch07-s07",
    "unit": "mac-ch07",
-   "chapter": "CHAPTER 07 실업과 인플레이션 · 제2절 인플레이션",
+   "chapter": "제2편 거시경제학 · CHAPTER 07 실업과 인플레이션 · 제2절 인플레이션",
    "title": "제2절 인플레이션",
    "lines": [
     "인플레이션(inflation)은 일반물가수준의 지속적인 상승과정, 즉 물가지수의 상승현상을 의미한다."
    ],
    "page": 307,
    "pageEnd": 307,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 07"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 07",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch07-s08",
    "sectionKey": "mac-ch07-s08",
    "unit": "mac-ch07",
-   "chapter": "CHAPTER 07 실업과 인플레이션 · 제2절 인플레이션",
+   "chapter": "제2편 거시경제학 · CHAPTER 07 실업과 인플레이션 · 제2절 인플레이션",
    "title": "1. 물가지수의 의의",
    "lines": [
     "(1) 가격지수",
@@ -7369,13 +7860,15 @@
    ],
    "page": 307,
    "pageEnd": 308,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 07"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 07",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch07-s09",
    "sectionKey": "mac-ch07-s09",
    "unit": "mac-ch07",
-   "chapter": "CHAPTER 07 실업과 인플레이션 · 제2절 인플레이션",
+   "chapter": "제2편 거시경제학 · CHAPTER 07 실업과 인플레이션 · 제2절 인플레이션",
    "title": "2. 물가지수의 종류",
    "lines": [
     "현재 우리나라에서 흔히 쓰이는 일반적인 물가지수로는 소비자 물가지수, 생산자 물가지수, GDP 디플레이",
@@ -7407,13 +7900,15 @@
    ],
    "page": 308,
    "pageEnd": 308,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 07"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 07",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch07-s10",
    "sectionKey": "mac-ch07-s10",
    "unit": "mac-ch07",
-   "chapter": "CHAPTER 07 실업과 인플레이션 · 제2절 인플레이션",
+   "chapter": "제2편 거시경제학 · CHAPTER 07 실업과 인플레이션 · 제2절 인플레이션",
    "title": "3. 인플레이션의 영향",
    "lines": [
     "(1) 예상하지 못한 인플레이션",
@@ -7433,13 +7928,15 @@
    ],
    "page": 308,
    "pageEnd": 309,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 07"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 07",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch07-s11",
    "sectionKey": "mac-ch07-s11",
    "unit": "mac-ch07",
-   "chapter": "CHAPTER 07 실업과 인플레이션 · 제3절 인플레이션의 유형",
+   "chapter": "제2편 거시경제학 · CHAPTER 07 실업과 인플레이션 · 제3절 인플레이션의 유형",
    "title": "1. 수요견인 인플레이션",
    "lines": [
     "(1) 의의",
@@ -7473,13 +7970,15 @@
    ],
    "page": 309,
    "pageEnd": 310,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 07"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 07",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch07-s12",
    "sectionKey": "mac-ch07-s12",
    "unit": "mac-ch07",
-   "chapter": "CHAPTER 07 실업과 인플레이션 · 제3절 인플레이션의 유형",
+   "chapter": "제2편 거시경제학 · CHAPTER 07 실업과 인플레이션 · 제3절 인플레이션의 유형",
    "title": "2. 비용상승 인플레이션",
    "lines": [
     "(1) 의의",
@@ -7509,13 +8008,15 @@
    ],
    "page": 310,
    "pageEnd": 311,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 07"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 07",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch08-s01",
    "sectionKey": "mac-ch08-s01",
    "unit": "mac-ch08",
-   "chapter": "CHAPTER 08 경기변동과 안정화정책",
+   "chapter": "제2편 거시경제학 · CHAPTER 08 경기변동과 안정화정책",
    "title": "CHAPTER 08 경기변동과 안정화정책",
    "lines": [
     "08 경기변동과 안정화정책",
@@ -7529,13 +8030,15 @@
    ],
    "page": 329,
    "pageEnd": 329,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 08"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 08",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch08-s02",
    "sectionKey": "mac-ch08-s02",
    "unit": "mac-ch08",
-   "chapter": "CHAPTER 08 경기변동과 안정화정책 · 제1절 경기변동",
+   "chapter": "제2편 거시경제학 · CHAPTER 08 경기변동과 안정화정책 · 제1절 경기변동",
    "title": "1. 경기변동의 의의",
    "lines": [
     "(1) 경기변동의 뜻",
@@ -7565,13 +8068,15 @@
    ],
    "page": 329,
    "pageEnd": 329,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 08"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 08",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch08-s03",
    "sectionKey": "mac-ch08-s03",
    "unit": "mac-ch08",
-   "chapter": "CHAPTER 08 경기변동과 안정화정책 · 제1절 경기변동",
+   "chapter": "제2편 거시경제학 · CHAPTER 08 경기변동과 안정화정책 · 제1절 경기변동",
    "title": "2. 경기변동의 유형",
    "lines": [
     "(1) 단기순환",
@@ -7598,13 +8103,15 @@
    ],
    "page": 329,
    "pageEnd": 330,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 08"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 08",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch08-s04",
    "sectionKey": "mac-ch08-s04",
    "unit": "mac-ch08",
-   "chapter": "CHAPTER 08 경기변동과 안정화정책 · 제1절 경기변동",
+   "chapter": "제2편 거시경제학 · CHAPTER 08 경기변동과 안정화정책 · 제1절 경기변동",
    "title": "3. 새고전학파의 경기변동이론: 균형경기변동이론기 31회 27회",
    "lines": [
     "(1) 의의",
@@ -7627,13 +8134,15 @@
    ],
    "page": 330,
    "pageEnd": 330,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 08"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 08",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch08-s05",
    "sectionKey": "mac-ch08-s05",
    "unit": "mac-ch08",
-   "chapter": "CHAPTER 08 경기변동과 안정화정책 · 제1절 경기변동",
+   "chapter": "제2편 거시경제학 · CHAPTER 08 경기변동과 안정화정책 · 제1절 경기변동",
    "title": "4. 새케인즈학파의 경기변동이론 기출 33회 28회",
    "lines": [
     "(1) 케인즈학파의 경기변동이론",
@@ -7648,13 +8157,15 @@
    ],
    "page": 330,
    "pageEnd": 331,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 08"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 08",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch08-s06",
    "sectionKey": "mac-ch08-s06",
    "unit": "mac-ch08",
-   "chapter": "CHAPTER 08 경기변동과 안정화정책 · 제2절 안정화 정책",
+   "chapter": "제2편 거시경제학 · CHAPTER 08 경기변동과 안정화정책 · 제2절 안정화 정책",
    "title": "1. 안정화 정책의 의의와 효과",
    "lines": [
     "(1) 안정화 정책의 의의",
@@ -7677,13 +8188,15 @@
    ],
    "page": 331,
    "pageEnd": 331,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 08"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 08",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch08-s07",
    "sectionKey": "mac-ch08-s07",
    "unit": "mac-ch08",
-   "chapter": "CHAPTER 08 경기변동과 안정화정책 · 제2절 안정화 정책",
+   "chapter": "제2편 거시경제학 · CHAPTER 08 경기변동과 안정화정책 · 제2절 안정화 정책",
    "title": "2. 안정화 정책의 효과: 재정정책과 통화정책",
    "lines": [
     "(1) 재정정책과 통화정책",
@@ -7700,13 +8213,15 @@
    ],
    "page": 331,
    "pageEnd": 332,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 08"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 08",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch08-s08",
    "sectionKey": "mac-ch08-s08",
    "unit": "mac-ch08",
-   "chapter": "CHAPTER 08 경기변동과 안정화정책 · 제2절 안정화 정책",
+   "chapter": "제2편 거시경제학 · CHAPTER 08 경기변동과 안정화정책 · 제2절 안정화 정책",
    "title": "3. 안정화 정책의 효과: 재량과 준칙",
    "lines": [
     "(1) 재량과 준칙",
@@ -7724,13 +8239,15 @@
    ],
    "page": 332,
    "pageEnd": 332,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 08"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 08",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch08-s09",
    "sectionKey": "mac-ch08-s09",
    "unit": "mac-ch08",
-   "chapter": "CHAPTER 08 경기변동과 안정화정책 · 제2절 안정화 정책",
+   "chapter": "제2편 거시경제학 · CHAPTER 08 경기변동과 안정화정책 · 제2절 안정화 정책",
    "title": "4. 합리적 기대와 안정화 정책",
    "lines": [
     "(1) 합리적 기대의 뜻",
@@ -7759,13 +8276,15 @@
    ],
    "page": 332,
    "pageEnd": 332,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 08"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 08",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch09-s01",
    "sectionKey": "mac-ch09-s01",
    "unit": "mac-ch09",
-   "chapter": "CHAPTER 09 경제성장",
+   "chapter": "제2편 거시경제학 · CHAPTER 09 경제성장",
    "title": "CHAPTER 09 경제성장",
    "lines": [
     "09 경제성장",
@@ -7780,13 +8299,15 @@
    ],
    "page": 344,
    "pageEnd": 344,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 09"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 09",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch09-s02",
    "sectionKey": "mac-ch09-s02",
    "unit": "mac-ch09",
-   "chapter": "CHAPTER 09 경제성장 · 제1절 경제성장과 그 요인",
+   "chapter": "제2편 거시경제학 · CHAPTER 09 경제성장 · 제1절 경제성장과 그 요인",
    "title": "1. 경제성장의 의의",
    "lines": [
     "(1) 경제성장의 뜻",
@@ -7803,13 +8324,15 @@
    ],
    "page": 344,
    "pageEnd": 344,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 09"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 09",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch09-s03",
    "sectionKey": "mac-ch09-s03",
    "unit": "mac-ch09",
-   "chapter": "CHAPTER 09 경제성장 · 제1절 경제성장과 그 요인",
+   "chapter": "제2편 거시경제학 · CHAPTER 09 경제성장 · 제1절 경제성장과 그 요인",
    "title": "2. 경제성장의 요인가 34회 33회",
    "lines": [
     "(1) 생산요소의 양(요소부존량)",
@@ -7832,13 +8355,15 @@
    ],
    "page": 344,
    "pageEnd": 344,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 09"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 09",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch09-s04",
    "sectionKey": "mac-ch09-s04",
    "unit": "mac-ch09",
-   "chapter": "CHAPTER 09 경제성장 · 제2절 경제성장이론",
+   "chapter": "제2편 거시경제학 · CHAPTER 09 경제성장 · 제2절 경제성장이론",
    "title": "1. 경제성장에서의 규칙성",
    "lines": [
     "(1) 의의",
@@ -7859,13 +8384,15 @@
    ],
    "page": 344,
    "pageEnd": 345,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 09"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 09",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch09-s05",
    "sectionKey": "mac-ch09-s05",
    "unit": "mac-ch09",
-   "chapter": "CHAPTER 09 경제성장 · 제2절 경제성장이론",
+   "chapter": "제2편 거시경제학 · CHAPTER 09 경제성장 · 제2절 경제성장이론",
    "title": "2. 고전학파의 성장이론 가 26회",
    "lines": [
     "(1) 의의",
@@ -7878,13 +8405,15 @@
    ],
    "page": 345,
    "pageEnd": 345,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 09"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 09",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch09-s06",
    "sectionKey": "mac-ch09-s06",
    "unit": "mac-ch09",
-   "chapter": "CHAPTER 09 경제성장 · 제2절 경제성장이론",
+   "chapter": "제2편 거시경제학 · CHAPTER 09 경제성장 · 제2절 경제성장이론",
    "title": "3. 신고전파의 성장이론: 솔로우 모형 가 34회 33회 32회 31회 • 29회 28회 27회 • 25회(매년 출제)",
    "lines": [
     "(1) 신고전파 성장이론의 의의",
@@ -7925,13 +8454,15 @@
    ],
    "page": 345,
    "pageEnd": 346,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 09"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 09",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "mac-ch09-s07",
    "sectionKey": "mac-ch09-s07",
    "unit": "mac-ch09",
-   "chapter": "CHAPTER 09 경제성장 · 제2절 경제성장이론",
+   "chapter": "제2편 거시경제학 · CHAPTER 09 경제성장 · 제2절 경제성장이론",
    "title": "4. 내생적 성장이론 기 33회 29회",
    "lines": [
     "(1) 등장 배경",
@@ -7951,13 +8482,15 @@
    ],
    "page": 346,
    "pageEnd": 347,
-   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 09"
+   "source": "SD 경제학원론 기본서 · 제2편 거시경제학 CHAPTER 09",
+   "part": "거시경제학",
+   "partKey": "mac"
   },
   {
    "id": "intl-ch01-s01",
    "sectionKey": "intl-ch01-s01",
    "unit": "intl-ch01",
-   "chapter": "CHAPTER 01 국제무역",
+   "chapter": "제3편 국제경제학 · CHAPTER 01 국제무역",
    "title": "CHAPTER 01 국제무역",
    "lines": [
     "감/정/평/가/사",
@@ -7983,13 +8516,15 @@
    ],
    "page": 358,
    "pageEnd": 358,
-   "source": "SD 경제학원론 기본서 · 제3편 국제경제학 CHAPTER 01"
+   "source": "SD 경제학원론 기본서 · 제3편 국제경제학 CHAPTER 01",
+   "part": "국제경제학",
+   "partKey": "intl"
   },
   {
    "id": "intl-ch01-s02",
    "sectionKey": "intl-ch01-s02",
    "unit": "intl-ch01",
-   "chapter": "CHAPTER 01 국제무역 · 제1절 국제무역의 의의",
+   "chapter": "제3편 국제경제학 · CHAPTER 01 국제무역 · 제1절 국제무역의 의의",
    "title": "1. 국제무역",
    "lines": [
     "(1) 국제무역의 특징",
@@ -8007,13 +8542,15 @@
    ],
    "page": 358,
    "pageEnd": 358,
-   "source": "SD 경제학원론 기본서 · 제3편 국제경제학 CHAPTER 01"
+   "source": "SD 경제학원론 기본서 · 제3편 국제경제학 CHAPTER 01",
+   "part": "국제경제학",
+   "partKey": "intl"
   },
   {
    "id": "intl-ch01-s03",
    "sectionKey": "intl-ch01-s03",
    "unit": "intl-ch01",
-   "chapter": "CHAPTER 01 국제무역 · 제1절 국제무역의 의의",
+   "chapter": "제3편 국제경제학 · CHAPTER 01 국제무역 · 제1절 국제무역의 의의",
    "title": "2. 국제무역의 발생원리",
    "lines": [
     "(1) 국제경제의 형성",
@@ -8029,13 +8566,15 @@
    ],
    "page": 358,
    "pageEnd": 358,
-   "source": "SD 경제학원론 기본서 · 제3편 국제경제학 CHAPTER 01"
+   "source": "SD 경제학원론 기본서 · 제3편 국제경제학 CHAPTER 01",
+   "part": "국제경제학",
+   "partKey": "intl"
   },
   {
    "id": "intl-ch01-s04",
    "sectionKey": "intl-ch01-s04",
    "unit": "intl-ch01",
-   "chapter": "CHAPTER 01 국제무역 · 제2절 국제무역의 이익",
+   "chapter": "제3편 국제경제학 · CHAPTER 01 국제무역 · 제2절 국제무역의 이익",
    "title": "1. 절대우위설",
    "lines": [
     "(1) 절대우위설",
@@ -8059,13 +8598,15 @@
    ],
    "page": 358,
    "pageEnd": 359,
-   "source": "SD 경제학원론 기본서 · 제3편 국제경제학 CHAPTER 01"
+   "source": "SD 경제학원론 기본서 · 제3편 국제경제학 CHAPTER 01",
+   "part": "국제경제학",
+   "partKey": "intl"
   },
   {
    "id": "intl-ch01-s05",
    "sectionKey": "intl-ch01-s05",
    "unit": "intl-ch01",
-   "chapter": "CHAPTER 01 국제무역 · 제2절 국제무역의 이익",
+   "chapter": "제3편 국제경제학 · CHAPTER 01 국제무역 · 제2절 국제무역의 이익",
    "title": "2. 비교우위설",
    "lines": [
     "(1) 비교우위",
@@ -8114,13 +8655,15 @@
    ],
    "page": 359,
    "pageEnd": 360,
-   "source": "SD 경제학원론 기본서 · 제3편 국제경제학 CHAPTER 01"
+   "source": "SD 경제학원론 기본서 · 제3편 국제경제학 CHAPTER 01",
+   "part": "국제경제학",
+   "partKey": "intl"
   },
   {
    "id": "intl-ch01-s06",
    "sectionKey": "intl-ch01-s06",
    "unit": "intl-ch01",
-   "chapter": "CHAPTER 01 국제무역 · 제2절 국제무역의 이익",
+   "chapter": "제3편 국제경제학 · CHAPTER 01 국제무역 · 제2절 국제무역의 이익",
    "title": "3. 헥셔-올린 정리",
    "lines": [
     "(1) 헥셔-올린 정리의 의의",
@@ -8144,13 +8687,15 @@
    ],
    "page": 360,
    "pageEnd": 360,
-   "source": "SD 경제학원론 기본서 · 제3편 국제경제학 CHAPTER 01"
+   "source": "SD 경제학원론 기본서 · 제3편 국제경제학 CHAPTER 01",
+   "part": "국제경제학",
+   "partKey": "intl"
   },
   {
    "id": "intl-ch01-s07",
    "sectionKey": "intl-ch01-s07",
    "unit": "intl-ch01",
-   "chapter": "CHAPTER 01 국제무역 · 제2절 국제무역의 이익",
+   "chapter": "제3편 국제경제학 · CHAPTER 01 국제무역 · 제2절 국제무역의 이익",
    "title": "4. 기타 무역이론",
    "lines": [
     "(1) 스톨퍼-새뮤얼슨 정리",
@@ -8165,13 +8710,15 @@
    ],
    "page": 360,
    "pageEnd": 361,
-   "source": "SD 경제학원론 기본서 · 제3편 국제경제학 CHAPTER 01"
+   "source": "SD 경제학원론 기본서 · 제3편 국제경제학 CHAPTER 01",
+   "part": "국제경제학",
+   "partKey": "intl"
   },
   {
    "id": "intl-ch01-s08",
    "sectionKey": "intl-ch01-s08",
    "unit": "intl-ch01",
-   "chapter": "CHAPTER 01 국제무역 · 제3절 무역정책",
+   "chapter": "제3편 국제경제학 · CHAPTER 01 국제무역 · 제3절 무역정책",
    "title": "1. 자유무역주의",
    "lines": [
     "(1) 자유무역주의의 뜻",
@@ -8193,13 +8740,20 @@
    ],
    "page": 361,
    "pageEnd": 361,
-   "source": "SD 경제학원론 기본서 · 제3편 국제경제학 CHAPTER 01"
+   "source": "SD 경제학원론 기본서 · 제3편 국제경제학 CHAPTER 01",
+   "images": [
+    "images/econ-sdth-intl-ch01-s08-0.jpg"
+   ],
+   "image": "images/econ-sdth-intl-ch01-s08-0.jpg",
+   "imageCaption": "(1) 자유무역주의의 뜻",
+   "part": "국제경제학",
+   "partKey": "intl"
   },
   {
    "id": "intl-ch01-s09",
    "sectionKey": "intl-ch01-s09",
    "unit": "intl-ch01",
-   "chapter": "CHAPTER 01 국제무역 · 제3절 무역정책",
+   "chapter": "제3편 국제경제학 · CHAPTER 01 국제무역 · 제3절 무역정책",
    "title": "2. 보호무역주의",
    "lines": [
     "(1) 보호무역주의의 의미",
@@ -8224,13 +8778,15 @@
    ],
    "page": 361,
    "pageEnd": 362,
-   "source": "SD 경제학원론 기본서 · 제3편 국제경제학 CHAPTER 01"
+   "source": "SD 경제학원론 기본서 · 제3편 국제경제학 CHAPTER 01",
+   "part": "국제경제학",
+   "partKey": "intl"
   },
   {
    "id": "intl-ch01-s10",
    "sectionKey": "intl-ch01-s10",
    "unit": "intl-ch01",
-   "chapter": "CHAPTER 01 국제무역 · 제3절 무역정책",
+   "chapter": "제3편 국제경제학 · CHAPTER 01 국제무역 · 제3절 무역정책",
    "title": "3. 관세",
    "lines": [
     "(1) 관세의 의의",
@@ -8267,13 +8823,15 @@
    ],
    "page": 362,
    "pageEnd": 362,
-   "source": "SD 경제학원론 기본서 · 제3편 국제경제학 CHAPTER 01"
+   "source": "SD 경제학원론 기본서 · 제3편 국제경제학 CHAPTER 01",
+   "part": "국제경제학",
+   "partKey": "intl"
   },
   {
    "id": "intl-ch02-s01",
    "sectionKey": "intl-ch02-s01",
    "unit": "intl-ch02",
-   "chapter": "CHAPTER 02 국제수지와 환율",
+   "chapter": "제3편 국제경제학 · CHAPTER 02 국제수지와 환율",
    "title": "CHAPTER 02 국제수지와 환율",
    "lines": [
     "02 국제수지와 환율",
@@ -8291,13 +8849,15 @@
    ],
    "page": 371,
    "pageEnd": 371,
-   "source": "SD 경제학원론 기본서 · 제3편 국제경제학 CHAPTER 02"
+   "source": "SD 경제학원론 기본서 · 제3편 국제경제학 CHAPTER 02",
+   "part": "국제경제학",
+   "partKey": "intl"
   },
   {
    "id": "intl-ch02-s02",
    "sectionKey": "intl-ch02-s02",
    "unit": "intl-ch02",
-   "chapter": "CHAPTER 02 국제수지와 환율 · 제1절 국제수지",
+   "chapter": "제3편 국제경제학 · CHAPTER 02 국제수지와 환율 · 제1절 국제수지",
    "title": "1. 국제수지의 의의",
    "lines": [
     "(1) 국제수지의 정의",
@@ -8311,13 +8871,15 @@
    ],
    "page": 371,
    "pageEnd": 371,
-   "source": "SD 경제학원론 기본서 · 제3편 국제경제학 CHAPTER 02"
+   "source": "SD 경제학원론 기본서 · 제3편 국제경제학 CHAPTER 02",
+   "part": "국제경제학",
+   "partKey": "intl"
   },
   {
    "id": "intl-ch02-s03",
    "sectionKey": "intl-ch02-s03",
    "unit": "intl-ch02",
-   "chapter": "CHAPTER 02 국제수지와 환율 · 제1절 국제수지",
+   "chapter": "제3편 국제경제학 · CHAPTER 02 국제수지와 환율 · 제1절 국제수지",
    "title": "2. 국제수지표가 29회 .26회",
    "lines": [
     "(1) 경상수지",
@@ -8344,13 +8906,15 @@
    ],
    "page": 371,
    "pageEnd": 372,
-   "source": "SD 경제학원론 기본서 · 제3편 국제경제학 CHAPTER 02"
+   "source": "SD 경제학원론 기본서 · 제3편 국제경제학 CHAPTER 02",
+   "part": "국제경제학",
+   "partKey": "intl"
   },
   {
    "id": "intl-ch02-s04",
    "sectionKey": "intl-ch02-s04",
    "unit": "intl-ch02",
-   "chapter": "CHAPTER 02 국제수지와 환율 · 제1절 국제수지",
+   "chapter": "제3편 국제경제학 · CHAPTER 02 국제수지와 환율 · 제1절 국제수지",
    "title": "3. 국제수지의 원리",
    "lines": [
     "(1) 국제수지의 원리",
@@ -8385,13 +8949,15 @@
    ],
    "page": 372,
    "pageEnd": 372,
-   "source": "SD 경제학원론 기본서 · 제3편 국제경제학 CHAPTER 02"
+   "source": "SD 경제학원론 기본서 · 제3편 국제경제학 CHAPTER 02",
+   "part": "국제경제학",
+   "partKey": "intl"
   },
   {
    "id": "intl-ch02-s05",
    "sectionKey": "intl-ch02-s05",
    "unit": "intl-ch02",
-   "chapter": "CHAPTER 02 국제수지와 환율 · 제1절 국제수지",
+   "chapter": "제3편 국제경제학 · CHAPTER 02 국제수지와 환율 · 제1절 국제수지",
    "title": "4. 국제수지가 경제에 미치는 영향",
    "lines": [
     "국제수지는 일반적으로 경상수지를 의미하는데, 경상수지 흑자가 국민경제에 미치는 영향은 다음과 같다.",
@@ -8410,13 +8976,15 @@
    ],
    "page": 372,
    "pageEnd": 372,
-   "source": "SD 경제학원론 기본서 · 제3편 국제경제학 CHAPTER 02"
+   "source": "SD 경제학원론 기본서 · 제3편 국제경제학 CHAPTER 02",
+   "part": "국제경제학",
+   "partKey": "intl"
   },
   {
    "id": "intl-ch02-s06",
    "sectionKey": "intl-ch02-s06",
    "unit": "intl-ch02",
-   "chapter": "CHAPTER 02 국제수지와 환율 · 제2절 환율",
+   "chapter": "제3편 국제경제학 · CHAPTER 02 국제수지와 환율 · 제2절 환율",
    "title": "1. 환율의 결정",
    "lines": [
     "(1) 환율의 뜻",
@@ -8457,13 +9025,15 @@
    ],
    "page": 373,
    "pageEnd": 373,
-   "source": "SD 경제학원론 기본서 · 제3편 국제경제학 CHAPTER 02"
+   "source": "SD 경제학원론 기본서 · 제3편 국제경제학 CHAPTER 02",
+   "part": "국제경제학",
+   "partKey": "intl"
   },
   {
    "id": "intl-ch02-s07",
    "sectionKey": "intl-ch02-s07",
    "unit": "intl-ch02",
-   "chapter": "CHAPTER 02 국제수지와 환율 · 제2절 환율",
+   "chapter": "제3편 국제경제학 · CHAPTER 02 국제수지와 환율 · 제2절 환율",
    "title": "2. 균형환율의 변동",
    "lines": [
     "외생적 요인에 의해 외환에 대한 수요와 공급이 변화하면 외환수요곡선과 외환공급곡선이 이동하고 이에",
@@ -8485,13 +9055,15 @@
    ],
    "page": 373,
    "pageEnd": 374,
-   "source": "SD 경제학원론 기본서 · 제3편 국제경제학 CHAPTER 02"
+   "source": "SD 경제학원론 기본서 · 제3편 국제경제학 CHAPTER 02",
+   "part": "국제경제학",
+   "partKey": "intl"
   },
   {
    "id": "intl-ch02-s08",
    "sectionKey": "intl-ch02-s08",
    "unit": "intl-ch02",
-   "chapter": "CHAPTER 02 국제수지와 환율 · 제2절 환율",
+   "chapter": "제3편 국제경제학 · CHAPTER 02 국제수지와 환율 · 제2절 환율",
    "title": "3. 환율상승과 환율하락2)",
    "lines": [
     "(1) 환율상승",
@@ -8510,13 +9082,15 @@
    ],
    "page": 374,
    "pageEnd": 374,
-   "source": "SD 경제학원론 기본서 · 제3편 국제경제학 CHAPTER 02"
+   "source": "SD 경제학원론 기본서 · 제3편 국제경제학 CHAPTER 02",
+   "part": "국제경제학",
+   "partKey": "intl"
   },
   {
    "id": "intl-ch02-s09",
    "sectionKey": "intl-ch02-s09",
    "unit": "intl-ch02",
-   "chapter": "CHAPTER 02 국제수지와 환율 · 제2절 환율",
+   "chapter": "제3편 국제경제학 · CHAPTER 02 국제수지와 환율 · 제2절 환율",
    "title": "4. 구매력 평가설 기술 29회",
    "lines": [
     "(1) 구매력 평가설의 의의",
@@ -8549,13 +9123,15 @@
    ],
    "page": 374,
    "pageEnd": 375,
-   "source": "SD 경제학원론 기본서 · 제3편 국제경제학 CHAPTER 02"
+   "source": "SD 경제학원론 기본서 · 제3편 국제경제학 CHAPTER 02",
+   "part": "국제경제학",
+   "partKey": "intl"
   },
   {
    "id": "intl-ch02-s10",
    "sectionKey": "intl-ch02-s10",
    "unit": "intl-ch02",
-   "chapter": "CHAPTER 02 국제수지와 환율 · 제3절 환율제도",
+   "chapter": "제3편 국제경제학 · CHAPTER 02 국제수지와 환율 · 제3절 환율제도",
    "title": "1. 변동환율제도",
    "lines": [
     "(1) 의미",
@@ -8573,13 +9149,15 @@
    ],
    "page": 375,
    "pageEnd": 375,
-   "source": "SD 경제학원론 기본서 · 제3편 국제경제학 CHAPTER 02"
+   "source": "SD 경제학원론 기본서 · 제3편 국제경제학 CHAPTER 02",
+   "part": "국제경제학",
+   "partKey": "intl"
   },
   {
    "id": "intl-ch02-s11",
    "sectionKey": "intl-ch02-s11",
    "unit": "intl-ch02",
-   "chapter": "CHAPTER 02 국제수지와 환율 · 제3절 환율제도",
+   "chapter": "제3편 국제경제학 · CHAPTER 02 국제수지와 환율 · 제3절 환율제도",
    "title": "2. 고정환율제도",
    "lines": [
     "(1) 의미",
@@ -8603,7 +9181,9 @@
    ],
    "page": 375,
    "pageEnd": 376,
-   "source": "SD 경제학원론 기본서 · 제3편 국제경제학 CHAPTER 02"
+   "source": "SD 경제학원론 기본서 · 제3편 국제경제학 CHAPTER 02",
+   "part": "국제경제학",
+   "partKey": "intl"
   }
  ],
  "diagnostics": [],

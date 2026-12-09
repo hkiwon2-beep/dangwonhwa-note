@@ -5,7 +5,7 @@
  "subjectId": "econ",
  "pageCount": 905,
  "createdAt": "2026-12-06T00:00:00.000Z",
- "updatedAt": "2026-12-08T18:20:00+09:00",
+ "updatedAt": "2026-12-09T12:00:00+09:00",
  "formatVersion": 1,
  "questionCount": 2350,
  "withAnswer": 2344,
@@ -1062,7 +1062,11 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-esy-0035-0.png"
+   ],
+   "imageCaption": "가장 쉬운 경제학 35쪽 원문 도해"
   },
   {
    "number": "01",
@@ -1970,7 +1974,12 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-esy-0064-0.jpg",
+    "images/econ-esy-0064-1.jpg"
+   ],
+   "imageCaption": "가장 쉬운 경제학 64쪽 원문 도해"
   },
   {
    "number": "01",
@@ -2085,7 +2094,11 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-esy-0068-0.png"
+   ],
+   "imageCaption": "가장 쉬운 경제학 72쪽 원문 도해"
   },
   {
    "number": "05",
@@ -2211,7 +2224,11 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-esy-0072-0.png"
+   ],
+   "imageCaption": "가장 쉬운 경제학 74쪽 원문 도해"
   },
   {
    "number": "09",
@@ -3085,7 +3102,11 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-esy-0102-0.png"
+   ],
+   "imageCaption": "가장 쉬운 경제학 99쪽 원문 도해"
   },
   {
    "number": "22",
@@ -3597,7 +3618,11 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-esy-0120-0.jpg"
+   ],
+   "imageCaption": "가장 쉬운 경제학 121쪽 원문 도해"
   },
   {
    "number": "08",
@@ -5197,7 +5222,11 @@
    "examCategory": "공인노무사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-esy-0174-0.jpg"
+   ],
+   "imageCaption": "가장 쉬운 경제학 182쪽 원문 도해"
   },
   {
    "number": "02",
@@ -5334,7 +5363,11 @@
      "blockId": "ec-yoon-p1c10-s02",
      "label": "논점 10-2 등량곡선"
     }
-   ]
+   ],
+   "images": [
+    "images/econ-esy-0178-0.jpg"
+   ],
+   "imageCaption": "가장 쉬운 경제학 183쪽 원문 도해"
   },
   {
    "number": "06",
@@ -7306,7 +7339,11 @@
      "blockId": "ec-yoon-p1c11-s01",
      "label": "논점 11-1 단기비용"
     }
-   ]
+   ],
+   "images": [
+    "images/econ-esy-0245-0.png"
+   ],
+   "imageCaption": "가장 쉬운 경제학 240쪽 원문 도해"
   },
   {
    "number": "05",
@@ -12102,7 +12139,11 @@
    "examCategory": "세무사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-esy-0407-0.jpg"
+   ],
+   "imageCaption": "가장 쉬운 경제학 410쪽 원문 도해"
   },
   {
    "number": "03",
@@ -12218,7 +12259,11 @@
    "examCategory": "세무사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-esy-0411-0.jpg"
+   ],
+   "imageCaption": "가장 쉬운 경제학 412쪽 원문 도해"
   },
   {
    "number": "01",
@@ -13156,7 +13201,11 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-esy-0444-0.jpg"
+   ],
+   "imageCaption": "가장 쉬운 경제학 442쪽 원문 도해"
   },
   {
    "number": "14",
@@ -13184,7 +13233,11 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-esy-0445-0.png"
+   ],
+   "imageCaption": "가장 쉬운 경제학 443쪽 원문 도해"
   },
   {
    "number": "15",
@@ -15689,7 +15742,11 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-esy-0528-0.png"
+   ],
+   "imageCaption": "가장 쉬운 경제학 501쪽 원문 도해"
   },
   {
    "number": "11",
@@ -21804,7 +21861,11 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-esy-0738-0.png"
+   ],
+   "imageCaption": "가장 쉬운 경제학 635쪽 원문 도해"
   },
   {
    "number": "11",
@@ -21890,7 +21951,12 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-esy-0741-0.png",
+    "images/econ-esy-0741-1.jpg"
+   ],
+   "imageCaption": "가장 쉬운 경제학 637쪽 원문 도해"
   },
   {
    "number": "14",
@@ -25287,7 +25353,11 @@
      "blockId": "ec-yoon-p2c09-s01",
      "label": "논점 9-1 재정정책"
     }
-   ]
+   ],
+   "images": [
+    "images/econ-esy-0853-0.jpg"
+   ],
+   "imageCaption": "가장 쉬운 경제학 718쪽 원문 도해"
   },
   {
    "number": "09",
@@ -25513,7 +25583,11 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-esy-0860-0.jpg"
+   ],
+   "imageCaption": "가장 쉬운 경제학 721쪽 원문 도해"
   },
   {
    "number": "16",
@@ -28267,7 +28341,12 @@
      "blockId": "ec-yoon-p2c10-s01",
      "label": "논점 10-1 총수요곡선"
     }
-   ]
+   ],
+   "images": [
+    "images/econ-esy-0949-0.png",
+    "images/econ-esy-0949-1.png"
+   ],
+   "imageCaption": "가장 쉬운 경제학 803쪽 원문 도해"
   },
   {
    "number": "19",
@@ -28295,7 +28374,11 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-esy-0950-0.png"
+   ],
+   "imageCaption": "가장 쉬운 경제학 804쪽 원문 도해"
   },
   {
    "number": "20",
@@ -32537,7 +32620,11 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-esy-1087-0.png"
+   ],
+   "imageCaption": "가장 쉬운 경제학 932쪽 원문 도해"
   },
   {
    "number": "04",
@@ -32974,7 +33061,11 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-esy-1102-0.png"
+   ],
+   "imageCaption": "가장 쉬운 경제학 939쪽 원문 도해"
   },
   {
    "number": "19",
@@ -33819,7 +33910,11 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-esy-1131-0.png"
+   ],
+   "imageCaption": "가장 쉬운 경제학 966쪽 원문 도해"
   },
   {
    "number": "08",
@@ -35821,7 +35916,11 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-esy-1197-0.jpg"
+   ],
+   "imageCaption": "가장 쉬운 경제학 1015쪽 원문 도해"
   },
   {
    "number": "06",
@@ -36907,7 +37006,11 @@
      "blockId": "ec-yoon-p1c02-s01",
      "label": "논점 2-1 수요함수"
     }
-   ]
+   ],
+   "images": [
+    "images/econ-esy-1231-0.png"
+   ],
+   "imageCaption": "가장 쉬운 경제학 41쪽 원문 도해"
   },
   {
    "number": "13",
@@ -46049,7 +46152,11 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-esy-1538-0.png"
+   ],
+   "imageCaption": "가장 쉬운 경제학 493쪽 원문 도해"
   },
   {
    "number": "08",
@@ -47319,7 +47426,11 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-esy-1581-0.png"
+   ],
+   "imageCaption": "가장 쉬운 경제학 580쪽 원문 도해"
   },
   {
    "number": "37",
@@ -57115,7 +57226,11 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-esy-1894-0.png"
+   ],
+   "imageCaption": "가장 쉬운 경제학 580쪽 원문 도해"
   },
   {
    "number": "35",
@@ -58419,7 +58534,11 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-esy-1935-0.png"
+   ],
+   "imageCaption": "가장 쉬운 경제학 602쪽 원문 도해"
   },
   {
    "number": "19",

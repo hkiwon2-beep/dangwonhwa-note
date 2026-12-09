@@ -1,15 +1,15 @@
 {
  "format": "dangwonhwa-books",
  "version": 1,
- "generatedAt": "2026-12-09T11:00:00+09:00",
+ "generatedAt": "2026-12-09T12:45:00+09:00",
  "source": {
   "fileName": "dangwonhwa-note-selective-backup.json",
   "sha256": "4990fe0965703f7cfdeef55cbae40bf00e5d596e7c46222328936f5750a417b5",
   "createdAt": "2026-12-03T23:25:08.999Z",
   "appVersion": "1.6.42"
  },
- "bookCount": 48,
- "totalBytes": 44665680,
+ "bookCount": 49,
+ "totalBytes": 53188158,
  "books": [
   {
    "id": "std-minbeop-past-merged",
@@ -24,8 +24,10 @@
    "createdAt": "2026-12-06T18:00:00+09:00",
    "updatedAt": "2026-12-07T20:30:00+09:00",
    "sizeBytes": 1434413,
-   "finalBook": true,
-   "finalOrder": 9
+   "hidden": true,
+   "hiddenReason": "통합본으로 은퇴 — 520문 전부(2015년 26회·최종모의 포함)를 통합본에 넣었습니다.",
+   "duplicateOf": "std-civil-full-merged",
+   "duplicateNote": "520문 전부(2015년 26회·최종모의 포함)를 통합본에 넣었습니다."
   },
   {
    "id": "std-minbeop-ox",
@@ -53,21 +55,25 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-11-29T04:25:37.934Z",
    "updatedAt": "2026-12-08T08:30:00+09:00",
-   "sizeBytes": 1852746
+   "sizeBytes": 1852746,
+   "hidden": true,
+   "hiddenReason": "통합본으로 은퇴 — 612쪽 정본과 같은 스터디파이터 문제집이라 959문이 모두 통합본에 들어 있습니다(고유 0문).",
+   "duplicateOf": "std-civil-full-merged",
+   "duplicateNote": "612쪽 정본과 같은 스터디파이터 문제집이라 959문이 모두 통합본에 들어 있습니다(고유 0문)."
   },
   {
    "id": "std-1796192424414",
-   "title": "감관법1·2 워크북 통합(1,189 OX) [합본: 감관법1 워크북 928(업데이트 26.02.17) + 감관법2 워크북 261(업데이트 26.02.03)] (피클)",
+   "title": "감관법1·2 워크북 통합(1,324 OX) [합본: 감관법1 워크북 928(업데이트 26.02.17) + 감관법2 워크북 261(업데이트 26.02.03) · 2026-12-09 원본 대조로 빠진 지문 135 보탬] (피클)",
    "fileName": "감관법1 워크북 [해설] [업데이트일_26.02.17].pdf",
    "subjectId": "law",
    "pageCount": 175,
-   "questionCount": 1189,
-   "withAnswer": 1189,
-   "withExplanation": 1189,
+   "questionCount": 1324,
+   "withAnswer": 1324,
+   "withExplanation": 1238,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-02T06:20:24.414Z",
-   "updatedAt": "2026-12-08T08:30:00+09:00",
-   "sizeBytes": 1052766,
+   "updatedAt": "2026-12-09T04:40:00.000Z",
+   "sizeBytes": 1195109,
    "shelf": "theory"
   },
   {
@@ -84,7 +90,7 @@
    "updatedAt": "2026-12-08T08:30:00+09:00",
    "sizeBytes": 210750,
    "hidden": true,
-   "hiddenReason": "감관법1·2 워크북 통합본(1,189 OX)에 261지문을 그대로 이어 붙여 서재에서 내렸다 — 회독·오답 키는 통합본 929~1,189번으로 옮긴다."
+   "hiddenReason": "감관법1·2 워크북 통합본(1,324 OX)에 261지문을 그대로 이어 붙여 서재에서 내렸다 — 회독·오답 키는 통합본으로 옮긴다."
   },
   {
    "id": "bank-law2-basic-sf",
@@ -146,9 +152,9 @@
    "withExplanation": 0,
    "theoryBlockCount": 252,
    "createdAt": "2026-12-07T03:40:00.000Z",
-   "updatedAt": "2026-12-06T19:59:38.000Z",
-   "sizeBytes": 609313,
-   "pairedBookId": "bank-econ-basic-sd"
+   "updatedAt": "2026-12-09T12:45:00+09:00",
+   "sizeBytes": 631477,
+   "pairedBookId": "bank-econ-hangwon-sd"
   },
   {
    "id": "std-1796461800001",
@@ -175,7 +181,7 @@
    "withExplanation": 1044,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-05T21:30:00.000Z",
-   "updatedAt": "2026-12-09T04:20:00+09:00",
+   "updatedAt": "2026-12-09T04:10:00+09:00",
    "sizeBytes": 1034493,
    "duplicateOf": "std-realestate-1421-merged",
    "duplicateNote": "문항 1,228개가 부동산학원론 1,666문 통합문제집에 모두 들어 있습니다(그중 고유 245문은 2026-12-08에 통합본 끝으로 옮겨 붙였고, 나머지는 같은 문항입니다). 워크북 이론 47블록도 통합본으로 옮겨 심었습니다. 중복 풀이를 피하려면 통합본을 쓰세요 — 문항별 대조표는 public/migrations/2026-12-08-realestate.json. 이 책의 워크북 이론 47블록(T001~T047)은 이론 책 theory-realestate-1421-merged와 md5 5cbb31edf659로 같은 사본이라, 2026-12-09에 이 책의 이론 칸을 비웠습니다(앱 전체 혼재 책 0건).",
@@ -293,8 +299,8 @@
    "withExplanation": 100,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-05T21:45:00",
-   "updatedAt": "2026-12-08T18:20:00+09:00",
-   "sizeBytes": 152720,
+   "updatedAt": "2026-12-09T12:45:00+09:00",
+   "sizeBytes": 153718,
    "finalBook": true,
    "finalOrder": 5
   },
@@ -309,8 +315,8 @@
    "withExplanation": 2346,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-05T00:00:00.000Z",
-   "updatedAt": "2026-12-08T18:20:00+09:00",
-   "sizeBytes": 3155974,
+   "updatedAt": "2026-12-09T12:00:00+09:00",
+   "sizeBytes": 3159580,
    "finalBook": true,
    "finalOrder": 6
   },
@@ -327,8 +333,10 @@
    "createdAt": "2026-12-05T16:12:37.055Z",
    "updatedAt": "2026-12-05T16:12:37.055Z",
    "sizeBytes": 1211315,
-   "finalBook": true,
-   "finalOrder": 7
+   "hidden": true,
+   "hiddenReason": "통합본으로 은퇴 — 771문 전부를 통합본에 넣었습니다(고유 602문 포함).",
+   "duplicateOf": "std-civil-full-merged",
+   "duplicateNote": "771문 전부를 통합본에 넣었습니다(고유 602문 포함)."
   },
   {
    "id": "final-acc-cost-2026",
@@ -344,7 +352,7 @@
    "updatedAt": "2026-12-08T18:20:00+09:00",
    "sizeBytes": 862674,
    "finalBook": true,
-   "finalOrder": 8
+   "finalOrder": 7
   },
   {
    "id": "std-1796488000001",
@@ -400,10 +408,10 @@
    "questionCount": 0,
    "withAnswer": 0,
    "withExplanation": 0,
-   "theoryBlockCount": 234,
+   "theoryBlockCount": 230,
    "createdAt": "2026-12-08T07:30:00.000Z",
-   "updatedAt": "2026-12-08T07:30:00.000Z",
-   "sizeBytes": 369978
+   "updatedAt": "2026-12-09T04:10:00.000Z",
+   "sizeBytes": 379439
   },
   {
    "id": "theory-law-gosangcheol-core",
@@ -455,13 +463,13 @@
    "fileName": "부동산학원론_스피기준+스터디파이터1.5차_1421문_통합_피클.pdf",
    "subjectId": "realestate",
    "pageCount": 1048,
-   "questionCount": 1831,
-   "withAnswer": 1830,
-   "withExplanation": 1641,
+   "questionCount": 1793,
+   "withAnswer": 1792,
+   "withExplanation": 1605,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-06T06:40:00.000Z",
-   "updatedAt": "2026-12-09T12:00:00+09:00",
-   "sizeBytes": 2545094,
+   "updatedAt": "2026-12-09T14:02:00+09:00",
+   "sizeBytes": 2509712,
    "pairedBookId": "theory-realestate-1421-merged"
   },
   {
@@ -506,7 +514,7 @@
    "withExplanation": 0,
    "theoryBlockCount": 294,
    "createdAt": "2026-12-06T10:00:00.000Z",
-   "updatedAt": "2026-12-06T13:40:00.000Z",
+   "updatedAt": "2026-12-06T10:00:00.000Z",
    "sizeBytes": 463468,
    "pairedBookId": "bank-acc-basic-sd"
   },
@@ -538,7 +546,11 @@
    "createdAt": "2026-12-07T01:40:00.000Z",
    "updatedAt": "2026-12-07T09:30:00.000Z",
    "sizeBytes": 838957,
-   "pairedBookId": "theory-minbeop-hangwon-sd"
+   "pairedBookId": "theory-minbeop-hangwon-sd",
+   "hidden": true,
+   "hiddenReason": "통합본으로 은퇴 — 확인학습 226문과 핵심체크 OX 479지문을 통합본에 넣었습니다(OX는 부록 단원).",
+   "duplicateOf": "std-civil-full-merged",
+   "duplicateNote": "확인학습 226문과 핵심체크 OX 479지문을 통합본에 넣었습니다(OX는 부록 단원)."
   },
   {
    "id": "theory-realestate-hangwon-sd",
@@ -551,7 +563,7 @@
    "withExplanation": 0,
    "theoryBlockCount": 298,
    "createdAt": "2026-12-07T01:40:00.000Z",
-   "updatedAt": "2026-12-09T04:25:00+09:00",
+   "updatedAt": "2026-12-07T01:40:00.000Z",
    "sizeBytes": 738341,
    "pairedBookId": "bank-realestate-hangwon-sd",
    "shelf": "theory"
@@ -567,7 +579,7 @@
    "withExplanation": 174,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-07T01:40:00.000Z",
-   "updatedAt": "2026-12-09T04:25:00+09:00",
+   "updatedAt": "2026-12-07T21:45:00.000Z",
    "sizeBytes": 258018,
    "pairedBookId": "theory-realestate-hangwon-sd"
   },
@@ -582,8 +594,8 @@
    "withExplanation": 0,
    "theoryBlockCount": 3020,
    "createdAt": "2026-12-07T04:30:00.000Z",
-   "updatedAt": "2026-12-07T21:45:00.000Z",
-   "sizeBytes": 1133063,
+   "updatedAt": "2026-12-09T12:00:00+09:00",
+   "sizeBytes": 1336098,
    "pairedBookId": "bank-econ-hangwon-sd"
   },
   {
@@ -597,9 +609,9 @@
    "withExplanation": 484,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-07T04:30:00.000Z",
-   "updatedAt": "2026-12-09T11:00:00+09:00",
-   "sizeBytes": 975075,
-   "pairedBookId": "theory-econ-hangwon-sd"
+   "updatedAt": "2026-12-09T12:45:00+09:00",
+   "sizeBytes": 970148,
+   "pairedBookId": "theory-econ-basic-sd"
   },
   {
    "id": "theory-acc-hangwon-sd",
@@ -700,7 +712,7 @@
    "withExplanation": 89,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-08T07:00:00+09:00",
-   "updatedAt": "2026-12-09T04:25:00+09:00",
+   "updatedAt": "2026-12-08T07:00:00+09:00",
    "sizeBytes": 250501
   },
   {
@@ -728,8 +740,8 @@
    "withExplanation": 304,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-08T07:00:00+09:00",
-   "updatedAt": "2026-12-09T11:00:00+09:00",
-   "sizeBytes": 501480
+   "updatedAt": "2026-12-09T12:45:00+09:00",
+   "sizeBytes": 502523
   },
   {
    "id": "ox-econ-yoon-workbook",
@@ -748,7 +760,7 @@
   },
   {
    "id": "theory-econ-yoon-core",
-   "title": "윤철신 경제학 핵심정리 — 논점별 최종정리 (166쪽)",
+   "title": "윤철신 경제학 핵심정리 — 논점별 최종정리 (미시 22장 + 거시 18장, 166쪽)",
    "fileName": "윤철신_경제학_핵심정리_피클.pdf",
    "subjectId": "econ",
    "pageCount": 166,
@@ -757,8 +769,8 @@
    "withExplanation": 0,
    "theoryBlockCount": 128,
    "createdAt": "2026-12-08T07:00:00+09:00",
-   "updatedAt": "2026-12-08T07:00:00+09:00",
-   "sizeBytes": 235635,
+   "updatedAt": "2026-12-09T12:45:00+09:00",
+   "sizeBytes": 247056,
    "pairedBookId": "ox-econ-yoon-workbook"
   },
   {
@@ -787,7 +799,11 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-08T07:20:00+09:00",
    "updatedAt": "2026-12-08T07:20:00+09:00",
-   "sizeBytes": 1550159
+   "sizeBytes": 1550159,
+   "hidden": true,
+   "hiddenReason": "통합본으로 은퇴 — 감평 기출 430문은 612쪽 정본과 같은 문항이고, 공인중개사·법무사 고유 411문을 통합본에 살려 넣었습니다.",
+   "duplicateOf": "std-civil-full-merged",
+   "duplicateNote": "감평 기출 430문은 612쪽 정본과 같은 문항이고, 공인중개사·법무사 고유 411문을 통합본에 살려 넣었습니다."
   },
   {
    "id": "theory-minbeop-summary-sf",
@@ -818,6 +834,98 @@
    "updatedAt": "2026-12-09T12:30:00+09:00",
    "sizeBytes": 288217,
    "pairedBookId": "theory-minbeop-summary-sf"
+  },
+  {
+   "id": "std-civil-full-merged",
+   "title": "민법 1차 통합단권화 통합문제집 — 612쪽 정본 1,170문 + 5권 고유문항 · 2,743문 · 판단 틀 96 (피클)",
+   "fileName": "민법_1차_통합단권화_문제해설집(피클).pdf",
+   "subjectId": "civil",
+   "pageCount": 612,
+   "questionCount": 2743,
+   "withAnswer": 2743,
+   "withExplanation": 2079,
+   "theoryBlockCount": 0,
+   "createdAt": "2026-12-09T12:00:00+09:00",
+   "updatedAt": "2026-12-09T12:00:00+09:00",
+   "sizeBytes": 5824022,
+   "finalBook": true,
+   "finalOrder": 8,
+   "pairedBookId": "theory-minbeop-full-96"
+  },
+  {
+   "id": "theory-minbeop-full-96",
+   "title": "민법 통합단권화 판단 틀 — 제1~16장 96틀 (612쪽 정본, 피클)",
+   "fileName": "민법_1차_통합단권화_문제해설집(피클).pdf",
+   "subjectId": "civil",
+   "pageCount": 612,
+   "questionCount": 0,
+   "withAnswer": 0,
+   "withExplanation": 0,
+   "theoryBlockCount": 96,
+   "createdAt": "2026-12-09T12:00:00+09:00",
+   "updatedAt": "2026-12-09T12:00:00+09:00",
+   "sizeBytes": 62721,
+   "pairedBookId": "std-civil-full-merged"
+  },
+  {
+   "id": "theory-realestate-basic",
+   "title": "부동산학원론 기본 이론 통합 (제1~3편 14장 · 275쪽)",
+   "fileName": "학원론 기본 이론 통합.pdf",
+   "subjectId": "realestate",
+   "pageCount": 275,
+   "questionCount": 0,
+   "withAnswer": 0,
+   "withExplanation": 0,
+   "theoryBlockCount": 292,
+   "createdAt": "2026-12-09T03:30:00.000Z",
+   "updatedAt": "2026-12-09T03:30:00.000Z",
+   "sizeBytes": 639995,
+   "shelf": "theory"
+  },
+  {
+   "id": "theory-realestate-eduwill-core",
+   "title": "부동산학원론 핵심정리 이론 (에듀윌 7강 · 82쪽)",
+   "fileName": "부동산학원론 핵심정리_통합_에듀윌.pdf",
+   "subjectId": "realestate",
+   "pageCount": 151,
+   "questionCount": 0,
+   "withAnswer": 0,
+   "withExplanation": 0,
+   "theoryBlockCount": 121,
+   "createdAt": "2026-12-09T03:30:00.000Z",
+   "updatedAt": "2026-12-09T03:30:00.000Z",
+   "sizeBytes": 196128,
+   "shelf": "theory"
+  },
+  {
+   "id": "theory-acc-cost-sf",
+   "title": "스터디파이터 원가관리회계 기본서 이론 (15장)",
+   "fileName": "원가회계 기본서 [업데이트일_26.03.09].pdf",
+   "subjectId": "accounting",
+   "pairedBookId": "final-acc-cost-2026",
+   "pageCount": 376,
+   "questionCount": 0,
+   "withAnswer": 0,
+   "withExplanation": 0,
+   "theoryBlockCount": 145,
+   "createdAt": "2026-12-09T12:30:00+09:00",
+   "updatedAt": "2026-12-09T12:30:00+09:00",
+   "sizeBytes": 326214
+  },
+  {
+   "id": "theory-acc-fin-sf",
+   "title": "스터디파이터 재무회계 기본서 이론 (24장)",
+   "fileName": "재무회계_기본서 [251003].pdf",
+   "subjectId": "accounting",
+   "pairedBookId": "final-acc-2026-1-24",
+   "pageCount": 598,
+   "questionCount": 0,
+   "withAnswer": 0,
+   "withExplanation": 0,
+   "theoryBlockCount": 347,
+   "createdAt": "2026-12-09T12:30:00+09:00",
+   "updatedAt": "2026-12-09T12:30:00+09:00",
+   "sizeBytes": 1119636
   }
  ],
  "added": [

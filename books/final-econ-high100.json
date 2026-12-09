@@ -5,7 +5,7 @@
  "subjectId": "econ",
  "pageCount": 102,
  "createdAt": "2026-12-05T21:45:00",
- "updatedAt": "2026-12-08T18:20:00+09:00",
+ "updatedAt": "2026-12-09T12:45:00+09:00",
  "formatVersion": 1,
  "questionCount": 100,
  "withAnswer": 99,
@@ -81,7 +81,11 @@
    "originMissingAnswer": true,
    "originMissingExplanation": false,
    "answerOrigin": "inline",
-   "answerNote": "원문 정답 표기 없음"
+   "answerNote": "원문 정답 표기 없음",
+   "images": [
+    "images/econ-h100-0001-0.png"
+   ],
+   "imageCaption": "경제학 고난도 100선 4쪽 원문 도해"
   },
   {
    "number": "3",
@@ -411,7 +415,11 @@
    "source": "PART 01 미시경제학",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-h100-0012-0.png"
+   ],
+   "imageCaption": "경제학 고난도 100선 15쪽 원문 도해"
   },
   {
    "number": "14",
@@ -1112,16 +1120,16 @@
    "answerOrigin": "inline",
    "theoryRefs": [
     {
-     "bookId": "theory-econ-hangwon-sd",
-     "blockId": "mic-ch02-s01-026",
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mic-ch02-s01",
      "chapterKey": "mic-ch02",
-     "label": "(1)수요 함수(demandfunction)"
+     "label": "CHAPTER 02 수요·공급 이론"
     },
     {
-     "bookId": "theory-econ-hangwon-sd",
-     "blockId": "mic-ch04-s03-033",
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mic-ch04-s03",
      "chapterKey": "mic-ch04",
-     "label": "(3)평균 비용"
+     "label": "2. 생산함수와 생산방법"
     }
    ]
   },
@@ -1219,16 +1227,16 @@
    "answerOrigin": "inline",
    "theoryRefs": [
     {
-     "bookId": "theory-econ-hangwon-sd",
-     "blockId": "mic-ch02-s01-026",
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mic-ch02-s01",
      "chapterKey": "mic-ch02",
-     "label": "(1)수요 함수(demandfunction)"
+     "label": "CHAPTER 02 수요·공급 이론"
     },
     {
-     "bookId": "theory-econ-hangwon-sd",
-     "blockId": "mic-ch04-s03-042",
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mic-ch04-s03",
      "chapterKey": "mic-ch04",
-     "label": "(4)한계 비용"
+     "label": "2. 생산함수와 생산방법"
     }
    ]
   },
@@ -1440,7 +1448,11 @@
    "source": "PART 01 미시경제학",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-h100-0044-0.png"
+   ],
+   "imageCaption": "경제학 고난도 100선 47쪽 원문 도해"
   },
   {
    "number": "46",
@@ -2129,7 +2141,11 @@
    "source": "PART 02 거시경제학",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-h100-0066-0.png"
+   ],
+   "imageCaption": "경제학 고난도 100선 69쪽 원문 도해"
   },
   {
    "number": "68",
@@ -2192,7 +2208,11 @@
    "source": "PART 02 거시경제학",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-h100-0068-0.png"
+   ],
+   "imageCaption": "경제학 고난도 100선 71쪽 원문 도해"
   },
   {
    "number": "70",
@@ -2252,7 +2272,11 @@
    "source": "PART 02 거시경제학",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-h100-0070-0.png"
+   ],
+   "imageCaption": "경제학 고난도 100선 73쪽 원문 도해"
   },
   {
    "number": "72",
@@ -2599,7 +2623,11 @@
    "source": "PART 02 거시경제학",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-h100-0081-0.jpg"
+   ],
+   "imageCaption": "경제학 고난도 100선 84쪽 원문 도해"
   },
   {
    "number": "83",
@@ -2891,7 +2919,11 @@
    "source": "PART 02 거시경제학",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-h100-0090-0.png"
+   ],
+   "imageCaption": "경제학 고난도 100선 93쪽 원문 도해"
   },
   {
    "number": "92",

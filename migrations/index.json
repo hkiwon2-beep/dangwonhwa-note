@@ -1,12 +1,14 @@
 {
  "ids": [
+  "2026-12-09-realestate-dedup-38",
   "2026-12-08-realestate",
   "mig-2026-12-08-gamgwan-544-to-gichul",
   "mig-2026-12-08-gamgwan-workbook2-to-workbook12",
   "mig-2026-12-08-minbeop-jinjung-ox920",
   "mig-2026-12-08-acc-sf8-to-gib10y",
   "mig-2026-12-09-econ-sd-to-hangwon",
-  "mig-2026-12-09-acc-final-to-std"
+  "mig-2026-12-09-acc-final-to-std",
+  "mig-2026-12-09-minbeop-full"
  ],
  "generatedAt": "2026-12-09T12:20:00+09:00"
 }

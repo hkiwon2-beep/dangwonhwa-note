@@ -1,5 +1,6 @@
 {
- "id": "bank-econ-basic-sd","pairedBookId": "theory-econ-basic-sd",
+ "id": "bank-econ-basic-sd",
+ "pairedBookId": "theory-econ-basic-sd",
  "title": "SD 경제학원론 기본서 문제 (확인학습 462)",
  "fileName": "SD_경제학_기본서_표준_피클.pdf",
  "subjectId": "econ",
@@ -1368,7 +1369,11 @@
    "theoryChapterKey": "mic-ch02",
    "theorySectionKey": "mic-ch02-s01",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "images": [
+    "images/econ-sdq-q32-0.jpg"
+   ],
+   "imageCaption": "X재에 대한 수요곡선(P: 가격, Q: 수량)"
   },
   {
    "number": "33",
@@ -2875,8 +2880,18 @@
    "number": "17",
    "section": "제1편 미시경제학 · Chapter 04 생산과 생산함수, 생산비",
    "subtopic": "mic-ch04",
-   "stem": "기업 A의 노동과 자본의 투입량과 산출량 수준을 관찰한 결과 다음과 같은 표를 얻었다. 이 표에서 발견할 수 없는 현상은? (단, 생산에 투입되는 요소는 노동과 자본 뿐이다.) [23회 기출] [노동투입 | 자본투입 | 총생산]\n[1 | 4 | 20]\n[2 | 2 | 20]\n[3 | 2 | 28]\n[4 | 1 | 20]\n[4 | 2 | 35]\n[4 | 3 | 38]\n[4 | 4 | 40]",
-   "passage": [],
+   "stem": "기업 A의 노동과 자본의 투입량과 산출량 수준을 관찰한 결과 다음과 같은 표를 얻었다. 이 표에서 발견할 수 없는 현상은? (단, 생산에 투입되는 요소는 노동과 자본 뿐이다.) [23회 기출]",
+   "passage": [
+    "| 노동투입 | 자본투입 | 총생산 |",
+    "| --- | --- | --- |",
+    "| 1 | 4 | 20 |",
+    "| 2 | 2 | 20 |",
+    "| 3 | 2 | 28 |",
+    "| 4 | 1 | 20 |",
+    "| 4 | 2 | 35 |",
+    "| 4 | 3 | 38 |",
+    "| 4 | 4 | 40 |"
+   ],
    "choices": [
     "① 규모의 경제",
     "② 규모수익 불변",
@@ -4144,7 +4159,11 @@
    "theoryChapterKey": "mic-ch06",
    "theorySectionKey": "mic-ch06-s01",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "images": [
+    "images/econ-sdq-q12-0.png"
+   ],
+   "imageCaption": "완전경쟁시장에서 독점시장으로의 전환(왼쪽 완전경쟁, 오른쪽 독점)"
   },
   {
    "number": "13",
@@ -4795,10 +4814,11 @@
    "subtopic": "mic-ch07",
    "stem": "시장구조를 비교하여 요약·정리한 표이다. (ㄱ)~(ㅁ) 중 옳지 않은 것은? (단, MR은 한계수입, MC는 한계비용, P는 가격이다.",
    "passage": [
-    "속성 | 완전경쟁시장 | 독점적 경쟁시장 | 독점시장",
-    "이윤극대화 조건 | (ㄱ) MR = MC | MR = MC | (ㄴ) MR = MC",
-    "균형 가격 | (ㄷ) P = MC | (ㄹ) P = MC | P > MC",
-    "상품 성격 | 동질적 | (ㅁ) 이질적 | 동질적"
+    "| 속성 | 완전경쟁시장 | 독점적 경쟁시장 | 독점시장 |",
+    "| --- | --- | --- | --- |",
+    "| 이윤극대화 조건 | (ㄱ) MR = MC | MR = MC | (ㄴ) MR = MC |",
+    "| 균형 가격 | (ㄷ) P = MC | (ㄹ) P = MC | P > MC |",
+    "| 상품 성격 | 동질적 | (ㅁ) 이질적 | 동질적 |"
    ],
    "choices": [
     "① ㄱ",
@@ -5020,8 +5040,13 @@
    "number": "11",
    "section": "제1편 미시경제학 · Chapter 07 독점적 경쟁시장과 과점시장",
    "subtopic": "mic-ch07",
-   "stem": "( )에 들어갈 내용으로 옳은 것은? 과점시장에서 보수를 극대화하는 두 기업 A와 B가 각각 전략 1과 전략 2를 통해 아래 표와 같은 보수(payoff)를 얻을 수 있다. 기업 B\n전략 1 | 전략 2\n기업 A 전략 1: (22, 10) | (33, 8)\n기업 A 전략 2: (32, 14) | (30, 12)\n※ ( ) 안의 앞의 숫자는 기업 A의 보수, 뒤의 숫자는 기업 B의 보수이다. • 기업 A와 기업 B가 동시에 전략을 선택할 때, 균형에서 기업 A의 보수는 ( ㄱ )이다.\n• 기업 A가 먼저 전략을 선택하고 신뢰할 수 있는 방법으로 확약할 때, 균형에서 기업 B의 보수는 ( ㄴ )이다.",
-   "passage": [],
+   "stem": "( )에 들어갈 내용으로 옳은 것은? 과점시장에서 보수를 극대화하는 두 기업 A와 B가 각각 전략 1과 전략 2를 통해 아래 표와 같은 보수(payoff)를 얻을 수 있다.\n※ ( ) 안의 앞의 숫자는 기업 A의 보수, 뒤의 숫자는 기업 B의 보수이다. • 기업 A와 기업 B가 동시에 전략을 선택할 때, 균형에서 기업 A의 보수는 ( ㄱ )이다.\n• 기업 A가 먼저 전략을 선택하고 신뢰할 수 있는 방법으로 확약할 때, 균형에서 기업 B의 보수는 ( ㄴ )이다.",
+   "passage": [
+    "| 구분 | 기업 B 전략 1 | 기업 B 전략 2 |",
+    "| --- | --- | --- |",
+    "| 기업 A 전략 1 | (22, 10) | (33, 8) |",
+    "| 기업 A 전략 2 | (32, 14) | (30, 12) |"
+   ],
    "choices": [
     "① (ㄱ) 22, (ㄴ) 8",
     "② (ㄱ) 30, (ㄴ) 8",
@@ -11556,7 +11581,11 @@
    "theoryChapterKey": "mac-ch07",
    "theorySectionKey": "mac-ch07-s01",
    "originMissingAnswer": false,
-   "originMissingExplanation": false
+   "originMissingExplanation": false,
+   "images": [
+    "images/econ-sdq-q21-0.jpg"
+   ],
+   "imageCaption": "A국의 인플레이션율과 실업률의 단기 상충관계(필립스곡선)"
   },
   {
    "number": "22",

@@ -3111,8 +3111,21 @@
   {
    "number": "22",
    "section": "미시 제4장 수요공급이론의 응용 · 논점 4-4 조세의 전가와 귀착",
-   "stem": "과세 전의 밀가루의 수요와 공급은 다음 표와 같다. 정부가 밀가루 1kg 당 15원씩의 소비세를 소비자에게 부과할 때, 과세 후에 ㉠구매자의 지불가격, ㉡정부의 조세수입, ㉢밀가루 1kg 당 소비세 15원에 대한 조세귀착에서 공급자의 부담, ㉣후생 순손실(deadweight loss)은 각각 얼마인가?\n표: 가격(원) ｜ 수요량(kg) ｜ 공급량(kg)\n45 ｜ 0 ｜ 27\n40 ｜ 6 ｜ 24\n35 ｜ 12 ｜ 21\n30 ｜ 18 ｜ 18\n25 ｜ 24 ｜ 15\n20 ｜ 30 ｜ 12\n15 ｜ 36 ｜ 9\n10 ｜ 42 ｜ 6\n5 ｜ 48 ｜ 3\n0 ｜ 54 ｜ 0",
-   "passage": [],
+   "stem": "과세 전의 밀가루의 수요와 공급은 다음 표와 같다. 정부가 밀가루 1kg 당 15원씩의 소비세를 소비자에게 부과할 때, 과세 후에 ㉠구매자의 지불가격, ㉡정부의 조세수입, ㉢밀가루 1kg 당 소비세 15원에 대한 조세귀착에서 공급자의 부담, ㉣후생 순손실(deadweight loss)은 각각 얼마인가?\n40 ｜ 6 ｜ 24\n35 ｜ 12 ｜ 21\n30 ｜ 18 ｜ 18\n25 ｜ 24 ｜ 15\n20 ｜ 30 ｜ 12\n15 ｜ 36 ｜ 9\n10 ｜ 42 ｜ 6\n5 ｜ 48 ｜ 3\n0 ｜ 54 ｜ 0",
+   "passage": [
+    "| 가격(원) | 수요량(kg) | 공급량(kg) |",
+    "| --- | --- | --- |",
+    "| 45 | 0 | 27 |",
+    "| 40 | 6 | 24 |",
+    "| 35 | 12 | 21 |",
+    "| 30 | 18 | 18 |",
+    "| 25 | 24 | 15 |",
+    "| 20 | 30 | 12 |",
+    "| 15 | 36 | 9 |",
+    "| 10 | 42 | 6 |",
+    "| 5 | 48 | 3 |",
+    "| 0 | 54 | 0 |"
+   ],
    "choices": [
     "① 35 180 10 45",
     "② 30 160 5 30",
@@ -3419,7 +3432,12 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-qfig-easy-p094-0.png"
+   ],
+   "image": "images/econ-qfig-easy-p094-0.png",
+   "imageCaption": "[파이널북] 가장 쉬운 경제학 3종 통폐합 [합본: 기본서 1,208 · 2018~2021 기출 671 · 2018~2024 기출 통합 473] 94쪽 원문 표"
   },
   {
    "number": "01",
@@ -9976,7 +9994,12 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-qfig-easy-p287-0.png"
+   ],
+   "image": "images/econ-qfig-easy-p287-0.png",
+   "imageCaption": "[파이널북] 가장 쉬운 경제학 3종 통폐합 [합본: 기본서 1,208 · 2018~2021 기출 671 · 2018~2024 기출 통합 473] 287쪽 원문 표"
   },
   {
    "number": "08",
@@ -10434,7 +10457,13 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-qfig-easy-p312-0.png",
+    "images/econ-qfig-easy-p312-1.png"
+   ],
+   "image": "images/econ-qfig-easy-p312-0.png",
+   "imageCaption": "[파이널북] 가장 쉬운 경제학 3종 통폐합 [합본: 기본서 1,208 · 2018~2021 기출 671 · 2018~2024 기출 통합 473] 312쪽 원문 표"
   },
   {
    "number": "08",
@@ -11679,7 +11708,12 @@
    "examCategory": "공인노무사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-qfig-easy-p352-0.png"
+   ],
+   "image": "images/econ-qfig-easy-p352-0.png",
+   "imageCaption": "[파이널북] 가장 쉬운 경제학 3종 통폐합 [합본: 기본서 1,208 · 2018~2021 기출 671 · 2018~2024 기출 통합 473] 352쪽 원문 표"
   },
   {
    "number": "01",
@@ -12742,7 +12776,12 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-qfig-easy-p375-0.png"
+   ],
+   "image": "images/econ-qfig-easy-p375-0.png",
+   "imageCaption": "[파이널북] 가장 쉬운 경제학 3종 통폐합 [합본: 기본서 1,208 · 2018~2021 기출 671 · 2018~2024 기출 통합 473] 375쪽 원문 표"
   },
   {
    "number": "18",
@@ -15430,7 +15469,13 @@
      "blockId": "ec-yoon-p2c01-s01",
      "label": "논점 1-1 국내총생산 (GDP)"
     }
-   ]
+   ],
+   "images": [
+    "images/econ-qfig-easy-p437-0.png",
+    "images/econ-qfig-easy-p437-1.png"
+   ],
+   "image": "images/econ-qfig-easy-p437-0.png",
+   "imageCaption": "[파이널북] 가장 쉬운 경제학 3종 통폐합 [합본: 기본서 1,208 · 2018~2021 기출 671 · 2018~2024 기출 통합 473] 437쪽 원문 표"
   },
   {
    "number": "07",
@@ -15714,7 +15759,12 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-qfig-easy-p441-0.png"
+   ],
+   "image": "images/econ-qfig-easy-p441-0.png",
+   "imageCaption": "[파이널북] 가장 쉬운 경제학 3종 통폐합 [합본: 기본서 1,208 · 2018~2021 기출 671 · 2018~2024 기출 통합 473] 441쪽 원문 표"
   },
   {
    "number": "10",
@@ -15803,7 +15853,13 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-qfig-easy-p443-0.png",
+    "images/econ-qfig-easy-p443-1.png"
+   ],
+   "image": "images/econ-qfig-easy-p443-0.png",
+   "imageCaption": "[파이널북] 가장 쉬운 경제학 3종 통폐합 [합본: 기본서 1,208 · 2018~2021 기출 671 · 2018~2024 기출 통합 473] 443쪽 원문 표"
   },
   {
    "number": "13",
@@ -15859,7 +15915,12 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-qfig-easy-p444-0.png"
+   ],
+   "image": "images/econ-qfig-easy-p444-0.png",
+   "imageCaption": "[파이널북] 가장 쉬운 경제학 3종 통폐합 [합본: 기본서 1,208 · 2018~2021 기출 671 · 2018~2024 기출 통합 473] 444쪽 원문 표"
   },
   {
    "number": "15",
@@ -15888,7 +15949,12 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-qfig-easy-p444-0.png"
+   ],
+   "image": "images/econ-qfig-easy-p444-0.png",
+   "imageCaption": "[파이널북] 가장 쉬운 경제학 3종 통폐합 [합본: 기본서 1,208 · 2018~2021 기출 671 · 2018~2024 기출 통합 473] 444쪽 원문 표"
   },
   {
    "number": "16",
@@ -15917,7 +15983,13 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-qfig-easy-p445-0.png",
+    "images/econ-qfig-easy-p445-1.png"
+   ],
+   "image": "images/econ-qfig-easy-p445-0.png",
+   "imageCaption": "[파이널북] 가장 쉬운 경제학 3종 통폐합 [합본: 기본서 1,208 · 2018~2021 기출 671 · 2018~2024 기출 통합 473] 445쪽 원문 표"
   },
   {
    "number": "17",
@@ -20729,7 +20801,12 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-qfig-easy-p539-0.png"
+   ],
+   "image": "images/econ-qfig-easy-p539-0.png",
+   "imageCaption": "[파이널북] 가장 쉬운 경제학 3종 통폐합 [합본: 기본서 1,208 · 2018~2021 기출 671 · 2018~2024 기출 통합 473] 539쪽 원문 표"
   },
   {
    "number": "16",
@@ -26134,7 +26211,12 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-qfig-easy-p652-0.png"
+   ],
+   "image": "images/econ-qfig-easy-p652-0.png",
+   "imageCaption": "[파이널북] 가장 쉬운 경제학 3종 통폐합 [합본: 기본서 1,208 · 2018~2021 기출 671 · 2018~2024 기출 통합 473] 652쪽 원문 표"
   },
   {
    "number": "12",
@@ -26162,7 +26244,12 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-qfig-easy-p653-0.png"
+   ],
+   "image": "images/econ-qfig-easy-p653-0.png",
+   "imageCaption": "[파이널북] 가장 쉬운 경제학 3종 통폐합 [합본: 기본서 1,208 · 2018~2021 기출 671 · 2018~2024 기출 통합 473] 653쪽 원문 표"
   },
   {
    "number": "01",
@@ -32143,7 +32230,12 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-qfig-easy-p799-0.png"
+   ],
+   "image": "images/econ-qfig-easy-p799-0.png",
+   "imageCaption": "[파이널북] 가장 쉬운 경제학 3종 통폐합 [합본: 기본서 1,208 · 2018~2021 기출 671 · 2018~2024 기출 통합 473] 799쪽 원문 표"
   },
   {
    "number": "08",
@@ -34497,7 +34589,12 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-qfig-easy-p858-0.png"
+   ],
+   "image": "images/econ-qfig-easy-p858-0.png",
+   "imageCaption": "[파이널북] 가장 쉬운 경제학 3종 통폐합 [합본: 기본서 1,208 · 2018~2021 기출 671 · 2018~2024 기출 통합 473] 858쪽 원문 표"
   },
   {
    "number": "09",
@@ -34526,7 +34623,12 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-qfig-easy-p859-0.png"
+   ],
+   "image": "images/econ-qfig-easy-p859-0.png",
+   "imageCaption": "[파이널북] 가장 쉬운 경제학 3종 통폐합 [합본: 기본서 1,208 · 2018~2021 기출 671 · 2018~2024 기출 통합 473] 859쪽 원문 표"
   },
   {
    "number": "10",
@@ -40261,7 +40363,12 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-qfig-easy-p173-0.png"
+   ],
+   "image": "images/econ-qfig-easy-p173-0.png",
+   "imageCaption": "[파이널북] 가장 쉬운 경제학 3종 통폐합 [합본: 기본서 1,208 · 2018~2021 기출 671 · 2018~2024 기출 통합 473] 173쪽 원문 표"
   },
   {
    "number": "10",
@@ -41560,7 +41667,12 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-esy-q15-0.png",
+    "images/econ-esy-q15-1.png"
+   ],
+   "imageCaption": "완전경쟁시장에서 독점시장으로의 전환(왼쪽 완전경쟁, 오른쪽 독점)"
   },
   {
    "number": "15",
@@ -42830,7 +42942,12 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-qfig-easy-p294-0.png"
+   ],
+   "image": "images/econ-qfig-easy-p294-0.png",
+   "imageCaption": "[파이널북] 가장 쉬운 경제학 3종 통폐합 [합본: 기본서 1,208 · 2018~2021 기출 671 · 2018~2024 기출 통합 473] 294쪽 원문 표"
   },
   {
    "number": "19",
@@ -43142,7 +43259,12 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-qfig-easy-p303-0.png"
+   ],
+   "image": "images/econ-qfig-easy-p303-0.png",
+   "imageCaption": "[파이널북] 가장 쉬운 경제학 3종 통폐합 [합본: 기본서 1,208 · 2018~2021 기출 671 · 2018~2024 기출 통합 473] 303쪽 원문 표"
   },
   {
    "number": "09",
@@ -43570,7 +43692,12 @@
    "examCategory": "공인노무사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-qfig-easy-p323-0.png"
+   ],
+   "image": "images/econ-qfig-easy-p323-0.png",
+   "imageCaption": "[파이널북] 가장 쉬운 경제학 3종 통폐합 [합본: 기본서 1,208 · 2018~2021 기출 671 · 2018~2024 기출 통합 473] 323쪽 원문 표"
   },
   {
    "number": "23",
@@ -45329,7 +45456,12 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-qfig-easy-p407-0.png"
+   ],
+   "image": "images/econ-qfig-easy-p407-0.png",
+   "imageCaption": "[파이널북] 가장 쉬운 경제학 3종 통폐합 [합본: 기본서 1,208 · 2018~2021 기출 671 · 2018~2024 기출 통합 473] 407쪽 원문 표"
   },
   {
    "number": "18",
@@ -45500,7 +45632,12 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-qfig-easy-p416-0.png"
+   ],
+   "image": "images/econ-qfig-easy-p416-0.png",
+   "imageCaption": "[파이널북] 가장 쉬운 경제학 3종 통폐합 [합본: 기본서 1,208 · 2018~2021 기출 671 · 2018~2024 기출 통합 473] 416쪽 원문 표"
   },
   {
    "number": "24",
@@ -46240,7 +46377,12 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-qfig-easy-p446-0.png"
+   ],
+   "image": "images/econ-qfig-easy-p446-0.png",
+   "imageCaption": "[파이널북] 가장 쉬운 경제학 3종 통폐합 [합본: 기본서 1,208 · 2018~2021 기출 671 · 2018~2024 기출 통합 473] 446쪽 원문 표"
   },
   {
    "number": "13",
@@ -51059,7 +51201,13 @@
      "blockId": "ec-yoon-p2c11-s02",
      "label": "논점 11-2 인플레이션"
     }
-   ]
+   ],
+   "images": [
+    "images/econ-qfig-easy-p674-0.png",
+    "images/econ-qfig-easy-p674-1.png"
+   ],
+   "image": "images/econ-qfig-easy-p674-0.png",
+   "imageCaption": "[파이널북] 가장 쉬운 경제학 3종 통폐합 [합본: 기본서 1,208 · 2018~2021 기출 671 · 2018~2024 기출 통합 473] 674쪽 원문 그림·표"
   },
   {
    "number": "18",
@@ -54835,7 +54983,12 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-qfig-easy-p806-0.png"
+   ],
+   "image": "images/econ-qfig-easy-p806-0.png",
+   "imageCaption": "[파이널북] 가장 쉬운 경제학 3종 통폐합 [합본: 기본서 1,208 · 2018~2021 기출 671 · 2018~2024 기출 통합 473] 806쪽 원문 표"
   },
   {
    "number": "25",
@@ -55091,7 +55244,12 @@
      "blockId": "ec-yoon-p1c01-s03",
      "label": "논점 1-3 생산가능곡선"
     }
-   ]
+   ],
+   "images": [
+    "images/econ-qfig-easy-p811-0.png"
+   ],
+   "image": "images/econ-qfig-easy-p811-0.png",
+   "imageCaption": "[파이널북] 가장 쉬운 경제학 3종 통폐합 [합본: 기본서 1,208 · 2018~2021 기출 671 · 2018~2024 기출 통합 473] 811쪽 원문 표"
   },
   {
    "number": "23",
@@ -56803,8 +56961,15 @@
   {
    "number": "09",
    "section": "미시 제1장 경제학의 기초 · 논점 1-2 기회비용",
-   "stem": "직장인 K는 거주할 아파트를 결정할 때 직장까지 월별 통근시간의 기회비용과 아파트 월별\n임대료만 고려한다. 통근시간과 임대료가 다음과 같은 경우 K의 최적 선택은?(단, K의 통근\n1시간당 기회비용은 1만원이다.) [2018 7급 지방직]\n거주아파트\n월별 통근시간\n월별 임대료\n(단위 : 시간)\n(단위 : 만원)\nA\n10\n150\nB\n15\n135\nC\n20\n125\nD\n30\n120",
-   "passage": [],
+   "stem": "직장인 K는 거주할 아파트를 결정할 때 직장까지 월별 통근시간의 기회비용과 아파트 월별\n임대료만 고려한다. 통근시간과 임대료가 다음과 같은 경우 K의 최적 선택은?(단, K의 통근\n1시간당 기회비용은 1만원이다.) [2018 7급 지방직]",
+   "passage": [
+    "| 거주아파트 | 월별 통근시간(단위 : 시간) | 월별 임대료(단위 : 만원) |",
+    "| --- | --- | --- |",
+    "| A | 10 | 150 |",
+    "| B | 15 | 135 |",
+    "| C | 20 | 125 |",
+    "| D | 30 | 120 |"
+   ],
    "choices": [
     "A 아파트",
     "B 아파트",
@@ -57006,7 +57171,12 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-qfig-easy-p173-0.png"
+   ],
+   "image": "images/econ-qfig-easy-p173-0.png",
+   "imageCaption": "[파이널북] 가장 쉬운 경제학 3종 통폐합 [합본: 기본서 1,208 · 2018~2021 기출 671 · 2018~2024 기출 통합 473] 173쪽 원문 표"
   },
   {
    "number": "30",
@@ -57074,7 +57244,12 @@
      "blockId": "ec-yoon-p1c01-s03",
      "label": "논점 1-3 생산가능곡선"
     }
-   ]
+   ],
+   "images": [
+    "images/econ-qfig-easy-p811-0.png"
+   ],
+   "image": "images/econ-qfig-easy-p811-0.png",
+   "imageCaption": "[파이널북] 가장 쉬운 경제학 3종 통폐합 [합본: 기본서 1,208 · 2018~2021 기출 671 · 2018~2024 기출 통합 473] 811쪽 원문 표"
   },
   {
    "number": "09",
@@ -57170,7 +57345,12 @@
      "blockId": "ec-yoon-p2c10-s02",
      "label": "논점 10-2 총공급곡선"
     }
-   ]
+   ],
+   "images": [
+    "images/econ-qfig-easy-p647-0.png"
+   ],
+   "image": "images/econ-qfig-easy-p647-0.png",
+   "imageCaption": "[파이널북] 가장 쉬운 경제학 3종 통폐합 [합본: 기본서 1,208 · 2018~2021 기출 671 · 2018~2024 기출 통합 473] 647쪽 원문 그림"
   },
   {
    "number": "19",
@@ -57722,7 +57902,13 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-qfig-easy-p270-0.png",
+    "images/econ-qfig-easy-p270-1.png"
+   ],
+   "image": "images/econ-qfig-easy-p270-0.png",
+   "imageCaption": "[파이널북] 가장 쉬운 경제학 3종 통폐합 [합본: 기본서 1,208 · 2018~2021 기출 671 · 2018~2024 기출 통합 473] 270쪽 원문 그림"
   },
   {
    "number": "25",
@@ -58746,7 +58932,13 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-qfig-easy-p102-0.png",
+    "images/econ-qfig-easy-p102-1.png"
+   ],
+   "image": "images/econ-qfig-easy-p102-0.png",
+   "imageCaption": "[파이널북] 가장 쉬운 경제학 3종 통폐합 [합본: 기본서 1,208 · 2018~2021 기출 671 · 2018~2024 기출 통합 473] 102쪽 원문 그림"
   },
   {
    "number": "14",
@@ -59282,7 +59474,13 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-qfig-easy-p161-0.png",
+    "images/econ-qfig-easy-p161-1.png"
+   ],
+   "image": "images/econ-qfig-easy-p161-0.png",
+   "imageCaption": "[파이널북] 가장 쉬운 경제학 3종 통폐합 [합본: 기본서 1,208 · 2018~2021 기출 671 · 2018~2024 기출 통합 473] 161쪽 원문 그림"
   },
   {
    "number": "19",
@@ -59310,7 +59508,13 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-qfig-easy-p161-0.png",
+    "images/econ-qfig-easy-p161-1.png"
+   ],
+   "image": "images/econ-qfig-easy-p161-0.png",
+   "imageCaption": "[파이널북] 가장 쉬운 경제학 3종 통폐합 [합본: 기본서 1,208 · 2018~2021 기출 671 · 2018~2024 기출 통합 473] 161쪽 원문 그림"
   },
   {
    "number": "21",
@@ -59394,7 +59598,13 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-qfig-easy-p146-0.png",
+    "images/econ-qfig-easy-p146-1.png"
+   ],
+   "image": "images/econ-qfig-easy-p146-0.png",
+   "imageCaption": "[파이널북] 가장 쉬운 경제학 3종 통폐합 [합본: 기본서 1,208 · 2018~2021 기출 671 · 2018~2024 기출 통합 473] 146쪽 원문 그림"
   },
   {
    "number": "19",
@@ -59490,7 +59700,13 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-qfig-easy-p305-0.png",
+    "images/econ-qfig-easy-p305-1.png"
+   ],
+   "image": "images/econ-qfig-easy-p305-0.png",
+   "imageCaption": "[파이널북] 가장 쉬운 경제학 3종 통폐합 [합본: 기본서 1,208 · 2018~2021 기출 671 · 2018~2024 기출 통합 473] 305쪽 원문 그림"
   },
   {
    "number": "13",
@@ -59754,7 +59970,13 @@
    "examCategory": "보험계리사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-qfig-easy-p697-0.png",
+    "images/econ-qfig-easy-p697-1.png"
+   ],
+   "image": "images/econ-qfig-easy-p697-0.png",
+   "imageCaption": "[파이널북] 가장 쉬운 경제학 3종 통폐합 [합본: 기본서 1,208 · 2018~2021 기출 671 · 2018~2024 기출 통합 473] 697쪽 원문 그림"
   },
   {
    "number": "24",
@@ -59787,8 +60009,13 @@
   {
    "number": "26",
    "section": "거시 제17장 환율이론 · 논점 17-1 환율의 기본",
-   "stem": "아래 표와 같이 환율 변동이 발생했다면, 이에 따른 효과에 관한 설명으로 <보기>에서 옳은\n것을 모두 고르면? (단, 계약은 현지 화폐로 이루어진다.) [2022년 보험계리사]\n구분\n원/달러\n엔/달러\n과거\n1,050\n100\n현재\n1,100\n110\n<보기>\nㄱ. 달러 표시 외채를 가진 한국 기업의 상환 부담이 감소하였다.\nㄴ. 부품을 한국에서 수입하는 일본 기업의 생산비가 상승하였다.\nㄷ. 한국에 수출하는 미국 제품의 가격 경쟁력이 하락하였다.\nㄹ. 미국에 수출하는 일본 제품의 달러 표시 가격이 상승하였다.",
-   "passage": [],
+   "stem": "아래 표와 같이 환율 변동이 발생했다면, 이에 따른 효과에 관한 설명으로 <보기>에서 옳은\n것을 모두 고르면? (단, 계약은 현지 화폐로 이루어진다.) [2022년 보험계리사]\n<보기>\nㄱ. 달러 표시 외채를 가진 한국 기업의 상환 부담이 감소하였다.\nㄴ. 부품을 한국에서 수입하는 일본 기업의 생산비가 상승하였다.\nㄷ. 한국에 수출하는 미국 제품의 가격 경쟁력이 하락하였다.\nㄹ. 미국에 수출하는 일본 제품의 달러 표시 가격이 상승하였다.",
+   "passage": [
+    "| 구분 | 원/달러 | 엔/달러 |",
+    "| --- | --- | --- |",
+    "| 과거 | 1,050 | 100 |",
+    "| 현재 | 1,100 | 110 |"
+   ],
    "choices": [
     "ㄱ, ㄹ",
     "ㄴ, ㄷ",
@@ -60441,8 +60668,13 @@
   {
    "number": "36",
    "section": "거시 제16장 국제무역이론 · 논점 16-1 비교우위론",
-   "stem": "A국과 B국이 자동차 1대와 옷 1벌을 생산하는 데 소요되는 노동의 양이 아래 표와 같다고 한\n다. 리카도의 비교 우위에 관한 설명으로 옳지 않은 것은? [2022년 공인노무사]\n구분\nA국\nB국\n자동차\n10\n6\n옷\n5\n2",
-   "passage": [],
+   "stem": "A국과 B국이 자동차 1대와 옷 1벌을 생산하는 데 소요되는 노동의 양이 아래 표와 같다고 한\n다. 리카도의 비교 우위에 관한 설명으로 옳지 않은 것은? [2022년 공인노무사]",
+   "passage": [
+    "| 구분 | A국 | B국 |",
+    "| --- | --- | --- |",
+    "| 자동차 | 10 | 6 |",
+    "| 옷 | 5 | 2 |"
+   ],
    "choices": [
     "A국은 자동차 생산에 비교 우위가 있다.",
     "B국은 옷 생산에 비교 우위가 있다.",
@@ -60683,8 +60915,13 @@
   {
    "number": "40",
    "section": "거시 제12장 실업 · 논점 12-2 실업률 계산 문제",
-   "stem": "다음 표는 A국의 노동시장 현황을 나타내고 있다. 생산가능인구가 4,000명으로 일정할 때\n2020년 대비 2021년의 노동시장 변화에 관한 설명으로 옳지 않은 것은? [2022년 공인노무사]\n2020년\n2021년\n취업자 수\n1,100명\n1,000명\n비경제활동인구\n2,000명\n2,100명",
-   "passage": [],
+   "stem": "다음 표는 A국의 노동시장 현황을 나타내고 있다. 생산가능인구가 4,000명으로 일정할 때\n2020년 대비 2021년의 노동시장 변화에 관한 설명으로 옳지 않은 것은? [2022년 공인노무사]",
+   "passage": [
+    "|  | 2020년 | 2021년 |",
+    "| --- | --- | --- |",
+    "| 취업자 수 | 1,100명 | 1,000명 |",
+    "| 비경제활동인구 | 2,000명 | 2,100명 |"
+   ],
    "choices": [
     "경제활동참가율 감소",
     "실업률 증가",
@@ -60922,7 +61159,11 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-esy-q18-0.jpg"
+   ],
+   "imageCaption": "재화 X의 시장수요곡선(D)과 수평인 시장공급곡선(S)"
   },
   {
    "number": "20",
@@ -61067,7 +61308,11 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-esy-q25-0.png"
+   ],
+   "imageCaption": "기업 A의 MC·AC·AVC 곡선과 시장가격 P1~P5"
   },
   {
    "number": "27",
@@ -61101,12 +61346,13 @@
   {
    "number": "16",
    "section": "미시 제13장 독점시장 · 논점 13-1 독점시장의 개요",
-   "stem": "시장 구조를 비교하여 요약·정리한 표이다. (ㄱ)~(ㅁ) 중 옳지 않은 것은? (단, MR은 한계수입,\nMC는 한계비용, P는 가격이다.) [2022년 감정평가사]\n속성\n완전경쟁시장\n독점적 경쟁시장\n독점시장\n이윤극대화 조건\n(ㄱ)MR=MC\n(ㄴ)MR=MC\nMR=MC\n균형 가격\n(ㄷ)P=MC\n(ㄹ)P=MC\nP>MC\n상품 성격\n동질적\n(ㅁ)이질적\n동질적",
+   "stem": "시장 구조를 비교하여 요약·정리한 표이다. (ㄱ)~(ㅁ) 중 옳지 않은 것은? (단, MR은 한계수입,\nMC는 한계비용, P는 가격이다.) [2022년 감정평가사]",
    "passage": [
-    "(ㄱ) | 완전경쟁시장 | 독점적 경쟁시장 | 독점시장",
-    "(ㄴ) 이윤극대화 조건 | MR = MC | MR = MC | MR = MC",
-    "(ㄷ) 균형 가격 | P = MC | P > MC | P > MC",
-    "(ㄹ) 상품 성격 | 동질적 | (ㅁ) 이질적 | 동질적"
+    "| 속성 | 완전경쟁시장 | 독점적 경쟁시장 | 독점시장 |",
+    "| --- | --- | --- | --- |",
+    "| 이윤극대화 조건 | (ㄱ) MR = MC | MR = MC | (ㄴ) MR = MC |",
+    "| 균형 가격 | (ㄷ) P = MC | (ㄹ) P = MC | P > MC |",
+    "| 상품 성격 | 동질적 | (ㅁ) 이질적 | 동질적 |"
    ],
    "choices": [
     "ㄱ",
@@ -61135,11 +61381,12 @@
   {
    "number": "35",
    "section": "미시 제16장 게임이론 · 논점 16-1 게임이론",
-   "stem": "(      )에 들어갈 내용으로 옳은 것은? [2022년 감정평가사]\n과점시장에서 보수를 극대화하는 두 기업 A와 B가 각각 전략 1과 전략 2를 통해 아래 표와 같\n은 보수(payoff)를 얻을 수 있다.\n기업 B\n전략 1\n전략 2\n전략 1\n(22, 10)\n(33, 8)\n기업 A\n전략 2\n(32, 14)\n(30, 12)\n※ (     )안의 앞의 숫자는 기업 A의 보수, 뒤의 숫자는 기업 B의 보수이다.\n○\n기업 A와 기업 B가 동시에 전략을 선택할 때, 균형에서 기업 A의 보수는 ( ㄱ )이다.\n○\n기업 A가 먼저 전략을 선택하고 신뢰할 수 있는 방법으로 확약할 때, 균형에서 기업 B의\n보수는 ( ㄴ )이다.",
+   "stem": "(      )에 들어갈 내용으로 옳은 것은? [2022년 감정평가사]\n과점시장에서 보수를 극대화하는 두 기업 A와 B가 각각 전략 1과 전략 2를 통해 아래 표와 같\n은 보수(payoff)를 얻을 수 있다.\n※ (     )안의 앞의 숫자는 기업 A의 보수, 뒤의 숫자는 기업 B의 보수이다.\n○\n기업 A와 기업 B가 동시에 전략을 선택할 때, 균형에서 기업 A의 보수는 ( ㄱ )이다.\n○\n기업 A가 먼저 전략을 선택하고 신뢰할 수 있는 방법으로 확약할 때, 균형에서 기업 B의\n보수는 ( ㄴ )이다.",
    "passage": [
-    "기업 B | 전략 1 | 전략 2",
-    "기업 A 전략 1 | (22, 10) | (33, 8)",
-    "기업 A 전략 2 | (32, 14) | (30, 12)",
+    "| 구분 | 기업 B 전략 1 | 기업 B 전략 2 |",
+    "| --- | --- | --- |",
+    "| 기업 A 전략 1 | (22, 10) | (33, 8) |",
+    "| 기업 A 전략 2 | (32, 14) | (30, 12) |",
     "※ ( )안의 앞의 숫자는 기업 A의 보수, 뒤의 숫자는 기업 B의 보수이다."
    ],
    "choices": [
@@ -63705,8 +63952,13 @@
   {
    "number": "37",
    "section": "거시 제16장 국제무역이론 · 논점 16-1 비교우위론",
-   "stem": "갑(甲)국과 을(乙)국이 각각 보유한 노동력 100단위와 60단위를 전부 사과와 감 생산에 투입할\n때 때 얻는 수확량이 <보기>와 같을 때, 이에 대한 설명으로 가장 옳은 것은? [2023 서울시 7급]\n<보기>\n갑(甲)\n을(乙)\n사과(개)\n100\n30\n감(개)\n25\n20",
-   "passage": [],
+   "stem": "갑(甲)국과 을(乙)국이 각각 보유한 노동력 100단위와 60단위를 전부 사과와 감 생산에 투입할\n때 때 얻는 수확량이 <보기>와 같을 때, 이에 대한 설명으로 가장 옳은 것은? [2023 서울시 7급]",
+   "passage": [
+    "| <보기> | 갑(甲) | 을(乙) |",
+    "| --- | --- | --- |",
+    "| 사과(개) | 100 | 30 |",
+    "| 감(개) | 25 | 20 |"
+   ],
    "choices": [
     "갑(甲)국은 을(乙)국에 비해 사과와 감 생산에 모두 절대우위를 갖는다.",
     "갑(甲)국은 사과 1개 생산을 위해 감 4개를 포기한다.",
@@ -65565,8 +65817,13 @@
   {
    "number": "38",
    "section": "거시 제16장 국제무역이론 · 논점 16-1 비교우위론",
-   "stem": "아래 표는 A국과 B국의 노동자 1인당 1일 평균 생산량이다. 비교우위론에 따를 때 A, B 양국\n이 교역을 통하여 모두 이익을 얻을 수 있는 교역조건에 해당하는 것은? [2023 보험계리사]\nX재\nY재\nA국\n8\n10\nB국\n1\n4",
-   "passage": [],
+   "stem": "아래 표는 A국과 B국의 노동자 1인당 1일 평균 생산량이다. 비교우위론에 따를 때 A, B 양국\n이 교역을 통하여 모두 이익을 얻을 수 있는 교역조건에 해당하는 것은? [2023 보험계리사]",
+   "passage": [
+    "|  | X재 | Y재 |",
+    "| --- | --- | --- |",
+    "| A국 | 8 | 10 |",
+    "| B국 | 1 | 4 |"
+   ],
    "choices": [
     "A국의 X재 1단위：B국의 Y재 1단위",
     "A국의 Y재 1단위：B국의 X재 0.5단위",
@@ -65621,8 +65878,13 @@
   {
    "number": "07",
    "section": "거시 제6장 화폐공급이론 · 논점 6-2 지급준비금",
-   "stem": "아래는 A 은행의 재무상태표이다. 법정지급준비율이 8%라면 A 은행이 보유하고 있는 초과\n지급준비금은? [2023 보험계리사]\n자산\n부채\n지급준비금\n1,000만 원\n요구불 예금\n5,000만 원",
-   "passage": [],
+   "stem": "아래는 A 은행의 재무상태표이다. 법정지급준비율이 8%라면 A 은행이 보유하고 있는 초과\n지급준비금은? [2023 보험계리사]",
+   "passage": [
+    "| 자산 | 부채 |",
+    "| --- | --- |",
+    "| 지급준비금 | 1,000만 원 |",
+    "| 요구불 예금 | 5,000만 원 |"
+   ],
    "choices": [
     "600만 원",
     "700만 원",
@@ -67389,7 +67651,13 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-qfig-easy-p112-0.png",
+    "images/econ-qfig-easy-p112-1.png"
+   ],
+   "image": "images/econ-qfig-easy-p112-0.png",
+   "imageCaption": "[파이널북] 가장 쉬운 경제학 3종 통폐합 [합본: 기본서 1,208 · 2018~2021 기출 671 · 2018~2024 기출 통합 473] 112쪽 원문 그림"
   },
   {
    "number": "23",
@@ -67449,7 +67717,13 @@
    "examCategory": "감정평가사",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-qfig-easy-p113-0.png",
+    "images/econ-qfig-easy-p113-1.png"
+   ],
+   "image": "images/econ-qfig-easy-p113-0.png",
+   "imageCaption": "[파이널북] 가장 쉬운 경제학 3종 통폐합 [합본: 기본서 1,208 · 2018~2021 기출 671 · 2018~2024 기출 통합 473] 113쪽 원문 그림"
   },
   {
    "number": "25",
@@ -69510,8 +69784,13 @@
   {
    "number": "39",
    "section": "거시 제16장 국제무역이론 · 논점 16-1 비교우위론",
-   "stem": "A국과 B국에서 X재와 Y재 각 1단위를 생산하는 데 필요한 노동량이 아래 표와 같다. A국의\n총노동량이 20, B국의 총노동량이 60이라고 할 때, 이에 관한 설명으로 옳지 않은 것은? [2024 공\n인노무사]\nX재\nY재\nA국\n2\n4\nB국\n4\n6",
-   "passage": [],
+   "stem": "A국과 B국에서 X재와 Y재 각 1단위를 생산하는 데 필요한 노동량이 아래 표와 같다. A국의\n총노동량이 20, B국의 총노동량이 60이라고 할 때, 이에 관한 설명으로 옳지 않은 것은? [2024 공\n인노무사]",
+   "passage": [
+    "|  | X재 | Y재 |",
+    "| --- | --- | --- |",
+    "| A국 | 2 | 4 |",
+    "| B국 | 4 | 6 |"
+   ],
    "choices": [
     "① 실질환율은 장기적으로 1보다 크다.",
     "② 양국의 현재 햄버거 가격에서 계산된 구매력평가환율은 1,250이다.",
@@ -70413,7 +70692,13 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-qfig-easy-p449-0.png",
+    "images/econ-qfig-easy-p449-1.png"
+   ],
+   "image": "images/econ-qfig-easy-p449-0.png",
+   "imageCaption": "[파이널북] 가장 쉬운 경제학 3종 통폐합 [합본: 기본서 1,208 · 2018~2021 기출 671 · 2018~2024 기출 통합 473] 449쪽 원문 그림"
   },
   {
    "number": "17",
@@ -70537,7 +70822,13 @@
    "examCategory": "공무원",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "images": [
+    "images/econ-qfig-easy-p661-0.png",
+    "images/econ-qfig-easy-p661-1.png"
+   ],
+   "image": "images/econ-qfig-easy-p661-0.png",
+   "imageCaption": "[파이널북] 가장 쉬운 경제학 3종 통폐합 [합본: 기본서 1,208 · 2018~2021 기출 671 · 2018~2024 기출 통합 473] 661쪽 원문 그림"
   },
   {
    "number": "30",

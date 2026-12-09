@@ -5,7 +5,7 @@
  "subjectId": "civil",
  "pageCount": 390,
  "createdAt": "2026-12-07T01:40:00.000Z",
- "updatedAt": "2026-12-07T01:40:00.000Z",
+ "updatedAt": "2026-12-09T18:55:00+09:00",
  "formatVersion": 1,
  "questionCount": 0,
  "withAnswer": 0,
@@ -259,7 +259,11 @@
    "source": "한권 민법(시대에듀) · 스터디파이터 재조판",
    "page": 15,
    "pageEnd": 16,
-   "top": 753.1
+   "top": 753.1,
+   "images": [
+    "images/civhg-p016-1.png"
+   ],
+   "imageCaption": "원문 도해 (p.16)"
   },
   {
    "id": "civ-ch02-s05",
@@ -2735,7 +2739,11 @@
    "source": "한권 민법(시대에듀) · 스터디파이터 재조판",
    "page": 77,
    "pageEnd": 77,
-   "top": 142.5
+   "top": 142.5,
+   "images": [
+    "images/civhg-p077-1.png"
+   ],
+   "imageCaption": "원문 도해 (p.77)"
   },
   {
    "id": "civ-ch04-s01-t02",
@@ -5451,7 +5459,10 @@
    "pageEnd": 170,
    "top": 284.5,
    "image": "books/assets/minbeop/minbeop-fig-p170-175.png",
-   "imageCaption": "「더 알아보기」 표 · 원본 169쪽"
+   "imageCaption": "「더 알아보기」 표 · 원본 169쪽",
+   "images": [
+    "images/civhg-p170-1.png"
+   ]
   },
   {
    "id": "civ-ch10-s11-t02",
@@ -6911,7 +6922,11 @@
    "source": "한권 민법(시대에듀) · 스터디파이터 재조판",
    "page": 236,
    "pageEnd": 237,
-   "top": 692.8
+   "top": 692.8,
+   "images": [
+    "images/civhg-p237-1.png"
+   ],
+   "imageCaption": "원문 도해 (p.237)"
   },
   {
    "id": "civ-ch13-s12-t02",
@@ -7673,7 +7688,10 @@
    "pageEnd": 258,
    "top": 364.5,
    "image": "books/assets/minbeop/minbeop-fig-p257-266.png",
-   "imageCaption": "「더 알아보기」 표 · 원본 256쪽"
+   "imageCaption": "「더 알아보기」 표 · 원본 256쪽",
+   "images": [
+    "images/civhg-p257-1.png"
+   ]
   },
   {
    "id": "civ-ch14-s05-t03",
@@ -7920,7 +7938,10 @@
    "pageEnd": 261,
    "top": 436.5,
    "image": "books/assets/minbeop/minbeop-fig-p261-271.png",
-   "imageCaption": "「더 알아보기」 표 · 원본 260쪽"
+   "imageCaption": "「더 알아보기」 표 · 원본 260쪽",
+   "images": [
+    "images/civhg-p261-1.png"
+   ]
   },
   {
    "id": "civ-ch14-s07-t03",
@@ -10109,7 +10130,10 @@
    "pageEnd": 322,
    "top": 142.5,
    "image": "books/assets/minbeop/minbeop-fig-p322-333.png",
-   "imageCaption": "「더 알아보기」 표 · 원본 321쪽"
+   "imageCaption": "「더 알아보기」 표 · 원본 321쪽",
+   "images": [
+    "images/civhg-p322-1.png"
+   ]
   },
   {
    "id": "civ-ch18-s01-t02",
@@ -11813,7 +11837,10 @@
    "pageEnd": 362,
    "top": 340.0,
    "image": "books/assets/minbeop/minbeop-fig-p362-376.png",
-   "imageCaption": "「더 알아보기」 표 · 원본 361쪽"
+   "imageCaption": "「더 알아보기」 표 · 원본 361쪽",
+   "images": [
+    "images/civhg-p362-1.png"
+   ]
   },
   {
    "id": "civ-ch22-s06-t02",
@@ -11831,7 +11858,10 @@
    "pageEnd": 362,
    "top": 368.3,
    "image": "books/assets/minbeop/minbeop-fig-p362-375.png",
-   "imageCaption": "「더 알아보기」 표 · 원본 361쪽"
+   "imageCaption": "「더 알아보기」 표 · 원본 361쪽",
+   "images": [
+    "images/civhg-p362-1.png"
+   ]
   },
   {
    "id": "civ-ch23-s01",

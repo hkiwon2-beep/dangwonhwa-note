@@ -6,7 +6,7 @@
  "subjectId": "law",
  "pageCount": 89,
  "createdAt": "2026-12-06T00:10:56Z",
- "updatedAt": "2026-12-08T03:53:19Z",
+ "updatedAt": "2026-12-09T18:55:00+09:00",
  "formatVersion": 1,
  "questionCount": 0,
  "withAnswer": 0,
@@ -68,7 +68,11 @@
    ],
    "source": "감관법_공법_통합단권화_피클.pdf",
    "page": 11,
-   "pageEnd": 11
+   "pageEnd": 11,
+   "images": [
+    "images/law253-p011-1.png"
+   ],
+   "imageCaption": "원문 표 (p.11)"
   },
   {
    "id": "T1-003",
@@ -99,7 +103,11 @@
    ],
    "source": "감관법_공법_통합단권화_피클.pdf",
    "page": 11,
-   "pageEnd": 12
+   "pageEnd": 12,
+   "images": [
+    "images/law253-p011-1.png"
+   ],
+   "imageCaption": "원문 표 (p.11)"
   },
   {
    "id": "T1-004",
@@ -174,7 +182,12 @@
    ],
    "source": "감관법_공법_통합단권화_피클.pdf",
    "page": 12,
-   "pageEnd": 13
+   "pageEnd": 13,
+   "images": [
+    "images/law253-p012-1.png",
+    "images/law253-p012-2.png"
+   ],
+   "imageCaption": "원문 표 (p.12)"
   },
   {
    "id": "T1-006",
@@ -258,7 +271,11 @@
    ],
    "source": "감관법_공법_통합단권화_피클.pdf",
    "page": 13,
-   "pageEnd": 14
+   "pageEnd": 14,
+   "images": [
+    "images/law253-p013-1.png"
+   ],
+   "imageCaption": "원문 표 (p.13)"
   },
   {
    "id": "T1-008",
@@ -295,7 +312,11 @@
    ],
    "source": "감관법_공법_통합단권화_피클.pdf",
    "page": 14,
-   "pageEnd": 14
+   "pageEnd": 14,
+   "images": [
+    "images/law253-p014-1.png"
+   ],
+   "imageCaption": "원문 표 (p.14)"
   },
   {
    "id": "T1-009",
@@ -468,7 +489,11 @@
    ],
    "source": "감관법_공법_통합단권화_피클.pdf",
    "page": 16,
-   "pageEnd": 17
+   "pageEnd": 17,
+   "images": [
+    "images/law253-p016-1.png"
+   ],
+   "imageCaption": "원문 표 (p.16)"
   },
   {
    "id": "T1-014",
@@ -528,7 +553,11 @@
    ],
    "source": "감관법_공법_통합단권화_피클.pdf",
    "page": 17,
-   "pageEnd": 17
+   "pageEnd": 17,
+   "images": [
+    "images/law253-p017-1.png"
+   ],
+   "imageCaption": "원문 표 (p.17)"
   },
   {
    "id": "T1-016",
@@ -582,7 +611,12 @@
    ],
    "source": "감관법_공법_통합단권화_피클.pdf",
    "page": 21,
-   "pageEnd": 22
+   "pageEnd": 22,
+   "images": [
+    "images/law253-p021-1.png",
+    "images/law253-p022-2.png"
+   ],
+   "imageCaption": "원문 표 (p.21, 22)"
   },
   {
    "id": "T2-001",
@@ -633,7 +667,11 @@
    ],
    "source": "감관법_공법_통합단권화_피클.pdf",
    "page": 23,
-   "pageEnd": 23
+   "pageEnd": 23,
+   "images": [
+    "images/law253-p023-1.png"
+   ],
+   "imageCaption": "원문 표 (p.23)"
   },
   {
    "id": "T2-003",
@@ -704,7 +742,11 @@
    ],
    "source": "감관법_공법_통합단권화_피클.pdf",
    "page": 23,
-   "pageEnd": 24
+   "pageEnd": 24,
+   "images": [
+    "images/law253-p024-1.png"
+   ],
+   "imageCaption": "원문 표 (p.24)"
   },
   {
    "id": "T2-005",
@@ -737,7 +779,11 @@
    ],
    "source": "감관법_공법_통합단권화_피클.pdf",
    "page": 24,
-   "pageEnd": 25
+   "pageEnd": 25,
+   "images": [
+    "images/law253-p024-1.png"
+   ],
+   "imageCaption": "원문 표 (p.24)"
   },
   {
    "id": "T2-006",
@@ -794,7 +840,11 @@
    ],
    "source": "감관법_공법_통합단권화_피클.pdf",
    "page": 25,
-   "pageEnd": 26
+   "pageEnd": 26,
+   "images": [
+    "images/law253-p025-1.png"
+   ],
+   "imageCaption": "원문 표 (p.25)"
   },
   {
    "id": "T2-007",
@@ -828,7 +878,11 @@
    ],
    "source": "감관법_공법_통합단권화_피클.pdf",
    "page": 26,
-   "pageEnd": 26
+   "pageEnd": 26,
+   "images": [
+    "images/law253-p026-1.png"
+   ],
+   "imageCaption": "원문 표 (p.26)"
   },
   {
    "id": "T2-008",
@@ -936,7 +990,11 @@
    ],
    "source": "감관법_공법_통합단권화_피클.pdf",
    "page": 27,
-   "pageEnd": 28
+   "pageEnd": 28,
+   "images": [
+    "images/law253-p027-1.png"
+   ],
+   "imageCaption": "원문 표 (p.27)"
   },
   {
    "id": "T2-012",
@@ -971,7 +1029,11 @@
    ],
    "source": "감관법_공법_통합단권화_피클.pdf",
    "page": 32,
-   "pageEnd": 32
+   "pageEnd": 32,
+   "images": [
+    "images/law253-p032-1.png"
+   ],
+   "imageCaption": "원문 표 (p.32)"
   },
   {
    "id": "T3-001",
@@ -1051,7 +1113,11 @@
    ],
    "source": "감관법_공법_통합단권화_피클.pdf",
    "page": 33,
-   "pageEnd": 34
+   "pageEnd": 34,
+   "images": [
+    "images/law253-p033-1.png"
+   ],
+   "imageCaption": "원문 표 (p.33)"
   },
   {
    "id": "T3-003",
@@ -1136,7 +1202,12 @@
    ],
    "source": "감관법_공법_통합단권화_피클.pdf",
    "page": 34,
-   "pageEnd": 35
+   "pageEnd": 35,
+   "images": [
+    "images/law253-p034-1.png",
+    "images/law253-p035-2.png"
+   ],
+   "imageCaption": "원문 표 (p.34, 35)"
   },
   {
    "id": "T3-005",
@@ -1288,7 +1359,11 @@
    ],
    "source": "감관법_공법_통합단권화_피클.pdf",
    "page": 37,
-   "pageEnd": 37
+   "pageEnd": 37,
+   "images": [
+    "images/law253-p037-1.png"
+   ],
+   "imageCaption": "원문 표 (p.37)"
   },
   {
    "id": "T3-010",
@@ -1350,7 +1425,12 @@
    ],
    "source": "감관법_공법_통합단권화_피클.pdf",
    "page": 40,
-   "pageEnd": 40
+   "pageEnd": 40,
+   "images": [
+    "images/law253-p040-1.png",
+    "images/law253-p040-2.png"
+   ],
+   "imageCaption": "원문 표 (p.40)"
   },
   {
    "id": "T4-001",
@@ -1546,7 +1626,11 @@
    ],
    "source": "감관법_공법_통합단권화_피클.pdf",
    "page": 45,
-   "pageEnd": 45
+   "pageEnd": 45,
+   "images": [
+    "images/law253-p045-1.png"
+   ],
+   "imageCaption": "원문 표 (p.45)"
   },
   {
    "id": "T4-008",
@@ -1621,7 +1705,11 @@
    ],
    "source": "감관법_공법_통합단권화_피클.pdf",
    "page": 49,
-   "pageEnd": 49
+   "pageEnd": 49,
+   "images": [
+    "images/law253-p049-1.png"
+   ],
+   "imageCaption": "원문 표 (p.49)"
   },
   {
    "id": "T5-003",
@@ -1777,7 +1865,11 @@
    ],
    "source": "감관법_공법_통합단권화_피클.pdf",
    "page": 51,
-   "pageEnd": 51
+   "pageEnd": 51,
+   "images": [
+    "images/law253-p051-1.png"
+   ],
+   "imageCaption": "원문 표 (p.51)"
   },
   {
    "id": "T5-007",
@@ -1810,7 +1902,11 @@
    ],
    "source": "감관법_공법_통합단권화_피클.pdf",
    "page": 51,
-   "pageEnd": 51
+   "pageEnd": 51,
+   "images": [
+    "images/law253-p051-1.png"
+   ],
+   "imageCaption": "원문 표 (p.51)"
   },
   {
    "id": "T5-008",
@@ -1890,7 +1986,11 @@
    ],
    "source": "감관법_공법_통합단권화_피클.pdf",
    "page": 55,
-   "pageEnd": 55
+   "pageEnd": 55,
+   "images": [
+    "images/law253-p055-1.png"
+   ],
+   "imageCaption": "원문 표 (p.55)"
   },
   {
    "id": "T6-003",
@@ -2010,7 +2110,11 @@
    ],
    "source": "감관법_공법_통합단권화_피클.pdf",
    "page": 57,
-   "pageEnd": 57
+   "pageEnd": 57,
+   "images": [
+    "images/law253-p057-1.png"
+   ],
+   "imageCaption": "원문 표 (p.57)"
   },
   {
    "id": "T6-006",
@@ -2076,7 +2180,11 @@
    ],
    "source": "감관법_공법_통합단권화_피클.pdf",
    "page": 60,
-   "pageEnd": 61
+   "pageEnd": 61,
+   "images": [
+    "images/law253-p060-1.png"
+   ],
+   "imageCaption": "원문 표 (p.60)"
   },
   {
    "id": "T7-001",
@@ -2182,7 +2290,11 @@
    ],
    "source": "감관법_공법_통합단권화_피클.pdf",
    "page": 62,
-   "pageEnd": 62
+   "pageEnd": 62,
+   "images": [
+    "images/law253-p062-1.png"
+   ],
+   "imageCaption": "원문 표 (p.62)"
   },
   {
    "id": "T7-003",
@@ -2289,7 +2401,11 @@
    ],
    "source": "감관법_공법_통합단권화_피클.pdf",
    "page": 63,
-   "pageEnd": 64
+   "pageEnd": 64,
+   "images": [
+    "images/law253-p063-1.png"
+   ],
+   "imageCaption": "원문 표 (p.63)"
   },
   {
    "id": "T7-005",
@@ -2344,7 +2460,12 @@
    ],
    "source": "감관법_공법_통합단권화_피클.pdf",
    "page": 64,
-   "pageEnd": 65
+   "pageEnd": 65,
+   "images": [
+    "images/law253-p064-1.png",
+    "images/law253-p065-2.png"
+   ],
+   "imageCaption": "원문 표 (p.64, 65)"
   },
   {
    "id": "T7-007",
@@ -2449,7 +2570,11 @@
    ],
    "source": "감관법_공법_통합단권화_피클.pdf",
    "page": 68,
-   "pageEnd": 69
+   "pageEnd": 69,
+   "images": [
+    "images/law253-p068-1.png"
+   ],
+   "imageCaption": "원문 표 (p.68)"
   },
   {
    "id": "T8-005",
@@ -2546,7 +2671,11 @@
    ],
    "source": "감관법_공법_통합단권화_피클.pdf",
    "page": 70,
-   "pageEnd": 70
+   "pageEnd": 70,
+   "images": [
+    "images/law253-p070-1.png"
+   ],
+   "imageCaption": "원문 표 (p.70)"
   },
   {
    "id": "T8-009",
@@ -2765,7 +2894,11 @@
    ],
    "source": "감관법_공법_통합단권화_피클.pdf",
    "page": 75,
-   "pageEnd": 75
+   "pageEnd": 75,
+   "images": [
+    "images/law253-p075-1.png"
+   ],
+   "imageCaption": "원문 표 (p.75)"
   },
   {
    "id": "T9-008",
@@ -2842,7 +2975,11 @@
    ],
    "source": "감관법_공법_통합단권화_피클.pdf",
    "page": 76,
-   "pageEnd": 76
+   "pageEnd": 76,
+   "images": [
+    "images/law253-p076-1.png"
+   ],
+   "imageCaption": "원문 표 (p.76)"
   },
   {
    "id": "T9-012",
@@ -2879,7 +3016,11 @@
    ],
    "source": "감관법_공법_통합단권화_피클.pdf",
    "page": 76,
-   "pageEnd": 76
+   "pageEnd": 76,
+   "images": [
+    "images/law253-p076-1.png"
+   ],
+   "imageCaption": "원문 표 (p.76)"
   },
   {
    "id": "T9-013",
@@ -3032,7 +3173,13 @@
    ],
    "source": "감관법_공법_통합단권화_피클.pdf",
    "page": 4,
-   "pageEnd": 6
+   "pageEnd": 6,
+   "images": [
+    "images/law253-p004-1.png",
+    "images/law253-p005-2.png",
+    "images/law253-p005-3.png"
+   ],
+   "imageCaption": "원문 표 (p.4, 5)"
   },
   {
    "id": "TF-002",
@@ -3067,7 +3214,11 @@
    ],
    "source": "감관법_공법_통합단권화_피클.pdf",
    "page": 6,
-   "pageEnd": 6
+   "pageEnd": 6,
+   "images": [
+    "images/law253-p006-1.png"
+   ],
+   "imageCaption": "원문 표 (p.6)"
   },
   {
    "id": "TF-003",
@@ -3161,7 +3312,12 @@
    ],
    "source": "감관법_공법_통합단권화_피클.pdf",
    "page": 6,
-   "pageEnd": 7
+   "pageEnd": 7,
+   "images": [
+    "images/law253-p006-1.png",
+    "images/law253-p007-2.png"
+   ],
+   "imageCaption": "원문 표 (p.6, 7)"
   },
   {
    "id": "TF-004",
@@ -3201,7 +3357,11 @@
    ],
    "source": "감관법_공법_통합단권화_피클.pdf",
    "page": 7,
-   "pageEnd": 7
+   "pageEnd": 7,
+   "images": [
+    "images/law253-p007-1.png"
+   ],
+   "imageCaption": "원문 표 (p.7)"
   },
   {
    "id": "TF-005",
@@ -3342,7 +3502,13 @@
    ],
    "source": "감관법_공법_통합단권화_피클.pdf",
    "page": 8,
-   "pageEnd": 10
+   "pageEnd": 10,
+   "images": [
+    "images/law253-p008-1.png",
+    "images/law253-p008-2.png",
+    "images/law253-p009-3.png"
+   ],
+   "imageCaption": "원문 표 (p.8, 9)"
   },
   {
    "id": "TP-001",
@@ -3632,7 +3798,21 @@
    ],
    "source": "감관법_공법_통합단권화_피클.pdf",
    "page": 80,
-   "pageEnd": 83
+   "pageEnd": 83,
+   "images": [
+    "images/law253-p080-1.png",
+    "images/law253-p080-2.png",
+    "images/law253-p081-3.png",
+    "images/law253-p081-4.png",
+    "images/law253-p081-5.png",
+    "images/law253-p082-6.png",
+    "images/law253-p082-7.png",
+    "images/law253-p082-8.png",
+    "images/law253-p083-9.png",
+    "images/law253-p083-10.png",
+    "images/law253-p083-11.png"
+   ],
+   "imageCaption": "원문 표 (p.80, 81, 82, 83)"
   },
   {
    "id": "TA-002",
@@ -4477,7 +4657,15 @@
    ],
    "source": "감관법_공법_통합단권화_피클.pdf",
    "page": 87,
-   "pageEnd": 89
+   "pageEnd": 89,
+   "images": [
+    "images/law253-p087-1.png",
+    "images/law253-p087-2.png",
+    "images/law253-p088-3.png",
+    "images/law253-p089-4.png",
+    "images/law253-p089-5.png"
+   ],
+   "imageCaption": "원문 표 (p.87, 88, 89)"
   }
  ],
  "diagnostics": [],

@@ -9,7 +9,7 @@
   "appVersion": "1.6.42"
  },
  "bookCount": 56,
- "totalBytes": 54412201,
+ "totalBytes": 54561101,
  "books": [
   {
    "id": "std-minbeop-past-merged",
@@ -380,8 +380,8 @@
    "withExplanation": 0,
    "theoryBlockCount": 99,
    "createdAt": "2026-12-06T00:10:56Z",
-   "updatedAt": "2026-12-08T03:53:19Z",
-   "sizeBytes": 225421,
+   "updatedAt": "2026-12-09T18:55:00+09:00",
+   "sizeBytes": 230003,
    "pairedBookId": "std-1796488000001"
   },
   {
@@ -395,8 +395,8 @@
    "withExplanation": 0,
    "theoryBlockCount": 335,
    "createdAt": "2026-12-08T07:30:00.000Z",
-   "updatedAt": "2026-12-08T07:30:00.000Z",
-   "sizeBytes": 859485,
+   "updatedAt": "2026-12-09T18:55:00+09:00",
+   "sizeBytes": 902808,
    "pairedBookId": "bank-law2-basic-sf"
   },
   {
@@ -410,8 +410,8 @@
    "withExplanation": 0,
    "theoryBlockCount": 230,
    "createdAt": "2026-12-08T07:30:00.000Z",
-   "updatedAt": "2026-12-09T04:10:00.000Z",
-   "sizeBytes": 379439
+   "updatedAt": "2026-12-09T18:55:00+09:00",
+   "sizeBytes": 401577
   },
   {
    "id": "theory-law-gosangcheol-core",
@@ -424,8 +424,8 @@
    "withExplanation": 0,
    "theoryBlockCount": 168,
    "createdAt": "2026-12-08T07:30:00.000Z",
-   "updatedAt": "2026-12-08T07:30:00.000Z",
-   "sizeBytes": 376319
+   "updatedAt": "2026-12-09T18:55:00+09:00",
+   "sizeBytes": 404961
   },
   {
    "id": "theory-law-eduwill-core",
@@ -438,8 +438,8 @@
    "withExplanation": 0,
    "theoryBlockCount": 360,
    "createdAt": "2026-12-08T07:30:00.000Z",
-   "updatedAt": "2026-12-08T07:30:00.000Z",
-   "sizeBytes": 891452
+   "updatedAt": "2026-12-09T18:55:00+09:00",
+   "sizeBytes": 939571
   },
   {
    "id": "std-accounting-sf-8y-2018-2025",
@@ -529,8 +529,8 @@
    "withExplanation": 0,
    "theoryBlockCount": 885,
    "createdAt": "2026-12-07T01:40:00.000Z",
-   "updatedAt": "2026-12-07T01:40:00.000Z",
-   "sizeBytes": 923277,
+   "updatedAt": "2026-12-09T18:55:00+09:00",
+   "sizeBytes": 923867,
    "pairedBookId": "bank-minbeop-hangwon-sd"
   },
   {
@@ -668,8 +668,8 @@
    "withExplanation": 0,
    "theoryBlockCount": 414,
    "createdAt": "2026-12-07T01:55:00.000Z",
-   "updatedAt": "2026-12-07T01:55:00.000Z",
-   "sizeBytes": 777583,
+   "updatedAt": "2026-12-09T18:55:00+09:00",
+   "sizeBytes": 779089,
    "pairedBookId": "bank-law-hangwon-sd"
   },
   {

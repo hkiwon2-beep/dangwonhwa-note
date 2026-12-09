@@ -1,7 +1,7 @@
 {
  "format": "dangwonhwa-books",
  "version": 1,
- "generatedAt": "2026-12-09T12:45:00+09:00",
+ "generatedAt": "2026-12-09T17:40:00+09:00",
  "source": {
   "fileName": "dangwonhwa-note-selective-backup.json",
   "sha256": "4990fe0965703f7cfdeef55cbae40bf00e5d596e7c46222328936f5750a417b5",
@@ -9,7 +9,7 @@
   "appVersion": "1.6.42"
  },
  "bookCount": 49,
- "totalBytes": 53188158,
+ "totalBytes": 53191537,
  "books": [
   {
    "id": "std-minbeop-past-merged",
@@ -463,13 +463,13 @@
    "fileName": "부동산학원론_스피기준+스터디파이터1.5차_1421문_통합_피클.pdf",
    "subjectId": "realestate",
    "pageCount": 1048,
-   "questionCount": 1793,
-   "withAnswer": 1792,
-   "withExplanation": 1605,
+   "questionCount": 1792,
+   "withAnswer": 1791,
+   "withExplanation": 1604,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-06T06:40:00.000Z",
-   "updatedAt": "2026-12-09T14:02:00+09:00",
-   "sizeBytes": 2509712,
+   "updatedAt": "2026-12-09T17:20:00+09:00",
+   "sizeBytes": 2513091,
    "pairedBookId": "theory-realestate-1421-merged"
   },
   {

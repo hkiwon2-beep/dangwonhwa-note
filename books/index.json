@@ -1,15 +1,15 @@
 {
  "format": "dangwonhwa-books",
  "version": 1,
- "generatedAt": "2026-12-09T17:40:00+09:00",
+ "generatedAt": "2026-12-09T19:30:00+09:00",
  "source": {
   "fileName": "dangwonhwa-note-selective-backup.json",
   "sha256": "4990fe0965703f7cfdeef55cbae40bf00e5d596e7c46222328936f5750a417b5",
   "createdAt": "2026-12-03T23:25:08.999Z",
   "appVersion": "1.6.42"
  },
- "bookCount": 50,
- "totalBytes": 53635797,
+ "bookCount": 56,
+ "totalBytes": 54412201,
  "books": [
   {
    "id": "std-minbeop-past-merged",
@@ -941,6 +941,93 @@
    "updatedAt": "2026-12-09T17:50:00+09:00",
    "sizeBytes": 207378,
    "shelf": "theory"
+  },
+  {
+   "id": "std-acc-cost-sf-deep",
+   "title": "스터디파이터 원가회계 심화문제집 [26.04.03] — 15장 139문 (피클)",
+   "fileName": "원가회계 심화문제집 [업데이트일_26.04.03].pdf",
+   "subjectId": "accounting",
+   "pageCount": 125,
+   "questionCount": 139,
+   "withAnswer": 139,
+   "withExplanation": 139,
+   "theoryBlockCount": 0,
+   "createdAt": "2026-12-09T17:30:00+09:00",
+   "updatedAt": "2026-12-09T17:30:00+09:00",
+   "sizeBytes": 244482
+  },
+  {
+   "id": "std-econ-mock-2024",
+   "title": "2024년 대비 감정평가사 경제학원론 모의고사 — 40문 (피클)",
+   "fileName": "24년대비 경제학 모의고사(문제 정답)_원본.pdf",
+   "subjectId": "econ",
+   "pageCount": 24,
+   "questionCount": 40,
+   "withAnswer": 40,
+   "withExplanation": 40,
+   "theoryBlockCount": 0,
+   "createdAt": "2026-12-09T18:00:00+09:00",
+   "updatedAt": "2026-12-09T18:00:00+09:00",
+   "sizeBytes": 52445
+  },
+  {
+   "id": "std-econ-gichul-2016",
+   "title": "경제학원론 기출 2016년 제27회 — 40문 (피클)",
+   "fileName": "경제학 기출 통합(시대에듀_1차 기출).pdf",
+   "subjectId": "econ",
+   "pageCount": 13,
+   "questionCount": 40,
+   "withAnswer": 40,
+   "withExplanation": 40,
+   "theoryBlockCount": 0,
+   "createdAt": "2026-12-09T19:00:00+09:00",
+   "updatedAt": "2026-12-09T19:00:00+09:00",
+   "sizeBytes": 57365
+  },
+  {
+   "id": "theory-realestate-simhwa-26",
+   "title": "부동산학원론 심화 제26강 — 기타 부동산활동론 이론 (7절 · 100쪽)",
+   "fileName": "[26강]심화 6~7주차 강의교재(기타 부동산활동론_ 이론)(1024_ 1027).pdf",
+   "subjectId": "realestate",
+   "pageCount": 100,
+   "questionCount": 0,
+   "withAnswer": 0,
+   "withExplanation": 0,
+   "theoryBlockCount": 67,
+   "createdAt": "2026-12-09T19:30:00+09:00",
+   "updatedAt": "2026-12-09T19:30:00+09:00",
+   "sizeBytes": 142741,
+   "shelf": "theory",
+   "pairedBookId": "std-realestate-simhwa-26-q"
+  },
+  {
+   "id": "std-realestate-gichul-extra-201",
+   "title": "감정평가사·공인중개사 부동산학 기출 미수록 201문 (2017~2026년 20회차 800문 중 앱 서재에 없던 문항만)",
+   "fileName": "부동산학원론_기출_단원별_통합본.pdf",
+   "subjectId": "realestate",
+   "pageCount": 206,
+   "questionCount": 201,
+   "withAnswer": 201,
+   "withExplanation": 0,
+   "theoryBlockCount": 0,
+   "createdAt": "2026-12-09T19:30:00+09:00",
+   "updatedAt": "2026-12-09T19:30:00+09:00",
+   "sizeBytes": 271699
+  },
+  {
+   "id": "std-realestate-simhwa-26-q",
+   "title": "부동산학원론 심화 제26강 확인문제 — 앱에 없던 4문 (기타 부동산활동론)",
+   "fileName": "[26강]심화 6~7주차 강의교재(기타 부동산활동론_ 이론)(1024_ 1027).pdf",
+   "subjectId": "realestate",
+   "pageCount": 100,
+   "questionCount": 4,
+   "withAnswer": 4,
+   "withExplanation": 4,
+   "theoryBlockCount": 0,
+   "createdAt": "2026-12-09T19:30:00+09:00",
+   "updatedAt": "2026-12-09T19:30:00+09:00",
+   "sizeBytes": 7672,
+   "pairedBookId": "theory-realestate-simhwa-26"
   }
  ],
  "added": [

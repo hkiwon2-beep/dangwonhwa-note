@@ -1,0 +1,190 @@
+{
+ "id": "std-realestate-simhwa-26-q",
+ "title": "부동산학원론 심화 제26강 확인문제 — 앱에 없던 4문 (기타 부동산활동론)",
+ "fileName": "[26강]심화 6~7주차 강의교재(기타 부동산활동론_ 이론)(1024_ 1027).pdf",
+ "subjectId": "realestate",
+ "pageCount": 100,
+ "createdAt": "2026-12-09T19:30:00+09:00",
+ "updatedAt": "2026-12-09T19:30:00+09:00",
+ "formatVersion": 1,
+ "questionCount": 4,
+ "withAnswer": 4,
+ "withExplanation": 4,
+ "missingAnswer": 0,
+ "missingExplanation": 0,
+ "missingEither": 0,
+ "theoryBlockCount": 0,
+ "textPdf": true,
+ "questions": [
+  {
+   "number": "1",
+   "section": "제1절 부동산 개발활동",
+   "stem": "다음에 해당하는 민간투자사업방식은?",
+   "passage": [
+    "○ 민간사업자가 기숙사를 개발하여 준공과 동시에 그 소유권을 공공에 귀속시켰다.",
+    "○ 민간사업자는 30년간 시설관리 운영권을 갖고, 공공은 그 시설을 임차하여 사용하고 있다."
+   ],
+   "choices": [
+    "① BOT(Build-Own-Transfer) 방식",
+    "② BTO(Build-Transfer-Operate) 방식",
+    "③ BTL(Build-Transfer-Lease) 방식",
+    "④ BLT(Build-Lease-Transfer) 방식",
+    "⑤ BOO(Build-Own-Operate) 방식 도시저소득 주민이 집단거주하는 지역으로서 정비기반시설이 극히 열악하고 노후·불량건축물 이 과도하게 밀집한 지역의 주거환경을 개선하거나 단독주택 및 다세대주택이 밀집한 지역에 서 정비기반시설과 공동이용시설 확충을 통하여 주거환경을 보전·정비·개량하기 위한 사업"
+   ],
+   "answer": "③",
+   "explanations": [
+    {
+     "text": "민간사업자가 준공(B)과 동시에 그 소유권을 공공에 귀속(T)시켰다.\n민간사업자는 30년간 시설관리 운영권을 갖고 공공은 그 시설을 임차(L)하여 사용하고 있다.\n위의 설명 순서에 따라 BTL 방식에 해당한다.",
+     "source": "심화 26강 강의교재"
+    }
+   ],
+   "refs": [
+    "29회 공인중개사"
+   ],
+   "page": 71,
+   "pageEnd": 71,
+   "source": "심화 6~7주차 강의교재(기타 부동산활동론) 확인문제",
+   "answerOrigin": "inline",
+   "originMissingAnswer": false,
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-simhwa-26",
+     "blockId": "re-sim26-s025",
+     "label": "BTL(build-transfer-lease)방식"
+    },
+    {
+     "bookId": "theory-realestate-simhwa-26",
+     "blockId": "re-sim26-s014",
+     "label": "합동개발과 제3섹터의 개발 — (3) 신개발, 재개발"
+    }
+   ],
+   "theoryBookId": "theory-realestate-simhwa-26"
+  },
+  {
+   "number": "2",
+   "section": "제5절 부동산 중개론·에스크로우",
+   "stem": "공인중개사법령상 중개계약 시 거래계약서에 기재하여야 하는 사항은 모두 몇 개인가?",
+   "passage": [],
+   "choices": [
+    "① ",
+    "② 2개 ② 3개",
+    "③ 4개",
+    "④ 5개",
+    "⑤ 6개"
+   ],
+   "answer": "⑤",
+   "explanations": [
+    {
+     "text": "모든 사항이 거래계약서에 기재하여야 하는 사항이다.[공인중개사법 시행령 제22조(거래계약서\n등)]",
+     "source": "심화 26강 강의교재"
+    }
+   ],
+   "refs": [
+    "34회 공인중개사"
+   ],
+   "page": 86,
+   "pageEnd": 86,
+   "source": "심화 6~7주차 강의교재(기타 부동산활동론) 확인문제",
+   "answerOrigin": "inline",
+   "originMissingAnswer": false,
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-simhwa-26",
+     "blockId": "re-sim26-s053",
+     "label": "일조ㆍ소음ㆍ진동 등 환경조건"
+    }
+   ],
+   "theoryBookId": "theory-realestate-simhwa-26"
+  },
+  {
+   "number": "3",
+   "section": "제7절 지대론·도시공간구조론·입지론",
+   "stem": "A도시와 B도시 사이에 있는 C도시는 A도시로부터 5km, B도시로부터 10km 떨어져 있다. 각 도시의 인구 변화가 다음과 같을 때, 작년에 비해 금년 C도시로부터 B도시의 구매활동에 유 인되는 인구수의 증가는? (단, 레일리(W. Reilly)의 소매인력법칙에 따르고, C도시의 모든 인구 는 A도시와 B도시에서만 구매하며, 다른 조건은 동일함)",
+   "passage": [
+    "구분 작년 인구수 금년 인구수 A 도시 5만 명 5만 명 B 도시 20만 명 30만 명 C 도시 2만 명 3만 명"
+   ],
+   "choices": [
+    "① 6,000명",
+    "② 7,000명",
+    "③ 8,000명",
+    "④ 9,000명",
+    "⑤ 10,000명 ※ 별해 C도시에서 A도시와 B도시까지 거리가 같으므로 유인력은 각 도시의 크기에 비례하는 것만 반영하면 된다. A도시와 B도시의 크기가 10만명 : 30만명 = 1 : 3이므로 유인력의 비율도 1 : 3이다."
+   ],
+   "answer": "③",
+   "explanations": [
+    {
+     "text": "㉠ 작년 B도시 유인 인구 계산\nA유인력 = \n\n = 2,000, B유인력 = \n\n = 2,000\nA : B = 1 : 1이므로 C도시 인구 2만명 중 1만명이 B도시로 유인된다.\n㉡ 금년 B도시 유인 인구 계산\nA유인력 = \n\n = 2,000, B유인력 = \n\n = 3,000\nA : B = 2 : 3이므로 C도시 인구 3만명 중 \n(60%)인 1.8만명이 B도시로 유인된다.\n따라서 C도시로부터 B도시에 유인되는 인구수 증가는 8,000명이다.",
+     "source": "심화 26강 강의교재"
+    }
+   ],
+   "refs": [
+    "34회 공인중개사"
+   ],
+   "page": 97,
+   "pageEnd": 97,
+   "source": "심화 6~7주차 강의교재(기타 부동산활동론) 확인문제",
+   "answerOrigin": "inline",
+   "originMissingAnswer": false,
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-simhwa-26",
+     "blockId": "re-sim26-s067",
+     "label": "입지론 — (2) 상업입지론"
+    }
+   ],
+   "theoryBookId": "theory-realestate-simhwa-26"
+  },
+  {
+   "number": "4",
+   "section": "이론 확인문제(핵심정리)",
+   "stem": "크리스탈러(W.Christaller)의 중심지이론에서 사용되는 개념에 대한 정의로 옳은 것 을 모두 고른 것은?",
+   "passage": [],
+   "choices": [
+    "① ㉠, ㉡",
+    "② ㉡, ㉢",
+    "③ ㉠, ㉡, ㉣",
+    "④ ㉠, ㉢, ㉣",
+    "⑤ ㉡, ㉢, ㉣"
+   ],
+   "answer": "④",
+   "explanations": [
+    {
+     "text": "㉡재화의 도달범위는 중심지로부터 어느 기능에 대한 수요가 ‘0’이 되는 지점까지의\n거리를 말한다.",
+     "source": "심화 26강 강의교재"
+    }
+   ],
+   "refs": [],
+   "page": 60,
+   "pageEnd": 60,
+   "source": "심화 6~7주차 강의교재(기타 부동산활동론) 확인문제",
+   "answerOrigin": "inline",
+   "originMissingAnswer": false,
+   "originMissingExplanation": false,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-simhwa-26",
+     "blockId": "re-sim26-s067",
+     "label": "입지론 — (2) 상업입지론"
+    }
+   ],
+   "theoryBookId": "theory-realestate-simhwa-26"
+  }
+ ],
+ "theoryBlocks": [],
+ "diagnostics": [
+  {
+   "note": "이 교재의 확인문제 92문 가운데 88문은 앱 서재(부동산학원론 통합 1,783·연도별 320·한권 265·계산 89·SF15 1,228)에 이미 있어 뺐다. 남은 4문만 이론 별권(theory-realestate-simhwa-26)과 짝지어 담았다.",
+   "excluded": 88
+  }
+ ],
+ "warnings": [],
+ "chars": 834,
+ "readPages": 100,
+ "looksScanned": false,
+ "edited": 0,
+ "pairedBookId": "theory-realestate-simhwa-26",
+ "originalTitle": "심화 6~7주차 강의교재(기타 부동산활동론_ 이론)(1024_ 1027)"
+}

@@ -1,7 +1,7 @@
 {
  "format": "dangwonhwa-exams",
  "version": 1,
- "generatedAt": "2026-12-09T00:59:47+09:00",
+ "generatedAt": "2026-12-09T11:00:00+09:00",
  "examCount": 5,
  "totalQuestions": 4246,
  "exams": [
@@ -100,12 +100,12 @@
    "fileName": "경제학원론 기출 단원별 통합본.json",
    "questionCount": 695,
    "withAnswer": 695,
-   "withExplanation": 0,
+   "withExplanation": 360,
    "unitCount": 10,
    "sourceLabel": "감정평가사 2017~2026(10개년) 경제학원론 + 공인노무사 2017~2026(10개년) 경제학원론",
    "createdAt": "2026-12-05T11:36:18.958Z",
-   "updatedAt": "2026-12-05T11:36:18.958Z",
-   "sizeBytes": 556354,
+   "updatedAt": "2026-12-09T11:00:00+09:00",
+   "sizeBytes": 750836,
    "units": [
     {
      "unit": "01. 수요·공급과 탄력성",

@@ -5,7 +5,7 @@
  "subjectId": "econ",
  "pageCount": 266,
  "createdAt": "2026-12-08T07:00:00+09:00",
- "updatedAt": "2026-12-08T18:20:00+09:00",
+ "updatedAt": "2026-12-09T11:00:00+09:00",
  "formatVersion": 1,
  "questionCount": 360,
  "withAnswer": 360,
@@ -5955,7 +5955,7 @@
     "④ 완전고용 상태에서 인플레이션율이 2%인 경우에 명목정책금리는 3.5%로 설정해야 한다.",
     "⑤ 인플레이션율이 목표치보다 1%p 더 높은 경우에 명목정책금리를 0.5%p 인상한다."
    ],
-   "answer": "②⑤",
+   "answer": "②, ⑤",
    "explanations": [
     {
      "text": "① (인플레이션율-0.03)에서 중앙은행의 인플레이션 목표치가 3%라는 것을 알 수 있다.(O)\n② 인플레이션율 목표치를 2%로 낮추면 명목정책금리는 0.5×1%P=0.5%p만큼 높아져야 한다.\n(X)\n③ 인플레이션갭이 영(0)이고 총생산 갭이 1%이므로 실질 이자율은 0.02+0.5×0.01=0.025\n(2.5%)이다.(O)\n④ 완전고용 상태이면 총생산 갭이 영(0)이다. 인플레이션율이 2%인 경우에 명목정책금리는\n2%+2%+0.5×(-1%)=3.5%이다.(O)\n⑤ 인플레이션율이 3%에서 4%로 상승하는 경우 명목정책금리는 인플레이션율 상승에 따른\n1%p, 인플레이션갭 상승에 따른 0.5×1%p=0.5%p가 상승하므로 결국 1.5%p만큼\n인상해야 한다. (X) (큐넷정답은 ②으로 발표됨)",
@@ -5968,7 +5968,8 @@
    "source": "경제학 연도별 기출(스터디파이터)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "answerNote": "원문(큐넷) 정답표는 ②. 다만 주어진 테일러 준식에 인플레이션율 4%를 넣으면 명목정책금리는 1.5%p 올라야 하므로 ⑤도 옳지 않다 — 통합단권화 해설·연도별 기출 모두 ②, ⑤."
   },
   {
    "number": "26",
@@ -10599,7 +10600,7 @@
     "④ 3.5",
     "⑤ 4.5"
    ],
-   "answer": "④",
+   "answer": "③",
    "explanations": [],
    "refs": [],
    "page": 167,
@@ -10607,7 +10608,8 @@
    "source": "경제학 연도별 기출(스터디파이터)",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "answerNote": "계산하면 A의 쌀 1kg 기회비용은 밀 2kg, B는 밀 3kg이므로 두 사람이 이익을 보는 교환비율은 2kg<t<3kg → 2.5kg(③). 원문 정답표는 ④(3.5kg)로 적혀 있어 통합단권화 PDF도 이견을 밝혀 두었다."
   },
   {
    "number": "08",
@@ -11526,5 +11528,5 @@
  "chars": 130227,
  "readPages": 266,
  "looksScanned": false,
- "edited": 0
+ "edited": 1
 }

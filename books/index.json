@@ -8,8 +8,8 @@
   "createdAt": "2026-12-03T23:25:08.999Z",
   "appVersion": "1.6.42"
  },
- "bookCount": 49,
- "totalBytes": 53191537,
+ "bookCount": 50,
+ "totalBytes": 53635797,
  "books": [
   {
    "id": "std-minbeop-past-merged",
@@ -167,8 +167,8 @@
    "withExplanation": 2470,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-05T00:00:00.000Z",
-   "updatedAt": "2026-12-09T10:00:00.000Z",
-   "sizeBytes": 5583866
+   "updatedAt": "2026-12-09T18:00:00+09:00",
+   "sizeBytes": 5627020
   },
   {
    "id": "final-realestate-sf15",
@@ -201,8 +201,8 @@
    "withExplanation": 589,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-05T21:40:00.000Z",
-   "updatedAt": "2026-12-08T18:20:00+09:00",
-   "sizeBytes": 1186258,
+   "updatedAt": "2026-12-09T18:00:00+09:00",
+   "sizeBytes": 1195076,
    "finalBook": true,
    "finalOrder": 1,
    "pairedBookId": "theory-final-acc-2026-1-24",
@@ -234,8 +234,8 @@
    "withExplanation": 386,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-05T21:30:00.000Z",
-   "updatedAt": "2026-12-08T18:20:00+09:00",
-   "sizeBytes": 658450,
+   "updatedAt": "2026-12-09T18:00:00+09:00",
+   "sizeBytes": 667441,
    "finalBook": true,
    "finalOrder": 2,
    "pairedBookId": "theory-final-acc1-obj",
@@ -267,8 +267,8 @@
    "withExplanation": 176,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-05T21:30:00.000Z",
-   "updatedAt": "2026-12-08T18:20:00+09:00",
-   "sizeBytes": 311849,
+   "updatedAt": "2026-12-09T18:00:00+09:00",
+   "sizeBytes": 317691,
    "finalBook": true,
    "finalOrder": 3
   },
@@ -283,8 +283,8 @@
    "withExplanation": 94,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-05T21:30:00.000Z",
-   "updatedAt": "2026-12-08T18:20:00+09:00",
-   "sizeBytes": 147774,
+   "updatedAt": "2026-12-09T18:00:00+09:00",
+   "sizeBytes": 149723,
    "finalBook": true,
    "finalOrder": 4
   },
@@ -349,8 +349,8 @@
    "withExplanation": 413,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-06T09:30:00.000Z",
-   "updatedAt": "2026-12-08T18:20:00+09:00",
-   "sizeBytes": 862674,
+   "updatedAt": "2026-12-09T18:00:00+09:00",
+   "sizeBytes": 885056,
    "finalBook": true,
    "finalOrder": 7
   },
@@ -463,13 +463,13 @@
    "fileName": "부동산학원론_스피기준+스터디파이터1.5차_1421문_통합_피클.pdf",
    "subjectId": "realestate",
    "pageCount": 1048,
-   "questionCount": 1792,
-   "withAnswer": 1791,
-   "withExplanation": 1604,
+   "questionCount": 1783,
+   "withAnswer": 1782,
+   "withExplanation": 1596,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-06T06:40:00.000Z",
-   "updatedAt": "2026-12-09T17:20:00+09:00",
-   "sizeBytes": 2513091,
+   "updatedAt": "2026-12-09T18:10:00+09:00",
+   "sizeBytes": 2504918,
    "pairedBookId": "theory-realestate-1421-merged"
   },
   {
@@ -698,8 +698,8 @@
    "withExplanation": 759,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-08T06:10:00+09:00",
-   "updatedAt": "2026-12-09T00:59:47+09:00",
-   "sizeBytes": 2334965
+   "updatedAt": "2026-12-09T18:00:00+09:00",
+   "sizeBytes": 2360015
   },
   {
    "id": "calc-realestate-eduwill",
@@ -909,8 +909,8 @@
    "withExplanation": 0,
    "theoryBlockCount": 145,
    "createdAt": "2026-12-09T12:30:00+09:00",
-   "updatedAt": "2026-12-09T12:30:00+09:00",
-   "sizeBytes": 326214
+   "updatedAt": "2026-12-09T18:00:00+09:00",
+   "sizeBytes": 360170
   },
   {
    "id": "theory-acc-fin-sf",
@@ -924,8 +924,23 @@
    "withExplanation": 0,
    "theoryBlockCount": 347,
    "createdAt": "2026-12-09T12:30:00+09:00",
-   "updatedAt": "2026-12-09T12:30:00+09:00",
-   "sizeBytes": 1119636
+   "updatedAt": "2026-12-09T18:00:00+09:00",
+   "sizeBytes": 1214549
+  },
+  {
+   "id": "theory-acc-fin1-pilgi-sf",
+   "title": "스터디파이터 재무회계1 필기노트 이론 (10장 99쪽 · 판서 도해 카드)",
+   "fileName": "스터디파이터_재무회계1_필기노트.pdf",
+   "subjectId": "accounting",
+   "pageCount": 99,
+   "questionCount": 0,
+   "withAnswer": 0,
+   "withExplanation": 0,
+   "theoryBlockCount": 47,
+   "createdAt": "2026-12-09T17:50:00+09:00",
+   "updatedAt": "2026-12-09T17:50:00+09:00",
+   "sizeBytes": 207378,
+   "shelf": "theory"
   }
  ],
  "added": [

@@ -1,9 +1,9 @@
 {
  "format": "dangwonhwa-exams",
  "version": 1,
- "generatedAt": "2026-12-09T11:00:00+09:00",
+ "generatedAt": "2026-12-09T08:42:27.930Z",
  "examCount": 5,
- "totalQuestions": 4246,
+ "totalQuestions": 4292,
  "exams": [
   {
    "id": "exam-civil",
@@ -206,18 +206,18 @@
    "examScope": "감정평가사 감정평가관계법규 2017~2026 (10회차) · 공인중개사 부동산공법 중 감관법 출제범위 2017~2026 (10회차)",
    "subjectId": "law",
    "fileName": "감정평가관계법규 기출 단원별 통합본.json",
-   "questionCount": 710,
-   "withAnswer": 710,
-   "withExplanation": 0,
+   "questionCount": 756,
+   "withAnswer": 756,
+   "withExplanation": 284,
    "unitCount": 9,
    "sourceLabel": "감정평가사 1차 감정평가관계법규 10개년(2017~2026) + 공인중개사 2차 부동산공법 10개년(2017~2026) 중 감관법 출제범위 선별",
    "createdAt": "2026-12-05T11:36:18.958Z",
-   "updatedAt": "2026-12-05T11:36:18.958Z",
-   "sizeBytes": 716603,
+   "updatedAt": "2026-12-09T08:42:27.930Z",
+   "sizeBytes": 1070214,
    "units": [
     {
      "unit": "01. 국토의 계획 및 이용에 관한 법률",
-     "count": 250
+     "count": 251
     },
     {
      "unit": "02. 도시개발법·도시 및 주거환경정비법",
@@ -241,7 +241,7 @@
     },
     {
      "unit": "07. 공간정보의 구축 및 관리 등에 관한 법률",
-     "count": 40
+     "count": 85
     },
     {
      "unit": "08. 부동산등기법",

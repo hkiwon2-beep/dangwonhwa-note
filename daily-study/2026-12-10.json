@@ -1,0 +1,142 @@
+{
+  "format": "dangwonhwa-daily-study",
+  "formatVersion": 1,
+  "date": "2026-12-10",
+  "title": "감정평가사 1차 · D-114 목요일 5시간 5분",
+  "subtitle": "W1 넷째 날(목) — 이월 회수일: 12/07~12/09 회차에 못 푼 69문과 오답 10건을 앞에 두고, 국토계획법 문제 p14~19 + 도정법 p20~29 → 민법 자연인 p30~33 → 회계[재무 28문·원가 17문] → 부동산 수요·공급 이론 → 경제 15문 → 마무리. 12/09에 밀린 280분을 남은 114일로 나눠 하루 +3분(305분)",
+  "dDay": "D-114",
+  "dayType": "weekday",
+  "totalHours": 5,
+  "roundLabel": "1회독 · W1",
+  "items": [
+    {
+      "category": "아침",
+      "subject": "5과목",
+      "bookTitle": "📝 오늘의 35문제 (26.12.10)",
+      "bookId": "daily-2026-12-10",
+      "startPage": 1,
+      "endPage": 18,
+      "unit": "06:00~07:00 — 26.12.10 35문(민법5·감관법5·부동산5·경제10·회계10) 풀고 채점. 계산문항은 백지에 식 한 번 더. 오늘부터 민법 5문은 「민법(김지원)」에서도 함께 나온다",
+      "minutes": 60
+    },
+    {
+      "category": "아침",
+      "subject": "5과목",
+      "bookTitle": "📝 오늘의 35문제 (26.12.09) — 밀린 33문",
+      "bookId": "daily-2026-12-09",
+      "startPage": 1,
+      "endPage": 18,
+      "unit": "12/09 회차는 1·2번까지 채점(둘 다 오답), 3~35번 33문이 남았다 — 정답만 맞추고 틀린 것만 해설. 문항당 30초. 12/09 실제 풀이는 8문(21:20~22:02)",
+      "minutes": 20,
+      "driveUrl": "https://drive.google.com/file/d/1hto-A9AKhWZz13Qa07EPffaHuSyoss0w/view"
+    },
+    {
+      "category": "아침",
+      "subject": "5과목",
+      "bookTitle": "📝 오늘의 35문제 (26.12.08) — 밀린 28문",
+      "bookId": "daily-2026-12-08",
+      "startPage": 1,
+      "endPage": 22,
+      "unit": "12/08 회차는 7문만 채점됐다 — 남은 28문을 정답 확인 위주로 빠르게. 두 번 이상 틀린 문항만 해설",
+      "minutes": 15,
+      "driveUrl": "https://drive.google.com/file/d/1_jN2XcCUA6_7bYTXlQjiKFYv0perRzh3/view"
+    },
+    {
+      "category": "아침",
+      "subject": "5과목",
+      "bookTitle": "📝 오늘의 10문제 (26.12.07) — 밀린 8문",
+      "bookId": "daily-2026-12-07",
+      "startPage": 1,
+      "endPage": 7,
+      "unit": "12/07 회차 3~10번 8문 — 12/09 계획이 오늘 첫 블록으로 넘긴 몫. 그날 회차는 10문짜리다. 정답만 확인",
+      "minutes": 5,
+      "driveUrl": "https://drive.google.com/file/d/1eWxYXOH5jwS2zRVH9A0AQ6xB9PtwOCnw/view"
+    },
+    {
+      "category": "문풀",
+      "subject": "5과목",
+      "bookTitle": "📝 오답함 상위 10건 (민법4·회계3·감관법1·경제1·부동산1)",
+      "bookId": "daily-2026-12-10",
+      "startPage": 1,
+      "endPage": 1,
+      "unit": "12/09 새 오답 5건(#609 구분소유, 12/09 회차 1·2번, 감관법 128번, 원가 9번) + 12/05~08 누적 20건 중 상위 — 해설의 '핵심' 한 줄만 옮겨 적기",
+      "minutes": 20
+    },
+    {
+      "category": "주력",
+      "subject": "감정평가관계법규",
+      "bookTitle": "감관법·공법 통합단권화(253문) (문제)",
+      "bookId": "std-1796488000001",
+      "startPage": 14,
+      "endPage": 29,
+      "unit": "국토의 계획 및 이용에 관한 법률 문제 p14~19(12/9에 못 한 몫) + 도시 및 주거환경정비법 이론 p20~27·문제 6문 p28~29·OX p29~30 — 출제비중 1위·3위 단원",
+      "minutes": 45,
+      "driveUrl": "https://drive.google.com/file/d/1TSiVbPRHyY3iYo4ABgZfwy8Q6PPs5_IF/view"
+    },
+    {
+      "category": "주력",
+      "subject": "민법",
+      "bookTitle": "민법 진정한 통합문제집(959문·5지선다) [합본: 원문 1,879문 가운데 5지선다 959 — 김지원 OX 920지문은 「민법 OX 문제 피클 통합」(2,208문)과 같은 지문이라 그리로 모았다] (피클)",
+      "bookId": "std-1796461800002",
+      "startPage": 30,
+      "endPage": 33,
+      "unit": "제2장 자연인 67문 중 앞 25문(p30~33) — 권리능력·제한능력자·주소·부재와 실종. 문항당 1분 30초, 판례 표시 문항만 해설",
+      "minutes": 35,
+      "driveUrl": "https://drive.google.com/file/d/1APJJr4Z-cQC0USY0DvDJY8ME9TN2jJ8W/view"
+    },
+    {
+      "category": "주력",
+      "subject": "부동산학원론",
+      "bookTitle": "한권 부동산학원론 이론 (제1~3편 15장 54절)",
+      "bookId": "theory-realestate-hangwon-sd",
+      "startPage": 44,
+      "endPage": 51,
+      "unit": "제5장 부동산경제론 제1절 수요와 공급이론(p44~50) + 제2절 시장의 균형(p51) — 12/08~09에 못 넘긴 몫. 계산 별권 유형 1·2는 내일로",
+      "minutes": 25,
+      "driveUrl": "https://hkiwon2-beep.github.io/dangwonhwa-note/?book=theory-realestate-hangwon-sd"
+    },
+    {
+      "category": "문풀",
+      "subject": "회계학 [재무]",
+      "bookTitle": "[파이널북] 26년도 재무회계 1~24장 통합본 (문제)",
+      "bookId": "final-acc-2026-1-24",
+      "startPage": 23,
+      "endPage": 36,
+      "unit": "제3장 재무제표 표시·공시 21문(p23~30) + 제4장 현금및현금성자산 7문(p32~36) = 28문 — 제1~2장 30문은 12/12(토)로. 재무:원가 = 2:1",
+      "minutes": 30,
+      "driveUrl": "https://drive.google.com/file/d/17ogIfWkbNul27PbpNeO4d4FamEjoIzCF/view"
+    },
+    {
+      "category": "문풀",
+      "subject": "회계학 [원가]",
+      "bookTitle": "[파이널북] 원가관리회계 단원별 통합 문제집 [합본: 스피기준 원가회계 객관식 단원별 228문 · 원가회계 기본서(26.03.09) 객관식 연습 185문]",
+      "bookId": "final-acc-cost-2026",
+      "startPage": 11,
+      "endPage": 25,
+      "unit": "제1장 원가회계의 기초개념 11~27번 17문 — 12/09에 9·10번만 풀렸다(2문 정답). 문제편 p11~12 + 기본서 연습 p21~25",
+      "minutes": 15,
+      "driveUrl": "https://drive.google.com/file/d/1r5KNGd9d--qbEDjTvTauqKVRFWdJ0EBa/view"
+    },
+    {
+      "category": "문풀",
+      "subject": "경제학",
+      "bookTitle": "경제학원론 기출 단원별 통합본",
+      "bookId": "exam-econ",
+      "startPage": 1,
+      "endPage": 1,
+      "unit": "미시 03 생산자이론 15문 — 출제비중 3위 단원부터. 1문 1분 타이머. 기출 10회독 Day 4(부동산 20문)는 밀린 회차 회수 뒤로 미룸",
+      "minutes": 15,
+      "driveUrl": "https://hkiwon2-beep.github.io/dangwonhwa-note/?book=exam-econ"
+    },
+    {
+      "category": "마무리",
+      "subject": "5과목",
+      "bookTitle": "📝 오늘의 35문제 (26.12.10)",
+      "bookId": "daily-2026-12-10",
+      "startPage": 1,
+      "endPage": 18,
+      "unit": "오늘 틀린 문항 오답노트 한 줄 + 밀린 69문 채점 결과 적기. 내일(12/11 금)은 감관법 건축법 p30~37과 부동산 계산 유형 1·2를 펼쳐 두기",
+      "minutes": 20
+    }
+  ]
+}

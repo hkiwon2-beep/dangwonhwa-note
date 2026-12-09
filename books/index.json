@@ -9,7 +9,7 @@
   "appVersion": "1.6.42"
  },
  "bookCount": 61,
- "totalBytes": 56248157,
+ "totalBytes": 56326223,
  "books": [
   {
    "id": "std-minbeop-past-merged",
@@ -168,7 +168,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-05T00:00:00.000Z",
    "updatedAt": "2026-12-09T18:00:00+09:00",
-   "sizeBytes": 5627020
+   "sizeBytes": 5625314
   },
   {
    "id": "final-realestate-sf15",
@@ -346,7 +346,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-06T09:30:00.000Z",
    "updatedAt": "2026-12-09T18:00:00+09:00",
-   "sizeBytes": 885056,
+   "sizeBytes": 883338,
    "finalBook": true,
    "finalOrder": 7
   },
@@ -421,7 +421,7 @@
    "theoryBlockCount": 168,
    "createdAt": "2026-12-08T07:30:00.000Z",
    "updatedAt": "2026-12-09T18:55:00+09:00",
-   "sizeBytes": 404961
+   "sizeBytes": 504102
   },
   {
    "id": "theory-law-eduwill-core",
@@ -695,7 +695,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-08T06:10:00+09:00",
    "updatedAt": "2026-12-09T18:00:00+09:00",
-   "sizeBytes": 2360015
+   "sizeBytes": 2359718
   },
   {
    "id": "calc-realestate-eduwill",
@@ -1029,45 +1029,45 @@
   },
   {
    "id": "theory-law-sijalbu-12",
-   "title": "고상철 공법 시잘부 1+2 (2022) — 시험에 잘 나오는 부동산공법",
+   "title": "고상철 시잘부",
    "fileName": "2022년 고상철 부동산공법 시잘부 교재 01.pdf + 02.pdf",
    "subjectId": "law",
    "pageCount": 130,
    "questionCount": 0,
    "withAnswer": 0,
    "withExplanation": 0,
-   "theoryBlockCount": 130,
+   "theoryBlockCount": 104,
    "createdAt": "2026-12-09T21:55:00.000Z",
-   "updatedAt": "2026-12-09T21:55:00.000Z",
-   "sizeBytes": 420975
+   "updatedAt": "2026-12-09T23:30:00.000Z",
+   "sizeBytes": 405765
   },
   {
    "id": "theory-law-sikkokte",
-   "title": "고상철 공법 시꼭테 (2021) — 시험에 꼭 나오는 테마특강 108테마",
+   "title": "고상철 시꼭테",
    "fileName": "2021년_고상철_부동산공법_시꼭테 교재.pdf",
    "subjectId": "law",
    "pageCount": 108,
    "questionCount": 0,
    "withAnswer": 0,
    "withExplanation": 0,
-   "theoryBlockCount": 135,
+   "theoryBlockCount": 103,
    "createdAt": "2026-12-09T21:55:00.000Z",
-   "updatedAt": "2026-12-09T21:55:00.000Z",
-   "sizeBytes": 287647
+   "updatedAt": "2026-12-09T23:30:00.000Z",
+   "sizeBytes": 289015
   },
   {
    "id": "theory-law-chegyedo",
-   "title": "고상철 공법 체계도 전체 (2022) — 하루에 끝내는 공법 체계도",
+   "title": "고상철 공법 체계도",
    "fileName": "2022_고상철 공법 쳬계도_전체.pdf",
    "subjectId": "law",
    "pageCount": 24,
    "questionCount": 0,
    "withAnswer": 0,
    "withExplanation": 0,
-   "theoryBlockCount": 23,
+   "theoryBlockCount": 20,
    "createdAt": "2026-12-09T21:55:00.000Z",
-   "updatedAt": "2026-12-09T21:55:00.000Z",
-   "sizeBytes": 145408
+   "updatedAt": "2026-12-09T23:30:00.000Z",
+   "sizeBytes": 141896
   },
   {
    "id": "theory-realestate-park-therapy",

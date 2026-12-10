@@ -8,7 +8,7 @@
  "pageCount": 477,
  "formatVersion": 1,
  "createdAt": "2026-12-07T04:00:00.000Z",
- "updatedAt": "2026-12-09T12:00:00+09:00",
+ "updatedAt": "2026-12-10T00:00:00+09:00",
  "questionCount": 0,
  "withAnswer": 0,
  "withExplanation": 0,
@@ -17574,7 +17574,12 @@
    ],
    "page": 179,
    "pageEnd": 179,
-   "source": "한권 경제학(시대에듀) 제1부"
+   "source": "한권 경제학(시대에듀) 제1부",
+   "image": "images/econ-hwth-mic-ch08-s01-003-0.png",
+   "images": [
+    "images/econ-hwth-mic-ch08-s01-003-0.png"
+   ],
+   "imageCaption": "로렌츠 곡선"
   },
   {
    "id": "mic-ch08-s01-004",
@@ -17834,7 +17839,12 @@
    ],
    "page": 183,
    "pageEnd": 183,
-   "source": "한권 경제학(시대에듀) 제1부"
+   "source": "한권 경제학(시대에듀) 제1부",
+   "image": "images/econ-hwth-mic-ch08-s02-011-0.png",
+   "images": [
+    "images/econ-hwth-mic-ch08-s02-011-0.png"
+   ],
+   "imageCaption": "두 개의 생산요소(자본과 노동)가 가변적인 경우의 노동에 대한 수요곡선"
   },
   {
    "id": "mic-ch08-s02-012",
@@ -18516,7 +18526,12 @@
    ],
    "page": 197,
    "pageEnd": 197,
-   "source": "한권 경제학(시대에듀) 제1부"
+   "source": "한권 경제학(시대에듀) 제1부",
+   "image": "images/econ-hwth-mic-ch09-s03-009-0.png",
+   "images": [
+    "images/econ-hwth-mic-ch09-s03-009-0.png"
+   ],
+   "imageCaption": "준지대"
   },
   {
    "id": "mic-ch09-s03-010",
@@ -18861,7 +18876,12 @@
    ],
    "page": 214,
    "pageEnd": 214,
-   "source": "한권 경제학(시대에듀) 제1부"
+   "source": "한권 경제학(시대에듀) 제1부",
+   "image": "images/econ-hwth-mic-ch10-s02-014-0.png",
+   "images": [
+    "images/econ-hwth-mic-ch10-s02-014-0.png"
+   ],
+   "imageCaption": "생산물 구성의 최적성"
   },
   {
    "id": "mic-ch10-s02-015",
@@ -20802,7 +20822,12 @@
    ],
    "page": 256,
    "pageEnd": 256,
-   "source": "한권 경제학(시대에듀) 제2부"
+   "source": "한권 경제학(시대에듀) 제2부",
+   "image": "images/econ-hwth-mac-ch02-s02-123-0.png",
+   "images": [
+    "images/econ-hwth-mac-ch02-s02-123-0.png"
+   ],
+   "imageCaption": "국민소득의 순환"
   },
   {
    "id": "mac-ch02-s02-124",
@@ -22938,7 +22963,12 @@
    ],
    "page": 267,
    "pageEnd": 267,
-   "source": "한권 경제학(시대에듀) 제2부"
+   "source": "한권 경제학(시대에듀) 제2부",
+   "image": "images/econ-hwth-mac-ch02-s04-284-0.png",
+   "images": [
+    "images/econ-hwth-mac-ch02-s04-284-0.png"
+   ],
+   "imageCaption": "절약의 역설"
   },
   {
    "id": "mac-ch02-s04-285",
@@ -30034,7 +30064,12 @@
    ],
    "page": 345,
    "pageEnd": 345,
-   "source": "한권 경제학(시대에듀) 제2부"
+   "source": "한권 경제학(시대에듀) 제2부",
+   "image": "images/econ-hwth-mac-ch06-s04-819-0.png",
+   "images": [
+    "images/econ-hwth-mac-ch06-s04-819-0.png"
+   ],
+   "imageCaption": "정부지출 증가의 효과"
   },
   {
    "id": "mac-ch06-s04-820",
@@ -30460,7 +30495,12 @@
    ],
    "page": 347,
    "pageEnd": 347,
-   "source": "한권 경제학(시대에듀) 제2부"
+   "source": "한권 경제학(시대에듀) 제2부",
+   "image": "images/econ-hwth-mac-ch06-s04-851-0.png",
+   "images": [
+    "images/econ-hwth-mac-ch06-s04-851-0.png"
+   ],
+   "imageCaption": "통화정책의 효과"
   },
   {
    "id": "mac-ch06-s04-852",
@@ -32375,7 +32415,12 @@
    ],
    "page": 357,
    "pageEnd": 357,
-   "source": "한권 경제학(시대에듀) 제2부"
+   "source": "한권 경제학(시대에듀) 제2부",
+   "image": "images/econ-hwth-mac-ch06-s07-995-0.png",
+   "images": [
+    "images/econ-hwth-mac-ch06-s07-995-0.png"
+   ],
+   "imageCaption": "총공급(AS)곡선"
   },
   {
    "id": "mac-ch06-s07-996",
@@ -34804,7 +34849,12 @@
    ],
    "page": 389,
    "pageEnd": 389,
-   "source": "한권 경제학(시대에듀) 제2부"
+   "source": "한권 경제학(시대에듀) 제2부",
+   "image": "images/econ-hwth-mac-ch07-s05-1179-0.png",
+   "images": [
+    "images/econ-hwth-mac-ch07-s05-1179-0.png"
+   ],
+   "imageCaption": "자연실업률 가설"
   },
   {
    "id": "mac-ch07-s05-1180",

@@ -1,7 +1,7 @@
 {
  "format": "dangwonhwa-books",
  "version": 1,
- "generatedAt": "2026-12-09T23:30:00+09:00",
+ "generatedAt": "2026-12-10T11:45:00+09:00",
  "source": {
   "fileName": "dangwonhwa-note-selective-backup.json",
   "sha256": "4990fe0965703f7cfdeef55cbae40bf00e5d596e7c46222328936f5750a417b5",
@@ -9,7 +9,7 @@
   "appVersion": "1.6.42"
  },
  "bookCount": 61,
- "totalBytes": 56634828,
+ "totalBytes": 56623759,
  "books": [
   {
    "id": "std-minbeop-past-merged",
@@ -22,8 +22,8 @@
    "withExplanation": 517,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-06T18:00:00+09:00",
-   "updatedAt": "2026-12-07T20:30:00+09:00",
-   "sizeBytes": 1434413,
+   "updatedAt": "2026-12-10T11:30:00+09:00",
+   "sizeBytes": 1434697,
    "hidden": true,
    "hiddenReason": "통합본으로 은퇴 — 520문 전부(2015년 26회·최종모의 포함)를 통합본에 넣었습니다.",
    "duplicateOf": "std-civil-full-merged",
@@ -310,13 +310,13 @@
    "fileName": "스터디파이터_가장쉬운경제학_기출통합_최종_피클.pdf",
    "subjectId": "econ",
    "pageCount": 905,
-   "questionCount": 2350,
-   "withAnswer": 2344,
-   "withExplanation": 2346,
+   "questionCount": 2352,
+   "withAnswer": 2346,
+   "withExplanation": 2348,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-05T00:00:00.000Z",
-   "updatedAt": "2026-12-09T12:00:00+09:00",
-   "sizeBytes": 3165873,
+   "updatedAt": "2026-12-10T00:00:00+09:00",
+   "sizeBytes": 3166881,
    "finalBook": true,
    "finalOrder": 6
   },
@@ -459,13 +459,13 @@
    "fileName": "부동산학원론_스피기준+스터디파이터1.5차_1421문_통합_피클.pdf",
    "subjectId": "realestate",
    "pageCount": 1048,
-   "questionCount": 1783,
-   "withAnswer": 1782,
-   "withExplanation": 1596,
+   "questionCount": 1779,
+   "withAnswer": 1778,
+   "withExplanation": 1592,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-06T06:40:00.000Z",
-   "updatedAt": "2026-12-09T18:10:00+09:00",
-   "sizeBytes": 2505219,
+   "updatedAt": "2026-12-10T11:45:00+09:00",
+   "sizeBytes": 2499772,
    "pairedBookId": "theory-realestate-1421-merged"
   },
   {
@@ -590,8 +590,8 @@
    "withExplanation": 0,
    "theoryBlockCount": 3020,
    "createdAt": "2026-12-07T04:30:00.000Z",
-   "updatedAt": "2026-12-09T12:00:00+09:00",
-   "sizeBytes": 1338678,
+   "updatedAt": "2026-12-10T00:00:00+09:00",
+   "sizeBytes": 1340411,
    "pairedBookId": "bank-econ-hangwon-sd"
   },
   {
@@ -709,7 +709,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-08T07:00:00+09:00",
    "updatedAt": "2026-12-08T07:00:00+09:00",
-   "sizeBytes": 255709
+   "sizeBytes": 252216
   },
   {
    "id": "year-realestate-2018-2025",
@@ -723,7 +723,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-08T07:00:00+09:00",
    "updatedAt": "2026-12-08T07:00:00+09:00",
-   "sizeBytes": 453715
+   "sizeBytes": 451578
   },
   {
    "id": "year-econ-2018-2026",
@@ -842,8 +842,8 @@
    "withExplanation": 2079,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-09T12:00:00+09:00",
-   "updatedAt": "2026-12-10T11:20:00+09:00",
-   "sizeBytes": 5893654,
+   "updatedAt": "2026-12-10T11:30:00+09:00",
+   "sizeBytes": 5893909,
    "finalBook": true,
    "finalOrder": 8,
    "pairedBookId": "theory-minbeop-summary-sf"
@@ -994,7 +994,7 @@
    "theoryBlockCount": 67,
    "createdAt": "2026-12-09T19:30:00+09:00",
    "updatedAt": "2026-12-09T19:30:00+09:00",
-   "sizeBytes": 143506,
+   "sizeBytes": 143492,
    "shelf": "theory",
    "pairedBookId": "std-realestate-simhwa-26-q"
   },
@@ -1009,8 +1009,8 @@
    "withExplanation": 0,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-09T19:30:00+09:00",
-   "updatedAt": "2026-12-09T19:30:00+09:00",
-   "sizeBytes": 274753
+   "updatedAt": "2026-12-10T11:20:00+09:00",
+   "sizeBytes": 272913
   },
   {
    "id": "std-realestate-simhwa-26-q",
@@ -1024,7 +1024,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-09T19:30:00+09:00",
    "updatedAt": "2026-12-09T19:30:00+09:00",
-   "sizeBytes": 7672,
+   "sizeBytes": 7652,
    "pairedBookId": "theory-realestate-simhwa-26"
   },
   {
@@ -1081,7 +1081,7 @@
    "theoryBlockCount": 204,
    "createdAt": "2026-12-09T22:30:00.000Z",
    "updatedAt": "2026-12-09T22:30:00.000Z",
-   "sizeBytes": 327284,
+   "sizeBytes": 325802,
    "shelf": "theory",
    "pairedBookId": "bank-realestate-park-therapy"
   },
@@ -1093,11 +1093,11 @@
    "pageCount": 245,
    "questionCount": 678,
    "withAnswer": 501,
-   "withExplanation": 183,
+   "withExplanation": 184,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-09T23:00:00.000Z",
-   "updatedAt": "2026-12-09T23:00:00.000Z",
-   "sizeBytes": 570400,
+   "updatedAt": "2026-12-10T11:45:00+09:00",
+   "sizeBytes": 570484,
    "pairedBookId": "theory-realestate-park-therapy"
   }
  ],

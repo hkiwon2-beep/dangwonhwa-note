@@ -1,6 +1,6 @@
 {
-  "name": "단권화노트",
-  "short_name": "단권화노트",
+  "name": "단권화노트 (객관식)",
+  "short_name": "단권화노트 (객관식)",
   "description": "여러 문제집을 한 권으로 단권화하고, 내 서재 책으로 문제를 푸는 학습 앱. 학습 기록과 PDF는 기기에만 저장됩니다.",
   "lang": "ko",
   "id": "/dangwonhwa-note/",

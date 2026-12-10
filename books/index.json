@@ -9,7 +9,7 @@
   "appVersion": "1.6.42"
  },
  "bookCount": 61,
- "totalBytes": 56652227,
+ "totalBytes": 56652268,
  "books": [
   {
    "id": "std-minbeop-past-merged",
@@ -316,7 +316,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-05T00:00:00.000Z",
    "updatedAt": "2026-12-10T11:40:00.000Z",
-   "sizeBytes": 3171486,
+   "sizeBytes": 3171508,
    "finalBook": true,
    "finalOrder": 6
   },
@@ -737,7 +737,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-08T07:00:00+09:00",
    "updatedAt": "2026-12-10T11:40:00.000Z",
-   "sizeBytes": 445135
+   "sizeBytes": 445154
   },
   {
    "id": "ox-econ-yoon-workbook",

@@ -115,7 +115,13 @@
    ],
    "source": "스터디파이터 감정평가관계법규1 기본서",
    "page": 1,
-   "pageEnd": 3
+   "pageEnd": 3,
+   "images": [
+    "images/lawb-p006-basic1.png",
+    "images/lawb-p007-basic1.png",
+    "images/lawb-p008-basic1.png"
+   ],
+   "imageCaption": "원본 PDF 표·도식"
   },
   {
    "id": "lawb-l01-c01-s002",
@@ -580,7 +586,11 @@
    ],
    "source": "스터디파이터 감정평가관계법규1 기본서",
    "page": 18,
-   "pageEnd": 20
+   "pageEnd": 20,
+   "images": [
+    "images/lawb-p025-basic1.png"
+   ],
+   "imageCaption": "원본 PDF 표·도식"
   },
   {
    "id": "lawb-l01-c04-s006",
@@ -813,7 +823,13 @@
    ],
    "source": "스터디파이터 감정평가관계법규1 기본서",
    "page": 29,
-   "pageEnd": 31
+   "pageEnd": 31,
+   "images": [
+    "images/lawb-p034-basic1.png",
+    "images/lawb-p035-basic1.png",
+    "images/lawb-p036-basic1.png"
+   ],
+   "imageCaption": "원본 PDF 표·도식"
   },
   {
    "id": "lawb-l01-c05-s002",
@@ -876,7 +892,11 @@
    ],
    "source": "스터디파이터 감정평가관계법규1 기본서",
    "page": 33,
-   "pageEnd": 33
+   "pageEnd": 33,
+   "images": [
+    "images/lawb-p038-basic1.png"
+   ],
+   "imageCaption": "원본 PDF 표·도식"
   },
   {
    "id": "lawb-l01-c05-s004",
@@ -961,7 +981,11 @@
    ],
    "source": "스터디파이터 감정평가관계법규1 기본서",
    "page": 36,
-   "pageEnd": 37
+   "pageEnd": 37,
+   "images": [
+    "images/lawb-p041-basic1.png"
+   ],
+   "imageCaption": "원본 PDF 표·도식"
   },
   {
    "id": "lawb-l01-c05-s006",
@@ -1344,7 +1368,11 @@
    ],
    "source": "스터디파이터 감정평가관계법규1 기본서",
    "page": 51,
-   "pageEnd": 51
+   "pageEnd": 51,
+   "images": [
+    "images/lawb-p056-basic1.png"
+   ],
+   "imageCaption": "원본 PDF 표·도식"
   },
   {
    "id": "lawb-l01-c06-s002",
@@ -2221,7 +2249,11 @@
    ],
    "source": "스터디파이터 감정평가관계법규1 기본서",
    "page": 88,
-   "pageEnd": 90
+   "pageEnd": 90,
+   "images": [
+    "images/lawb-p094-basic1.png"
+   ],
+   "imageCaption": "원본 PDF 표·도식"
   },
   {
    "id": "lawb-l01-c11-s001",
@@ -2728,7 +2760,11 @@
    ],
    "source": "스터디파이터 감정평가관계법규1 기본서",
    "page": 111,
-   "pageEnd": 113
+   "pageEnd": 113,
+   "images": [
+    "images/lawb-p117-basic1.png"
+   ],
+   "imageCaption": "원본 PDF 표·도식"
   },
   {
    "id": "lawb-l02-c02-s010",

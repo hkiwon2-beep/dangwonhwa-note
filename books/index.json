@@ -9,7 +9,7 @@
   "appVersion": "1.6.42"
  },
  "bookCount": 61,
- "totalBytes": 56623759,
+ "totalBytes": 56624429,
  "books": [
   {
    "id": "std-minbeop-past-merged",
@@ -495,8 +495,8 @@
    "withExplanation": 408,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-06T10:00:00.000Z",
-   "updatedAt": "2026-12-10T09:53:04+09:00",
-   "sizeBytes": 651721,
+   "updatedAt": "2026-12-10T14:00:00+09:00",
+   "sizeBytes": 652391,
    "pairedBookId": "theory-acc-basic-sd"
   },
   {

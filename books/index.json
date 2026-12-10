@@ -9,7 +9,7 @@
   "appVersion": "1.6.42"
  },
  "bookCount": 61,
- "totalBytes": 56652268,
+ "totalBytes": 56709923,
  "books": [
   {
    "id": "std-minbeop-past-merged",
@@ -421,7 +421,7 @@
    "theoryBlockCount": 168,
    "createdAt": "2026-12-08T07:30:00.000Z",
    "updatedAt": "2026-12-09T18:55:00+09:00",
-   "sizeBytes": 505099
+   "sizeBytes": 505490
   },
   {
    "id": "theory-law-eduwill-core",
@@ -765,8 +765,8 @@
    "withExplanation": 0,
    "theoryBlockCount": 128,
    "createdAt": "2026-12-08T07:00:00+09:00",
-   "updatedAt": "2026-12-10T11:40:00.000Z",
-   "sizeBytes": 242079,
+   "updatedAt": "2026-12-10T23:30:00+09:00",
+   "sizeBytes": 249812,
    "pairedBookId": "ox-econ-yoon-workbook"
   },
   {
@@ -1038,8 +1038,8 @@
    "withExplanation": 0,
    "theoryBlockCount": 104,
    "createdAt": "2026-12-09T21:55:00.000Z",
-   "updatedAt": "2026-12-09T23:30:00.000Z",
-   "sizeBytes": 409902
+   "updatedAt": "2026-12-10T23:59:00.000Z",
+   "sizeBytes": 490006
   },
   {
    "id": "theory-law-sikkokte",
@@ -1052,8 +1052,8 @@
    "withExplanation": 0,
    "theoryBlockCount": 103,
    "createdAt": "2026-12-09T21:55:00.000Z",
-   "updatedAt": "2026-12-09T23:30:00.000Z",
-   "sizeBytes": 322148
+   "updatedAt": "2026-12-10T14:40:00.000Z",
+   "sizeBytes": 294102
   },
   {
    "id": "theory-law-chegyedo",
@@ -1066,8 +1066,8 @@
    "withExplanation": 0,
    "theoryBlockCount": 20,
    "createdAt": "2026-12-09T21:55:00.000Z",
-   "updatedAt": "2026-12-09T23:30:00.000Z",
-   "sizeBytes": 142436
+   "updatedAt": "2026-12-10T19:04:00.000Z",
+   "sizeBytes": 139909
   },
   {
    "id": "theory-realestate-park-therapy",

@@ -5159,6 +5159,12 @@
      "blockId": "T011",
      "label": "균형의 성립과 변화"
     }
+   ],
+   "imageSizes": [
+    [
+     634,
+     601
+    ]
    ]
   },
   {
@@ -6562,7 +6568,13 @@
    "images": [
     "images/realestate-q195-0.jpg"
    ],
-   "imageCaption": "수요곡선 DA·DB와 공급곡선 S"
+   "imageCaption": "수요곡선 DA·DB와 공급곡선 S",
+   "imageSizes": [
+    [
+     1043,
+     642
+    ]
+   ]
   },
   {
    "number": "196",
@@ -11233,6 +11245,12 @@
      "blockId": "T017",
      "label": "지역경제기반분석"
     }
+   ],
+   "imageSizes": [
+    [
+     1309,
+     701
+    ]
    ]
   },
   {
@@ -20503,7 +20521,13 @@
    "images": [
     "images/realestate-q597-0.jpg"
    ],
-   "imageCaption": "기대수익률-위험 평면의 투자자산 A·B·C·D·E와 효율적 프론티어"
+   "imageCaption": "기대수익률-위험 평면의 투자자산 A·B·C·D·E와 효율적 프론티어",
+   "imageSizes": [
+    [
+     900,
+     526
+    ]
+   ]
   },
   {
    "number": "598",
@@ -20769,7 +20793,13 @@
    "images": [
     "images/realestate-q604-0.jpg"
    ],
-   "imageCaption": "기대수익률-표준편차 평면의 개별자산1·2와 상관계수별 위험·수익 궤적 (가)(나)(다)"
+   "imageCaption": "기대수익률-표준편차 평면의 개별자산1·2와 상관계수별 위험·수익 궤적 (가)(나)(다)",
+   "imageSizes": [
+    [
+     1042,
+     584
+    ]
+   ]
   },
   {
    "number": "605",
@@ -26410,7 +26440,13 @@
    "images": [
     "images/realestate-q770-0.jpg"
    ],
-   "imageCaption": "[그림1] 원리금지급액 추이 · [그림2] 대출잔액 추이"
+   "imageCaption": "[그림1] 원리금지급액 추이 · [그림2] 대출잔액 추이",
+   "imageSizes": [
+    [
+     1893,
+     622
+    ]
+   ]
   },
   {
    "number": "771",
@@ -51067,7 +51103,13 @@
    "images": [
     "images/realestate-q1475-0.jpg"
    ],
-   "imageCaption": "A할인점(면적 8,000㎡) — 8km — C도시(■ 소비자 거주지, 인구 20만명) — 2km — B할인점(면적 2,000㎡)"
+   "imageCaption": "A할인점(면적 8,000㎡) — 8km — C도시(■ 소비자 거주지, 인구 20만명) — 2km — B할인점(면적 2,000㎡)",
+   "imageSizes": [
+    [
+     1317,
+     572
+    ]
+   ]
   },
   {
    "number": "1476",
@@ -51102,7 +51144,13 @@
    "images": [
     "images/realestate-q1476-0.jpg"
    ],
-   "imageCaption": "A할인점(면적 5,000㎡) — 10km — C할인점(■ 소비자 거주지, 인구 30만명) — 20km — B할인점(면적 20,000㎡)"
+   "imageCaption": "A할인점(면적 5,000㎡) — 10km — C할인점(■ 소비자 거주지, 인구 30만명) — 20km — B할인점(면적 20,000㎡)",
+   "imageSizes": [
+    [
+     1493,
+     576
+    ]
+   ]
   },
   {
    "number": "1477",
@@ -51180,7 +51228,13 @@
    "images": [
     "images/realestate-q1478-0.jpg"
    ],
-   "imageCaption": "D 도시(인구 60만명) — A 쇼핑센터(매장면적 4,000㎡, 10km)·B 쇼핑센터(매장면적 10,000㎡, 5km)·C 쇼핑센터(매장면적 20,000㎡, 10km)"
+   "imageCaption": "D 도시(인구 60만명) — A 쇼핑센터(매장면적 4,000㎡, 10km)·B 쇼핑센터(매장면적 10,000㎡, 5km)·C 쇼핑센터(매장면적 20,000㎡, 10km)",
+   "imageSizes": [
+    [
+     1599,
+     880
+    ]
+   ]
   },
   {
    "number": "1480",
@@ -51495,7 +51549,13 @@
    "images": [
     "images/realestate-q1487-0.jpg"
    ],
-   "imageCaption": "입찰지대곡선 — 세로축 지대, 가로축 거리, 점 A·A′·C·M·B·D와 원점 0"
+   "imageCaption": "입찰지대곡선 — 세로축 지대, 가로축 거리, 점 A·A′·C·M·B·D와 원점 0",
+   "imageSizes": [
+    [
+     662,
+     605
+    ]
+   ]
   },
   {
    "number": "1488",

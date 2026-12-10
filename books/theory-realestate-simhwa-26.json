@@ -741,7 +741,13 @@
    "images": [
     "images/res-p019-0.png"
    ],
-   "imageCaption": "부동산학원론 심화 제26강 p.19 · 원본 그림"
+   "imageCaption": "부동산학원론 심화 제26강 p.19 · 원본 그림",
+   "imageSizes": [
+    [
+     1632,
+     425
+    ]
+   ]
   },
   {
    "id": "re-sim26-s027",
@@ -1745,7 +1751,13 @@
    "images": [
     "images/res-p048-0.png"
    ],
-   "imageCaption": "부동산학원론 심화 제26강 p.48 · 원본 표"
+   "imageCaption": "부동산학원론 심화 제26강 p.48 · 원본 표",
+   "imageSizes": [
+    [
+     1644,
+     828
+    ]
+   ]
   },
   {
    "id": "re-sim26-s061",
@@ -1917,7 +1929,13 @@
    "images": [
     "images/res-p052-0.png"
    ],
-   "imageCaption": "부동산학원론 심화 제26강 p.52 · 원본 그림"
+   "imageCaption": "부동산학원론 심화 제26강 p.52 · 원본 그림",
+   "imageSizes": [
+    [
+     394,
+     176
+    ]
+   ]
   },
   {
    "id": "re-sim26-s064",
@@ -1948,7 +1966,13 @@
    "images": [
     "images/res-p053-0.png"
    ],
-   "imageCaption": "부동산학원론 심화 제26강 p.53 · 원본 그림"
+   "imageCaption": "부동산학원론 심화 제26강 p.53 · 원본 그림",
+   "imageSizes": [
+    [
+     379,
+     186
+    ]
+   ]
   },
   {
    "id": "re-sim26-s065",
@@ -1981,7 +2005,13 @@
    "images": [
     "images/res-p054-0.png"
    ],
-   "imageCaption": "부동산학원론 심화 제26강 p.54 · 원본 그림"
+   "imageCaption": "부동산학원론 심화 제26강 p.54 · 원본 그림",
+   "imageSizes": [
+    [
+     414,
+     188
+    ]
+   ]
   },
   {
    "id": "re-sim26-s066",
@@ -2206,7 +2236,13 @@
    "images": [
     "images/res-p062-0.png"
    ],
-   "imageCaption": "부동산학원론 심화 제26강 p.62 · 원본 그림"
+   "imageCaption": "부동산학원론 심화 제26강 p.62 · 원본 그림",
+   "imageSizes": [
+    [
+     1563,
+     230
+    ]
+   ]
   }
  ],
  "diagnostics": [

@@ -2369,7 +2369,13 @@
     "images/econ-hwth-mic-ch02-s01-022-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch02-s01-022-0.jpg",
-   "imageCaption": "(1)수요의 개념"
+   "imageCaption": "(1)수요의 개념",
+   "imageSizes": [
+    [
+     1387,
+     367
+    ]
+   ]
   },
   {
    "id": "mic-ch02-s01-023",
@@ -2465,7 +2471,13 @@
     "images/econ-hwth-mic-ch02-s01-029-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch02-s01-029-0.jpg",
-   "imageCaption": "(1)수요 함수(demandfunction)"
+   "imageCaption": "(1)수요 함수(demandfunction)",
+   "imageSizes": [
+    [
+     1387,
+     372
+    ]
+   ]
   },
   {
    "id": "mic-ch02-s01-030",
@@ -2483,7 +2495,13 @@
     "images/econ-hwth-mic-ch02-s01-030-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch02-s01-030-0.jpg",
-   "imageCaption": "원문 도해"
+   "imageCaption": "원문 도해",
+   "imageSizes": [
+    [
+     1387,
+     379
+    ]
+   ]
   },
   {
    "id": "mic-ch02-s01-031",
@@ -2606,7 +2624,17 @@
     "images/econ-hwth-mic-ch02-s01-039-1.jpg"
    ],
    "image": "images/econ-hwth-mic-ch02-s01-039-0.jpg",
-   "imageCaption": "(2)수요 곡선"
+   "imageCaption": "(2)수요 곡선",
+   "imageSizes": [
+    [
+     1387,
+     333
+    ],
+    [
+     1387,
+     282
+    ]
+   ]
   },
   {
    "id": "mic-ch02-s01-040",
@@ -3235,7 +3263,13 @@
     "images/econ-hwth-mic-ch02-s01-087-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch02-s01-087-0.jpg",
-   "imageCaption": "(2)수요의 가격 탄력성"
+   "imageCaption": "(2)수요의 가격 탄력성",
+   "imageSizes": [
+    [
+     1387,
+     385
+    ]
+   ]
   },
   {
    "id": "mic-ch02-s01-088",
@@ -3318,7 +3352,13 @@
     "images/econ-hwth-mic-ch02-s01-093-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch02-s01-093-0.jpg",
-   "imageCaption": "(2)수요의 가격 탄력성"
+   "imageCaption": "(2)수요의 가격 탄력성",
+   "imageSizes": [
+    [
+     1387,
+     235
+    ]
+   ]
   },
   {
    "id": "mic-ch02-s01-094",
@@ -3726,7 +3766,13 @@
     "images/econ-hwth-mic-ch02-s01-124-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch02-s01-124-0.jpg",
-   "imageCaption": "(4)탄력성의 측정"
+   "imageCaption": "(4)탄력성의 측정",
+   "imageSizes": [
+    [
+     1387,
+     352
+    ]
+   ]
   },
   {
    "id": "mic-ch02-s01-125",
@@ -3744,7 +3790,13 @@
     "images/econ-hwth-mic-ch02-s01-125-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch02-s01-125-0.jpg",
-   "imageCaption": "(4)탄력성의 측정"
+   "imageCaption": "(4)탄력성의 측정",
+   "imageSizes": [
+    [
+     1387,
+     339
+    ]
+   ]
   },
   {
    "id": "mic-ch02-s01-126",
@@ -4490,7 +4542,13 @@
     "images/econ-hwth-mic-ch02-s02-011-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch02-s02-011-0.jpg",
-   "imageCaption": "(1)공급의 개념"
+   "imageCaption": "(1)공급의 개념",
+   "imageSizes": [
+    [
+     1387,
+     367
+    ]
+   ]
   },
   {
    "id": "mic-ch02-s02-012",
@@ -4639,7 +4697,17 @@
     "images/econ-hwth-mic-ch02-s02-022-1.jpg"
    ],
    "image": "images/econ-hwth-mic-ch02-s02-022-0.jpg",
-   "imageCaption": "(1)공급 함수"
+   "imageCaption": "(1)공급 함수",
+   "imageSizes": [
+    [
+     1387,
+     360
+    ],
+    [
+     1387,
+     270
+    ]
+   ]
   },
   {
    "id": "mic-ch02-s02-023",
@@ -5385,7 +5453,13 @@
     "images/econ-hwth-mic-ch02-s02-079-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch02-s02-079-0.jpg",
-   "imageCaption": "(4)탄력성의 측정"
+   "imageCaption": "(4)탄력성의 측정",
+   "imageSizes": [
+    [
+     1387,
+     357
+    ]
+   ]
   },
   {
    "id": "mic-ch02-s02-080",
@@ -5546,7 +5620,13 @@
     "images/econ-hwth-mic-ch02-s02-091-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch02-s02-091-0.jpg",
-   "imageCaption": "(4)탄력성의 측정"
+   "imageCaption": "(4)탄력성의 측정",
+   "imageSizes": [
+    [
+     1387,
+     333
+    ]
+   ]
   },
   {
    "id": "mic-ch02-s02-092",
@@ -5760,7 +5840,17 @@
     "images/econ-hwth-mic-ch02-s02-107-1.jpg"
    ],
    "image": "images/econ-hwth-mic-ch02-s02-107-0.jpg",
-   "imageCaption": "(1)균형 가격의 결정"
+   "imageCaption": "(1)균형 가격의 결정",
+   "imageSizes": [
+    [
+     1387,
+     304
+    ],
+    [
+     1387,
+     363
+    ]
+   ]
   },
   {
    "id": "mic-ch02-s02-108",
@@ -6103,7 +6193,13 @@
     "images/econ-hwth-mic-ch02-s02-133-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch02-s02-133-0.jpg",
-   "imageCaption": "(2)균형 가격의 변동"
+   "imageCaption": "(2)균형 가격의 변동",
+   "imageSizes": [
+    [
+     1387,
+     339
+    ]
+   ]
   },
   {
    "id": "mic-ch02-s02-134",
@@ -6303,7 +6399,13 @@
     "images/econ-hwth-mic-ch02-s02-148-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch02-s02-148-0.jpg",
-   "imageCaption": "(1)최고 가격제(상한 가격제)"
+   "imageCaption": "(1)최고 가격제(상한 가격제)",
+   "imageSizes": [
+    [
+     1387,
+     360
+    ]
+   ]
   },
   {
    "id": "mic-ch02-s02-149",
@@ -6477,7 +6579,13 @@
     "images/econ-hwth-mic-ch02-s02-161-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch02-s02-161-0.jpg",
-   "imageCaption": "(2)최저 가격제(하한 가격제)"
+   "imageCaption": "(2)최저 가격제(하한 가격제)",
+   "imageSizes": [
+    [
+     1387,
+     315
+    ]
+   ]
   },
   {
    "id": "mic-ch02-s02-162",
@@ -6703,7 +6811,13 @@
     "images/econ-hwth-mic-ch02-s02-178-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch02-s02-178-0.jpg",
-   "imageCaption": "(3)최저 임금제"
+   "imageCaption": "(3)최저 임금제",
+   "imageSizes": [
+    [
+     1387,
+     279
+    ]
+   ]
   },
   {
    "id": "mic-ch02-s02-179",
@@ -7297,7 +7411,13 @@
     "images/econ-hwth-mic-ch03-s01-018-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch03-s01-018-0.jpg",
-   "imageCaption": "(1)총 효용"
+   "imageCaption": "(1)총 효용",
+   "imageSizes": [
+    [
+     1387,
+     403
+    ]
+   ]
   },
   {
    "id": "mic-ch03-s01-019",
@@ -7835,7 +7955,13 @@
     "images/econ-hwth-mic-ch03-s01-059-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch03-s01-059-0.jpg",
-   "imageCaption": "(1)가치의 역설"
+   "imageCaption": "(1)가치의 역설",
+   "imageSizes": [
+    [
+     1387,
+     358
+    ]
+   ]
   },
   {
    "id": "mic-ch03-s01-060",
@@ -8178,7 +8304,13 @@
     "images/econ-hwth-mic-ch03-s01-085-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch03-s01-085-0.jpg",
-   "imageCaption": "(3)생산자 잉여(producer'ssurplus)"
+   "imageCaption": "(3)생산자 잉여(producer'ssurplus)",
+   "imageSizes": [
+    [
+     1387,
+     339
+    ]
+   ]
   },
   {
    "id": "mic-ch03-s01-086",
@@ -8652,7 +8784,17 @@
     "images/econ-hwth-mic-ch03-s02-027-1.jpg"
    ],
    "image": "images/econ-hwth-mic-ch03-s02-027-0.jpg",
-   "imageCaption": "(2)무차별 곡선의 성질"
+   "imageCaption": "(2)무차별 곡선의 성질",
+   "imageSizes": [
+    [
+     1387,
+     379
+    ],
+    [
+     1387,
+     370
+    ]
+   ]
   },
   {
    "id": "mic-ch03-s02-028",
@@ -9151,7 +9293,13 @@
     "images/econ-hwth-mic-ch03-s02-065-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch03-s02-065-0.jpg",
-   "imageCaption": "(1)예산 선의 뜻"
+   "imageCaption": "(1)예산 선의 뜻",
+   "imageSizes": [
+    [
+     1387,
+     348
+    ]
+   ]
   },
   {
    "id": "mic-ch03-s02-066",
@@ -9196,7 +9344,17 @@
     "images/econ-hwth-mic-ch03-s02-068-1.jpg"
    ],
    "image": "images/econ-hwth-mic-ch03-s02-068-0.jpg",
-   "imageCaption": "(1)예산 선의 뜻"
+   "imageCaption": "(1)예산 선의 뜻",
+   "imageSizes": [
+    [
+     1387,
+     364
+    ],
+    [
+     1387,
+     316
+    ]
+   ]
   },
   {
    "id": "mic-ch03-s02-069",
@@ -9305,7 +9463,13 @@
     "images/econ-hwth-mic-ch03-s02-076-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch03-s02-076-0.jpg",
-   "imageCaption": "(2)예산 선의 이동"
+   "imageCaption": "(2)예산 선의 이동",
+   "imageSizes": [
+    [
+     1387,
+     405
+    ]
+   ]
   },
   {
    "id": "mic-ch03-s02-077",
@@ -9583,7 +9747,13 @@
     "images/econ-hwth-mic-ch03-s02-097-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch03-s02-097-0.jpg",
-   "imageCaption": "3.소비자 균형점: 합리적 소비"
+   "imageCaption": "3.소비자 균형점: 합리적 소비",
+   "imageSizes": [
+    [
+     1387,
+     405
+    ]
+   ]
   },
   {
    "id": "mic-ch03-s02-098",
@@ -9900,7 +10070,13 @@
     "images/econ-hwth-mic-ch03-s02-121-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch03-s02-121-0.jpg",
-   "imageCaption": "3.소비자 균형점: 합리적 소비"
+   "imageCaption": "3.소비자 균형점: 합리적 소비",
+   "imageSizes": [
+    [
+     1387,
+     403
+    ]
+   ]
   },
   {
    "id": "mic-ch03-s02-122",
@@ -10152,7 +10328,13 @@
     "images/econ-hwth-mic-ch03-s02-140-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch03-s02-140-0.jpg",
-   "imageCaption": "(3)소득 효과와 소득 소비 곡선"
+   "imageCaption": "(3)소득 효과와 소득 소비 곡선",
+   "imageSizes": [
+    [
+     1387,
+     403
+    ]
+   ]
   },
   {
    "id": "mic-ch03-s02-141",
@@ -10366,7 +10548,17 @@
     "images/econ-hwth-mic-ch03-s02-156-1.jpg"
    ],
    "image": "images/econ-hwth-mic-ch03-s02-156-0.jpg",
-   "imageCaption": "(4)가격 효과와 가격 소비 곡선"
+   "imageCaption": "(4)가격 효과와 가격 소비 곡선",
+   "imageSizes": [
+    [
+     1387,
+     250
+    ],
+    [
+     1387,
+     207
+    ]
+   ]
   },
   {
    "id": "mic-ch03-s02-157",
@@ -10800,7 +10992,13 @@
     "images/econ-hwth-mic-ch03-s02-189-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch03-s02-189-0.jpg",
-   "imageCaption": "(5)보상 수요 곡선"
+   "imageCaption": "(5)보상 수요 곡선",
+   "imageSizes": [
+    [
+     1387,
+     403
+    ]
+   ]
   },
   {
    "id": "mic-ch03-s02-190",
@@ -12300,7 +12498,13 @@
     "images/econ-hwth-mic-ch04-s02-068-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch04-s02-068-0.jpg",
-   "imageCaption": "(1)의의"
+   "imageCaption": "(1)의의",
+   "imageSizes": [
+    [
+     1387,
+     403
+    ]
+   ]
   },
   {
    "id": "mic-ch04-s02-069",
@@ -12383,7 +12587,13 @@
     "images/econ-hwth-mic-ch04-s02-074-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch04-s02-074-0.jpg",
-   "imageCaption": "(1)의의"
+   "imageCaption": "(1)의의",
+   "imageSizes": [
+    [
+     1387,
+     462
+    ]
+   ]
   },
   {
    "id": "mic-ch04-s02-075",
@@ -12856,7 +13066,13 @@
     "images/econ-hwth-mic-ch04-s02-110-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch04-s02-110-0.jpg",
-   "imageCaption": "(2)기술적 효율과 경제적 효율"
+   "imageCaption": "(2)기술적 효율과 경제적 효율",
+   "imageSizes": [
+    [
+     1387,
+     354
+    ]
+   ]
   },
   {
    "id": "mic-ch04-s02-111",
@@ -13161,7 +13377,17 @@
     "images/econ-hwth-mic-ch04-s02-133-1.jpg"
    ],
    "image": "images/econ-hwth-mic-ch04-s02-133-0.jpg",
-   "imageCaption": "(2)등 량 곡선의 특징"
+   "imageCaption": "(2)등 량 곡선의 특징",
+   "imageSizes": [
+    [
+     1387,
+     396
+    ],
+    [
+     1387,
+     390
+    ]
+   ]
   },
   {
    "id": "mic-ch04-s02-134",
@@ -13374,7 +13600,13 @@
     "images/econ-hwth-mic-ch04-s02-149-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch04-s02-149-0.jpg",
-   "imageCaption": "(2)등 량 곡선의 특징"
+   "imageCaption": "(2)등 량 곡선의 특징",
+   "imageSizes": [
+    [
+     1387,
+     358
+    ]
+   ]
   },
   {
    "id": "mic-ch04-s02-150",
@@ -13522,7 +13754,13 @@
     "images/econ-hwth-mic-ch04-s02-160-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch04-s02-160-0.jpg",
-   "imageCaption": "3.등 비용 선"
+   "imageCaption": "3.등 비용 선",
+   "imageSizes": [
+    [
+     1387,
+     405
+    ]
+   ]
   },
   {
    "id": "mic-ch04-s02-161",
@@ -13839,7 +14077,13 @@
     "images/econ-hwth-mic-ch04-s02-184-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch04-s02-184-0.jpg",
-   "imageCaption": "(3)생산자 균형 점의 조건"
+   "imageCaption": "(3)생산자 균형 점의 조건",
+   "imageSizes": [
+    [
+     1387,
+     403
+    ]
+   ]
   },
   {
    "id": "mic-ch04-s02-185",
@@ -14689,7 +14933,13 @@
     "images/econ-hwth-mic-ch04-s03-016-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch04-s03-016-0.jpg",
-   "imageCaption": "(3)매몰 비용"
+   "imageCaption": "(3)매몰 비용",
+   "imageSizes": [
+    [
+     1387,
+     375
+    ]
+   ]
   },
   {
    "id": "mic-ch04-s03-017",
@@ -14915,7 +15165,13 @@
     "images/econ-hwth-mic-ch04-s03-033-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch04-s03-033-0.jpg",
-   "imageCaption": "(3)평균 비용"
+   "imageCaption": "(3)평균 비용",
+   "imageSizes": [
+    [
+     1387,
+     358
+    ]
+   ]
   },
   {
    "id": "mic-ch04-s03-034",
@@ -15219,7 +15475,13 @@
     "images/econ-hwth-mic-ch04-s03-056-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch04-s03-056-0.jpg",
-   "imageCaption": "(4)한계 비용"
+   "imageCaption": "(4)한계 비용",
+   "imageSizes": [
+    [
+     1387,
+     403
+    ]
+   ]
   },
   {
    "id": "mic-ch04-s03-057",
@@ -15263,7 +15525,13 @@
     "images/econ-hwth-mic-ch04-s03-059-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch04-s03-059-0.jpg",
-   "imageCaption": "(4)한계 비용"
+   "imageCaption": "(4)한계 비용",
+   "imageSizes": [
+    [
+     1387,
+     405
+    ]
+   ]
   },
   {
    "id": "mic-ch04-s03-060",
@@ -15411,7 +15679,13 @@
     "images/econ-hwth-mic-ch04-s03-070-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch04-s03-070-0.jpg",
-   "imageCaption": "(2)장기 총 비용 곡선"
+   "imageCaption": "(2)장기 총 비용 곡선",
+   "imageSizes": [
+    [
+     1387,
+     403
+    ]
+   ]
   },
   {
    "id": "mic-ch04-s03-071",
@@ -15754,7 +16028,13 @@
     "images/econ-hwth-mic-ch05-s01-003-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch05-s01-003-0.jpg",
-   "imageCaption": "완전경쟁시장"
+   "imageCaption": "완전경쟁시장",
+   "imageSizes": [
+    [
+     1387,
+     375
+    ]
+   ]
   },
   {
    "id": "mic-ch05-s01-004",
@@ -15876,7 +16156,13 @@
     "images/econ-hwth-mic-ch05-s01-012-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch05-s01-012-0.jpg",
-   "imageCaption": "(2)완전 경쟁 시장의 개별 기업이 직면하는 수요 곡선"
+   "imageCaption": "(2)완전 경쟁 시장의 개별 기업이 직면하는 수요 곡선",
+   "imageSizes": [
+    [
+     1387,
+     366
+    ]
+   ]
   },
   {
    "id": "mic-ch05-s01-013",
@@ -15907,7 +16193,13 @@
     "images/econ-hwth-mic-ch05-s01-014-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch05-s01-014-0.jpg",
-   "imageCaption": "(2)완전 경쟁 시장의 개별 기업이 직면하는 수요 곡선"
+   "imageCaption": "(2)완전 경쟁 시장의 개별 기업이 직면하는 수요 곡선",
+   "imageSizes": [
+    [
+     1387,
+     280
+    ]
+   ]
   },
   {
    "id": "mic-ch05-s01-015",
@@ -16016,7 +16308,13 @@
     "images/econ-hwth-mic-ch05-s01-022-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch05-s01-022-0.jpg",
-   "imageCaption": "(2)산출 량 결정(단기 균형)"
+   "imageCaption": "(2)산출 량 결정(단기 균형)",
+   "imageSizes": [
+    [
+     1387,
+     360
+    ]
+   ]
   },
   {
    "id": "mic-ch05-s01-023",
@@ -16269,7 +16567,17 @@
     "images/econ-hwth-mic-ch05-s01-041-1.jpg"
    ],
    "image": "images/econ-hwth-mic-ch05-s01-041-0.jpg",
-   "imageCaption": "(3)손익 분기점과 조업 중단 점"
+   "imageCaption": "(3)손익 분기점과 조업 중단 점",
+   "imageSizes": [
+    [
+     1387,
+     336
+    ],
+    [
+     1387,
+     259
+    ]
+   ]
   },
   {
    "id": "mic-ch05-s01-042",
@@ -16738,7 +17046,17 @@
     "images/econ-hwth-mic-ch06-s02-001-1.jpg"
    ],
    "image": "images/econ-hwth-mic-ch06-s02-001-0.jpg",
-   "imageCaption": "원문 도해"
+   "imageCaption": "원문 도해",
+   "imageSizes": [
+    [
+     1387,
+     343
+    ],
+    [
+     1387,
+     327
+    ]
+   ]
   },
   {
    "id": "mic-ch06-s02-002",
@@ -16777,7 +17095,13 @@
     "images/econ-hwth-mic-ch06-s02-003-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch06-s02-003-0.jpg",
-   "imageCaption": "독점기업의 수요곡선과 한계수입곡선 및 총수입곡선 그래프"
+   "imageCaption": "독점기업의 수요곡선과 한계수입곡선 및 총수입곡선 그래프",
+   "imageSizes": [
+    [
+     1387,
+     333
+    ]
+   ]
   },
   {
    "id": "mic-ch06-s02-004",
@@ -16813,7 +17137,13 @@
     "images/econ-hwth-mic-ch06-s02-005-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch06-s02-005-0.jpg",
-   "imageCaption": "독점기업의 단기균형"
+   "imageCaption": "독점기업의 단기균형",
+   "imageSizes": [
+    [
+     1387,
+     366
+    ]
+   ]
   },
   {
    "id": "mic-ch06-s02-006",
@@ -16846,7 +17176,13 @@
     "images/econ-hwth-mic-ch06-s02-007-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch06-s02-007-0.jpg",
-   "imageCaption": "생산비가 들지 않는 경우의 독점 기업 균형 그래프"
+   "imageCaption": "생산비가 들지 않는 경우의 독점 기업 균형 그래프",
+   "imageSizes": [
+    [
+     1387,
+     366
+    ]
+   ]
   },
   {
    "id": "mic-ch06-s02-008",
@@ -17121,7 +17457,13 @@
     "images/econ-hwth-mic-ch07-s01-003-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch07-s01-003-0.jpg",
-   "imageCaption": "독점적 경쟁기업의 단기균형 그래프"
+   "imageCaption": "독점적 경쟁기업의 단기균형 그래프",
+   "imageSizes": [
+    [
+     1387,
+     336
+    ]
+   ]
   },
   {
    "id": "mic-ch07-s01-004",
@@ -17143,7 +17485,13 @@
     "images/econ-hwth-mic-ch07-s01-004-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch07-s01-004-0.jpg",
-   "imageCaption": "독점적 경쟁기업의 장기균형 그래프"
+   "imageCaption": "독점적 경쟁기업의 장기균형 그래프",
+   "imageSizes": [
+    [
+     1387,
+     405
+    ]
+   ]
   },
   {
    "id": "mic-ch07-s01-005",
@@ -17304,7 +17652,13 @@
     "images/econ-hwth-mic-ch07-s02-006-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch07-s02-006-0.jpg",
-   "imageCaption": "과점시장의 수요곡선"
+   "imageCaption": "과점시장의 수요곡선",
+   "imageSizes": [
+    [
+     1387,
+     363
+    ]
+   ]
   },
   {
    "id": "mic-ch07-s02-007",
@@ -17393,7 +17747,13 @@
     "images/econ-hwth-mic-ch07-s02-011-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch07-s02-011-0.jpg",
-   "imageCaption": "5. 과점시장 이론 : 기업의 목표가 이윤 극대화가 아닌 경우"
+   "imageCaption": "5. 과점시장 이론 : 기업의 목표가 이윤 극대화가 아닌 경우",
+   "imageSizes": [
+    [
+     1387,
+     162
+    ]
+   ]
   },
   {
    "id": "mic-ch07-s02-012",
@@ -17465,7 +17825,13 @@
     "images/econ-hwth-mic-ch07-s02-015-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch07-s02-015-0.jpg",
-   "imageCaption": "(4) 내쉬균형"
+   "imageCaption": "(4) 내쉬균형",
+   "imageSizes": [
+    [
+     1387,
+     162
+    ]
+   ]
   },
   {
    "id": "mic-ch07-s02-016",
@@ -17579,7 +17945,13 @@
    "images": [
     "images/econ-hwth-mic-ch08-s01-003-0.png"
    ],
-   "imageCaption": "로렌츠 곡선"
+   "imageCaption": "로렌츠 곡선",
+   "imageSizes": [
+    [
+     1300,
+     770
+    ]
+   ]
   },
   {
    "id": "mic-ch08-s01-004",
@@ -17796,7 +18168,17 @@
     "images/econ-hwth-mic-ch08-s02-008-1.jpg"
    ],
    "image": "images/econ-hwth-mic-ch08-s02-008-0.jpg",
-   "imageCaption": "생산요소의 가격을 세로축, 생산요소의 량을 가로축으로 하는 D_F=MRP_F 곡선"
+   "imageCaption": "생산요소의 가격을 세로축, 생산요소의 량을 가로축으로 하는 D_F=MRP_F 곡선",
+   "imageSizes": [
+    [
+     1387,
+     366
+    ],
+    [
+     1387,
+     358
+    ]
+   ]
   },
   {
    "id": "mic-ch08-s02-009",
@@ -17844,7 +18226,13 @@
    "images": [
     "images/econ-hwth-mic-ch08-s02-011-0.png"
    ],
-   "imageCaption": "두 개의 생산요소(자본과 노동)가 가변적인 경우의 노동에 대한 수요곡선"
+   "imageCaption": "두 개의 생산요소(자본과 노동)가 가변적인 경우의 노동에 대한 수요곡선",
+   "imageSizes": [
+    [
+     1300,
+     475
+    ]
+   ]
   },
   {
    "id": "mic-ch08-s02-012",
@@ -17896,7 +18284,13 @@
     "images/econ-hwth-mic-ch08-s02-014-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch08-s02-014-0.jpg",
-   "imageCaption": "생산요소 가격의 결정"
+   "imageCaption": "생산요소 가격의 결정",
+   "imageSizes": [
+    [
+     1387,
+     339
+    ]
+   ]
   },
   {
    "id": "mic-ch08-s02-015",
@@ -17915,7 +18309,17 @@
     "images/econ-hwth-mic-ch08-s02-015-1.jpg"
    ],
    "image": "images/econ-hwth-mic-ch08-s02-015-0.jpg",
-   "imageCaption": "② 시장에서 결정된 생산요소의 가격은 그 요소의 한계수입생산(MRP)과 일치한다. 그리고 완전경쟁적 요소시장의 경우에는 생산요소의 가격이 한계생산가치(VMP)와 일치한다. 따라서 장기적으로 완전경쟁시장에서 각 생산요소는 그 요소의 한계생산가치만큼 분배를 받는데 이처럼 소득분배가 한계생산가치와 일치하는 요소가격에 의해 결정된다는 주장을 소득분배의 한계생산력설이라고 한다."
+   "imageCaption": "② 시장에서 결정된 생산요소의 가격은 그 요소의 한계수입생산(MRP)과 일치한다. 그리고 완전경쟁적 요소시장의 경우에는 생산요소의 가격이 한계생산가치(VMP)와 일치한다. 따라서 장기적으로 완전경쟁시장에서 각 생산요소는 그 요소의 한계생산가치만큼 분배를 받는데 이처럼 소득분배가 한계생산가치와 일치하는 요소가격에 의해 결정된다는 주장을 소득분배의 한계생산력설이라고 한다.",
+   "imageSizes": [
+    [
+     1387,
+     339
+    ],
+    [
+     1387,
+     339
+    ]
+   ]
   },
   {
    "id": "mic-ch09-s01-001",
@@ -18130,7 +18534,13 @@
     "images/econ-hwth-mic-ch09-s01-013-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch09-s01-013-0.jpg",
-   "imageCaption": "후방굴절 노동공급곡선 그래프"
+   "imageCaption": "후방굴절 노동공급곡선 그래프",
+   "imageSizes": [
+    [
+     1387,
+     378
+    ]
+   ]
   },
   {
    "id": "mic-ch09-s01-014",
@@ -18150,7 +18560,13 @@
     "images/econ-hwth-mic-ch09-s01-014-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch09-s01-014-0.jpg",
-   "imageCaption": "균형임금의 결정"
+   "imageCaption": "균형임금의 결정",
+   "imageSizes": [
+    [
+     1387,
+     391
+    ]
+   ]
   },
   {
    "id": "mic-ch09-s01-015",
@@ -18320,7 +18736,13 @@
     "images/econ-hwth-mic-ch09-s02-011-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch09-s02-011-0.jpg",
-   "imageCaption": "고전학파의 실물적 이자율 그래프"
+   "imageCaption": "고전학파의 실물적 이자율 그래프",
+   "imageSizes": [
+    [
+     1387,
+     390
+    ]
+   ]
   },
   {
    "id": "mic-ch09-s02-012",
@@ -18369,7 +18791,13 @@
     "images/econ-hwth-mic-ch09-s02-014-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch09-s02-014-0.jpg",
-   "imageCaption": "케인즈의 화폐적 이자율 그래프"
+   "imageCaption": "케인즈의 화폐적 이자율 그래프",
+   "imageSizes": [
+    [
+     1387,
+     336
+    ]
+   ]
   },
   {
    "id": "mic-ch09-s02-015",
@@ -18482,7 +18910,13 @@
     "images/econ-hwth-mic-ch09-s03-006-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch09-s03-006-0.jpg",
-   "imageCaption": "전용수입과 경제지대"
+   "imageCaption": "전용수입과 경제지대",
+   "imageSizes": [
+    [
+     1387,
+     189
+    ]
+   ]
   },
   {
    "id": "mic-ch09-s03-007",
@@ -18531,7 +18965,13 @@
    "images": [
     "images/econ-hwth-mic-ch09-s03-009-0.png"
    ],
-   "imageCaption": "준지대"
+   "imageCaption": "준지대",
+   "imageSizes": [
+    [
+     1207,
+     1108
+    ]
+   ]
   },
   {
    "id": "mic-ch09-s03-010",
@@ -18696,7 +19136,13 @@
     "images/econ-hwth-mic-ch10-s02-003-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch10-s02-003-0.jpg",
-   "imageCaption": "(1) 후생경제학"
+   "imageCaption": "(1) 후생경제학",
+   "imageSizes": [
+    [
+     1387,
+     478
+    ]
+   ]
   },
   {
    "id": "mic-ch10-s02-004",
@@ -18776,7 +19222,13 @@
     "images/econ-hwth-mic-ch10-s02-008-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch10-s02-008-0.jpg",
-   "imageCaption": "교환에서의 최적성"
+   "imageCaption": "교환에서의 최적성",
+   "imageSizes": [
+    [
+     1387,
+     504
+    ]
+   ]
   },
   {
    "id": "mic-ch10-s02-009",
@@ -18828,7 +19280,13 @@
     "images/econ-hwth-mic-ch10-s02-011-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch10-s02-011-0.jpg",
-   "imageCaption": "생산에서의 최적성"
+   "imageCaption": "생산에서의 최적성",
+   "imageSizes": [
+    [
+     1387,
+     468
+    ]
+   ]
   },
   {
    "id": "mic-ch10-s02-012",
@@ -18881,7 +19339,13 @@
    "images": [
     "images/econ-hwth-mic-ch10-s02-014-0.png"
    ],
-   "imageCaption": "생산물 구성의 최적성"
+   "imageCaption": "생산물 구성의 최적성",
+   "imageSizes": [
+    [
+     1300,
+     960
+    ]
+   ]
   },
   {
    "id": "mic-ch10-s02-015",
@@ -18996,7 +19460,17 @@
     "images/econ-hwth-mic-ch10-s03-002-1.jpg"
    ],
    "image": "images/econ-hwth-mic-ch10-s03-002-0.jpg",
-   "imageCaption": "2. 시장의 실패 원인"
+   "imageCaption": "2. 시장의 실패 원인",
+   "imageSizes": [
+    [
+     1387,
+     507
+    ],
+    [
+     1387,
+     456
+    ]
+   ]
   },
   {
    "id": "mic-ch10-s03-003",
@@ -19043,7 +19517,13 @@
     "images/econ-hwth-mic-ch10-s03-004-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch10-s03-004-0.jpg",
-   "imageCaption": "외부경제에 대한 정부의 정책-조세부과 그래프"
+   "imageCaption": "외부경제에 대한 정부의 정책-조세부과 그래프",
+   "imageSizes": [
+    [
+     1387,
+     207
+    ]
+   ]
   },
   {
    "id": "mic-ch10-s03-005",
@@ -19074,7 +19554,13 @@
     "images/econ-hwth-mic-ch10-s03-006-0.jpg"
    ],
    "image": "images/econ-hwth-mic-ch10-s03-006-0.jpg",
-   "imageCaption": "외부경제에 대한 정부의 정책-보조금 지급 그래프"
+   "imageCaption": "외부경제에 대한 정부의 정책-보조금 지급 그래프",
+   "imageSizes": [
+    [
+     1387,
+     207
+    ]
+   ]
   },
   {
    "id": "mic-ch10-s03-007",
@@ -19214,7 +19700,17 @@
     "images/econ-hwth-mic-ch10-s03-014-1.jpg"
    ],
    "image": "images/econ-hwth-mic-ch10-s03-014-0.jpg",
-   "imageCaption": "(2) 정부의 실패"
+   "imageCaption": "(2) 정부의 실패",
+   "imageSizes": [
+    [
+     1387,
+     189
+    ],
+    [
+     1387,
+     189
+    ]
+   ]
   },
   {
    "id": "mac-ch01-s01-001",
@@ -20827,7 +21323,13 @@
    "images": [
     "images/econ-hwth-mac-ch02-s02-123-0.png"
    ],
-   "imageCaption": "국민소득의 순환"
+   "imageCaption": "국민소득의 순환",
+   "imageSizes": [
+    [
+     1300,
+     936
+    ]
+   ]
   },
   {
    "id": "mac-ch02-s02-124",
@@ -20871,7 +21373,13 @@
     "images/econ-hwth-mac-ch02-s02-126-0.jpg"
    ],
    "image": "images/econ-hwth-mac-ch02-s02-126-0.jpg",
-   "imageCaption": "원문 도해"
+   "imageCaption": "원문 도해",
+   "imageSizes": [
+    [
+     1984,
+     1182
+    ]
+   ]
   },
   {
    "id": "mac-ch02-s02-127",
@@ -21254,7 +21762,13 @@
     "images/econ-hwth-mac-ch02-s03-155-0.jpg"
    ],
    "image": "images/econ-hwth-mac-ch02-s03-155-0.jpg",
-   "imageCaption": "원문 도해"
+   "imageCaption": "원문 도해",
+   "imageSizes": [
+    [
+     961,
+     121
+    ]
+   ]
   },
   {
    "id": "mac-ch02-s03-156",
@@ -21610,7 +22124,13 @@
     "images/econ-hwth-mac-ch02-s04-182-0.jpg"
    ],
    "image": "images/econ-hwth-mac-ch02-s04-182-0.jpg",
-   "imageCaption": "소비함수와 저축함수"
+   "imageCaption": "소비함수와 저축함수",
+   "imageSizes": [
+    [
+     794,
+     538
+    ]
+   ]
   },
   {
    "id": "mac-ch02-s04-183",
@@ -21849,7 +22369,13 @@
     "images/econ-hwth-mac-ch02-s04-200-0.jpg"
    ],
    "image": "images/econ-hwth-mac-ch02-s04-200-0.jpg",
-   "imageCaption": "원문 도해"
+   "imageCaption": "원문 도해",
+   "imageSizes": [
+    [
+     1004,
+     784
+    ]
+   ]
   },
   {
    "id": "mac-ch02-s04-201",
@@ -21945,7 +22471,13 @@
     "images/econ-hwth-mac-ch02-s04-207-0.jpg"
    ],
    "image": "images/econ-hwth-mac-ch02-s04-207-0.jpg",
-   "imageCaption": "원문 도해"
+   "imageCaption": "원문 도해",
+   "imageSizes": [
+    [
+     750,
+     460
+    ]
+   ]
   },
   {
    "id": "mac-ch02-s04-208",
@@ -21963,7 +22495,13 @@
     "images/econ-hwth2-mac-ch02-s04-208-0.jpg"
    ],
    "image": "images/econ-hwth2-mac-ch02-s04-208-0.jpg",
-   "imageCaption": "S=I에 의한 균형국민소득의 결정"
+   "imageCaption": "S=I에 의한 균형국민소득의 결정",
+   "imageSizes": [
+    [
+     1412,
+     1005
+    ]
+   ]
   },
   {
    "id": "mac-ch02-s04-209",
@@ -22321,7 +22859,13 @@
     "images/econ-hwth-mac-ch02-s04-235-0.jpg"
    ],
    "image": "images/econ-hwth-mac-ch02-s04-235-0.jpg",
-   "imageCaption": "원문 도해"
+   "imageCaption": "원문 도해",
+   "imageSizes": [
+    [
+     866,
+     608
+    ]
+   ]
   },
   {
    "id": "mac-ch02-s04-236",
@@ -22859,7 +23403,13 @@
     "images/econ-hwth-mac-ch02-s04-276-0.jpg"
    ],
    "image": "images/econ-hwth-mac-ch02-s04-276-0.jpg",
-   "imageCaption": "원문 도해"
+   "imageCaption": "원문 도해",
+   "imageSizes": [
+    [
+     1075,
+     713
+    ]
+   ]
   },
   {
    "id": "mac-ch02-s04-277",
@@ -22968,7 +23518,13 @@
    "images": [
     "images/econ-hwth-mac-ch02-s04-284-0.png"
    ],
-   "imageCaption": "절약의 역설"
+   "imageCaption": "절약의 역설",
+   "imageSizes": [
+    [
+     1300,
+     799
+    ]
+   ]
   },
   {
    "id": "mac-ch02-s04-285",
@@ -22999,7 +23555,13 @@
     "images/econ-hwth-mac-ch02-s04-286-0.jpg"
    ],
    "image": "images/econ-hwth-mac-ch02-s04-286-0.jpg",
-   "imageCaption": "원문 도해"
+   "imageCaption": "원문 도해",
+   "imageSizes": [
+    [
+     1188,
+     537
+    ]
+   ]
   },
   {
    "id": "mac-ch03-s01-287",
@@ -23545,7 +24107,13 @@
     "images/econ-hwth2-mac-ch03-s02-327-0.jpg"
    ],
    "image": "images/econ-hwth2-mac-ch03-s02-327-0.jpg",
-   "imageCaption": "라이프-사이클 가설"
+   "imageCaption": "라이프-사이클 가설",
+   "imageSizes": [
+    [
+     1390,
+     815
+    ]
+   ]
   },
   {
    "id": "mac-ch03-s02-328",
@@ -23667,7 +24235,13 @@
     "images/econ-hwth-mac-ch03-s02-336-0.jpg"
    ],
    "image": "images/econ-hwth-mac-ch03-s02-336-0.jpg",
-   "imageCaption": "원문 도해"
+   "imageCaption": "원문 도해",
+   "imageSizes": [
+    [
+     788,
+     480
+    ]
+   ]
   },
   {
    "id": "mac-ch03-s02-337",
@@ -24144,7 +24718,13 @@
     "images/econ-hwth-mac-ch03-s03-372-0.jpg"
    ],
    "image": "images/econ-hwth-mac-ch03-s03-372-0.jpg",
-   "imageCaption": "원문 도해"
+   "imageCaption": "원문 도해",
+   "imageSizes": [
+    [
+     825,
+     385
+    ]
+   ]
   },
   {
    "id": "mac-ch03-s03-373",
@@ -27571,7 +28151,13 @@
     "images/econ-hwth-mac-ch05-s03-634-0.jpg"
    ],
    "image": "images/econ-hwth-mac-ch05-s03-634-0.jpg",
-   "imageCaption": "원문 도해"
+   "imageCaption": "원문 도해",
+   "imageSizes": [
+    [
+     1753,
+     393
+    ]
+   ]
   },
   {
    "id": "mac-ch05-s03-635",
@@ -28252,7 +28838,13 @@
     "images/econ-hwth-mac-ch05-s05-686-0.jpg"
    ],
    "image": "images/econ-hwth-mac-ch05-s05-686-0.jpg",
-   "imageCaption": "원문 도해"
+   "imageCaption": "원문 도해",
+   "imageSizes": [
+    [
+     1849,
+     361
+    ]
+   ]
   },
   {
    "id": "mac-ch05-s05-687",
@@ -28270,7 +28862,13 @@
     "images/econ-hwth2-mac-ch05-s05-687-0.jpg"
    ],
    "image": "images/econ-hwth2-mac-ch05-s05-687-0.jpg",
-   "imageCaption": "통화정책의 파급경로"
+   "imageCaption": "통화정책의 파급경로",
+   "imageSizes": [
+    [
+     1398,
+     280
+    ]
+   ]
   },
   {
    "id": "mac-ch05-s05-688",
@@ -29037,7 +29635,13 @@
     "images/econ-hwth-mac-ch06-s02-745-0.jpg"
    ],
    "image": "images/econ-hwth-mac-ch06-s02-745-0.jpg",
-   "imageCaption": "원문 도해"
+   "imageCaption": "원문 도해",
+   "imageSizes": [
+    [
+     1170,
+     365
+    ]
+   ]
   },
   {
    "id": "mac-ch06-s02-746",
@@ -29055,7 +29659,13 @@
     "images/econ-hwth2-mac-ch06-s02-746-0.jpg"
    ],
    "image": "images/econ-hwth2-mac-ch06-s02-746-0.jpg",
-   "imageCaption": "일반균형의 체계"
+   "imageCaption": "일반균형의 체계",
+   "imageSizes": [
+    [
+     1183,
+     428
+    ]
+   ]
   },
   {
    "id": "mac-ch06-s02-747",
@@ -29125,7 +29735,13 @@
     "images/econ-hwth-mac-ch06-s02-751-0.jpg"
    ],
    "image": "images/econ-hwth-mac-ch06-s02-751-0.jpg",
-   "imageCaption": "원문 도해"
+   "imageCaption": "원문 도해",
+   "imageSizes": [
+    [
+     1989,
+     716
+    ]
+   ]
   },
   {
    "id": "mac-ch06-s02-752",
@@ -29143,7 +29759,13 @@
     "images/econ-hwth2-mac-ch06-s02-752-0.jpg"
    ],
    "image": "images/econ-hwth2-mac-ch06-s02-752-0.jpg",
-   "imageCaption": "IS곡선의 도출"
+   "imageCaption": "IS곡선의 도출",
+   "imageSizes": [
+    [
+     1162,
+     459
+    ]
+   ]
   },
   {
    "id": "mac-ch06-s02-753",
@@ -29317,7 +29939,13 @@
     "images/econ-hwth-mac-ch06-s02-765-0.jpg"
    ],
    "image": "images/econ-hwth-mac-ch06-s02-765-0.jpg",
-   "imageCaption": "원문 도해"
+   "imageCaption": "원문 도해",
+   "imageSizes": [
+    [
+     1498,
+     787
+    ]
+   ]
   },
   {
    "id": "mac-ch06-s02-766",
@@ -29335,7 +29963,13 @@
     "images/econ-hwth2-mac-ch06-s02-766-0.jpg"
    ],
    "image": "images/econ-hwth2-mac-ch06-s02-766-0.jpg",
-   "imageCaption": "고전학파와 케인즈학파의 IS곡선"
+   "imageCaption": "고전학파와 케인즈학파의 IS곡선",
+   "imageSizes": [
+    [
+     939,
+     535
+    ]
+   ]
   },
   {
    "id": "mac-ch06-s02-767",
@@ -29483,7 +30117,13 @@
     "images/econ-hwth-mac-ch06-s03-777-0.jpg"
    ],
    "image": "images/econ-hwth-mac-ch06-s03-777-0.jpg",
-   "imageCaption": "원문 도해"
+   "imageCaption": "원문 도해",
+   "imageSizes": [
+    [
+     1479,
+     640
+    ]
+   ]
   },
   {
    "id": "mac-ch06-s03-778",
@@ -29501,7 +30141,13 @@
     "images/econ-hwth2-mac-ch06-s03-778-0.jpg"
    ],
    "image": "images/econ-hwth2-mac-ch06-s03-778-0.jpg",
-   "imageCaption": "LM곡선의 도출"
+   "imageCaption": "LM곡선의 도출",
+   "imageSizes": [
+    [
+     1456,
+     617
+    ]
+   ]
   },
   {
    "id": "mac-ch06-s03-779",
@@ -29688,7 +30334,13 @@
     "images/econ-hwth-mac-ch06-s03-792-0.jpg"
    ],
    "image": "images/econ-hwth-mac-ch06-s03-792-0.jpg",
-   "imageCaption": "원문 도해"
+   "imageCaption": "원문 도해",
+   "imageSizes": [
+    [
+     1535,
+     630
+    ]
+   ]
   },
   {
    "id": "mac-ch06-s03-793",
@@ -29706,7 +30358,13 @@
     "images/econ-hwth2-mac-ch06-s03-793-0.jpg"
    ],
    "image": "images/econ-hwth2-mac-ch06-s03-793-0.jpg",
-   "imageCaption": "LM곡선에 관한 각 학파의 견해"
+   "imageCaption": "LM곡선에 관한 각 학파의 견해",
+   "imageSizes": [
+    [
+     1458,
+     586
+    ]
+   ]
   },
   {
    "id": "mac-ch06-s03-794",
@@ -29815,7 +30473,13 @@
     "images/econ-hwth-mac-ch06-s04-801-0.jpg"
    ],
    "image": "images/econ-hwth-mac-ch06-s04-801-0.jpg",
-   "imageCaption": "원문 도해"
+   "imageCaption": "원문 도해",
+   "imageSizes": [
+    [
+     815,
+     562
+    ]
+   ]
   },
   {
    "id": "mac-ch06-s04-802",
@@ -29833,7 +30497,13 @@
     "images/econ-hwth2-mac-ch06-s04-802-0.jpg"
    ],
    "image": "images/econ-hwth2-mac-ch06-s04-802-0.jpg",
-   "imageCaption": "생산물시장과 화폐시장의 동시균형"
+   "imageCaption": "생산물시장과 화폐시장의 동시균형",
+   "imageSizes": [
+    [
+     1439,
+     979
+    ]
+   ]
   },
   {
    "id": "mac-ch06-s04-803",
@@ -29955,7 +30625,13 @@
     "images/econ-hwth-mac-ch06-s04-811-0.jpg"
    ],
    "image": "images/econ-hwth-mac-ch06-s04-811-0.jpg",
-   "imageCaption": "원문 도해"
+   "imageCaption": "원문 도해",
+   "imageSizes": [
+    [
+     909,
+     599
+    ]
+   ]
   },
   {
    "id": "mac-ch06-s04-812",
@@ -29973,7 +30649,13 @@
     "images/econ-hwth2-mac-ch06-s04-812-0.jpg"
    ],
    "image": "images/econ-hwth2-mac-ch06-s04-812-0.jpg",
-   "imageCaption": "통화량 증가의 효과"
+   "imageCaption": "통화량 증가의 효과",
+   "imageSizes": [
+    [
+     1444,
+     939
+    ]
+   ]
   },
   {
    "id": "mac-ch06-s04-813",
@@ -30069,7 +30751,13 @@
    "images": [
     "images/econ-hwth-mac-ch06-s04-819-0.png"
    ],
-   "imageCaption": "정부지출 증가의 효과"
+   "imageCaption": "정부지출 증가의 효과",
+   "imageSizes": [
+    [
+     1300,
+     940
+    ]
+   ]
   },
   {
    "id": "mac-ch06-s04-820",
@@ -30256,7 +30944,13 @@
     "images/econ-hwth-mac-ch06-s04-833-0.jpg"
    ],
    "image": "images/econ-hwth-mac-ch06-s04-833-0.jpg",
-   "imageCaption": "원문 도해"
+   "imageCaption": "원문 도해",
+   "imageSizes": [
+    [
+     872,
+     630
+    ]
+   ]
   },
   {
    "id": "mac-ch06-s04-834",
@@ -30365,7 +31059,13 @@
     "images/econ-hwth-mac-ch06-s04-841-0.jpg"
    ],
    "image": "images/econ-hwth-mac-ch06-s04-841-0.jpg",
-   "imageCaption": "원문 도해"
+   "imageCaption": "원문 도해",
+   "imageSizes": [
+    [
+     1578,
+     784
+    ]
+   ]
   },
   {
    "id": "mac-ch06-s04-842",
@@ -30500,7 +31200,13 @@
    "images": [
     "images/econ-hwth-mac-ch06-s04-851-0.png"
    ],
-   "imageCaption": "통화정책의 효과"
+   "imageCaption": "통화정책의 효과",
+   "imageSizes": [
+    [
+     1300,
+     1030
+    ]
+   ]
   },
   {
    "id": "mac-ch06-s04-852",
@@ -30597,7 +31303,17 @@
     "images/econ-hwth-mac-ch06-s04-858-1.jpg"
    ],
    "image": "images/econ-hwth-mac-ch06-s04-858-0.jpg",
-   "imageCaption": "원문 도해"
+   "imageCaption": "원문 도해",
+   "imageSizes": [
+    [
+     1756,
+     692
+    ],
+    [
+     1758,
+     620
+    ]
+   ]
   },
   {
    "id": "mac-ch06-s04-859",
@@ -30693,7 +31409,13 @@
     "images/econ-hwth-mac-ch06-s04-865-0.jpg"
    ],
    "image": "images/econ-hwth-mac-ch06-s04-865-0.jpg",
-   "imageCaption": "원문 도해"
+   "imageCaption": "원문 도해",
+   "imageSizes": [
+    [
+     832,
+     622
+    ]
+   ]
   },
   {
    "id": "mac-ch06-s04-866",
@@ -30854,7 +31576,13 @@
     "images/econ-hwth-mac-ch06-s04-877-0.jpg"
    ],
    "image": "images/econ-hwth-mac-ch06-s04-877-0.jpg",
-   "imageCaption": "원문 도해"
+   "imageCaption": "원문 도해",
+   "imageSizes": [
+    [
+     972,
+     548
+    ]
+   ]
   },
   {
    "id": "mac-ch06-s04-878",
@@ -31249,7 +31977,13 @@
     "images/econ-hwth-mac-ch06-s05-907-0.jpg"
    ],
    "image": "images/econ-hwth-mac-ch06-s05-907-0.jpg",
-   "imageCaption": "원문 도해"
+   "imageCaption": "원문 도해",
+   "imageSizes": [
+    [
+     1534,
+     664
+    ]
+   ]
   },
   {
    "id": "mac-ch06-s05-908",
@@ -31735,7 +32469,13 @@
     "images/econ-hwth-mac-ch06-s06-944-0.png"
    ],
    "image": "images/econ-hwth-mac-ch06-s06-944-0.png",
-   "imageCaption": "원문 도해"
+   "imageCaption": "원문 도해",
+   "imageSizes": [
+    [
+     794,
+     574
+    ]
+   ]
   },
   {
    "id": "mac-ch06-s06-945",
@@ -31949,7 +32689,13 @@
     "images/econ-hwth-mac-ch06-s06-960-0.jpg"
    ],
    "image": "images/econ-hwth-mac-ch06-s06-960-0.jpg",
-   "imageCaption": "원문 도해"
+   "imageCaption": "원문 도해",
+   "imageSizes": [
+    [
+     1588,
+     672
+    ]
+   ]
   },
   {
    "id": "mac-ch06-s06-961",
@@ -31967,7 +32713,13 @@
     "images/econ-hwth2-mac-ch06-s06-961-0.jpg"
    ],
    "image": "images/econ-hwth2-mac-ch06-s06-961-0.jpg",
-   "imageCaption": "케인즈의 총공급(AS)곡선"
+   "imageCaption": "케인즈의 총공급(AS)곡선",
+   "imageSizes": [
+    [
+     1444,
+     605
+    ]
+   ]
   },
   {
    "id": "mac-ch06-s06-962",
@@ -32272,7 +33024,13 @@
     "images/econ-hwth-mac-ch06-s07-984-0.jpg"
    ],
    "image": "images/econ-hwth-mac-ch06-s07-984-0.jpg",
-   "imageCaption": "원문 도해"
+   "imageCaption": "원문 도해",
+   "imageSizes": [
+    [
+     774,
+     658
+    ]
+   ]
   },
   {
    "id": "mac-ch06-s07-985",
@@ -32420,7 +33178,13 @@
    "images": [
     "images/econ-hwth-mac-ch06-s07-995-0.png"
    ],
-   "imageCaption": "총공급(AS)곡선"
+   "imageCaption": "총공급(AS)곡선",
+   "imageSizes": [
+    [
+     1300,
+     875
+    ]
+   ]
   },
   {
    "id": "mac-ch06-s07-996",
@@ -32490,7 +33254,13 @@
     "images/econ-hwth-mac-ch06-s07-1000-0.jpg"
    ],
    "image": "images/econ-hwth-mac-ch06-s07-1000-0.jpg",
-   "imageCaption": "원문 도해"
+   "imageCaption": "원문 도해",
+   "imageSizes": [
+    [
+     802,
+     626
+    ]
+   ]
   },
   {
    "id": "mac-ch06-s07-1001",
@@ -33960,7 +34730,13 @@
     "images/econ-hwth-mac-ch07-s04-1112-0.jpg"
    ],
    "image": "images/econ-hwth-mac-ch07-s04-1112-0.jpg",
-   "imageCaption": "원문 도해"
+   "imageCaption": "원문 도해",
+   "imageSizes": [
+    [
+     866,
+     616
+    ]
+   ]
   },
   {
    "id": "mac-ch07-s04-1113",
@@ -34149,7 +34925,13 @@
     "images/econ-hwth-mac-ch07-s04-1126-0.jpg"
    ],
    "image": "images/econ-hwth-mac-ch07-s04-1126-0.jpg",
-   "imageCaption": "원문 도해"
+   "imageCaption": "원문 도해",
+   "imageSizes": [
+    [
+     868,
+     632
+    ]
+   ]
   },
   {
    "id": "mac-ch07-s04-1127",
@@ -34167,7 +34949,13 @@
     "images/econ-hwth2-mac-ch07-s04-1127-0.jpg"
    ],
    "image": "images/econ-hwth2-mac-ch07-s04-1127-0.jpg",
-   "imageCaption": "비용상승 인플레이션"
+   "imageCaption": "비용상승 인플레이션",
+   "imageSizes": [
+    [
+     1418,
+     1035
+    ]
+   ]
   },
   {
    "id": "mac-ch07-s04-1128",
@@ -34484,7 +35272,13 @@
     "images/econ-hwth-mac-ch07-s05-1151-0.jpg"
    ],
    "image": "images/econ-hwth-mac-ch07-s05-1151-0.jpg",
-   "imageCaption": "원문 도해"
+   "imageCaption": "원문 도해",
+   "imageSizes": [
+    [
+     878,
+     416
+    ]
+   ]
   },
   {
    "id": "mac-ch07-s05-1152",
@@ -34854,7 +35648,13 @@
    "images": [
     "images/econ-hwth-mac-ch07-s05-1179-0.png"
    ],
-   "imageCaption": "자연실업률 가설"
+   "imageCaption": "자연실업률 가설",
+   "imageSizes": [
+    [
+     1300,
+     974
+    ]
+   ]
   },
   {
    "id": "mac-ch07-s05-1180",
@@ -34885,7 +35685,13 @@
     "images/econ-hwth-mac-ch07-s05-1181-0.jpg"
    ],
    "image": "images/econ-hwth-mac-ch07-s05-1181-0.jpg",
-   "imageCaption": "원문 도해"
+   "imageCaption": "원문 도해",
+   "imageSizes": [
+    [
+     884,
+     702
+    ]
+   ]
   },
   {
    "id": "mac-ch07-s05-1182",
@@ -36760,7 +37566,13 @@
     "images/econ-hwth-mac-ch09-s03-1324-0.jpg"
    ],
    "image": "images/econ-hwth-mac-ch09-s03-1324-0.jpg",
-   "imageCaption": "원문 도해"
+   "imageCaption": "원문 도해",
+   "imageSizes": [
+    [
+     908,
+     712
+    ]
+   ]
   },
   {
    "id": "mac-ch09-s03-1325",
@@ -38084,7 +38896,13 @@
     "images/econ-hwth-int-ch01-s04-1424-0.jpg"
    ],
    "image": "images/econ-hwth-int-ch01-s04-1424-0.jpg",
-   "imageCaption": "자유무역의 이익"
+   "imageCaption": "자유무역의 이익",
+   "imageSizes": [
+    [
+     888,
+     728
+    ]
+   ]
   },
   {
    "id": "int-ch01-s04-1425",
@@ -38362,7 +39180,13 @@
     "images/econ-hwth-int-ch01-s04-1445-0.jpg"
    ],
    "image": "images/econ-hwth-int-ch01-s04-1445-0.jpg",
-   "imageCaption": "원문 도해"
+   "imageCaption": "원문 도해",
+   "imageSizes": [
+    [
+     898,
+     634
+    ]
+   ]
   },
   {
    "id": "int-ch01-s04-1446",
@@ -39546,7 +40370,13 @@
     "images/econ-hwth-int-ch02-s03-1535-0.jpg"
    ],
    "image": "images/econ-hwth-int-ch02-s03-1535-0.jpg",
-   "imageCaption": "원문 도해"
+   "imageCaption": "원문 도해",
+   "imageSizes": [
+    [
+     930,
+     634
+    ]
+   ]
   },
   {
    "id": "int-ch02-s03-1536",

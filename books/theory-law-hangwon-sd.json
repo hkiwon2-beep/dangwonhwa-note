@@ -82,7 +82,13 @@
    "images": [
     "images/lawhg-p006-1.png"
    ],
-   "imageCaption": "원문 도해 (p.6)"
+   "imageCaption": "원문 도해 (p.6)",
+   "imageSizes": [
+    [
+     1680,
+     362
+    ]
+   ]
   },
   {
    "id": "law-hg-natplan-ch02-s02",
@@ -96,7 +102,13 @@
    "source": "시대에듀 한권으로 끝내기 감정평가관계법규",
    "page": 6,
    "pageEnd": 6,
-   "image": "images/t1_008_0.jpg"
+   "image": "images/t1_008_0.jpg",
+   "imageSizes": [
+    [
+     1738,
+     156
+    ]
+   ]
   },
   {
    "id": "law-hg-natplan-ch02-s03",
@@ -112,7 +124,13 @@
    "source": "시대에듀 한권으로 끝내기 감정평가관계법규",
    "page": 6,
    "pageEnd": 6,
-   "image": "images/t1_008_1.jpg"
+   "image": "images/t1_008_1.jpg",
+   "imageSizes": [
+    [
+     1680,
+     362
+    ]
+   ]
   },
   {
    "id": "law-hg-natplan-ch02-s04",
@@ -155,7 +173,17 @@
    "images": [
     "images/lawhg-p007-1.png"
    ],
-   "imageCaption": "원문 도해 (p.7)"
+   "imageCaption": "원문 도해 (p.7)",
+   "imageSizes": [
+    [
+     1738,
+     264
+    ],
+    [
+     1738,
+     264
+    ]
+   ]
   },
   {
    "id": "law-hg-natplan-ch02-s06",
@@ -431,7 +459,17 @@
    "images": [
     "images/lawhg-p012-1.png"
    ],
-   "imageCaption": "원문 도해 (p.12)"
+   "imageCaption": "원문 도해 (p.12)",
+   "imageSizes": [
+    [
+     1676,
+     412
+    ],
+    [
+     1676,
+     412
+    ]
+   ]
   },
   {
    "id": "law-hg-natplan-ch05-s00",
@@ -464,6 +502,20 @@
     "images/t1_019_0.jpg",
     "images/t1_020_0.jpg",
     "images/t1_020_1.jpg"
+   ],
+   "imageSizes": [
+    [
+     1736,
+     1388
+    ],
+    [
+     1738,
+     432
+    ],
+    [
+     1738,
+     308
+    ]
    ]
   },
   {
@@ -481,7 +533,13 @@
    "images": [
     "images/lawhg-p014-1.png"
    ],
-   "imageCaption": "원문 도해 (p.14)"
+   "imageCaption": "원문 도해 (p.14)",
+   "imageSizes": [
+    [
+     1680,
+     1112
+    ]
+   ]
   },
   {
    "id": "law-hg-natplan-ch06-s00",
@@ -502,7 +560,13 @@
    "images": [
     "images/lawhg-p014-1.png"
    ],
-   "imageCaption": "원문 도해 (p.14)"
+   "imageCaption": "원문 도해 (p.14)",
+   "imageSizes": [
+    [
+     1680,
+     1112
+    ]
+   ]
   },
   {
    "id": "law-hg-natplan-ch06-s01",
@@ -528,6 +592,16 @@
    "images": [
     "images/t1_021_0.jpg",
     "images/t1_022_0.jpg"
+   ],
+   "imageSizes": [
+    [
+     1680,
+     1112
+    ],
+    [
+     1680,
+     1256
+    ]
    ]
   },
   {
@@ -553,7 +627,17 @@
    "images": [
     "images/lawhg-p016-1.png"
    ],
-   "imageCaption": "원문 도해 (p.16)"
+   "imageCaption": "원문 도해 (p.16)",
+   "imageSizes": [
+    [
+     1676,
+     390
+    ],
+    [
+     1676,
+     390
+    ]
+   ]
   },
   {
    "id": "law-hg-natplan-ch06-s02",
@@ -776,7 +860,17 @@
    "images": [
     "images/lawhg-p020-1.png"
    ],
-   "imageCaption": "원문 도해 (p.20)"
+   "imageCaption": "원문 도해 (p.20)",
+   "imageSizes": [
+    [
+     1680,
+     264
+    ],
+    [
+     1680,
+     264
+    ]
+   ]
   },
   {
    "id": "law-hg-natplan-ch08-s07",
@@ -875,7 +969,13 @@
    "source": "시대에듀 한권으로 끝내기 감정평가관계법규",
    "page": 22,
    "pageEnd": 22,
-   "image": "images/t1_033_0.jpg"
+   "image": "images/t1_033_0.jpg",
+   "imageSizes": [
+    [
+     1676,
+     390
+    ]
+   ]
   },
   {
    "id": "law-hg-natplan-ch09-s02-p2",
@@ -908,7 +1008,13 @@
    "images": [
     "images/lawhg-p023-1.png"
    ],
-   "imageCaption": "원문 도해 (p.23)"
+   "imageCaption": "원문 도해 (p.23)",
+   "imageSizes": [
+    [
+     1676,
+     390
+    ]
+   ]
   },
   {
    "id": "law-hg-natplan-ch09-s03",
@@ -1077,7 +1183,17 @@
    "images": [
     "images/lawhg-p027-1.png"
    ],
-   "imageCaption": "원문 도해 (p.27)"
+   "imageCaption": "원문 도해 (p.27)",
+   "imageSizes": [
+    [
+     1680,
+     550
+    ],
+    [
+     1680,
+     550
+    ]
+   ]
   },
   {
    "id": "law-hg-natplan-ch10-s02",
@@ -1139,7 +1255,17 @@
    "images": [
     "images/lawhg-p029-1.png"
    ],
-   "imageCaption": "원문 도해 (p.29)"
+   "imageCaption": "원문 도해 (p.29)",
+   "imageSizes": [
+    [
+     1736,
+     258
+    ],
+    [
+     1736,
+     258
+    ]
+   ]
   },
   {
    "id": "law-hg-natplan-ch12-s00",
@@ -1331,6 +1457,16 @@
    "images": [
     "images/t1_048_0.jpg",
     "images/t1_049_0.jpg"
+   ],
+   "imageSizes": [
+    [
+     1680,
+     206
+    ],
+    [
+     1676,
+     302
+    ]
    ]
   },
   {
@@ -1636,7 +1772,17 @@
    "images": [
     "images/lawhg-p038-1.png"
    ],
-   "imageCaption": "원문 도해 (p.38)"
+   "imageCaption": "원문 도해 (p.38)",
+   "imageSizes": [
+    [
+     1680,
+     206
+    ],
+    [
+     1680,
+     206
+    ]
+   ]
   },
   {
    "id": "law-hg-natplan-ch17-s03",
@@ -1840,7 +1986,13 @@
    "source": "시대에듀 한권으로 끝내기 감정평가관계법규",
    "page": 41,
    "pageEnd": 41,
-   "image": "images/t1_065_0.jpg"
+   "image": "images/t1_065_0.jpg",
+   "imageSizes": [
+    [
+     1676,
+     640
+    ]
+   ]
   },
   {
    "id": "law-hg-natplan-ch18-s08",
@@ -1860,6 +2012,16 @@
    "images": [
     "images/t1_066_0.jpg",
     "images/t1_066_1.jpg"
+   ],
+   "imageSizes": [
+    [
+     1676,
+     258
+    ],
+    [
+     1626,
+     360
+    ]
    ]
   },
   {
@@ -1877,7 +2039,13 @@
    "images": [
     "images/lawhg-p043-1.png"
    ],
-   "imageCaption": "원문 도해 (p.43)"
+   "imageCaption": "원문 도해 (p.43)",
+   "imageSizes": [
+    [
+     1626,
+     360
+    ]
+   ]
   },
   {
    "id": "law-hg-natplan-ch18-s10",
@@ -1903,7 +2071,17 @@
    "images": [
     "images/lawhg-p043-1.png"
    ],
-   "imageCaption": "원문 도해 (p.43)"
+   "imageCaption": "원문 도해 (p.43)",
+   "imageSizes": [
+    [
+     1672,
+     312
+    ],
+    [
+     1626,
+     360
+    ]
+   ]
   },
   {
    "id": "law-hg-jungbi-ch01-s00",
@@ -2942,6 +3120,16 @@
    "images": [
     "images/t2_015_0.jpg",
     "images/t2_016_0.jpg"
+   ],
+   "imageSizes": [
+    [
+     1732,
+     516
+    ],
+    [
+     1676,
+     1312
+    ]
    ]
   },
   {
@@ -2967,6 +3155,16 @@
    "images": [
     "images/t2_016_1.jpg",
     "images/t2_017_0.jpg"
+   ],
+   "imageSizes": [
+    [
+     1676,
+     256
+    ],
+    [
+     1714,
+     776
+    ]
    ]
   },
   {
@@ -2990,7 +3188,13 @@
    "images": [
     "images/lawhg-p131-1.png"
    ],
-   "imageCaption": "원문 도해 (p.131)"
+   "imageCaption": "원문 도해 (p.131)",
+   "imageSizes": [
+    [
+     1714,
+     776
+    ]
+   ]
   },
   {
    "id": "law-hg-build-ch03-s01",
@@ -3113,7 +3317,17 @@
    "images": [
     "images/lawhg-p134-1.png"
    ],
-   "imageCaption": "원문 도해 (p.134)"
+   "imageCaption": "원문 도해 (p.134)",
+   "imageSizes": [
+    [
+     1676,
+     272
+    ],
+    [
+     1676,
+     272
+    ]
+   ]
   },
   {
    "id": "law-hg-build-ch04-s00",
@@ -7170,7 +7384,13 @@
    "source": "시대에듀 한권으로 끝내기 감정평가관계법규",
    "page": 291,
    "pageEnd": 291,
-   "image": "images/t3_061_0.jpg"
+   "image": "images/t3_061_0.jpg",
+   "imageSizes": [
+    [
+     1600,
+     822
+    ]
+   ]
   },
   {
    "id": "law-hg-geo-ch03-s08-p3",
@@ -7213,7 +7433,13 @@
    "images": [
     "images/lawhg-p292-1.png"
    ],
-   "imageCaption": "원문 도해 (p.292)"
+   "imageCaption": "원문 도해 (p.292)",
+   "imageSizes": [
+    [
+     1600,
+     822
+    ]
+   ]
   },
   {
    "id": "law-hg-geo-ch03-s08-p4",

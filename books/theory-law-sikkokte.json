@@ -158,7 +158,13 @@
    "images": [
     "images/sk-p010-t1.png"
    ],
-   "imageCaption": "원본 PDF 표"
+   "imageCaption": "원본 PDF 표",
+   "imageSizes": [
+    [
+     1381,
+     469
+    ]
+   ]
   },
   {
    "id": "sk-004",
@@ -254,7 +260,17 @@
     "images/sk-p011-t1.png",
     "images/sk-p011-t2.png"
    ],
-   "imageCaption": "원본 PDF 표"
+   "imageCaption": "원본 PDF 표",
+   "imageSizes": [
+    [
+     1378,
+     1027
+    ],
+    [
+     1383,
+     731
+    ]
+   ]
   },
   {
    "id": "sk-007",
@@ -455,7 +471,17 @@
     "images/sk-p013-t1.png",
     "images/sk-p013-t2.png"
    ],
-   "imageCaption": "원본 PDF 표"
+   "imageCaption": "원본 PDF 표",
+   "imageSizes": [
+    [
+     1317,
+     644
+    ],
+    [
+     1379,
+     1024
+    ]
+   ]
   },
   {
    "id": "sk-013",
@@ -626,7 +652,17 @@
     "images/sk-p014-t1.png",
     "images/sk-p014-t2.png"
    ],
-   "imageCaption": "원본 PDF 표"
+   "imageCaption": "원본 PDF 표",
+   "imageSizes": [
+    [
+     1375,
+     2215
+    ],
+    [
+     1381,
+     1244
+    ]
+   ]
   },
   {
    "id": "sk-017",
@@ -764,7 +800,13 @@
    "images": [
     "images/sk-p016-t1.png"
    ],
-   "imageCaption": "원본 PDF 표"
+   "imageCaption": "원본 PDF 표",
+   "imageSizes": [
+    [
+     1318,
+     313
+    ]
+   ]
   },
   {
    "id": "sk-019",
@@ -1171,7 +1213,13 @@
    "images": [
     "images/sk-p022-t1.png"
    ],
-   "imageCaption": "원본 PDF 표"
+   "imageCaption": "원본 PDF 표",
+   "imageSizes": [
+    [
+     1382,
+     466
+    ]
+   ]
   },
   {
    "id": "sk-029",
@@ -1362,7 +1410,13 @@
     "images/gongbeop-sikkokte-025.png"
    ],
    "image": "images/gongbeop-sikkokte-025.png",
-   "imageCaption": "시꼭테 25쪽 도해"
+   "imageCaption": "시꼭테 25쪽 도해",
+   "imageSizes": [
+    [
+     2417,
+     1734
+    ]
+   ]
   },
   {
    "id": "sk-035",
@@ -1394,7 +1448,13 @@
     "images/gongbeop-sikkokte-025.png"
    ],
    "image": "images/gongbeop-sikkokte-025.png",
-   "imageCaption": "시꼭테 25쪽 도해"
+   "imageCaption": "시꼭테 25쪽 도해",
+   "imageSizes": [
+    [
+     2417,
+     1734
+    ]
+   ]
   },
   {
    "id": "sk-036",
@@ -1462,7 +1522,13 @@
     "images/gongbeop-sikkokte-025.png"
    ],
    "image": "images/gongbeop-sikkokte-025.png",
-   "imageCaption": "시꼭테 25쪽 도해"
+   "imageCaption": "시꼭테 25쪽 도해",
+   "imageSizes": [
+    [
+     2417,
+     1734
+    ]
+   ]
   },
   {
    "id": "sk-037",
@@ -1509,7 +1575,13 @@
     "images/gongbeop-sikkokte-025.png"
    ],
    "image": "images/gongbeop-sikkokte-025.png",
-   "imageCaption": "시꼭테 25쪽 도해"
+   "imageCaption": "시꼭테 25쪽 도해",
+   "imageSizes": [
+    [
+     2417,
+     1734
+    ]
+   ]
   },
   {
    "id": "sk-038",
@@ -1636,7 +1708,13 @@
    "images": [
     "images/sk-p027-t1.png"
    ],
-   "imageCaption": "원본 PDF 표"
+   "imageCaption": "원본 PDF 표",
+   "imageSizes": [
+    [
+     1319,
+     561
+    ]
+   ]
   },
   {
    "id": "sk-041",
@@ -1782,7 +1860,17 @@
     "images/sk-p030-t1.png",
     "images/sk-p030-t2.png"
    ],
-   "imageCaption": "원본 PDF 표"
+   "imageCaption": "원본 PDF 표",
+   "imageSizes": [
+    [
+     1381,
+     1124
+    ],
+    [
+     1381,
+     656
+    ]
+   ]
   },
   {
    "id": "sk-045",
@@ -1913,7 +2001,13 @@
    "images": [
     "images/sk-p035-t1.png"
    ],
-   "imageCaption": "원본 PDF 표"
+   "imageCaption": "원본 PDF 표",
+   "imageSizes": [
+    [
+     1273,
+     698
+    ]
+   ]
   },
   {
    "id": "sk-048",
@@ -2112,7 +2206,13 @@
    "images": [
     "images/sk-p037-t1.png"
    ],
-   "imageCaption": "원본 PDF 표"
+   "imageCaption": "원본 PDF 표",
+   "imageSizes": [
+    [
+     1380,
+     941
+    ]
+   ]
   },
   {
    "id": "sk-051",
@@ -2286,7 +2386,17 @@
     "images/sk-p040-t1.png",
     "images/sk-p040-t2.png"
    ],
-   "imageCaption": "원본 PDF 표"
+   "imageCaption": "원본 PDF 표",
+   "imageSizes": [
+    [
+     1321,
+     672
+    ],
+    [
+     1380,
+     695
+    ]
+   ]
   },
   {
    "id": "sk-055",
@@ -2493,7 +2603,13 @@
    "images": [
     "images/sk-p043-t1.png"
    ],
-   "imageCaption": "원본 PDF 표"
+   "imageCaption": "원본 PDF 표",
+   "imageSizes": [
+    [
+     1321,
+     476
+    ]
+   ]
   },
   {
    "id": "sk-060",
@@ -2912,7 +3028,21 @@
     "images/sk-p049-t2.png",
     "images/sk-p050-t1.png"
    ],
-   "imageCaption": "원본 PDF 표"
+   "imageCaption": "원본 PDF 표",
+   "imageSizes": [
+    [
+     1352,
+     1537
+    ],
+    [
+     1266,
+     526
+    ],
+    [
+     1134,
+     1437
+    ]
+   ]
   },
   {
    "id": "sk-069",
@@ -3104,7 +3234,33 @@
     "images/sk-p053-t5.png",
     "images/sk-p053-t6.png"
    ],
-   "imageCaption": "원본 PDF 표"
+   "imageCaption": "원본 PDF 표",
+   "imageSizes": [
+    [
+     1381,
+     305
+    ],
+    [
+     1382,
+     245
+    ],
+    [
+     1382,
+     355
+    ],
+    [
+     1382,
+     295
+    ],
+    [
+     1382,
+     301
+    ],
+    [
+     1382,
+     351
+    ]
+   ]
   },
   {
    "id": "sk-071",
@@ -3490,7 +3646,13 @@
    "images": [
     "images/sk-p078-t1.png"
    ],
-   "imageCaption": "원본 PDF 표"
+   "imageCaption": "원본 PDF 표",
+   "imageSizes": [
+    [
+     2858,
+     1914
+    ]
+   ]
   },
   {
    "id": "sk-110",
@@ -3524,7 +3686,13 @@
    "images": [
     "images/sk-p079-t1.png"
    ],
-   "imageCaption": "원본 PDF 표"
+   "imageCaption": "원본 PDF 표",
+   "imageSizes": [
+    [
+     2797,
+     701
+    ]
+   ]
   },
   {
    "id": "sk-111",
@@ -3574,7 +3742,13 @@
    "images": [
     "images/sk-p080-t1.png"
    ],
-   "imageCaption": "원본 PDF 표"
+   "imageCaption": "원본 PDF 표",
+   "imageSizes": [
+    [
+     2797,
+     592
+    ]
+   ]
   },
   {
    "id": "sk-113",
@@ -3613,7 +3787,17 @@
     "images/sk-p082-t1.png",
     "images/sk-p082-t2.png"
    ],
-   "imageCaption": "원본 PDF 표"
+   "imageCaption": "원본 PDF 표",
+   "imageSizes": [
+    [
+     2857,
+     672
+    ],
+    [
+     2795,
+     671
+    ]
+   ]
   },
   {
    "id": "sk-114",
@@ -3765,7 +3949,21 @@
     "images/sk-p083-t2.png",
     "images/sk-p084-t1.png"
    ],
-   "imageCaption": "원본 PDF 표"
+   "imageCaption": "원본 PDF 표",
+   "imageSizes": [
+    [
+     2795,
+     478
+    ],
+    [
+     2857,
+     1179
+    ],
+    [
+     2857,
+     2065
+    ]
+   ]
   },
   {
    "id": "sk-115",
@@ -3821,7 +4019,21 @@
     "images/sk-p085-t2.png",
     "images/sk-p085-t3.png"
    ],
-   "imageCaption": "원본 PDF 표"
+   "imageCaption": "원본 PDF 표",
+   "imageSizes": [
+    [
+     1613,
+     570
+    ],
+    [
+     2858,
+     524
+    ],
+    [
+     1055,
+     517
+    ]
+   ]
   },
   {
    "id": "sk-116",
@@ -3885,7 +4097,13 @@
    "images": [
     "images/sk-p086-t1.png"
    ],
-   "imageCaption": "원본 PDF 표"
+   "imageCaption": "원본 PDF 표",
+   "imageSizes": [
+    [
+     2858,
+     1870
+    ]
+   ]
   },
   {
    "id": "sk-117",
@@ -3962,7 +4180,17 @@
     "images/sk-p087-t1.png",
     "images/sk-p087-t2.png"
    ],
-   "imageCaption": "원본 PDF 표"
+   "imageCaption": "원본 PDF 표",
+   "imageSizes": [
+    [
+     2798,
+     1056
+    ],
+    [
+     2798,
+     819
+    ]
+   ]
   },
   {
    "id": "sk-118",
@@ -4010,7 +4238,17 @@
     "images/sk-p088-t1.png",
     "images/sk-p088-t2.png"
    ],
-   "imageCaption": "원본 PDF 표"
+   "imageCaption": "원본 PDF 표",
+   "imageSizes": [
+    [
+     2797,
+     479
+    ],
+    [
+     2859,
+     612
+    ]
+   ]
   },
   {
    "id": "sk-119",
@@ -4065,7 +4303,21 @@
     "images/sk-p089-t2.png",
     "images/sk-p089-t3.png"
    ],
-   "imageCaption": "원본 PDF 표"
+   "imageCaption": "원본 PDF 표",
+   "imageSizes": [
+    [
+     2858,
+     656
+    ],
+    [
+     1664,
+     386
+    ],
+    [
+     1710,
+     367
+    ]
+   ]
   },
   {
    "id": "sk-120",
@@ -4114,7 +4366,17 @@
     "images/sk-p090-t1.png",
     "images/sk-p090-t2.png"
    ],
-   "imageCaption": "원본 PDF 표"
+   "imageCaption": "원본 PDF 표",
+   "imageSizes": [
+    [
+     2859,
+     1370
+    ],
+    [
+     2859,
+     434
+    ]
+   ]
   },
   {
    "id": "sk-121",
@@ -4157,7 +4419,17 @@
     "images/sk-p091-t1.png",
     "images/sk-p091-t2.png"
    ],
-   "imageCaption": "원본 PDF 표"
+   "imageCaption": "원본 PDF 표",
+   "imageSizes": [
+    [
+     2859,
+     1211
+    ],
+    [
+     1786,
+     719
+    ]
+   ]
   },
   {
    "id": "sk-122",
@@ -4221,7 +4493,17 @@
     "images/sk-p092-t1.png",
     "images/sk-p092-t2.png"
    ],
-   "imageCaption": "원본 PDF 표"
+   "imageCaption": "원본 PDF 표",
+   "imageSizes": [
+    [
+     2859,
+     799
+    ],
+    [
+     2859,
+     990
+    ]
+   ]
   },
   {
    "id": "sk-123",
@@ -4290,7 +4572,13 @@
    "images": [
     "images/sk-p093-t1.png"
    ],
-   "imageCaption": "원본 PDF 표"
+   "imageCaption": "원본 PDF 표",
+   "imageSizes": [
+    [
+     2794,
+     2162
+    ]
+   ]
   },
   {
    "id": "sk-124",
@@ -4360,7 +4648,17 @@
     "images/sk-p094-t1.png",
     "images/sk-p094-t2.png"
    ],
-   "imageCaption": "원본 PDF 표"
+   "imageCaption": "원본 PDF 표",
+   "imageSizes": [
+    [
+     2857,
+     1090
+    ],
+    [
+     2857,
+     890
+    ]
+   ]
   },
   {
    "id": "sk-125",
@@ -4395,7 +4693,13 @@
    "images": [
     "images/sk-p096-t1.png"
    ],
-   "imageCaption": "원본 PDF 표"
+   "imageCaption": "원본 PDF 표",
+   "imageSizes": [
+    [
+     2859,
+     1017
+    ]
+   ]
   },
   {
    "id": "sk-126",
@@ -4544,7 +4848,13 @@
    "images": [
     "images/sk-p101-t1.png"
    ],
-   "imageCaption": "원본 PDF 표"
+   "imageCaption": "원본 PDF 표",
+   "imageSizes": [
+    [
+     2859,
+     2098
+    ]
+   ]
   },
   {
    "id": "sk-131",
@@ -4591,7 +4901,13 @@
    "images": [
     "images/sk-p102-t1.png"
    ],
-   "imageCaption": "원본 PDF 표"
+   "imageCaption": "원본 PDF 표",
+   "imageSizes": [
+    [
+     2858,
+     1073
+    ]
+   ]
   },
   {
    "id": "sk-132",
@@ -4646,7 +4962,13 @@
    "images": [
     "images/sk-p103-t1.png"
    ],
-   "imageCaption": "원본 PDF 표"
+   "imageCaption": "원본 PDF 표",
+   "imageSizes": [
+    [
+     2858,
+     2097
+    ]
+   ]
   },
   {
    "id": "sk-133",
@@ -4676,7 +4998,13 @@
    "images": [
     "images/sk-p104-t1.png"
    ],
-   "imageCaption": "원본 PDF 표"
+   "imageCaption": "원본 PDF 표",
+   "imageSizes": [
+    [
+     2859,
+     1584
+    ]
+   ]
   },
   {
    "id": "sk-134",
@@ -4738,7 +5066,17 @@
     "images/sk-p105-t1.png",
     "images/sk-p106-t1.png"
    ],
-   "imageCaption": "원본 PDF 표"
+   "imageCaption": "원본 PDF 표",
+   "imageSizes": [
+    [
+     2859,
+     2023
+    ],
+    [
+     1835,
+     497
+    ]
+   ]
   },
   {
    "id": "sk-135",
@@ -4791,7 +5129,13 @@
    "images": [
     "images/sk-p107-t1.png"
    ],
-   "imageCaption": "원본 PDF 표"
+   "imageCaption": "원본 PDF 표",
+   "imageSizes": [
+    [
+     2858,
+     1578
+    ]
+   ]
   }
  ],
  "relatedQuestions": {

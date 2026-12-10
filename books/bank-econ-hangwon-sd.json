@@ -5,10 +5,10 @@
  "title": "한권 경제학 문제 (확인학습 443 + SD 기본서 고유 41 = 484문)",
  "fileName": "한권_경제학_시대에듀_스터디파이터_피클.pdf",
  "subjectId": "econ",
- "pageCount": 477,
+ "pageCount": 478,
  "formatVersion": 1,
  "createdAt": "2026-12-07T04:00:00.000Z",
- "updatedAt": "2026-12-09T12:45:00+09:00",
+ "updatedAt": "2026-12-10T21:40:00+09:00",
  "questionCount": 484,
  "withAnswer": 484,
  "withExplanation": 484,
@@ -284,7 +284,7 @@
    "number": "09",
    "section": "제1장 경제학의 기초 · 확인학습문제",
    "subtopic": "mic-ch01",
-   "stem": "저축의 역설(paradox of saving)에 관한 설명으로 옳은 것은?",
+   "stem": "[중복 문항 · 제2장 6번(271쪽)과 동일] 저축의 역설(paradox of saving)에 관한 설명으로 옳은 것은?",
    "passage": [],
    "choices": [
     "① 소득이 증가하면 저축이 감소한다는 가설이다.",
@@ -4886,7 +4886,17 @@
     "images/econ-hwq-q13-0.png",
     "images/econ-hwq-q13-1.png"
    ],
-   "imageCaption": "완전경쟁시장에서 독점시장으로의 전환(왼쪽 완전경쟁, 오른쪽 독점)"
+   "imageCaption": "완전경쟁시장에서 독점시장으로의 전환(왼쪽 완전경쟁, 오른쪽 독점)",
+   "imageSizes": [
+    [
+     635,
+     524
+    ],
+    [
+     635,
+     524
+    ]
+   ]
   },
   {
    "number": "14",
@@ -8696,7 +8706,7 @@
    "number": "06",
    "section": "제2장 균형국민소득의 결정 · 확인학습문제",
    "subtopic": "mac-ch02",
-   "stem": "저축의 역설(paradox of saving)에 관한 설명으로 옳은 것은?",
+   "stem": "[중복 문항 · 제1장 9번(18쪽)과 동일] 저축의 역설(paradox of saving)에 관한 설명으로 옳은 것은?",
    "passage": [],
    "choices": [
     "① 소득이 증가하면 저축이 감소한다는 가설이다.",
@@ -13704,7 +13714,13 @@
    "images": [
     "images/econ-hwq-q22-0.jpg"
    ],
-   "imageCaption": "A국의 인플레이션율과 실업률의 단기 상충관계(필립스곡선)"
+   "imageCaption": "A국의 인플레이션율과 실업률의 단기 상충관계(필립스곡선)",
+   "imageSizes": [
+    [
+     1164,
+     1122
+    ]
+   ]
   },
   {
    "number": "23",
@@ -17115,7 +17131,13 @@
    "images": [
     "images/econ-hwq-q33-0.jpg"
    ],
-   "imageCaption": "X재에 대한 수요곡선(P: 가격, Q: 수량)"
+   "imageCaption": "X재에 대한 수요곡선(P: 가격, Q: 수량)",
+   "imageSizes": [
+    [
+     1192,
+     403
+    ]
+   ]
   },
   {
    "number": "34",
@@ -18417,7 +18439,8 @@
  "diagnostics": [],
  "warnings": [
   "원본이 이미지 스캔(1170×2532, 약 140dpi)이라 육안 판독으로 옮겼습니다.",
-  "1부(미시)는 OCR·육안 보정, 2부(거시·국제)는 육안 판독으로 옮겼습니다."
+  "1부(미시)는 OCR·육안 보정, 2부(거시·국제)는 육안 판독으로 옮겼습니다.",
+  "쪽 번호는 한권 경제학 원본 인쇄 쪽번호를 그대로 씁니다(2부 국제 2장 20·21번이 478쪽). 책 쪽수는 그 끝인 478쪽입니다."
  ],
  "chars": 0,
  "readPages": 244,

@@ -1373,7 +1373,13 @@
    "images": [
     "images/econ-sdq-q32-0.jpg"
    ],
-   "imageCaption": "X재에 대한 수요곡선(P: 가격, Q: 수량)"
+   "imageCaption": "X재에 대한 수요곡선(P: 가격, Q: 수량)",
+   "imageSizes": [
+    [
+     1192,
+     403
+    ]
+   ]
   },
   {
    "number": "33",
@@ -4163,7 +4169,13 @@
    "images": [
     "images/econ-sdq-q12-0.png"
    ],
-   "imageCaption": "완전경쟁시장에서 독점시장으로의 전환(왼쪽 완전경쟁, 오른쪽 독점)"
+   "imageCaption": "완전경쟁시장에서 독점시장으로의 전환(왼쪽 완전경쟁, 오른쪽 독점)",
+   "imageSizes": [
+    [
+     1568,
+     569
+    ]
+   ]
   },
   {
    "number": "13",
@@ -11600,7 +11612,13 @@
    "images": [
     "images/econ-sdq-q21-0.jpg"
    ],
-   "imageCaption": "A국의 인플레이션율과 실업률의 단기 상충관계(필립스곡선)"
+   "imageCaption": "A국의 인플레이션율과 실업률의 단기 상충관계(필립스곡선)",
+   "imageSizes": [
+    [
+     1164,
+     1122
+    ]
+   ]
   },
   {
    "number": "22",

@@ -91,7 +91,17 @@
     "images/accp-intro-s01-0.png",
     "images/accp-intro-s01-1.png"
    ],
-   "imageCaption": "강의계획과 커리큘럼"
+   "imageCaption": "강의계획과 커리큘럼",
+   "imageSizes": [
+    [
+     1201,
+     780
+    ],
+    [
+     1201,
+     885
+    ]
+   ]
   },
   {
    "id": "accp-ch04-s01",
@@ -156,7 +166,21 @@
     "images/accp-ch04-s01-1.png",
     "images/accp-ch04-s01-2.png"
    ],
-   "imageCaption": "01 현금및현금성자산"
+   "imageCaption": "01 현금및현금성자산",
+   "imageSizes": [
+    [
+     1201,
+     780
+    ],
+    [
+     1201,
+     885
+    ],
+    [
+     1201,
+     514
+    ]
+   ]
   },
   {
    "id": "accp-ch04-s02",
@@ -207,7 +231,21 @@
     "images/accp-ch04-s02-1.png",
     "images/accp-ch04-s02-2.png"
    ],
-   "imageCaption": "02 은행계정조정표"
+   "imageCaption": "02 은행계정조정표",
+   "imageSizes": [
+    [
+     1201,
+     1151
+    ],
+    [
+     1201,
+     780
+    ],
+    [
+     1201,
+     885
+    ]
+   ]
   },
   {
    "id": "accp-ch05-s01",
@@ -229,7 +267,13 @@
    "images": [
     "images/accp-ch05-s01-0.png"
    ],
-   "imageCaption": "01 수취채권의 종류"
+   "imageCaption": "01 수취채권의 종류",
+   "imageSizes": [
+    [
+     1201,
+     216
+    ]
+   ]
   },
   {
    "id": "accp-ch05-s02",
@@ -283,7 +327,17 @@
     "images/accp-ch05-s02-0.png",
     "images/accp-ch05-s02-1.png"
    ],
-   "imageCaption": "02 매출채권의 인식과 측정"
+   "imageCaption": "02 매출채권의 인식과 측정",
+   "imageSizes": [
+    [
+     1201,
+     781
+    ],
+    [
+     1201,
+     669
+    ]
+   ]
   },
   {
    "id": "accp-ch05-s03",
@@ -329,7 +383,17 @@
     "images/accp-ch05-s03-0.png",
     "images/accp-ch05-s03-1.png"
    ],
-   "imageCaption": "03 매출채권의 평가 (대손회계)"
+   "imageCaption": "03 매출채권의 평가 (대손회계)",
+   "imageSizes": [
+    [
+     1201,
+     779
+    ],
+    [
+     1201,
+     886
+    ]
+   ]
   },
   {
    "id": "accp-ch05-s04",
@@ -400,7 +464,17 @@
     "images/accp-ch05-s04-0.png",
     "images/accp-ch05-s04-1.png"
    ],
-   "imageCaption": "04 어음할인"
+   "imageCaption": "04 어음할인",
+   "imageSizes": [
+    [
+     1201,
+     893
+    ],
+    [
+     1201,
+     772
+    ]
+   ]
   },
   {
    "id": "accp-ch08-s01",
@@ -470,7 +544,17 @@
     "images/accp-ch08-s01-0.png",
     "images/accp-ch08-s01-1.png"
    ],
-   "imageCaption": "01 재고자산의 의의"
+   "imageCaption": "01 재고자산의 의의",
+   "imageSizes": [
+    [
+     1201,
+     780
+    ],
+    [
+     1201,
+     885
+    ]
+   ]
   },
   {
    "id": "accp-ch08-s02",
@@ -526,7 +610,17 @@
     "images/accp-ch08-s02-0.png",
     "images/accp-ch08-s02-1.png"
    ],
-   "imageCaption": "02 재고자산의 취득원가 결정"
+   "imageCaption": "02 재고자산의 취득원가 결정",
+   "imageSizes": [
+    [
+     1201,
+     780
+    ],
+    [
+     1201,
+     885
+    ]
+   ]
   },
   {
    "id": "accp-ch08-s03",
@@ -587,7 +681,21 @@
     "images/accp-ch08-s03-1.png",
     "images/accp-ch08-s03-2.png"
    ],
-   "imageCaption": "03 기말재고자산의 포함 여부"
+   "imageCaption": "03 기말재고자산의 포함 여부",
+   "imageSizes": [
+    [
+     1201,
+     813
+    ],
+    [
+     1201,
+     852
+    ],
+    [
+     1201,
+     700
+    ]
+   ]
   },
   {
    "id": "accp-ch08-s04",
@@ -621,7 +729,13 @@
    "images": [
     "images/accp-ch08-s04-0.png"
    ],
-   "imageCaption": "04 재고자산의 수량 결정"
+   "imageCaption": "04 재고자산의 수량 결정",
+   "imageSizes": [
+    [
+     1201,
+     966
+    ]
+   ]
   },
   {
    "id": "accp-ch08-s05",
@@ -706,7 +820,25 @@
     "images/accp-ch08-s05-2.png",
     "images/accp-ch08-s05-3.png"
    ],
-   "imageCaption": "05 재고자산의 취득단가 결정 (원가흐름의 가정)"
+   "imageCaption": "05 재고자산의 취득단가 결정 (원가흐름의 가정)",
+   "imageSizes": [
+    [
+     1201,
+     780
+    ],
+    [
+     1201,
+     885
+    ],
+    [
+     1201,
+     780
+    ],
+    [
+     1201,
+     885
+    ]
+   ]
   },
   {
    "id": "accp-ch08-s06",
@@ -871,7 +1003,41 @@
     "images/accp-ch08-s06-6.png",
     "images/accp-ch08-s06-7.png"
    ],
-   "imageCaption": "06. 재고자산의 감모손실과 평가손실"
+   "imageCaption": "06. 재고자산의 감모손실과 평가손실",
+   "imageSizes": [
+    [
+     1201,
+     893
+    ],
+    [
+     1201,
+     772
+    ],
+    [
+     1201,
+     780
+    ],
+    [
+     1201,
+     885
+    ],
+    [
+     1201,
+     781
+    ],
+    [
+     1201,
+     884
+    ],
+    [
+     1201,
+     780
+    ],
+    [
+     1201,
+     885
+    ]
+   ]
   },
   {
    "id": "accp-ch08-s07",
@@ -1028,7 +1194,41 @@
     "images/accp-ch08-s07-6.png",
     "images/accp-ch08-s07-7.png"
    ],
-   "imageCaption": "07 재고자산의 추정"
+   "imageCaption": "07 재고자산의 추정",
+   "imageSizes": [
+    [
+     1201,
+     781
+    ],
+    [
+     1201,
+     884
+    ],
+    [
+     1201,
+     778
+    ],
+    [
+     1201,
+     887
+    ],
+    [
+     1201,
+     780
+    ],
+    [
+     1201,
+     885
+    ],
+    [
+     1201,
+     780
+    ],
+    [
+     1201,
+     885
+    ]
+   ]
   },
   {
    "id": "accp-ch09-s01",
@@ -1060,7 +1260,13 @@
    "images": [
     "images/accp-ch09-s01-0.png"
    ],
-   "imageCaption": "01 유형자산의 의의"
+   "imageCaption": "01 유형자산의 의의",
+   "imageSizes": [
+    [
+     1201,
+     625
+    ]
+   ]
   },
   {
    "id": "accp-ch09-s02",
@@ -1140,7 +1346,21 @@
     "images/accp-ch09-s02-1.png",
     "images/accp-ch09-s02-2.png"
    ],
-   "imageCaption": "02 유형자산의 인식과 측정"
+   "imageCaption": "02 유형자산의 인식과 측정",
+   "imageSizes": [
+    [
+     1201,
+     1041
+    ],
+    [
+     1201,
+     780
+    ],
+    [
+     1201,
+     885
+    ]
+   ]
   },
   {
    "id": "accp-ch09-s03",
@@ -1329,7 +1549,49 @@
     "images/accp-ch09-s03-8.png",
     "images/accp-ch09-s03-9.png"
    ],
-   "imageCaption": "03 유형자산의 취득원가"
+   "imageCaption": "03 유형자산의 취득원가",
+   "imageSizes": [
+    [
+     1201,
+     752
+    ],
+    [
+     1201,
+     913
+    ],
+    [
+     1201,
+     780
+    ],
+    [
+     1201,
+     885
+    ],
+    [
+     1201,
+     780
+    ],
+    [
+     1201,
+     885
+    ],
+    [
+     1201,
+     780
+    ],
+    [
+     1201,
+     885
+    ],
+    [
+     1201,
+     780
+    ],
+    [
+     1201,
+     885
+    ]
+   ]
   },
   {
    "id": "accp-ch09-s04",
@@ -1427,7 +1689,25 @@
     "images/accp-ch09-s04-2.png",
     "images/accp-ch09-s04-3.png"
    ],
-   "imageCaption": "04 감가상각"
+   "imageCaption": "04 감가상각",
+   "imageSizes": [
+    [
+     1201,
+     1004
+    ],
+    [
+     1201,
+     661
+    ],
+    [
+     1201,
+     780
+    ],
+    [
+     1201,
+     885
+    ]
+   ]
   },
   {
    "id": "accp-ch09-s05",
@@ -1478,7 +1758,17 @@
     "images/accp-ch09-s05-0.png",
     "images/accp-ch09-s05-1.png"
    ],
-   "imageCaption": "05 유형자산의 손상"
+   "imageCaption": "05 유형자산의 손상",
+   "imageSizes": [
+    [
+     1201,
+     780
+    ],
+    [
+     1201,
+     885
+    ]
+   ]
   },
   {
    "id": "accp-ch09-s06",
@@ -1646,7 +1936,33 @@
     "images/accp-ch09-s06-4.png",
     "images/accp-ch09-s06-5.png"
    ],
-   "imageCaption": "06 재평가모형"
+   "imageCaption": "06 재평가모형",
+   "imageSizes": [
+    [
+     1201,
+     780
+    ],
+    [
+     1201,
+     885
+    ],
+    [
+     1201,
+     856
+    ],
+    [
+     1201,
+     809
+    ],
+    [
+     1201,
+     780
+    ],
+    [
+     1201,
+     885
+    ]
+   ]
   },
   {
    "id": "accp-ch09-s07",
@@ -1816,7 +2132,41 @@
     "images/accp-ch09-s07-6.png",
     "images/accp-ch09-s07-7.png"
    ],
-   "imageCaption": "07 차입원가 자본화"
+   "imageCaption": "07 차입원가 자본화",
+   "imageSizes": [
+    [
+     1201,
+     780
+    ],
+    [
+     1201,
+     885
+    ],
+    [
+     1201,
+     780
+    ],
+    [
+     1201,
+     885
+    ],
+    [
+     1201,
+     780
+    ],
+    [
+     1201,
+     885
+    ],
+    [
+     1201,
+     780
+    ],
+    [
+     1201,
+     885
+    ]
+   ]
   },
   {
    "id": "accp-ch10-s01",
@@ -1885,7 +2235,21 @@
     "images/accp-ch10-s01-1.png",
     "images/accp-ch10-s01-2.png"
    ],
-   "imageCaption": "01 무형자산의 의의"
+   "imageCaption": "01 무형자산의 의의",
+   "imageSizes": [
+    [
+     1201,
+     694
+    ],
+    [
+     1201,
+     971
+    ],
+    [
+     1201,
+     1073
+    ]
+   ]
   },
   {
    "id": "accp-ch10-s02",
@@ -2029,7 +2393,37 @@
     "images/accp-ch10-s02-5.png",
     "images/accp-ch10-s02-6.png"
    ],
-   "imageCaption": "02 무형자산의 인식과 측정"
+   "imageCaption": "02 무형자산의 인식과 측정",
+   "imageSizes": [
+    [
+     1201,
+     593
+    ],
+    [
+     1201,
+     780
+    ],
+    [
+     1201,
+     885
+    ],
+    [
+     1201,
+     741
+    ],
+    [
+     1201,
+     924
+    ],
+    [
+     1201,
+     810
+    ],
+    [
+     1201,
+     855
+    ]
+   ]
   },
   {
    "id": "accp-ch10-s03",
@@ -2132,7 +2526,29 @@
     "images/accp-ch10-s03-3.png",
     "images/accp-ch10-s03-4.png"
    ],
-   "imageCaption": "03 무형자산의 상각, 손상, 재평가"
+   "imageCaption": "03 무형자산의 상각, 손상, 재평가",
+   "imageSizes": [
+    [
+     1201,
+     809
+    ],
+    [
+     1201,
+     856
+    ],
+    [
+     1201,
+     780
+    ],
+    [
+     1201,
+     885
+    ],
+    [
+     1201,
+     178
+    ]
+   ]
   },
   {
    "id": "accp-ch10-s04",
@@ -2192,7 +2608,21 @@
     "images/accp-ch10-s04-1.png",
     "images/accp-ch10-s04-2.png"
    ],
-   "imageCaption": "04 연구비와 개발비"
+   "imageCaption": "04 연구비와 개발비",
+   "imageSizes": [
+    [
+     1201,
+     781
+    ],
+    [
+     1201,
+     707
+    ],
+    [
+     1201,
+     327
+    ]
+   ]
   },
   {
    "id": "accp-ch10-s05",
@@ -2318,7 +2748,7 @@
    ],
    "page": 47,
    "pageEnd": 49,
-   "top": 216.0,
+   "top": 216,
    "source": "스터디파이터 재무회계1 필기노트 · 33강",
    "images": [
     "images/accp-ch10-s05-0.png",
@@ -2328,7 +2758,33 @@
     "images/accp-ch10-s05-4.png",
     "images/accp-ch10-s05-5.png"
    ],
-   "imageCaption": "05 영업권"
+   "imageCaption": "05 영업권",
+   "imageSizes": [
+    [
+     1201,
+     780
+    ],
+    [
+     1201,
+     559
+    ],
+    [
+     1201,
+     780
+    ],
+    [
+     1201,
+     885
+    ],
+    [
+     1201,
+     859
+    ],
+    [
+     1201,
+     806
+    ]
+   ]
   },
   {
    "id": "accp-ch10-s06",
@@ -2364,7 +2820,17 @@
     "images/accp-ch10-s06-0.png",
     "images/accp-ch10-s06-1.png"
    ],
-   "imageCaption": "06 (심화) 웹사이트 원가 공부 안하고 넘어가도 됨"
+   "imageCaption": "06 (심화) 웹사이트 원가 공부 안하고 넘어가도 됨",
+   "imageSizes": [
+    [
+     1201,
+     780
+    ],
+    [
+     1201,
+     885
+    ]
+   ]
   },
   {
    "id": "accp-ch11-s01",
@@ -2474,7 +2940,25 @@
     "images/accp-ch11-s01-2.png",
     "images/accp-ch11-s01-3.png"
    ],
-   "imageCaption": "01 충당부채, 우발부채 및 우발자산의 개념 및 인식"
+   "imageCaption": "01 충당부채, 우발부채 및 우발자산의 개념 및 인식",
+   "imageSizes": [
+    [
+     1201,
+     931
+    ],
+    [
+     1201,
+     734
+    ],
+    [
+     1201,
+     780
+    ],
+    [
+     1201,
+     885
+    ]
+   ]
   },
   {
    "id": "accp-ch11-s02",
@@ -2541,7 +3025,21 @@
     "images/accp-ch11-s02-1.png",
     "images/accp-ch11-s02-2.png"
    ],
-   "imageCaption": "02 충당부채의 측정"
+   "imageCaption": "02 충당부채의 측정",
+   "imageSizes": [
+    [
+     1201,
+     782
+    ],
+    [
+     1201,
+     883
+    ],
+    [
+     1201,
+     588
+    ]
+   ]
   },
   {
    "id": "accp-ch11-s03",
@@ -2588,7 +3086,13 @@
    "images": [
     "images/accp-ch11-s03-0.png"
    ],
-   "imageCaption": "03 인식과 측정기준의 적용"
+   "imageCaption": "03 인식과 측정기준의 적용",
+   "imageSizes": [
+    [
+     1201,
+     1077
+    ]
+   ]
   },
   {
    "id": "accp-ch11-s04",
@@ -2631,7 +3135,21 @@
     "images/accp-ch11-s04-1.png",
     "images/accp-ch11-s04-2.png"
    ],
-   "imageCaption": "04 충당부채 및 우발부채의 인식사례 결론만 기억하면 됨"
+   "imageCaption": "04 충당부채 및 우발부채의 인식사례 결론만 기억하면 됨",
+   "imageSizes": [
+    [
+     1201,
+     750
+    ],
+    [
+     1201,
+     915
+    ],
+    [
+     1201,
+     252
+    ]
+   ]
   },
   {
    "id": "accp-ch11-s05",
@@ -2692,7 +3210,17 @@
     "images/accp-ch11-s05-0.png",
     "images/accp-ch11-s05-1.png"
    ],
-   "imageCaption": "05 제품보증충당부채 예시문제 하나만 빠삭하게 통달하자"
+   "imageCaption": "05 제품보증충당부채 예시문제 하나만 빠삭하게 통달하자",
+   "imageSizes": [
+    [
+     1201,
+     781
+    ],
+    [
+     1201,
+     632
+    ]
+   ]
   },
   {
    "id": "accp-ch13-s01",
@@ -2774,7 +3302,25 @@
     "images/accp-ch13-s01-2.png",
     "images/accp-ch13-s01-3.png"
    ],
-   "imageCaption": "01 금융부채 일반"
+   "imageCaption": "01 금융부채 일반",
+   "imageSizes": [
+    [
+     1201,
+     782
+    ],
+    [
+     1201,
+     883
+    ],
+    [
+     1201,
+     739
+    ],
+    [
+     1201,
+     926
+    ]
+   ]
   },
   {
    "id": "accp-ch13-s02",
@@ -2840,7 +3386,17 @@
     "images/accp-ch13-s02-0.png",
     "images/accp-ch13-s02-1.png"
    ],
-   "imageCaption": "02 사채의 가격결정"
+   "imageCaption": "02 사채의 가격결정",
+   "imageSizes": [
+    [
+     1201,
+     780
+    ],
+    [
+     1201,
+     885
+    ]
+   ]
   },
   {
    "id": "accp-ch13-s04",
@@ -2931,7 +3487,7 @@
    ],
    "page": 60,
    "pageEnd": 62,
-   "top": 82.0,
+   "top": 82,
    "source": "스터디파이터 재무회계1 필기노트 · 38강",
    "images": [
     "images/accp-ch13-s04-0.png",
@@ -2941,7 +3497,33 @@
     "images/accp-ch13-s04-4.png",
     "images/accp-ch13-s04-5.png"
    ],
-   "imageCaption": "04 특수한 경우의 사채"
+   "imageCaption": "04 특수한 경우의 사채",
+   "imageSizes": [
+    [
+     1201,
+     857
+    ],
+    [
+     1201,
+     808
+    ],
+    [
+     1201,
+     739
+    ],
+    [
+     1201,
+     926
+    ],
+    [
+     1201,
+     667
+    ],
+    [
+     1201,
+     998
+    ]
+   ]
   },
   {
    "id": "accp-ch15-s01",
@@ -3114,7 +3696,41 @@
     "images/accp-ch15-s01-6.png",
     "images/accp-ch15-s01-7.png"
    ],
-   "imageCaption": "01 자본의 의의"
+   "imageCaption": "01 자본의 의의",
+   "imageSizes": [
+    [
+     1201,
+     859
+    ],
+    [
+     1201,
+     806
+    ],
+    [
+     1201,
+     778
+    ],
+    [
+     1201,
+     887
+    ],
+    [
+     1201,
+     780
+    ],
+    [
+     1201,
+     885
+    ],
+    [
+     1201,
+     780
+    ],
+    [
+     1201,
+     885
+    ]
+   ]
   },
   {
    "id": "accp-ch15-s02",
@@ -3391,7 +4007,69 @@
     "images/accp-ch15-s02-13.png",
     "images/accp-ch15-s02-14.png"
    ],
-   "imageCaption": "02 자본거래 ㅈㅏ본 = 자본금"
+   "imageCaption": "02 자본거래 ㅈㅏ본 = 자본금",
+   "imageSizes": [
+    [
+     1201,
+     780
+    ],
+    [
+     1201,
+     885
+    ],
+    [
+     1201,
+     733
+    ],
+    [
+     1201,
+     932
+    ],
+    [
+     1201,
+     593
+    ],
+    [
+     1201,
+     1072
+    ],
+    [
+     1201,
+     780
+    ],
+    [
+     1201,
+     885
+    ],
+    [
+     1201,
+     780
+    ],
+    [
+     1201,
+     885
+    ],
+    [
+     1201,
+     620
+    ],
+    [
+     1201,
+     1045
+    ],
+    [
+     1201,
+     729
+    ],
+    [
+     1201,
+     936
+    ],
+    [
+     1201,
+     252
+    ]
+   ]
   },
   {
    "id": "accp-ch15-s03",
@@ -3496,7 +4174,29 @@
     "images/accp-ch15-s03-3.png",
     "images/accp-ch15-s03-4.png"
    ],
-   "imageCaption": "03 손익거래 자본거래 이외의 모든 거래"
+   "imageCaption": "03 손익거래 자본거래 이외의 모든 거래",
+   "imageSizes": [
+    [
+     1201,
+     675
+    ],
+    [
+     1201,
+     739
+    ],
+    [
+     1201,
+     642
+    ],
+    [
+     1201,
+     1023
+    ],
+    [
+     1201,
+     364
+    ]
+   ]
   },
   {
    "id": "accp-ch15-s04",
@@ -3532,7 +4232,17 @@
     "images/accp-ch15-s04-0.png",
     "images/accp-ch15-s04-1.png"
    ],
-   "imageCaption": "04 자본의 증감분석"
+   "imageCaption": "04 자본의 증감분석",
+   "imageSizes": [
+    [
+     1201,
+     780
+    ],
+    [
+     1201,
+     522
+    ]
+   ]
   },
   {
    "id": "accp-ch14-s01",
@@ -3782,7 +4492,57 @@
     "images/accp-ch14-s01-10.png",
     "images/accp-ch14-s01-11.png"
    ],
-   "imageCaption": "01 금융상품 및 금융자산"
+   "imageCaption": "01 금융상품 및 금융자산",
+   "imageSizes": [
+    [
+     1201,
+     820
+    ],
+    [
+     1201,
+     845
+    ],
+    [
+     1201,
+     776
+    ],
+    [
+     1201,
+     889
+    ],
+    [
+     1201,
+     782
+    ],
+    [
+     1201,
+     883
+    ],
+    [
+     1201,
+     780
+    ],
+    [
+     1201,
+     885
+    ],
+    [
+     1201,
+     739
+    ],
+    [
+     1201,
+     926
+    ],
+    [
+     1201,
+     776
+    ],
+    [
+     1201,
+     889
+    ]
+   ]
   },
   {
    "id": "accp-ch14-s02",
@@ -3926,7 +4686,33 @@
     "images/accp-ch14-s02-4.png",
     "images/accp-ch14-s02-5.png"
    ],
-   "imageCaption": "02 지분상품"
+   "imageCaption": "02 지분상품",
+   "imageSizes": [
+    [
+     1201,
+     781
+    ],
+    [
+     1201,
+     884
+    ],
+    [
+     1201,
+     780
+    ],
+    [
+     1201,
+     885
+    ],
+    [
+     1201,
+     781
+    ],
+    [
+     1201,
+     884
+    ]
+   ]
   },
   {
    "id": "accp-ch14-s03",
@@ -4223,7 +5009,73 @@
     "images/accp-ch14-s03-14.png",
     "images/accp-ch14-s03-15.png"
    ],
-   "imageCaption": "03 채무상품"
+   "imageCaption": "03 채무상품",
+   "imageSizes": [
+    [
+     1201,
+     780
+    ],
+    [
+     1201,
+     885
+    ],
+    [
+     1201,
+     835
+    ],
+    [
+     1201,
+     830
+    ],
+    [
+     1201,
+     780
+    ],
+    [
+     1201,
+     885
+    ],
+    [
+     1201,
+     883
+    ],
+    [
+     1201,
+     782
+    ],
+    [
+     1201,
+     852
+    ],
+    [
+     1201,
+     813
+    ],
+    [
+     1201,
+     796
+    ],
+    [
+     1201,
+     869
+    ],
+    [
+     1201,
+     741
+    ],
+    [
+     1201,
+     924
+    ],
+    [
+     1201,
+     779
+    ],
+    [
+     1201,
+     886
+    ]
+   ]
   },
   {
    "id": "accp-ch14-s04",
@@ -4334,7 +5186,33 @@
     "images/accp-ch14-s04-4.png",
     "images/accp-ch14-s04-5.png"
    ],
-   "imageCaption": "04 금융자산의 재분류 (이어달리기)"
+   "imageCaption": "04 금융자산의 재분류 (이어달리기)",
+   "imageSizes": [
+    [
+     1201,
+     695
+    ],
+    [
+     1201,
+     970
+    ],
+    [
+     1201,
+     782
+    ],
+    [
+     1201,
+     883
+    ],
+    [
+     1201,
+     785
+    ],
+    [
+     1201,
+     880
+    ]
+   ]
   },
   {
    "id": "accp-ch21-s01",
@@ -4393,7 +5271,17 @@
     "images/accp-ch21-s01-0.png",
     "images/accp-ch21-s01-1.png"
    ],
-   "imageCaption": "01 투자부동산의 의의"
+   "imageCaption": "01 투자부동산의 의의",
+   "imageSizes": [
+    [
+     1201,
+     780
+    ],
+    [
+     1201,
+     885
+    ]
+   ]
   },
   {
    "id": "accp-ch21-s02",
@@ -4413,7 +5301,13 @@
    "images": [
     "images/accp-ch21-s02-0.png"
    ],
-   "imageCaption": "02 투자부동산의 최초 인식 및 측정"
+   "imageCaption": "02 투자부동산의 최초 인식 및 측정",
+   "imageSizes": [
+    [
+     1201,
+     216
+    ]
+   ]
   },
   {
    "id": "accp-ch21-s03",
@@ -4463,7 +5357,17 @@
     "images/accp-ch21-s03-0.png",
     "images/accp-ch21-s03-1.png"
    ],
-   "imageCaption": "03 투자부동산의 최초 인식 후의 측정"
+   "imageCaption": "03 투자부동산의 최초 인식 후의 측정",
+   "imageSizes": [
+    [
+     1201,
+     782
+    ],
+    [
+     1201,
+     668
+    ]
+   ]
   },
   {
    "id": "accp-ch21-s04",
@@ -4523,7 +5427,17 @@
     "images/accp-ch21-s04-0.png",
     "images/accp-ch21-s04-1.png"
    ],
-   "imageCaption": "04 사용목적 변경에 따른 계정대체"
+   "imageCaption": "04 사용목적 변경에 따른 계정대체",
+   "imageSizes": [
+    [
+     1201,
+     703
+    ],
+    [
+     1201,
+     962
+    ]
+   ]
   }
  ]
 }

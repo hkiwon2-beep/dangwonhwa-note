@@ -734,7 +734,13 @@
    "images": [
     "images/rec-p006-0.png"
    ],
-   "imageCaption": "부동산학원론 계산문제집 p.6 · 원본 그림"
+   "imageCaption": "부동산학원론 계산문제집 p.6 · 원본 그림",
+   "imageSizes": [
+    [
+     717,
+     450
+    ]
+   ]
   },
   {
    "number": "09",
@@ -5535,7 +5541,13 @@
    "images": [
     "images/rec-p041-0.png"
    ],
-   "imageCaption": "부동산학원론 계산문제집 p.41 · 원본 그림"
+   "imageCaption": "부동산학원론 계산문제집 p.41 · 원본 그림",
+   "imageSizes": [
+    [
+     1090,
+     734
+    ]
+   ]
   },
   {
    "number": "01",

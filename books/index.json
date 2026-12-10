@@ -9,7 +9,7 @@
   "appVersion": "1.6.42"
  },
  "bookCount": 61,
- "totalBytes": 56624429,
+ "totalBytes": 56652227,
  "books": [
   {
    "id": "std-minbeop-past-merged",
@@ -135,7 +135,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-07T03:40:00.000Z",
    "updatedAt": "2026-12-08T18:20:00+09:00",
-   "sizeBytes": 739893,
+   "sizeBytes": 740065,
    "pairedBookId": "theory-econ-basic-sd",
    "hidden": true,
    "hiddenReason": "한권 경제학 문제로 통합 — 학습 기록은 mig-2026-12-09-econ-sd-to-hangwon 으로 이전",
@@ -153,7 +153,7 @@
    "theoryBlockCount": 252,
    "createdAt": "2026-12-07T03:40:00.000Z",
    "updatedAt": "2026-12-09T12:45:00+09:00",
-   "sizeBytes": 643585,
+   "sizeBytes": 649090,
    "pairedBookId": "bank-econ-hangwon-sd"
   },
   {
@@ -168,7 +168,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-05T00:00:00.000Z",
    "updatedAt": "2026-12-10T10:13:02+09:00",
-   "sizeBytes": 5643044
+   "sizeBytes": 5642803
   },
   {
    "id": "final-realestate-sf15",
@@ -202,7 +202,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-05T21:40:00.000Z",
    "updatedAt": "2026-12-10T09:53:04+09:00",
-   "sizeBytes": 1203629,
+   "sizeBytes": 1203622,
    "finalBook": true,
    "finalOrder": 1,
    "pairedBookId": "theory-final-acc-2026-1-24",
@@ -235,7 +235,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-05T21:30:00.000Z",
    "updatedAt": "2026-12-10T09:53:04+09:00",
-   "sizeBytes": 673718,
+   "sizeBytes": 673582,
    "finalBook": true,
    "finalOrder": 2,
    "pairedBookId": "theory-final-acc1-obj",
@@ -300,7 +300,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-05T21:45:00",
    "updatedAt": "2026-12-09T16:50:00+09:00",
-   "sizeBytes": 138823,
+   "sizeBytes": 139146,
    "finalBook": true,
    "finalOrder": 5
   },
@@ -315,8 +315,8 @@
    "withExplanation": 2348,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-05T00:00:00.000Z",
-   "updatedAt": "2026-12-10T00:00:00+09:00",
-   "sizeBytes": 3166881,
+   "updatedAt": "2026-12-10T11:40:00.000Z",
+   "sizeBytes": 3171486,
    "finalBook": true,
    "finalOrder": 6
   },
@@ -339,14 +339,14 @@
    "title": "[파이널북] 원가관리회계 단원별 통합 문제집 [합본: 스피기준 원가회계 객관식 단원별 228문 · 원가회계 기본서(26.03.09) 객관식 연습 185문]",
    "fileName": "원가관리회계_단원별통합_2026_피클.pdf",
    "subjectId": "accounting",
-   "pageCount": 256,
+   "pageCount": 631,
    "questionCount": 413,
    "withAnswer": 413,
    "withExplanation": 413,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-06T09:30:00.000Z",
    "updatedAt": "2026-12-10T09:53:04+09:00",
-   "sizeBytes": 883370,
+   "sizeBytes": 883572,
    "finalBook": true,
    "finalOrder": 7
   },
@@ -377,7 +377,7 @@
    "theoryBlockCount": 99,
    "createdAt": "2026-12-06T00:10:56Z",
    "updatedAt": "2026-12-09T18:55:00+09:00",
-   "sizeBytes": 230003,
+   "sizeBytes": 233144,
    "pairedBookId": "std-1796488000001"
   },
   {
@@ -392,7 +392,7 @@
    "theoryBlockCount": 335,
    "createdAt": "2026-12-08T07:30:00.000Z",
    "updatedAt": "2026-12-09T18:55:00+09:00",
-   "sizeBytes": 903748,
+   "sizeBytes": 904973,
    "pairedBookId": "bank-law2-basic-sf"
   },
   {
@@ -407,7 +407,7 @@
    "theoryBlockCount": 230,
    "createdAt": "2026-12-08T07:30:00.000Z",
    "updatedAt": "2026-12-09T18:55:00+09:00",
-   "sizeBytes": 403612
+   "sizeBytes": 405933
   },
   {
    "id": "theory-law-gosangcheol-core",
@@ -421,7 +421,7 @@
    "theoryBlockCount": 168,
    "createdAt": "2026-12-08T07:30:00.000Z",
    "updatedAt": "2026-12-09T18:55:00+09:00",
-   "sizeBytes": 504102
+   "sizeBytes": 505099
   },
   {
    "id": "theory-law-eduwill-core",
@@ -435,7 +435,7 @@
    "theoryBlockCount": 360,
    "createdAt": "2026-12-08T07:30:00.000Z",
    "updatedAt": "2026-12-09T18:55:00+09:00",
-   "sizeBytes": 939571
+   "sizeBytes": 941700
   },
   {
    "id": "std-accounting-sf-8y-2018-2025",
@@ -465,7 +465,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-06T06:40:00.000Z",
    "updatedAt": "2026-12-10T11:45:00+09:00",
-   "sizeBytes": 2499772,
+   "sizeBytes": 2500338,
    "pairedBookId": "theory-realestate-1421-merged"
   },
   {
@@ -496,7 +496,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-06T10:00:00.000Z",
    "updatedAt": "2026-12-10T14:00:00+09:00",
-   "sizeBytes": 652391,
+   "sizeBytes": 652295,
    "pairedBookId": "theory-acc-basic-sd"
   },
   {
@@ -511,7 +511,7 @@
    "theoryBlockCount": 294,
    "createdAt": "2026-12-06T10:00:00.000Z",
    "updatedAt": "2026-12-10T09:13:28+09:00",
-   "sizeBytes": 434322,
+   "sizeBytes": 425608,
    "pairedBookId": "bank-acc-basic-sd"
   },
   {
@@ -526,7 +526,7 @@
    "theoryBlockCount": 885,
    "createdAt": "2026-12-07T01:40:00.000Z",
    "updatedAt": "2026-12-09T18:55:00+09:00",
-   "sizeBytes": 922784,
+   "sizeBytes": 923629,
    "pairedBookId": "bank-minbeop-hangwon-sd"
   },
   {
@@ -534,14 +534,14 @@
    "title": "한권 민법 문제 (확인학습 226 + 핵심체크 OX 479)",
    "fileName": "한권_민법_시대에듀_스터디파이터_피클.pdf",
    "subjectId": "civil",
-   "pageCount": 390,
+   "pageCount": 459,
    "questionCount": 705,
    "withAnswer": 705,
    "withExplanation": 474,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-07T01:40:00.000Z",
    "updatedAt": "2026-12-07T09:30:00.000Z",
-   "sizeBytes": 838957,
+   "sizeBytes": 839037,
    "pairedBookId": "theory-minbeop-hangwon-sd",
    "hidden": true,
    "hiddenReason": "통합본으로 은퇴 — 확인학습 226문과 핵심체크 OX 479지문을 통합본에 넣었습니다(OX는 부록 단원).",
@@ -560,7 +560,7 @@
    "theoryBlockCount": 298,
    "createdAt": "2026-12-07T01:40:00.000Z",
    "updatedAt": "2026-12-07T01:40:00.000Z",
-   "sizeBytes": 749461,
+   "sizeBytes": 752226,
    "pairedBookId": "bank-realestate-hangwon-sd",
    "shelf": "theory"
   },
@@ -591,7 +591,7 @@
    "theoryBlockCount": 3020,
    "createdAt": "2026-12-07T04:30:00.000Z",
    "updatedAt": "2026-12-10T00:00:00+09:00",
-   "sizeBytes": 1340411,
+   "sizeBytes": 1348208,
    "pairedBookId": "bank-econ-hangwon-sd"
   },
   {
@@ -599,14 +599,14 @@
    "title": "한권 경제학 문제 (확인학습 443 + SD 기본서 고유 41 = 484문)",
    "fileName": "한권_경제학_시대에듀_스터디파이터_피클.pdf",
    "subjectId": "econ",
-   "pageCount": 477,
+   "pageCount": 478,
    "questionCount": 484,
    "withAnswer": 484,
    "withExplanation": 484,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-07T04:30:00.000Z",
-   "updatedAt": "2026-12-09T12:45:00+09:00",
-   "sizeBytes": 969961,
+   "updatedAt": "2026-12-10T21:40:00+09:00",
+   "sizeBytes": 970427,
    "pairedBookId": "theory-econ-basic-sd"
   },
   {
@@ -621,7 +621,7 @@
    "theoryBlockCount": 73,
    "createdAt": "2026-12-06T13:00:00.000Z",
    "updatedAt": "2026-12-06T13:00:00.000Z",
-   "sizeBytes": 475117,
+   "sizeBytes": 475091,
    "pairedBookId": "bank-acc-hangwon-sd"
   },
   {
@@ -651,7 +651,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-06T23:45:00.000Z",
    "updatedAt": "2026-12-10T09:53:04+09:00",
-   "sizeBytes": 611948
+   "sizeBytes": 612018
   },
   {
    "id": "theory-law-hangwon-sd",
@@ -665,7 +665,7 @@
    "theoryBlockCount": 414,
    "createdAt": "2026-12-07T01:55:00.000Z",
    "updatedAt": "2026-12-09T18:55:00+09:00",
-   "sizeBytes": 779089,
+   "sizeBytes": 781162,
    "pairedBookId": "bank-law-hangwon-sd"
   },
   {
@@ -695,7 +695,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-08T06:10:00+09:00",
    "updatedAt": "2026-12-10T10:13:02+09:00",
-   "sizeBytes": 2360975
+   "sizeBytes": 2360954
   },
   {
    "id": "calc-realestate-eduwill",
@@ -709,7 +709,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-08T07:00:00+09:00",
    "updatedAt": "2026-12-08T07:00:00+09:00",
-   "sizeBytes": 252216
+   "sizeBytes": 252328
   },
   {
    "id": "year-realestate-2018-2025",
@@ -723,7 +723,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-08T07:00:00+09:00",
    "updatedAt": "2026-12-08T07:00:00+09:00",
-   "sizeBytes": 451578
+   "sizeBytes": 451633
   },
   {
    "id": "year-econ-2018-2026",
@@ -736,8 +736,8 @@
    "withExplanation": 304,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-08T07:00:00+09:00",
-   "updatedAt": "2026-12-09T16:50:00+09:00",
-   "sizeBytes": 444892
+   "updatedAt": "2026-12-10T11:40:00.000Z",
+   "sizeBytes": 445135
   },
   {
    "id": "ox-econ-yoon-workbook",
@@ -765,8 +765,8 @@
    "withExplanation": 0,
    "theoryBlockCount": 128,
    "createdAt": "2026-12-08T07:00:00+09:00",
-   "updatedAt": "2026-12-09T16:30:00+09:00",
-   "sizeBytes": 241201,
+   "updatedAt": "2026-12-10T11:40:00.000Z",
+   "sizeBytes": 242079,
    "pairedBookId": "ox-econ-yoon-workbook"
   },
   {
@@ -813,7 +813,7 @@
    "theoryBlockCount": 413,
    "createdAt": "2026-12-09T12:30:00+09:00",
    "updatedAt": "2026-12-10T11:20:00+09:00",
-   "sizeBytes": 351799,
+   "sizeBytes": 352223,
    "pairedBookId": "std-minbeop-summary-ox-sf"
   },
   {
@@ -877,7 +877,7 @@
    "theoryBlockCount": 292,
    "createdAt": "2026-12-09T03:30:00.000Z",
    "updatedAt": "2026-12-09T03:30:00.000Z",
-   "sizeBytes": 646241,
+   "sizeBytes": 647824,
    "shelf": "theory"
   },
   {
@@ -892,7 +892,7 @@
    "theoryBlockCount": 121,
    "createdAt": "2026-12-09T03:30:00.000Z",
    "updatedAt": "2026-12-09T03:30:00.000Z",
-   "sizeBytes": 203307,
+   "sizeBytes": 205136,
    "shelf": "theory"
   },
   {
@@ -923,7 +923,7 @@
    "theoryBlockCount": 347,
    "createdAt": "2026-12-09T12:30:00+09:00",
    "updatedAt": "2026-12-10T09:13:28+09:00",
-   "sizeBytes": 1157583
+   "sizeBytes": 1137790
   },
   {
    "id": "theory-acc-fin1-pilgi-sf",
@@ -937,7 +937,7 @@
    "theoryBlockCount": 47,
    "createdAt": "2026-12-09T17:50:00+09:00",
    "updatedAt": "2026-12-09T17:50:00+09:00",
-   "sizeBytes": 207378,
+   "sizeBytes": 215275,
    "shelf": "theory"
   },
   {
@@ -952,7 +952,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-09T17:30:00+09:00",
    "updatedAt": "2026-12-10T09:53:04+09:00",
-   "sizeBytes": 244550
+   "sizeBytes": 244607
   },
   {
    "id": "std-econ-mock-2024",
@@ -965,22 +965,22 @@
    "withExplanation": 40,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-09T18:00:00+09:00",
-   "updatedAt": "2026-12-09T16:50:00+09:00",
-   "sizeBytes": 47039
+   "updatedAt": "2026-12-10T11:40:00.000Z",
+   "sizeBytes": 47134
   },
   {
    "id": "std-econ-gichul-2016",
    "title": "경제학원론 기출 2016년 제27회 — 40문 (피클)",
    "fileName": "경제학 기출 통합(시대에듀_1차 기출).pdf",
    "subjectId": "econ",
-   "pageCount": 13,
+   "pageCount": 228,
    "questionCount": 40,
    "withAnswer": 40,
    "withExplanation": 40,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-09T19:00:00+09:00",
    "updatedAt": "2026-12-09T19:00:00+09:00",
-   "sizeBytes": 57365
+   "sizeBytes": 57562
   },
   {
    "id": "theory-realestate-simhwa-26",
@@ -994,7 +994,7 @@
    "theoryBlockCount": 67,
    "createdAt": "2026-12-09T19:30:00+09:00",
    "updatedAt": "2026-12-09T19:30:00+09:00",
-   "sizeBytes": 143492,
+   "sizeBytes": 143830,
    "shelf": "theory",
    "pairedBookId": "std-realestate-simhwa-26-q"
   },
@@ -1039,7 +1039,7 @@
    "theoryBlockCount": 104,
    "createdAt": "2026-12-09T21:55:00.000Z",
    "updatedAt": "2026-12-09T23:30:00.000Z",
-   "sizeBytes": 405765
+   "sizeBytes": 409902
   },
   {
    "id": "theory-law-sikkokte",
@@ -1053,7 +1053,7 @@
    "theoryBlockCount": 103,
    "createdAt": "2026-12-09T21:55:00.000Z",
    "updatedAt": "2026-12-09T23:30:00.000Z",
-   "sizeBytes": 318983
+   "sizeBytes": 322148
   },
   {
    "id": "theory-law-chegyedo",
@@ -1067,7 +1067,7 @@
    "theoryBlockCount": 20,
    "createdAt": "2026-12-09T21:55:00.000Z",
    "updatedAt": "2026-12-09T23:30:00.000Z",
-   "sizeBytes": 141896
+   "sizeBytes": 142436
   },
   {
    "id": "theory-realestate-park-therapy",

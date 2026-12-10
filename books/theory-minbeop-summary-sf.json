@@ -175,7 +175,7 @@
    ],
    "page": 8,
    "pageEnd": 8,
-   "top": 489.0,
+   "top": 489,
    "id": "sfmb-c01-s04-03"
   },
   {
@@ -242,7 +242,7 @@
    ],
    "page": 10,
    "pageEnd": 10,
-   "top": 298.0,
+   "top": 298,
    "id": "sfmb-c01-s05-02"
   },
   {
@@ -517,7 +517,7 @@
    ],
    "page": 15,
    "pageEnd": 16,
-   "top": 366.0,
+   "top": 366,
    "id": "sfmb-c02-s01-02"
   },
   {
@@ -699,7 +699,7 @@
    ],
    "page": 20,
    "pageEnd": 20,
-   "top": 343.0,
+   "top": 343,
    "id": "sfmb-c02-s04-08"
   },
   {
@@ -712,7 +712,7 @@
    ],
    "page": 20,
    "pageEnd": 21,
-   "top": 621.0,
+   "top": 621,
    "id": "sfmb-c02-s04-09"
   },
   {
@@ -770,7 +770,7 @@
    ],
    "page": 22,
    "pageEnd": 22,
-   "top": 104.0,
+   "top": 104,
    "id": "sfmb-c02-s05"
   },
   {
@@ -838,7 +838,7 @@
    ],
    "page": 24,
    "pageEnd": 24,
-   "top": 104.0,
+   "top": 104,
    "id": "sfmb-c02-s07"
   },
   {
@@ -868,7 +868,7 @@
    ],
    "page": 25,
    "pageEnd": 25,
-   "top": 104.0,
+   "top": 104,
    "id": "sfmb-c02-s08"
   },
   {
@@ -915,7 +915,13 @@
    "top": 65.1,
    "id": "sfmb-c02-s08-04",
    "image": "images/sfmb-c02-s08-04.png",
-   "imageCaption": "실종선고 절차와 효과 — 원본 26쪽"
+   "imageCaption": "실종선고 절차와 효과 — 원본 26쪽",
+   "imageSizes": [
+    [
+     1867,
+     764
+    ]
+   ]
   },
   {
    "unit": "sfmb-c02",
@@ -1298,7 +1304,7 @@
    ],
    "page": 36,
    "pageEnd": 37,
-   "top": 301.0,
+   "top": 301,
    "id": "sfmb-c03-s05"
   },
   {
@@ -1311,7 +1317,7 @@
    ],
    "page": 37,
    "pageEnd": 37,
-   "top": 266.0,
+   "top": 266,
    "id": "sfmb-c03-s06"
   },
   {
@@ -1914,7 +1920,7 @@
    ],
    "page": 49,
    "pageEnd": 49,
-   "top": 122.0,
+   "top": 122,
    "id": "sfmb-c04-case-08"
   },
   {
@@ -2043,7 +2049,13 @@
    "top": 342.9,
    "id": "sfmb-c05-s02-02",
    "image": "images/sfmb-c05-s02-02.png",
-   "imageCaption": "원시적 불능의 효과 — 원본 53쪽"
+   "imageCaption": "원시적 불능의 효과 — 원본 53쪽",
+   "imageSizes": [
+    [
+     1867,
+     696
+    ]
+   ]
   },
   {
    "unit": "sfmb-c05",
@@ -2092,7 +2104,13 @@
    "top": 497.6,
    "id": "sfmb-c05-s02-05",
    "image": "images/sfmb-c05-s02-05.png",
-   "imageCaption": "부동산 이중매매의 법률관계 — 원본 55쪽"
+   "imageCaption": "부동산 이중매매의 법률관계 — 원본 55쪽",
+   "imageSizes": [
+    [
+     1867,
+     1709
+    ]
+   ]
   },
   {
    "unit": "sfmb-c05",
@@ -2117,7 +2135,7 @@
    ],
    "page": 56,
    "pageEnd": 56,
-   "top": 441.0,
+   "top": 441,
    "id": "sfmb-c05-case"
   },
   {
@@ -2130,7 +2148,7 @@
    ],
    "page": 56,
    "pageEnd": 56,
-   "top": 509.0,
+   "top": 509,
    "id": "sfmb-c05-case-02"
   },
   {
@@ -2143,7 +2161,7 @@
    ],
    "page": 56,
    "pageEnd": 56,
-   "top": 577.0,
+   "top": 577,
    "id": "sfmb-c05-case-03"
   },
   {
@@ -2156,7 +2174,7 @@
    ],
    "page": 56,
    "pageEnd": 56,
-   "top": 628.0,
+   "top": 628,
    "id": "sfmb-c05-case-04"
   },
   {
@@ -2471,7 +2489,13 @@
    "top": 427.6,
    "id": "sfmb-c05-s03-02",
    "image": "images/sfmb-c05-s03-02.png",
-   "imageCaption": "통정허위표시와 제3자 — 원본 63쪽"
+   "imageCaption": "통정허위표시와 제3자 — 원본 63쪽",
+   "imageSizes": [
+    [
+     1867,
+     1164
+    ]
+   ]
   },
   {
    "unit": "sfmb-c05",
@@ -3213,7 +3237,13 @@
    "top": 104.3,
    "id": "sfmb-c05-s05",
    "image": "images/sfmb-c05-s05.png",
-   "imageCaption": "유동적 무효 — 원본 86쪽"
+   "imageCaption": "유동적 무효 — 원본 86쪽",
+   "imageSizes": [
+    [
+     1867,
+     1042
+    ]
+   ]
   },
   {
    "unit": "sfmb-c05",
@@ -3368,7 +3398,7 @@
    ],
    "page": 92,
    "pageEnd": 92,
-   "top": 64.0,
+   "top": 64,
    "id": "sfmb-c05-case-81"
   },
   {
@@ -3381,7 +3411,7 @@
    ],
    "page": 92,
    "pageEnd": 92,
-   "top": 132.0,
+   "top": 132,
    "id": "sfmb-c05-case-82"
   },
   {
@@ -3394,7 +3424,7 @@
    ],
    "page": 92,
    "pageEnd": 92,
-   "top": 183.0,
+   "top": 183,
    "id": "sfmb-c05-case-83"
   },
   {
@@ -3407,7 +3437,7 @@
    ],
    "page": 92,
    "pageEnd": 92,
-   "top": 217.0,
+   "top": 217,
    "id": "sfmb-c05-case-84"
   },
   {
@@ -3420,7 +3450,7 @@
    ],
    "page": 92,
    "pageEnd": 92,
-   "top": 268.0,
+   "top": 268,
    "id": "sfmb-c05-case-85"
   },
   {
@@ -3433,7 +3463,7 @@
    ],
    "page": 92,
    "pageEnd": 92,
-   "top": 336.0,
+   "top": 336,
    "id": "sfmb-c05-case-86"
   },
   {
@@ -3478,7 +3508,7 @@
    ],
    "page": 95,
    "pageEnd": 95,
-   "top": 409.0,
+   "top": 409,
    "id": "sfmb-c06-s02"
   },
   {
@@ -4107,7 +4137,7 @@
    ],
    "page": 105,
    "pageEnd": 105,
-   "top": 59.0,
+   "top": 59,
    "id": "sfmb-c06-case-40"
   },
   {
@@ -4151,7 +4181,13 @@
    "top": 544.7,
    "id": "sfmb-c07-s02",
    "image": "images/sfmb-c07-s02.png",
-   "imageCaption": "물권적 청구권 — 원본 111쪽"
+   "imageCaption": "물권적 청구권 — 원본 111쪽",
+   "imageSizes": [
+    [
+     1867,
+     1071
+    ]
+   ]
   },
   {
    "unit": "sfmb-c07",
@@ -4452,7 +4488,7 @@
    ],
    "page": 122,
    "pageEnd": 122,
-   "top": 93.0,
+   "top": 93,
    "id": "sfmb-c08-case"
   },
   {
@@ -4465,7 +4501,7 @@
    ],
    "page": 122,
    "pageEnd": 122,
-   "top": 144.0,
+   "top": 144,
    "id": "sfmb-c08-case-02"
   },
   {
@@ -4478,7 +4514,7 @@
    ],
    "page": 122,
    "pageEnd": 122,
-   "top": 195.0,
+   "top": 195,
    "id": "sfmb-c08-case-03"
   },
   {
@@ -4491,7 +4527,7 @@
    ],
    "page": 122,
    "pageEnd": 122,
-   "top": 263.0,
+   "top": 263,
    "id": "sfmb-c08-case-04"
   },
   {
@@ -4504,7 +4540,7 @@
    ],
    "page": 122,
    "pageEnd": 122,
-   "top": 365.0,
+   "top": 365,
    "id": "sfmb-c08-case-05"
   },
   {
@@ -4517,7 +4553,7 @@
    ],
    "page": 122,
    "pageEnd": 122,
-   "top": 416.0,
+   "top": 416,
    "id": "sfmb-c08-case-06"
   },
   {
@@ -4530,7 +4566,7 @@
    ],
    "page": 122,
    "pageEnd": 122,
-   "top": 467.0,
+   "top": 467,
    "id": "sfmb-c08-case-07"
   },
   {
@@ -4588,7 +4624,13 @@
    "top": 99.9,
    "id": "sfmb-c09-s02",
    "image": "images/sfmb-c09-s02.png",
-   "imageCaption": "시효취득자와 제3자와의 관계 — 원본 128쪽"
+   "imageCaption": "시효취득자와 제3자와의 관계 — 원본 128쪽",
+   "imageSizes": [
+    [
+     1867,
+     1751
+    ]
+   ]
   },
   {
    "unit": "sfmb-c09",
@@ -4623,7 +4665,7 @@
    ],
    "page": 131,
    "pageEnd": 131,
-   "top": 93.0,
+   "top": 93,
    "id": "sfmb-c09-case"
   },
   {
@@ -4636,7 +4678,7 @@
    ],
    "page": 131,
    "pageEnd": 131,
-   "top": 144.0,
+   "top": 144,
    "id": "sfmb-c09-case-02"
   },
   {
@@ -4649,7 +4691,7 @@
    ],
    "page": 131,
    "pageEnd": 131,
-   "top": 195.0,
+   "top": 195,
    "id": "sfmb-c09-case-03"
   },
   {
@@ -4662,7 +4704,7 @@
    ],
    "page": 131,
    "pageEnd": 131,
-   "top": 246.0,
+   "top": 246,
    "id": "sfmb-c09-case-04"
   },
   {
@@ -4675,7 +4717,7 @@
    ],
    "page": 131,
    "pageEnd": 131,
-   "top": 314.0,
+   "top": 314,
    "id": "sfmb-c09-case-05"
   },
   {
@@ -4688,7 +4730,7 @@
    ],
    "page": 131,
    "pageEnd": 131,
-   "top": 365.0,
+   "top": 365,
    "id": "sfmb-c09-case-06"
   },
   {
@@ -4701,7 +4743,7 @@
    ],
    "page": 131,
    "pageEnd": 131,
-   "top": 416.0,
+   "top": 416,
    "id": "sfmb-c09-case-07"
   },
   {
@@ -4714,7 +4756,7 @@
    ],
    "page": 131,
    "pageEnd": 131,
-   "top": 467.0,
+   "top": 467,
    "id": "sfmb-c09-case-08"
   },
   {
@@ -4727,7 +4769,7 @@
    ],
    "page": 131,
    "pageEnd": 131,
-   "top": 552.0,
+   "top": 552,
    "id": "sfmb-c09-case-09"
   },
   {
@@ -4740,7 +4782,7 @@
    ],
    "page": 131,
    "pageEnd": 131,
-   "top": 603.0,
+   "top": 603,
    "id": "sfmb-c09-case-10"
   },
   {
@@ -4753,7 +4795,7 @@
    ],
    "page": 132,
    "pageEnd": 132,
-   "top": 57.0,
+   "top": 57,
    "id": "sfmb-c09-case-11"
   },
   {
@@ -4766,7 +4808,7 @@
    ],
    "page": 132,
    "pageEnd": 132,
-   "top": 125.0,
+   "top": 125,
    "id": "sfmb-c09-case-12"
   },
   {
@@ -4779,7 +4821,7 @@
    ],
    "page": 132,
    "pageEnd": 132,
-   "top": 295.0,
+   "top": 295,
    "id": "sfmb-c09-case-13"
   },
   {
@@ -4792,7 +4834,7 @@
    ],
    "page": 132,
    "pageEnd": 132,
-   "top": 414.0,
+   "top": 414,
    "id": "sfmb-c09-case-14"
   },
   {
@@ -4805,7 +4847,7 @@
    ],
    "page": 132,
    "pageEnd": 132,
-   "top": 482.0,
+   "top": 482,
    "id": "sfmb-c09-case-15"
   },
   {
@@ -4818,7 +4860,7 @@
    ],
    "page": 132,
    "pageEnd": 132,
-   "top": 533.0,
+   "top": 533,
    "id": "sfmb-c09-case-16"
   },
   {
@@ -4831,7 +4873,7 @@
    ],
    "page": 132,
    "pageEnd": 132,
-   "top": 584.0,
+   "top": 584,
    "id": "sfmb-c09-case-17"
   },
   {
@@ -4844,7 +4886,7 @@
    ],
    "page": 132,
    "pageEnd": 132,
-   "top": 635.0,
+   "top": 635,
    "id": "sfmb-c09-case-18"
   },
   {
@@ -5430,7 +5472,13 @@
    "top": 359.3,
    "id": "sfmb-c11-s03",
    "image": "images/sfmb-c11-s03.png",
-   "imageCaption": "우선적 효력(저당권과 용익관계) — 원본 153쪽"
+   "imageCaption": "우선적 효력(저당권과 용익관계) — 원본 153쪽",
+   "imageSizes": [
+    [
+     1867,
+     1092
+    ]
+   ]
   },
   {
    "unit": "sfmb-c11",
@@ -5445,7 +5493,13 @@
    "top": 425.9,
    "id": "sfmb-c11-s04",
    "image": "images/sfmb-c11-s04.png",
-   "imageCaption": "동시배당 — 원본 155쪽"
+   "imageCaption": "동시배당 — 원본 155쪽",
+   "imageSizes": [
+    [
+     1867,
+     1155
+    ]
+   ]
   },
   {
    "unit": "sfmb-c11",

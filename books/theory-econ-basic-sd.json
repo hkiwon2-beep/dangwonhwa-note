@@ -47,7 +47,13 @@
     "images/econ-sdfig-p004-0.png"
    ],
    "imageCaption": "CHAPTER 01 경제학의 기초",
-   "image": "images/econ-sdfig-p004-0.png"
+   "image": "images/econ-sdfig-p004-0.png",
+   "imageSizes": [
+    [
+     1350,
+     449
+    ]
+   ]
   },
   {
    "id": "mic-ch01-s02",
@@ -151,7 +157,13 @@
     "images/econ-sdfig-p005-0.png"
    ],
    "imageCaption": "3. 재화의 종류",
-   "image": "images/econ-sdfig-p005-0.png"
+   "image": "images/econ-sdfig-p005-0.png",
+   "imageSizes": [
+    [
+     1350,
+     877
+    ]
+   ]
   },
   {
    "id": "mic-ch01-s04",
@@ -368,7 +380,13 @@
     "images/econ-sdfig-p009-0.png"
    ],
    "imageCaption": "1. 생산가능곡선의 의의",
-   "image": "images/econ-sdfig-p009-0.png"
+   "image": "images/econ-sdfig-p009-0.png",
+   "imageSizes": [
+    [
+     1350,
+     546
+    ]
+   ]
   },
   {
    "id": "mic-ch01-s12",
@@ -532,7 +550,13 @@
     "images/econ-sdth2-mic-ch02-s03-0.jpg"
    ],
    "image": "images/econ-sdth2-mic-ch02-s03-0.jpg",
-   "imageCaption": "수요함수 D=f(P)의 그래프 — 우하향하는 수요곡선"
+   "imageCaption": "수요함수 D=f(P)의 그래프 — 우하향하는 수요곡선",
+   "imageSizes": [
+    [
+     850,
+     322
+    ]
+   ]
   },
   {
    "id": "mic-ch02-s04",
@@ -579,7 +603,13 @@
     "images/econ-sdfig-p017-0.png"
    ],
    "imageCaption": "3. 수요의 변화와 수요량의 변화",
-   "image": "images/econ-sdfig-p017-0.png"
+   "image": "images/econ-sdfig-p017-0.png",
+   "imageSizes": [
+    [
+     1350,
+     595
+    ]
+   ]
   },
   {
    "id": "mic-ch02-s05",
@@ -713,7 +743,21 @@
     "images/econ-sdfig-p019-2.png"
    ],
    "imageCaption": "5. 수요의 소득탄력성과 교차탄력성",
-   "image": "images/econ-sdfig-p019-0.png"
+   "image": "images/econ-sdfig-p019-0.png",
+   "imageSizes": [
+    [
+     1350,
+     557
+    ],
+    [
+     1350,
+     606
+    ],
+    [
+     1350,
+     552
+    ]
+   ]
   },
   {
    "id": "mic-ch02-s07",
@@ -822,7 +866,17 @@
     "images/econ-sdfig-p021-1.png"
    ],
    "image": "images/econ-sdfig-p021-0.png",
-   "imageCaption": "3. 공급의 변화와 공급량의 변화"
+   "imageCaption": "3. 공급의 변화와 공급량의 변화",
+   "imageSizes": [
+    [
+     1350,
+     551
+    ],
+    [
+     1252,
+     1191
+    ]
+   ]
   },
   {
    "id": "mic-ch02-s10",
@@ -982,7 +1036,21 @@
     "images/econ-sdfig-p023-2.png"
    ],
    "image": "images/econ-sdfig-p023-0.png",
-   "imageCaption": "1. 균형가격의 결정과 변동"
+   "imageCaption": "1. 균형가격의 결정과 변동",
+   "imageSizes": [
+    [
+     1350,
+     661
+    ],
+    [
+     876,
+     436
+    ],
+    [
+     876,
+     436
+    ]
+   ]
   },
   {
    "id": "mic-ch02-s12",
@@ -1036,7 +1104,13 @@
    "image": "images/econ-sdth-mic-ch02-s12-0.jpg",
    "imageCaption": "(1) 소비자잉여의 뜻 가 34회. 33회. 30회. ",
    "part": "미시경제학",
-   "partKey": "mic"
+   "partKey": "mic",
+   "imageSizes": [
+    [
+     811,
+     589
+    ]
+   ]
   },
   {
    "id": "mic-ch02-s13",
@@ -1116,7 +1190,17 @@
     "images/econ-sdfig-p025-1.png"
    ],
    "image": "images/econ-sdfig-p025-0.png",
-   "imageCaption": "1. 가격 및 임금의 통제(가격정책)"
+   "imageCaption": "1. 가격 및 임금의 통제(가격정책)",
+   "imageSizes": [
+    [
+     876,
+     464
+    ],
+    [
+     876,
+     721
+    ]
+   ]
   },
   {
    "id": "mic-ch02-s14",
@@ -1171,7 +1255,17 @@
     "images/econ-sdfig-p026-1.png"
    ],
    "image": "images/econ-sdfig-p026-0.png",
-   "imageCaption": "2. 조세부담의 귀착"
+   "imageCaption": "2. 조세부담의 귀착",
+   "imageSizes": [
+    [
+     876,
+     721
+    ],
+    [
+     876,
+     721
+    ]
+   ]
   },
   {
    "id": "mic-ch03-s01",
@@ -1202,7 +1296,13 @@
     "images/econ-sdfig-p043-0.png"
    ],
    "imageCaption": "CHAPTER 03 소비자선택이론",
-   "image": "images/econ-sdfig-p043-0.png"
+   "image": "images/econ-sdfig-p043-0.png",
+   "imageSizes": [
+    [
+     1350,
+     524
+    ]
+   ]
   },
   {
    "id": "mic-ch03-s02",
@@ -1282,7 +1382,13 @@
     "images/econ-sdfig-p044-0.png"
    ],
    "imageCaption": "2. 총효용과 한계효용",
-   "image": "images/econ-sdfig-p044-0.png"
+   "image": "images/econ-sdfig-p044-0.png",
+   "imageSizes": [
+    [
+     780,
+     1191
+    ]
+   ]
   },
   {
    "id": "mic-ch03-s04",
@@ -1348,7 +1454,13 @@
     "images/econ-sdfig-p045-0.png"
    ],
    "imageCaption": "4. 가치의 역설(스미스의 역설)",
-   "image": "images/econ-sdfig-p045-0.png"
+   "image": "images/econ-sdfig-p045-0.png",
+   "imageSizes": [
+    [
+     1350,
+     1183
+    ]
+   ]
   },
   {
    "id": "mic-ch03-s06",
@@ -1516,7 +1628,17 @@
     "images/econ-sdfig-p048-1.png"
    ],
    "imageCaption": "2. 무차별곡선의 개념과 특성 기술 34회 · 32회",
-   "image": "images/econ-sdfig-p048-0.png"
+   "image": "images/econ-sdfig-p048-0.png",
+   "imageSizes": [
+    [
+     1350,
+     1078
+    ],
+    [
+     1350,
+     534
+    ]
+   ]
   },
   {
    "id": "mic-ch03-s09",
@@ -1571,7 +1693,17 @@
     "images/econ-sdfig-p049-0.png"
    ],
    "image": "images/econ-sdth2-mic-ch03-s09-0.jpg",
-   "imageCaption": "가격선(예산선) — 우하향하는 직선 · 가격선의 이동(소득의 증감)"
+   "imageCaption": "가격선(예산선) — 우하향하는 직선 · 가격선의 이동(소득의 증감)",
+   "imageSizes": [
+    [
+     851,
+     345
+    ],
+    [
+     1350,
+     545
+    ]
+   ]
   },
   {
    "id": "mic-ch03-s10",
@@ -1746,7 +1878,17 @@
     "images/econ-sdfig-p050-1.png"
    ],
    "imageCaption": "4. 소비자 균형점: 합리적 소비",
-   "image": "images/econ-sdfig-p050-0.png"
+   "image": "images/econ-sdfig-p050-0.png",
+   "imageSizes": [
+    [
+     1350,
+     599
+    ],
+    [
+     1350,
+     547
+    ]
+   ]
   },
   {
    "id": "mic-ch03-s11",
@@ -1767,7 +1909,17 @@
     "images/econ-sdfig-p053-2.png"
    ],
    "imageCaption": "제3절",
-   "image": "images/econ-sdfig-p053-1.png"
+   "image": "images/econ-sdfig-p053-1.png",
+   "imageSizes": [
+    [
+     1350,
+     551
+    ],
+    [
+     1350,
+     567
+    ]
+   ]
   },
   {
    "id": "mic-ch03-s12",
@@ -1803,7 +1955,13 @@
    "image": "images/econ-sdth-mic-ch03-s12-0.jpg",
    "imageCaption": "(1) 의의",
    "part": "미시경제학",
-   "partKey": "mic"
+   "partKey": "mic",
+   "imageSizes": [
+    [
+     811,
+     634
+    ]
+   ]
   },
   {
    "id": "mic-ch03-s13",
@@ -2271,7 +2429,17 @@
     "images/econ-sdfig-p076-1.png"
    ],
    "imageCaption": "2. 장기 생산함수",
-   "image": "images/econ-sdfig-p076-0.png"
+   "image": "images/econ-sdfig-p076-0.png",
+   "imageSizes": [
+    [
+     725,
+     1121
+    ],
+    [
+     876,
+     828
+    ]
+   ]
   },
   {
    "id": "mic-ch04-s13",
@@ -2349,7 +2517,13 @@
    "image": "images/econ-sdth-mic-ch04-s14-0.jpg",
    "imageCaption": "(1) 등량곡선의 의미",
    "part": "미시경제학",
-   "partKey": "mic"
+   "partKey": "mic",
+   "imageSizes": [
+    [
+     811,
+     592
+    ]
+   ]
   },
   {
    "id": "mic-ch04-s15",
@@ -2384,7 +2558,17 @@
     "images/econ-sdfig-p077-1.png"
    ],
    "imageCaption": "3. 등비용선",
-   "image": "images/econ-sdfig-p077-0.png"
+   "image": "images/econ-sdfig-p077-0.png",
+   "imageSizes": [
+    [
+     876,
+     826
+    ],
+    [
+     876,
+     826
+    ]
+   ]
   },
   {
    "id": "mic-ch04-s16",
@@ -2425,7 +2609,13 @@
     "images/econ-sdfig-p078-1.png"
    ],
    "imageCaption": "4. 생산자 균형의 결정",
-   "image": "images/econ-sdfig-p078-1.png"
+   "image": "images/econ-sdfig-p078-1.png",
+   "imageSizes": [
+    [
+     876,
+     873
+    ]
+   ]
   },
   {
    "id": "mic-ch04-s17",
@@ -2482,7 +2672,13 @@
    "image": "images/econ-sdth-mic-ch04-s17-0.jpg",
    "imageCaption": "(1) 확장경로",
    "part": "미시경제학",
-   "partKey": "mic"
+   "partKey": "mic",
+   "imageSizes": [
+    [
+     811,
+     570
+    ]
+   ]
   },
   {
    "id": "mic-ch04-s18",
@@ -2519,7 +2715,13 @@
     "images/econ-sdfig-p080-0.png"
    ],
    "imageCaption": "6. 기술진보와 생산자 균형점의 이동",
-   "image": "images/econ-sdfig-p080-0.png"
+   "image": "images/econ-sdfig-p080-0.png",
+   "imageSizes": [
+    [
+     1350,
+     605
+    ]
+   ]
   },
   {
    "id": "mic-ch04-s19",
@@ -2664,7 +2866,13 @@
     "images/econ-sdfig-p082-0.png"
    ],
    "imageCaption": "1. 장기비용함수의 의미가 31회 30회 29회 28회",
-   "image": "images/econ-sdfig-p082-0.png"
+   "image": "images/econ-sdfig-p082-0.png",
+   "imageSizes": [
+    [
+     1350,
+     552
+    ]
+   ]
   },
   {
    "id": "mic-ch04-s22",
@@ -2701,7 +2909,21 @@
     "images/econ-sdfig-p083-2.png"
    ],
    "imageCaption": "2. 장기평균비용 곡선의 형태",
-   "image": "images/econ-sdfig-p083-0.png"
+   "image": "images/econ-sdfig-p083-0.png",
+   "imageSizes": [
+    [
+     1350,
+     551
+    ],
+    [
+     1350,
+     577
+    ],
+    [
+     1350,
+     551
+    ]
+   ]
   },
   {
    "id": "mic-ch05-s01",
@@ -2729,7 +2951,13 @@
     "images/econ-sdfig-p099-0.png"
    ],
    "imageCaption": "CHAPTER 05 완전경쟁시장",
-   "image": "images/econ-sdfig-p099-0.png"
+   "image": "images/econ-sdfig-p099-0.png",
+   "imageSizes": [
+    [
+     1350,
+     546
+    ]
+   ]
   },
   {
    "id": "mic-ch05-s02",
@@ -2828,7 +3056,13 @@
     "images/econ-sdth2-mic-ch05-s03-0.jpg"
    ],
    "image": "images/econ-sdth2-mic-ch05-s03-0.jpg",
-   "imageCaption": "손익분기점과 조업중단점"
+   "imageCaption": "손익분기점과 조업중단점",
+   "imageSizes": [
+    [
+     850,
+     320
+    ]
+   ]
   },
   {
    "id": "mic-ch05-s04",
@@ -2862,7 +3096,17 @@
     "images/econ-sdfig-p101-2.png"
    ],
    "imageCaption": "3. 완전경쟁 시장의 장기균형 가 34회 • 29회 . 28회-26회",
-   "image": "images/econ-sdfig-p101-1.png"
+   "image": "images/econ-sdfig-p101-1.png",
+   "imageSizes": [
+    [
+     1350,
+     608
+    ],
+    [
+     801,
+     1121
+    ]
+   ]
   },
   {
    "id": "mic-ch06-s01",
@@ -2994,7 +3238,13 @@
     "images/econ-sdth2-mic-ch06-s04-0.jpg"
    ],
    "image": "images/econ-sdth2-mic-ch06-s04-0.jpg",
-   "imageCaption": "독점기업의 수요곡선과 한계수입곡선"
+   "imageCaption": "독점기업의 수요곡선과 한계수입곡선",
+   "imageSizes": [
+    [
+     494,
+     741
+    ]
+   ]
   },
   {
    "id": "mic-ch06-s05",
@@ -3040,7 +3290,13 @@
    "image": "images/econ-sdth-mic-ch06-s05-0.jpg",
    "imageCaption": "(1) 단기균형 가 34회 33회 • 28회",
    "part": "미시경제학",
-   "partKey": "mic"
+   "partKey": "mic",
+   "imageSizes": [
+    [
+     451,
+     668
+    ]
+   ]
   },
   {
    "id": "mic-ch06-s06",
@@ -3260,7 +3516,13 @@
     "images/econ-sdth2-mic-ch07-s03-0.jpg"
    ],
    "image": "images/econ-sdth2-mic-ch07-s03-0.jpg",
-   "imageCaption": "독점적 경쟁기업의 손실(빗금 부분)"
+   "imageCaption": "독점적 경쟁기업의 손실(빗금 부분)",
+   "imageSizes": [
+    [
+     851,
+     297
+    ]
+   ]
   },
   {
    "id": "mic-ch07-s04",
@@ -3291,7 +3553,17 @@
     "images/econ-sdfig-p128-0.png"
    ],
    "image": "images/econ-sdth2-mic-ch07-s04-0.jpg",
-   "imageCaption": "자원의 효율적 배분과 최적 생산능력(LAC 최저점) · 단기 균형(손실)"
+   "imageCaption": "자원의 효율적 배분과 최적 생산능력(LAC 최저점) · 단기 균형(손실)",
+   "imageSizes": [
+    [
+     851,
+     296
+    ],
+    [
+     1350,
+     514
+    ]
+   ]
   },
   {
    "id": "mic-ch07-s05",
@@ -3435,7 +3707,13 @@
     "images/econ-sdfig-p130-0.png"
    ],
    "imageCaption": "4. 과점시장 이론: 이윤 극대화를 목표로 하는 경우",
-   "image": "images/econ-sdfig-p130-0.png"
+   "image": "images/econ-sdfig-p130-0.png",
+   "imageSizes": [
+    [
+     1350,
+     611
+    ]
+   ]
   },
   {
    "id": "mic-ch07-s09",
@@ -3574,7 +3852,13 @@
     "images/econ-sdfig-p143-0.png"
    ],
    "imageCaption": "CHAPTER 08 소득분배",
-   "image": "images/econ-sdfig-p143-0.png"
+   "image": "images/econ-sdfig-p143-0.png",
+   "imageSizes": [
+    [
+     1350,
+     577
+    ]
+   ]
   },
   {
    "id": "mic-ch08-s02",
@@ -3743,7 +4027,13 @@
     "images/econ-sdfig-p145-0.png"
    ],
    "imageCaption": "2. 생산요소에 대한 수요: 가변요소가 하나인 경우 단기 요소수요곡선",
-   "image": "images/econ-sdfig-p145-0.png"
+   "image": "images/econ-sdfig-p145-0.png",
+   "imageSizes": [
+    [
+     1350,
+     552
+    ]
+   ]
   },
   {
    "id": "mic-ch08-s06",
@@ -3778,7 +4068,13 @@
     "images/econ-sdth2-mic-ch08-s06-0.jpg"
    ],
    "image": "images/econ-sdth2-mic-ch08-s06-0.jpg",
-   "imageCaption": "생산요소에 대한 수요곡선 — 가변요소가 하나인 경우(D_L=MRP_L)"
+   "imageCaption": "생산요소에 대한 수요곡선 — 가변요소가 하나인 경우(D_L=MRP_L)",
+   "imageSizes": [
+    [
+     851,
+     323
+    ]
+   ]
   },
   {
    "id": "mic-ch08-s07",
@@ -3801,7 +4097,13 @@
     "images/econ-sdfig-p146-0.png"
    ],
    "imageCaption": "4. 생산요소에 대한 시장수요와 공급",
-   "image": "images/econ-sdfig-p146-0.png"
+   "image": "images/econ-sdfig-p146-0.png",
+   "imageSizes": [
+    [
+     1350,
+     599
+    ]
+   ]
   },
   {
    "id": "mic-ch08-s08",
@@ -4025,7 +4327,17 @@
     "images/econ-sdfig-p153-1.png"
    ],
    "imageCaption": "3. 신고전학파의 임금결정이론",
-   "image": "images/econ-sdfig-p153-0.png"
+   "image": "images/econ-sdfig-p153-0.png",
+   "imageSizes": [
+    [
+     1350,
+     548
+    ],
+    [
+     1350,
+     511
+    ]
+   ]
   },
   {
    "id": "mic-ch09-s05",
@@ -4052,7 +4364,13 @@
     "images/econ-sdfig-p154-0.png"
    ],
    "imageCaption": "4. 임금격차와 그 원인",
-   "image": "images/econ-sdfig-p154-0.png"
+   "image": "images/econ-sdfig-p154-0.png",
+   "imageSizes": [
+    [
+     1350,
+     546
+    ]
+   ]
   },
   {
    "id": "mic-ch09-s06",
@@ -4148,7 +4466,17 @@
     "images/econ-sdfig-p155-1.png"
    ],
    "imageCaption": "3. 이자율 결정이론",
-   "image": "images/econ-sdfig-p155-0.png"
+   "image": "images/econ-sdfig-p155-0.png",
+   "imageSizes": [
+    [
+     1350,
+     546
+    ],
+    [
+     1350,
+     548
+    ]
+   ]
   },
   {
    "id": "mic-ch09-s09",
@@ -4263,7 +4591,17 @@
     "images/econ-sdfig-p157-1.png"
    ],
    "imageCaption": "3. 전용수입과 렌트 기술 34회 · 30회 26회",
-   "image": "images/econ-sdfig-p157-0.png"
+   "image": "images/econ-sdfig-p157-0.png",
+   "imageSizes": [
+    [
+     1350,
+     549
+    ],
+    [
+     1350,
+     551
+    ]
+   ]
   },
   {
    "id": "mic-ch10-s01",
@@ -4417,7 +4755,13 @@
     "images/econ-sdfig-p169-0.png"
    ],
    "imageCaption": "1. 일반경쟁균형의 파레토 최적성 정리가 성립하기 위한 조건",
-   "image": "images/econ-sdfig-p169-0.png"
+   "image": "images/econ-sdfig-p169-0.png",
+   "imageSizes": [
+    [
+     1350,
+     571
+    ]
+   ]
   },
   {
    "id": "mic-ch10-s06",
@@ -4456,7 +4800,13 @@
     "images/econ-sdfig-p170-0.png"
    ],
    "imageCaption": "2. 교환에서의 파레토 최적성",
-   "image": "images/econ-sdfig-p170-0.png"
+   "image": "images/econ-sdfig-p170-0.png",
+   "imageSizes": [
+    [
+     1190,
+     1191
+    ]
+   ]
   },
   {
    "id": "mic-ch10-s07",
@@ -4544,7 +4894,13 @@
    "image": "images/econ-sdth-mic-ch10-s08-0.jpg",
    "imageCaption": "(1) 의의",
    "part": "미시경제학",
-   "partKey": "mic"
+   "partKey": "mic",
+   "imageSizes": [
+    [
+     811,
+     665
+    ]
+   ]
   },
   {
    "id": "mic-ch10-s09",
@@ -4597,7 +4953,13 @@
     "images/econ-sdfig-p172-0.png"
    ],
    "imageCaption": "5. 경쟁시장에서의 파레토 최적성 기타 34회 · 33회 • 27회",
-   "image": "images/econ-sdfig-p172-0.png"
+   "image": "images/econ-sdfig-p172-0.png",
+   "imageSizes": [
+    [
+     1312,
+     1192
+    ]
+   ]
   },
   {
    "id": "mic-ch10-s10",
@@ -4822,7 +5184,17 @@
     "images/econ-sdfig-p174-1.png"
    ],
    "imageCaption": "2. 시장의 실패 원인",
-   "image": "images/econ-sdfig-p174-0.png"
+   "image": "images/econ-sdfig-p174-0.png",
+   "imageSizes": [
+    [
+     1350,
+     555
+    ],
+    [
+     1350,
+     558
+    ]
+   ]
   },
   {
    "id": "mic-ch10-s13",
@@ -5125,7 +5497,13 @@
     "images/econ-sdfig-p195-0.png"
    ],
    "imageCaption": "3. 케인즈의 거시경제학",
-   "image": "images/econ-sdfig-p195-0.png"
+   "image": "images/econ-sdfig-p195-0.png",
+   "imageSizes": [
+    [
+     1350,
+     552
+    ]
+   ]
   },
   {
    "id": "mac-ch01-s06",
@@ -5455,7 +5833,13 @@
     "images/econ-sdfig-p207-0.png"
    ],
    "imageCaption": "CHAPTER 02 균형국민소득의 결정",
-   "image": "images/econ-sdfig-p207-0.png"
+   "image": "images/econ-sdfig-p207-0.png",
+   "imageSizes": [
+    [
+     1350,
+     839
+    ]
+   ]
   },
   {
    "id": "mac-ch02-s02",
@@ -5511,7 +5895,13 @@
    "image": "images/econ-sdth-mac-ch02-s02-0.jpg",
    "imageCaption": "(1) 국민소득의 순환모형",
    "part": "거시경제학",
-   "partKey": "mac"
+   "partKey": "mac",
+   "imageSizes": [
+    [
+     811,
+     696
+    ]
+   ]
   },
   {
    "id": "mac-ch02-s03",
@@ -5578,7 +5968,13 @@
     "images/econ-sdth2-mac-ch02-s04-0.jpg"
    ],
    "image": "images/econ-sdth2-mac-ch02-s04-0.jpg",
-   "imageCaption": "고전학파의 국민소득결정 — Y=f(L, K)"
+   "imageCaption": "고전학파의 국민소득결정 — Y=f(L, K)",
+   "imageSizes": [
+    [
+     746,
+     719
+    ]
+   ]
   },
   {
    "id": "mac-ch02-s05",
@@ -5646,7 +6042,13 @@
     "images/econ-sdth2-mac-ch02-s06-0.jpg"
    ],
    "image": "images/econ-sdth2-mac-ch02-s06-0.jpg",
-   "imageCaption": "소비함수와 저축함수"
+   "imageCaption": "소비함수와 저축함수",
+   "imageSizes": [
+    [
+     851,
+     412
+    ]
+   ]
   },
   {
    "id": "mac-ch02-s07",
@@ -5725,7 +6127,13 @@
    "image": "images/econ-sdth-mac-ch02-s08-0.jpg",
    "imageCaption": "(1) 균형국민소득의 조건",
    "part": "거시경제학",
-   "partKey": "mac"
+   "partKey": "mac",
+   "imageSizes": [
+    [
+     567,
+     667
+    ]
+   ]
   },
   {
    "id": "mac-ch02-s09",
@@ -5763,7 +6171,13 @@
     "images/econ-sdfig-p212-0.png"
    ],
    "imageCaption": "4. 균형국민소득의 변화와 승수효과",
-   "image": "images/econ-sdfig-p212-0.png"
+   "image": "images/econ-sdfig-p212-0.png",
+   "imageSizes": [
+    [
+     1094,
+     1192
+    ]
+   ]
   },
   {
    "id": "mac-ch02-s10",
@@ -5849,7 +6263,13 @@
    "image": "images/econ-sdth-mac-ch02-s10-0.jpg",
    "imageCaption": "(1) 확장모형의 의의",
    "part": "거시경제학",
-   "partKey": "mac"
+   "partKey": "mac",
+   "imageSizes": [
+    [
+     627,
+     668
+    ]
+   ]
   },
   {
    "id": "mac-ch02-s11",
@@ -5888,7 +6308,13 @@
    "image": "images/econ-sdth-mac-ch02-s11-0.jpg",
    "imageCaption": "(1) 균형국민소득(Ye)",
    "part": "거시경제학",
-   "partKey": "mac"
+   "partKey": "mac",
+   "imageSizes": [
+    [
+     811,
+     525
+    ]
+   ]
   },
   {
    "id": "mac-ch02-s12",
@@ -5916,7 +6342,13 @@
    "image": "images/econ-sdth-mac-ch02-s12-0.jpg",
    "imageCaption": "(1) 절약의 역설의 의미",
    "part": "거시경제학",
-   "partKey": "mac"
+   "partKey": "mac",
+   "imageSizes": [
+    [
+     811,
+     637
+    ]
+   ]
   },
   {
    "id": "mac-ch03-s01",
@@ -6131,7 +6563,13 @@
     "images/econ-sdfig-p225-0.png"
    ],
    "imageCaption": "1. 투자의 개념과 성격",
-   "image": "images/econ-sdfig-p225-0.png"
+   "image": "images/econ-sdfig-p225-0.png",
+   "imageSizes": [
+    [
+     1222,
+     1191
+    ]
+   ]
   },
   {
    "id": "mac-ch03-s07",
@@ -6217,7 +6655,13 @@
     "images/econ-sdfig-p227-0.png"
    ],
    "imageCaption": "3. 기대수익에 의한 투자결정이론",
-   "image": "images/econ-sdfig-p227-0.png"
+   "image": "images/econ-sdfig-p227-0.png",
+   "imageSizes": [
+    [
+     1266,
+     1191
+    ]
+   ]
   },
   {
    "id": "mac-ch03-s09",
@@ -6892,7 +7336,13 @@
     "images/econ-sdfig-p256-0.png"
    ],
    "imageCaption": "4. 신화폐수량설",
-   "image": "images/econ-sdfig-p256-0.png"
+   "image": "images/econ-sdfig-p256-0.png",
+   "imageSizes": [
+    [
+     1350,
+     551
+    ]
+   ]
   },
   {
    "id": "mac-ch05-s10",
@@ -6983,7 +7433,13 @@
     "images/econ-sdfig-p257-0.png"
    ],
    "imageCaption": "2. 이자율의 종류",
-   "image": "images/econ-sdfig-p257-0.png"
+   "image": "images/econ-sdfig-p257-0.png",
+   "imageSizes": [
+    [
+     1350,
+     423
+    ]
+   ]
   },
   {
    "id": "mac-ch05-s13",
@@ -7048,7 +7504,13 @@
     "images/econ-sdth2-mac-ch05-s13-0.jpg"
    ],
    "image": "images/econ-sdth2-mac-ch05-s13-0.jpg",
-   "imageCaption": "통화정책의 파급경로 — 정책수단 → 중간목표 → 최종목표"
+   "imageCaption": "통화정책의 파급경로 — 정책수단 → 중간목표 → 최종목표",
+   "imageSizes": [
+    [
+     851,
+     236
+    ]
+   ]
   },
   {
    "id": "mac-ch05-s14",
@@ -7205,7 +7667,21 @@
     "images/econ-sdfig-p274-2.png"
    ],
    "image": "images/econ-sdth2-mac-ch06-s03-0.jpg",
-   "imageCaption": "IS곡선의 도출 — (a) 생산물시장 균형 (b) IS곡선 · 고전학파와 케인즈학파의 IS곡선 · 일반균형의 체계"
+   "imageCaption": "IS곡선의 도출 — (a) 생산물시장 균형 (b) IS곡선 · 고전학파와 케인즈학파의 IS곡선 · 일반균형의 체계",
+   "imageSizes": [
+    [
+     851,
+     357
+    ],
+    [
+     1350,
+     552
+    ],
+    [
+     1350,
+     444
+    ]
+   ]
   },
   {
    "id": "mac-ch06-s04",
@@ -7232,7 +7708,13 @@
    "image": "images/econ-sdth-mac-ch06-s04-0.jpg",
    "imageCaption": "(1) IS곡선의 기울기의 결정요인",
    "part": "거시경제학",
-   "partKey": "mac"
+   "partKey": "mac",
+   "imageSizes": [
+    [
+     811,
+     570
+    ]
+   ]
   },
   {
    "id": "mac-ch06-s05",
@@ -7258,7 +7740,13 @@
     "images/econ-sdfig-p275-0.png"
    ],
    "imageCaption": "4. IS곡선의 이동",
-   "image": "images/econ-sdfig-p275-0.png"
+   "image": "images/econ-sdfig-p275-0.png",
+   "imageSizes": [
+    [
+     1350,
+     624
+    ]
+   ]
   },
   {
    "id": "mac-ch06-s06",
@@ -7317,7 +7805,13 @@
    "image": "images/econ-sdth-mac-ch06-s07-0.jpg",
    "imageCaption": "(1) LM곡선의 뜻",
    "part": "거시경제학",
-   "partKey": "mac"
+   "partKey": "mac",
+   "imageSizes": [
+    [
+     811,
+     603
+    ]
+   ]
   },
   {
    "id": "mac-ch06-s08",
@@ -7358,7 +7852,13 @@
     "images/econ-sdfig-p276-0.png"
    ],
    "imageCaption": "2. LM곡선의 기울기 가 34회",
-   "image": "images/econ-sdfig-p276-0.png"
+   "image": "images/econ-sdfig-p276-0.png",
+   "imageSizes": [
+    [
+     1350,
+     612
+    ]
+   ]
   },
   {
    "id": "mac-ch06-s09",
@@ -7399,7 +7899,13 @@
     "images/econ-sdfig-p277-0.png"
    ],
    "imageCaption": "4. 화폐시장의 불균형",
-   "image": "images/econ-sdfig-p277-0.png"
+   "image": "images/econ-sdfig-p277-0.png",
+   "imageSizes": [
+    [
+     1324,
+     1191
+    ]
+   ]
   },
   {
    "id": "mac-ch06-s11",
@@ -7487,7 +7993,17 @@
     "images/econ-sdfig-p278-1.png"
    ],
    "imageCaption": "2. 균형이자율과 균형국민소득의 변화 가 34회 33회 27회",
-   "image": "images/econ-sdfig-p278-0.png"
+   "image": "images/econ-sdfig-p278-0.png",
+   "imageSizes": [
+    [
+     876,
+     895
+    ],
+    [
+     876,
+     831
+    ]
+   ]
   },
   {
    "id": "mac-ch06-s13",
@@ -7581,7 +8097,13 @@
     "images/econ-sdfig-p279-0.png"
    ],
    "imageCaption": "3. 재정정책과 통화정책의 유효성가 33회 · 32회 - 27회",
-   "image": "images/econ-sdfig-p279-0.png"
+   "image": "images/econ-sdfig-p279-0.png",
+   "imageSizes": [
+    [
+     1350,
+     676
+    ]
+   ]
   },
   {
    "id": "mac-ch06-s14",
@@ -7631,7 +8153,17 @@
     "images/econ-sdfig-p280-1.png"
    ],
    "imageCaption": "4. 피구효과 기술 29회",
-   "image": "images/econ-sdfig-p280-0.png"
+   "image": "images/econ-sdfig-p280-0.png",
+   "imageSizes": [
+    [
+     876,
+     792
+    ],
+    [
+     876,
+     731
+    ]
+   ]
   },
   {
    "id": "mac-ch06-s15",
@@ -7659,7 +8191,13 @@
     "images/econ-sdfig-p281-0.png"
    ],
    "imageCaption": "5. IS-LM모형의 한계",
-   "image": "images/econ-sdfig-p281-0.png"
+   "image": "images/econ-sdfig-p281-0.png",
+   "imageSizes": [
+    [
+     1350,
+     546
+    ]
+   ]
   },
   {
    "id": "mac-ch06-s16",
@@ -7732,7 +8270,13 @@
    "image": "images/econ-sdth-mac-ch06-s17-0.jpg",
    "imageCaption": "(1) 총수요곡선(AD)의 유도",
    "part": "거시경제학",
-   "partKey": "mac"
+   "partKey": "mac",
+   "imageSizes": [
+    [
+     811,
+     568
+    ]
+   ]
   },
   {
    "id": "mac-ch06-s18",
@@ -7793,7 +8337,13 @@
     "images/econ-sdfig-p283-0.png"
    ],
    "imageCaption": "1. 총공급곡선의 의의",
-   "image": "images/econ-sdfig-p283-0.png"
+   "image": "images/econ-sdfig-p283-0.png",
+   "imageSizes": [
+    [
+     1350,
+     550
+    ]
+   ]
   },
   {
    "id": "mac-ch06-s20",
@@ -7916,7 +8466,13 @@
     "images/econ-sdfig-p285-0.png"
    ],
    "imageCaption": "1. 국민경제의 일반균형",
-   "image": "images/econ-sdfig-p285-0.png"
+   "image": "images/econ-sdfig-p285-0.png",
+   "imageSizes": [
+    [
+     1350,
+     600
+    ]
+   ]
   },
   {
    "id": "mac-ch06-s23",
@@ -7965,7 +8521,17 @@
     "images/econ-sdfig-p286-1.png"
    ],
    "imageCaption": "2. 각 학파의 견해",
-   "image": "images/econ-sdfig-p286-0.png"
+   "image": "images/econ-sdfig-p286-0.png",
+   "imageSizes": [
+    [
+     1350,
+     546
+    ],
+    [
+     1320,
+     1192
+    ]
+   ]
   },
   {
    "id": "mac-ch07-s01",
@@ -8318,7 +8884,13 @@
     "images/econ-sdfig-p309-0.png"
    ],
    "image": "images/econ-sdfig-p309-0.png",
-   "imageCaption": "1. 수요견인 인플레이션"
+   "imageCaption": "1. 수요견인 인플레이션",
+   "imageSizes": [
+    [
+     1350,
+     1012
+    ]
+   ]
   },
   {
    "id": "mac-ch07-s12",
@@ -8361,7 +8933,13 @@
     "images/econ-sdfig-p310-0.png"
    ],
    "imageCaption": "2. 비용상승 인플레이션",
-   "image": "images/econ-sdfig-p310-0.png"
+   "image": "images/econ-sdfig-p310-0.png",
+   "imageSizes": [
+    [
+     1258,
+     1191
+    ]
+   ]
   },
   {
    "id": "mac-ch08-s01",
@@ -8840,7 +9418,13 @@
     "images/econ-sdfig-p346-0.png"
    ],
    "imageCaption": "4. 내생적 성장이론 기 33회 29회",
-   "image": "images/econ-sdfig-p346-0.png"
+   "image": "images/econ-sdfig-p346-0.png",
+   "imageSizes": [
+    [
+     1350,
+     564
+    ]
+   ]
   },
   {
    "id": "intl-ch01-s01",
@@ -9093,7 +9677,13 @@
    "image": "images/econ-sdth-intl-ch01-s08-0.jpg",
    "imageCaption": "(1) 자유무역주의의 뜻",
    "part": "국제경제학",
-   "partKey": "intl"
+   "partKey": "intl",
+   "imageSizes": [
+    [
+     811,
+     591
+    ]
+   ]
   },
   {
    "id": "intl-ch01-s09",
@@ -9378,7 +9968,13 @@
     "images/econ-sdfig-p373-0.png"
    ],
    "image": "images/econ-sdfig-p373-0.png",
-   "imageCaption": "1. 환율의 결정"
+   "imageCaption": "1. 환율의 결정",
+   "imageSizes": [
+    [
+     1350,
+     1031
+    ]
+   ]
   },
   {
    "id": "intl-ch02-s07",

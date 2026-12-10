@@ -121,7 +121,21 @@
     "images/lawb-p007-basic1.png",
     "images/lawb-p008-basic1.png"
    ],
-   "imageCaption": "원본 PDF 표·도식"
+   "imageCaption": "원본 PDF 표·도식",
+   "imageSizes": [
+    [
+     1932,
+     2531
+    ],
+    [
+     1932,
+     2906
+    ],
+    [
+     1932,
+     2332
+    ]
+   ]
   },
   {
    "id": "lawb-l01-c01-s002",
@@ -141,7 +155,17 @@
     "images/lawb-p004-1.png",
     "images/lawb-p004-2.png"
    ],
-   "imageCaption": "원문 표 (p.4)"
+   "imageCaption": "원문 표 (p.4)",
+   "imageSizes": [
+    [
+     1484,
+     457
+    ],
+    [
+     1484,
+     1032
+    ]
+   ]
   },
   {
    "id": "lawb-l01-c01-s003",
@@ -590,7 +614,13 @@
    "images": [
     "images/lawb-p025-basic1.png"
    ],
-   "imageCaption": "원본 PDF 표·도식"
+   "imageCaption": "원본 PDF 표·도식",
+   "imageSizes": [
+    [
+     1821,
+     1297
+    ]
+   ]
   },
   {
    "id": "lawb-l01-c04-s006",
@@ -706,7 +736,13 @@
    "images": [
     "images/lawb-p025-1.png"
    ],
-   "imageCaption": "원문 표 (p.25)"
+   "imageCaption": "원문 표 (p.25)",
+   "imageSizes": [
+    [
+     1805,
+     1280
+    ]
+   ]
   },
   {
    "id": "lawb-l01-c04-s011",
@@ -829,7 +865,21 @@
     "images/lawb-p035-basic1.png",
     "images/lawb-p036-basic1.png"
    ],
-   "imageCaption": "원본 PDF 표·도식"
+   "imageCaption": "원본 PDF 표·도식",
+   "imageSizes": [
+    [
+     1741,
+     589
+    ],
+    [
+     1754,
+     698
+    ],
+    [
+     2032,
+     2966
+    ]
+   ]
   },
   {
    "id": "lawb-l01-c05-s002",
@@ -896,7 +946,13 @@
    "images": [
     "images/lawb-p038-basic1.png"
    ],
-   "imageCaption": "원본 PDF 표·도식"
+   "imageCaption": "원본 PDF 표·도식",
+   "imageSizes": [
+    [
+     1876,
+     648
+    ]
+   ]
   },
   {
    "id": "lawb-l01-c05-s004",
@@ -943,7 +999,17 @@
     "images/lawb-p034-1.png",
     "images/lawb-p035-2.png"
    ],
-   "imageCaption": "원문 표 (p.34, 35)"
+   "imageCaption": "원문 표 (p.34, 35)",
+   "imageSizes": [
+    [
+     1805,
+     670
+    ],
+    [
+     1805,
+     780
+    ]
+   ]
   },
   {
    "id": "lawb-l01-c05-s005",
@@ -985,7 +1051,13 @@
    "images": [
     "images/lawb-p041-basic1.png"
    ],
-   "imageCaption": "원본 PDF 표·도식"
+   "imageCaption": "원본 PDF 표·도식",
+   "imageSizes": [
+    [
+     1875,
+     2610
+    ]
+   ]
   },
   {
    "id": "lawb-l01-c05-s006",
@@ -1072,7 +1144,17 @@
     "images/lawb-p038-1.png",
     "images/lawb-p038-2.png"
    ],
-   "imageCaption": "원문 표 (p.38)"
+   "imageCaption": "원문 표 (p.38)",
+   "imageSizes": [
+    [
+     1860,
+     631
+    ],
+    [
+     1861,
+     1393
+    ]
+   ]
   },
   {
    "id": "lawb-l01-c05-s008",
@@ -1184,7 +1266,17 @@
     "images/lawb-p044-1.png",
     "images/lawb-p044-2.png"
    ],
-   "imageCaption": "원문 표 (p.44)"
+   "imageCaption": "원문 표 (p.44)",
+   "imageSizes": [
+    [
+     1805,
+     590
+    ],
+    [
+     1870,
+     1823
+    ]
+   ]
   },
   {
    "id": "lawb-l01-c05-s013",
@@ -1235,7 +1327,13 @@
    "images": [
     "images/lawb-p045-1.png"
    ],
-   "imageCaption": "원문 표 (p.45)"
+   "imageCaption": "원문 표 (p.45)",
+   "imageSizes": [
+    [
+     1871,
+     1106
+    ]
+   ]
   },
   {
    "id": "lawb-l01-c05-s014",
@@ -1372,7 +1470,13 @@
    "images": [
     "images/lawb-p056-basic1.png"
    ],
-   "imageCaption": "원본 PDF 표·도식"
+   "imageCaption": "원본 PDF 표·도식",
+   "imageSizes": [
+    [
+     1875,
+     1275
+    ]
+   ]
   },
   {
    "id": "lawb-l01-c06-s002",
@@ -1532,7 +1636,17 @@
     "images/lawb-p056-1.png",
     "images/lawb-p060-2.png"
    ],
-   "imageCaption": "원문 표 (p.56, 60)"
+   "imageCaption": "원문 표 (p.56, 60)",
+   "imageSizes": [
+    [
+     1859,
+     1258
+    ],
+    [
+     1805,
+     213
+    ]
+   ]
   },
   {
    "id": "lawb-l01-c06-s005",
@@ -2253,7 +2367,13 @@
    "images": [
     "images/lawb-p094-basic1.png"
    ],
-   "imageCaption": "원본 PDF 표·도식"
+   "imageCaption": "원본 PDF 표·도식",
+   "imageSizes": [
+    [
+     1816,
+     1467
+    ]
+   ]
   },
   {
    "id": "lawb-l01-c11-s001",
@@ -2406,7 +2526,13 @@
    "images": [
     "images/lawb-p094-1.png"
    ],
-   "imageCaption": "원문 표 (p.94)"
+   "imageCaption": "원문 표 (p.94)",
+   "imageSizes": [
+    [
+     1799,
+     1451
+    ]
+   ]
   },
   {
    "id": "lawb-l02-c01-s001",
@@ -2764,7 +2890,13 @@
    "images": [
     "images/lawb-p117-basic1.png"
    ],
-   "imageCaption": "원본 PDF 표·도식"
+   "imageCaption": "원본 PDF 표·도식",
+   "imageSizes": [
+    [
+     2481,
+     2522
+    ]
+   ]
   },
   {
    "id": "lawb-l02-c02-s010",

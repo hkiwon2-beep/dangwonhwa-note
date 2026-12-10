@@ -72,7 +72,13 @@
    "images": [
     "images/law253-p011-1.png"
    ],
-   "imageCaption": "원문 표 (p.11)"
+   "imageCaption": "원문 표 (p.11)",
+   "imageSizes": [
+    [
+     1960,
+     406
+    ]
+   ]
   },
   {
    "id": "T1-003",
@@ -107,7 +113,13 @@
    "images": [
     "images/law253-p011-1.png"
    ],
-   "imageCaption": "원문 표 (p.11)"
+   "imageCaption": "원문 표 (p.11)",
+   "imageSizes": [
+    [
+     1960,
+     406
+    ]
+   ]
   },
   {
    "id": "T1-004",
@@ -187,7 +199,17 @@
     "images/law253-p012-1.png",
     "images/law253-p012-2.png"
    ],
-   "imageCaption": "원문 표 (p.12)"
+   "imageCaption": "원문 표 (p.12)",
+   "imageSizes": [
+    [
+     1960,
+     482
+    ],
+    [
+     1959,
+     406
+    ]
+   ]
   },
   {
    "id": "T1-006",
@@ -275,7 +297,13 @@
    "images": [
     "images/law253-p013-1.png"
    ],
-   "imageCaption": "원문 표 (p.13)"
+   "imageCaption": "원문 표 (p.13)",
+   "imageSizes": [
+    [
+     1960,
+     861
+    ]
+   ]
   },
   {
    "id": "T1-008",
@@ -316,7 +344,13 @@
    "images": [
     "images/law253-p014-1.png"
    ],
-   "imageCaption": "원문 표 (p.14)"
+   "imageCaption": "원문 표 (p.14)",
+   "imageSizes": [
+    [
+     1960,
+     480
+    ]
+   ]
   },
   {
    "id": "T1-009",
@@ -493,7 +527,13 @@
    "images": [
     "images/law253-p016-1.png"
    ],
-   "imageCaption": "원문 표 (p.16)"
+   "imageCaption": "원문 표 (p.16)",
+   "imageSizes": [
+    [
+     1958,
+     702
+    ]
+   ]
   },
   {
    "id": "T1-014",
@@ -557,7 +597,13 @@
    "images": [
     "images/law253-p017-1.png"
    ],
-   "imageCaption": "원문 표 (p.17)"
+   "imageCaption": "원문 표 (p.17)",
+   "imageSizes": [
+    [
+     1959,
+     1234
+    ]
+   ]
   },
   {
    "id": "T1-016",
@@ -616,7 +662,17 @@
     "images/law253-p021-1.png",
     "images/law253-p022-2.png"
    ],
-   "imageCaption": "원문 표 (p.21, 22)"
+   "imageCaption": "원문 표 (p.21, 22)",
+   "imageSizes": [
+    [
+     1856,
+     792
+    ],
+    [
+     1955,
+     606
+    ]
+   ]
   },
   {
    "id": "T2-001",
@@ -671,7 +727,13 @@
    "images": [
     "images/law253-p023-1.png"
    ],
-   "imageCaption": "원문 표 (p.23)"
+   "imageCaption": "원문 표 (p.23)",
+   "imageSizes": [
+    [
+     1960,
+     330
+    ]
+   ]
   },
   {
    "id": "T2-003",
@@ -746,7 +808,13 @@
    "images": [
     "images/law253-p024-1.png"
    ],
-   "imageCaption": "원문 표 (p.24)"
+   "imageCaption": "원문 표 (p.24)",
+   "imageSizes": [
+    [
+     1959,
+     441
+    ]
+   ]
   },
   {
    "id": "T2-005",
@@ -783,7 +851,13 @@
    "images": [
     "images/law253-p024-1.png"
    ],
-   "imageCaption": "원문 표 (p.24)"
+   "imageCaption": "원문 표 (p.24)",
+   "imageSizes": [
+    [
+     1959,
+     441
+    ]
+   ]
   },
   {
    "id": "T2-006",
@@ -844,7 +918,13 @@
    "images": [
     "images/law253-p025-1.png"
    ],
-   "imageCaption": "원문 표 (p.25)"
+   "imageCaption": "원문 표 (p.25)",
+   "imageSizes": [
+    [
+     1960,
+     441
+    ]
+   ]
   },
   {
    "id": "T2-007",
@@ -882,7 +962,13 @@
    "images": [
     "images/law253-p026-1.png"
    ],
-   "imageCaption": "원문 표 (p.26)"
+   "imageCaption": "원문 표 (p.26)",
+   "imageSizes": [
+    [
+     1958,
+     330
+    ]
+   ]
   },
   {
    "id": "T2-008",
@@ -994,7 +1080,13 @@
    "images": [
     "images/law253-p027-1.png"
    ],
-   "imageCaption": "원문 표 (p.27)"
+   "imageCaption": "원문 표 (p.27)",
+   "imageSizes": [
+    [
+     1958,
+     1062
+    ]
+   ]
   },
   {
    "id": "T2-012",
@@ -1033,7 +1125,13 @@
    "images": [
     "images/law253-p032-1.png"
    ],
-   "imageCaption": "원문 표 (p.32)"
+   "imageCaption": "원문 표 (p.32)",
+   "imageSizes": [
+    [
+     1956,
+     572
+    ]
+   ]
   },
   {
    "id": "T3-001",
@@ -1117,7 +1215,13 @@
    "images": [
     "images/law253-p033-1.png"
    ],
-   "imageCaption": "원문 표 (p.33)"
+   "imageCaption": "원문 표 (p.33)",
+   "imageSizes": [
+    [
+     1942,
+     811
+    ]
+   ]
   },
   {
    "id": "T3-003",
@@ -1207,7 +1311,17 @@
     "images/law253-p034-1.png",
     "images/law253-p035-2.png"
    ],
-   "imageCaption": "원문 표 (p.34, 35)"
+   "imageCaption": "원문 표 (p.34, 35)",
+   "imageSizes": [
+    [
+     1960,
+     557
+    ],
+    [
+     1959,
+     784
+    ]
+   ]
   },
   {
    "id": "T3-005",
@@ -1363,7 +1477,13 @@
    "images": [
     "images/law253-p037-1.png"
    ],
-   "imageCaption": "원문 표 (p.37)"
+   "imageCaption": "원문 표 (p.37)",
+   "imageSizes": [
+    [
+     1959,
+     1467
+    ]
+   ]
   },
   {
    "id": "T3-010",
@@ -1430,7 +1550,17 @@
     "images/law253-p040-1.png",
     "images/law253-p040-2.png"
    ],
-   "imageCaption": "원문 표 (p.40)"
+   "imageCaption": "원문 표 (p.40)",
+   "imageSizes": [
+    [
+     1959,
+     496
+    ],
+    [
+     1959,
+     668
+    ]
+   ]
   },
   {
    "id": "T4-001",
@@ -1630,7 +1760,13 @@
    "images": [
     "images/law253-p045-1.png"
    ],
-   "imageCaption": "원문 표 (p.45)"
+   "imageCaption": "원문 표 (p.45)",
+   "imageSizes": [
+    [
+     1959,
+     936
+    ]
+   ]
   },
   {
    "id": "T4-008",
@@ -1709,7 +1845,13 @@
    "images": [
     "images/law253-p049-1.png"
    ],
-   "imageCaption": "원문 표 (p.49)"
+   "imageCaption": "원문 표 (p.49)",
+   "imageSizes": [
+    [
+     1960,
+     481
+    ]
+   ]
   },
   {
    "id": "T5-003",
@@ -1869,7 +2011,13 @@
    "images": [
     "images/law253-p051-1.png"
    ],
-   "imageCaption": "원문 표 (p.51)"
+   "imageCaption": "원문 표 (p.51)",
+   "imageSizes": [
+    [
+     1942,
+     859
+    ]
+   ]
   },
   {
    "id": "T5-007",
@@ -1906,7 +2054,13 @@
    "images": [
     "images/law253-p051-1.png"
    ],
-   "imageCaption": "원문 표 (p.51)"
+   "imageCaption": "원문 표 (p.51)",
+   "imageSizes": [
+    [
+     1942,
+     859
+    ]
+   ]
   },
   {
    "id": "T5-008",
@@ -1990,7 +2144,13 @@
    "images": [
     "images/law253-p055-1.png"
    ],
-   "imageCaption": "원문 표 (p.55)"
+   "imageCaption": "원문 표 (p.55)",
+   "imageSizes": [
+    [
+     1958,
+     406
+    ]
+   ]
   },
   {
    "id": "T6-003",
@@ -2114,7 +2274,13 @@
    "images": [
     "images/law253-p057-1.png"
    ],
-   "imageCaption": "원문 표 (p.57)"
+   "imageCaption": "원문 표 (p.57)",
+   "imageSizes": [
+    [
+     1959,
+     1088
+    ]
+   ]
   },
   {
    "id": "T6-006",
@@ -2184,7 +2350,13 @@
    "images": [
     "images/law253-p060-1.png"
    ],
-   "imageCaption": "원문 표 (p.60)"
+   "imageCaption": "원문 표 (p.60)",
+   "imageSizes": [
+    [
+     1957,
+     1020
+    ]
+   ]
   },
   {
    "id": "T7-001",
@@ -2294,7 +2466,13 @@
    "images": [
     "images/law253-p062-1.png"
    ],
-   "imageCaption": "원문 표 (p.62)"
+   "imageCaption": "원문 표 (p.62)",
+   "imageSizes": [
+    [
+     1958,
+     859
+    ]
+   ]
   },
   {
    "id": "T7-003",
@@ -2405,7 +2583,13 @@
    "images": [
     "images/law253-p063-1.png"
    ],
-   "imageCaption": "원문 표 (p.63)"
+   "imageCaption": "원문 표 (p.63)",
+   "imageSizes": [
+    [
+     1957,
+     910
+    ]
+   ]
   },
   {
    "id": "T7-005",
@@ -2465,7 +2649,17 @@
     "images/law253-p064-1.png",
     "images/law253-p065-2.png"
    ],
-   "imageCaption": "원문 표 (p.64, 65)"
+   "imageCaption": "원문 표 (p.64, 65)",
+   "imageSizes": [
+    [
+     1960,
+     709
+    ],
+    [
+     1007,
+     133
+    ]
+   ]
   },
   {
    "id": "T7-007",
@@ -2574,7 +2768,13 @@
    "images": [
     "images/law253-p068-1.png"
    ],
-   "imageCaption": "원문 표 (p.68)"
+   "imageCaption": "원문 표 (p.68)",
+   "imageSizes": [
+    [
+     1957,
+     235
+    ]
+   ]
   },
   {
    "id": "T8-005",
@@ -2675,7 +2875,13 @@
    "images": [
     "images/law253-p070-1.png"
    ],
-   "imageCaption": "원문 표 (p.70)"
+   "imageCaption": "원문 표 (p.70)",
+   "imageSizes": [
+    [
+     1960,
+     709
+    ]
+   ]
   },
   {
    "id": "T8-009",
@@ -2898,7 +3104,13 @@
    "images": [
     "images/law253-p075-1.png"
    ],
-   "imageCaption": "원문 표 (p.75)"
+   "imageCaption": "원문 표 (p.75)",
+   "imageSizes": [
+    [
+     1957,
+     1171
+    ]
+   ]
   },
   {
    "id": "T9-008",
@@ -2979,7 +3191,13 @@
    "images": [
     "images/law253-p076-1.png"
    ],
-   "imageCaption": "원문 표 (p.76)"
+   "imageCaption": "원문 표 (p.76)",
+   "imageSizes": [
+    [
+     1959,
+     1011
+    ]
+   ]
   },
   {
    "id": "T9-012",
@@ -3020,7 +3238,13 @@
    "images": [
     "images/law253-p076-1.png"
    ],
-   "imageCaption": "원문 표 (p.76)"
+   "imageCaption": "원문 표 (p.76)",
+   "imageSizes": [
+    [
+     1959,
+     1011
+    ]
+   ]
   },
   {
    "id": "T9-013",
@@ -3179,7 +3403,21 @@
     "images/law253-p005-2.png",
     "images/law253-p005-3.png"
    ],
-   "imageCaption": "원문 표 (p.4, 5)"
+   "imageCaption": "원문 표 (p.4, 5)",
+   "imageSizes": [
+    [
+     1957,
+     482
+    ],
+    [
+     1959,
+     350
+    ],
+    [
+     1960,
+     417
+    ]
+   ]
   },
   {
    "id": "TF-002",
@@ -3218,7 +3456,13 @@
    "images": [
     "images/law253-p006-1.png"
    ],
-   "imageCaption": "원문 표 (p.6)"
+   "imageCaption": "원문 표 (p.6)",
+   "imageSizes": [
+    [
+     1958,
+     979
+    ]
+   ]
   },
   {
    "id": "TF-003",
@@ -3317,7 +3561,17 @@
     "images/law253-p006-1.png",
     "images/law253-p007-2.png"
    ],
-   "imageCaption": "원문 표 (p.6, 7)"
+   "imageCaption": "원문 표 (p.6, 7)",
+   "imageSizes": [
+    [
+     1958,
+     979
+    ],
+    [
+     1957,
+     737
+    ]
+   ]
   },
   {
    "id": "TF-004",
@@ -3361,7 +3615,13 @@
    "images": [
     "images/law253-p007-1.png"
    ],
-   "imageCaption": "원문 표 (p.7)"
+   "imageCaption": "원문 표 (p.7)",
+   "imageSizes": [
+    [
+     1957,
+     709
+    ]
+   ]
   },
   {
    "id": "TF-005",
@@ -3508,7 +3768,21 @@
     "images/law253-p008-2.png",
     "images/law253-p009-3.png"
    ],
-   "imageCaption": "원문 표 (p.8, 9)"
+   "imageCaption": "원문 표 (p.8, 9)",
+   "imageSizes": [
+    [
+     1959,
+     785
+    ],
+    [
+     1960,
+     709
+    ],
+    [
+     1956,
+     633
+    ]
+   ]
   },
   {
    "id": "TP-001",
@@ -3812,7 +4086,53 @@
     "images/law253-p083-10.png",
     "images/law253-p083-11.png"
    ],
-   "imageCaption": "원문 표 (p.80, 81, 82, 83)"
+   "imageCaption": "원문 표 (p.80, 81, 82, 83)",
+   "imageSizes": [
+    [
+     1960,
+     1975
+    ],
+    [
+     1960,
+     235
+    ],
+    [
+     1960,
+     1220
+    ],
+    [
+     1960,
+     1163
+    ],
+    [
+     1960,
+     177
+    ],
+    [
+     1960,
+     709
+    ],
+    [
+     1942,
+     858
+    ],
+    [
+     1942,
+     934
+    ],
+    [
+     1233,
+     137
+    ],
+    [
+     1960,
+     783
+    ],
+    [
+     1942,
+     329
+    ]
+   ]
   },
   {
    "id": "TA-002",
@@ -4665,7 +4985,29 @@
     "images/law253-p089-4.png",
     "images/law253-p089-5.png"
    ],
-   "imageCaption": "원문 표 (p.87, 88, 89)"
+   "imageCaption": "원문 표 (p.87, 88, 89)",
+   "imageSizes": [
+    [
+     1960,
+     1227
+    ],
+    [
+     1960,
+     627
+    ],
+    [
+     1960,
+     709
+    ],
+    [
+     1960,
+     231
+    ],
+    [
+     1959,
+     627
+    ]
+   ]
   }
  ],
  "diagnostics": [],

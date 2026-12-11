@@ -9,7 +9,7 @@
   "appVersion": "1.6.42"
  },
  "bookCount": 62,
- "totalBytes": 58009775,
+ "totalBytes": 59241193,
  "books": [
   {
    "id": "std-minbeop-past-merged",
@@ -36,12 +36,12 @@
    "subjectId": "civil",
    "pageCount": 208,
    "questionCount": 2208,
-   "withAnswer": 2026,
-   "withExplanation": 966,
+   "withAnswer": 2206,
+   "withExplanation": 1125,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-05T07:06:33.045Z",
-   "updatedAt": "2026-12-09T14:59:06.019Z",
-   "sizeBytes": 1294284
+   "updatedAt": "2026-12-11T18:00:00+09:00",
+   "sizeBytes": 1336908
   },
   {
    "id": "std-1796461800002",
@@ -55,7 +55,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-11-29T04:25:37.934Z",
    "updatedAt": "2026-12-08T08:30:00+09:00",
-   "sizeBytes": 1852746,
+   "sizeBytes": 1854324,
    "hidden": true,
    "hiddenReason": "통합본으로 은퇴 — 612쪽 정본과 같은 스터디파이터 문제집이라 959문이 모두 통합본에 들어 있습니다(고유 0문).",
    "duplicateOf": "std-civil-full-merged",
@@ -104,7 +104,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-08T07:30:00.000Z",
    "updatedAt": "2026-12-08T07:30:00.000Z",
-   "sizeBytes": 383397,
+   "sizeBytes": 383678,
    "pairedBookId": "theory-law-basic-sf"
   },
   {
@@ -167,8 +167,8 @@
    "withExplanation": 2470,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-05T00:00:00.000Z",
-   "updatedAt": "2026-12-10T10:13:02+09:00",
-   "sizeBytes": 5642803
+   "updatedAt": "2026-12-11T16:22:03.324+09:00",
+   "sizeBytes": 5643975
   },
   {
    "id": "final-realestate-sf15",
@@ -182,7 +182,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-05T21:30:00.000Z",
    "updatedAt": "2026-12-11T15:13:52+09:00",
-   "sizeBytes": 1034524,
+   "sizeBytes": 1034601,
    "duplicateOf": "std-realestate-1421-merged",
    "duplicateNote": "문항 1,228개가 부동산학원론 1,666문 통합문제집에 모두 들어 있습니다(그중 고유 245문은 2026-12-08에 통합본 끝으로 옮겨 붙였고, 나머지는 같은 문항입니다). 워크북 이론 47블록도 통합본으로 옮겨 심었습니다. 중복 풀이를 피하려면 통합본을 쓰세요 — 문항별 대조표는 public/migrations/2026-12-08-realestate.json. 이 책의 워크북 이론 47블록(T001~T047)은 이론 책 theory-realestate-1421-merged와 md5 5cbb31edf659로 같은 사본이라, 2026-12-09에 이 책의 이론 칸을 비웠습니다(앱 전체 혼재 책 0건).",
    "hidden": true,
@@ -201,8 +201,8 @@
    "withExplanation": 589,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-05T21:40:00.000Z",
-   "updatedAt": "2026-12-10T09:53:04+09:00",
-   "sizeBytes": 1203622,
+   "updatedAt": "2026-12-11T16:22:03.324+09:00",
+   "sizeBytes": 1204071,
    "finalBook": true,
    "finalOrder": 1,
    "pairedBookId": "theory-final-acc-2026-1-24",
@@ -234,8 +234,8 @@
    "withExplanation": 386,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-05T21:30:00.000Z",
-   "updatedAt": "2026-12-10T09:53:04+09:00",
-   "sizeBytes": 673582,
+   "updatedAt": "2026-12-11T16:22:03.324+09:00",
+   "sizeBytes": 673863,
    "finalBook": true,
    "finalOrder": 2,
    "pairedBookId": "theory-final-acc1-obj",
@@ -268,7 +268,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-05T21:30:00.000Z",
    "updatedAt": "2026-12-10T09:53:04+09:00",
-   "sizeBytes": 319156,
+   "sizeBytes": 319261,
    "finalBook": true,
    "finalOrder": 3
   },
@@ -284,7 +284,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-05T21:30:00.000Z",
    "updatedAt": "2026-12-10T09:53:04+09:00",
-   "sizeBytes": 151065,
+   "sizeBytes": 151091,
    "finalBook": true,
    "finalOrder": 4
   },
@@ -300,7 +300,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-05T21:45:00",
    "updatedAt": "2026-12-09T16:50:00+09:00",
-   "sizeBytes": 139146,
+   "sizeBytes": 139188,
    "finalBook": true,
    "finalOrder": 5
   },
@@ -316,7 +316,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-05T00:00:00.000Z",
    "updatedAt": "2026-12-10T11:40:00.000Z",
-   "sizeBytes": 3171508,
+   "sizeBytes": 3177512,
    "finalBook": true,
    "finalOrder": 6
   },
@@ -332,7 +332,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-05T16:12:37.055Z",
    "updatedAt": "2026-12-09T14:59:06.019Z",
-   "sizeBytes": 1295021
+   "sizeBytes": 1295100
   },
   {
    "id": "final-acc-cost-2026",
@@ -345,8 +345,8 @@
    "withExplanation": 413,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-06T09:30:00.000Z",
-   "updatedAt": "2026-12-10T09:53:04+09:00",
-   "sizeBytes": 883572,
+   "updatedAt": "2026-12-11T16:22:03.324+09:00",
+   "sizeBytes": 883684,
    "finalBook": true,
    "finalOrder": 7
   },
@@ -448,8 +448,8 @@
    "withExplanation": 320,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-06T11:07:07+09:00",
-   "updatedAt": "2026-12-10T09:53:04+09:00",
-   "sizeBytes": 568034,
+   "updatedAt": "2026-12-11T16:22:03.324+09:00",
+   "sizeBytes": 568055,
    "hidden": true,
    "hiddenReason": "회계학 기출 단원별 통합본(1,200문)의 감평부 400문에 이 책 320문이 연도별 40/40으로 모두 들어 있어 서재에서 내렸다 — 회독·오답·필기 키는 매핑표(mig-2026-12-08-acc-sf8-to-gib10y)로 정본에 옮긴다."
   },
@@ -459,13 +459,13 @@
    "fileName": "부동산학원론_스피기준+스터디파이터1.5차_1421문_통합_피클.pdf",
    "subjectId": "realestate",
    "pageCount": 1048,
-   "questionCount": 1779,
-   "withAnswer": 1778,
+   "questionCount": 2094,
+   "withAnswer": 2093,
    "withExplanation": 1592,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-06T06:40:00.000Z",
-   "updatedAt": "2026-12-11T15:13:52+09:00",
-   "sizeBytes": 2501451,
+   "updatedAt": "2026-12-11T14:40:00+09:00",
+   "sizeBytes": 2775923,
    "pairedBookId": "theory-realestate-1421-merged"
   },
   {
@@ -495,8 +495,8 @@
    "withExplanation": 408,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-06T10:00:00.000Z",
-   "updatedAt": "2026-12-10T14:00:00+09:00",
-   "sizeBytes": 652295,
+   "updatedAt": "2026-12-11T16:22:03.324+09:00",
+   "sizeBytes": 652302,
    "pairedBookId": "theory-acc-basic-sd"
   },
   {
@@ -510,8 +510,8 @@
    "withExplanation": 0,
    "theoryBlockCount": 294,
    "createdAt": "2026-12-06T10:00:00.000Z",
-   "updatedAt": "2026-12-10T09:13:28+09:00",
-   "sizeBytes": 425608,
+   "updatedAt": "2026-12-11T16:22:03.324+09:00",
+   "sizeBytes": 425626,
    "pairedBookId": "bank-acc-basic-sd"
   },
   {
@@ -606,7 +606,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-07T04:30:00.000Z",
    "updatedAt": "2026-12-10T21:40:00+09:00",
-   "sizeBytes": 970427,
+   "sizeBytes": 970648,
    "pairedBookId": "theory-econ-basic-sd"
   },
   {
@@ -620,8 +620,8 @@
    "withExplanation": 0,
    "theoryBlockCount": 73,
    "createdAt": "2026-12-06T13:00:00.000Z",
-   "updatedAt": "2026-12-06T13:00:00.000Z",
-   "sizeBytes": 475091,
+   "updatedAt": "2026-12-11T16:22:03.324+09:00",
+   "sizeBytes": 475215,
    "pairedBookId": "bank-acc-hangwon-sd"
   },
   {
@@ -635,8 +635,8 @@
    "withExplanation": 142,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-06T13:00:00.000Z",
-   "updatedAt": "2026-12-08T18:20:00+09:00",
-   "sizeBytes": 264656,
+   "updatedAt": "2026-12-11T16:22:03.324+09:00",
+   "sizeBytes": 264667,
    "pairedBookId": "theory-acc-hangwon-sd"
   },
   {
@@ -650,8 +650,8 @@
    "withExplanation": 400,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-06T23:45:00.000Z",
-   "updatedAt": "2026-12-10T09:53:04+09:00",
-   "sizeBytes": 612018
+   "updatedAt": "2026-12-11T16:22:03.324+09:00",
+   "sizeBytes": 612026
   },
   {
    "id": "theory-law-hangwon-sd",
@@ -694,8 +694,8 @@
    "withExplanation": 759,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-08T06:10:00+09:00",
-   "updatedAt": "2026-12-10T10:13:02+09:00",
-   "sizeBytes": 2360954
+   "updatedAt": "2026-12-11T16:22:03.324+09:00",
+   "sizeBytes": 2361864
   },
   {
    "id": "calc-realestate-eduwill",
@@ -723,7 +723,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-08T07:00:00+09:00",
    "updatedAt": "2026-12-11T15:13:52+09:00",
-   "sizeBytes": 451639
+   "sizeBytes": 451762
   },
   {
    "id": "year-econ-2018-2026",
@@ -737,21 +737,21 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-08T07:00:00+09:00",
    "updatedAt": "2026-12-10T11:40:00.000Z",
-   "sizeBytes": 445154
+   "sizeBytes": 445676
   },
   {
    "id": "ox-econ-yoon-workbook",
-   "title": "윤철신 경제학 OX — 핵심정리 논점별 워크북 225지문 (O/X 정답·해설)",
+   "title": "윤철신 경제학 워크북 — 논점별 전 문항 1,026 (O/X·빈칸·서술·복수 물음)",
    "fileName": "윤철신_경제학_워크북_OX_피클.pdf",
    "subjectId": "econ",
    "pageCount": 165,
-   "questionCount": 225,
-   "withAnswer": 225,
-   "withExplanation": 225,
+   "questionCount": 1026,
+   "withAnswer": 1026,
+   "withExplanation": 1026,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-08T07:00:00+09:00",
-   "updatedAt": "2026-12-08T18:20:00+09:00",
-   "sizeBytes": 195766,
+   "updatedAt": "2026-12-11T13:30:00+09:00",
+   "sizeBytes": 971017,
    "pairedBookId": "theory-econ-yoon-core"
   },
   {
@@ -796,7 +796,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-08T07:20:00+09:00",
    "updatedAt": "2026-12-09T11:00:00+09:00",
-   "sizeBytes": 1068406
+   "sizeBytes": 1070309
   },
   {
    "id": "std-civil-gichul-841",
@@ -810,7 +810,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-08T07:20:00+09:00",
    "updatedAt": "2026-12-08T07:20:00+09:00",
-   "sizeBytes": 1550159,
+   "sizeBytes": 1552483,
    "hidden": true,
    "hiddenReason": "통합본으로 은퇴 — 감평 기출 430문은 612쪽 정본과 같은 문항이고, 공인중개사·법무사 고유 411문을 통합본에 살려 넣었습니다.",
    "duplicateOf": "std-civil-full-merged",
@@ -857,8 +857,8 @@
    "withExplanation": 2079,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-09T12:00:00+09:00",
-   "updatedAt": "2026-12-10T11:30:00+09:00",
-   "sizeBytes": 5893909,
+   "updatedAt": "2026-12-11T18:00:00+09:00",
+   "sizeBytes": 5916706,
    "finalBook": true,
    "finalOrder": 8,
    "pairedBookId": "theory-minbeop-summary-sf"
@@ -922,8 +922,8 @@
    "withExplanation": 0,
    "theoryBlockCount": 145,
    "createdAt": "2026-12-09T12:30:00+09:00",
-   "updatedAt": "2026-12-10T11:25:00+09:00",
-   "sizeBytes": 394500
+   "updatedAt": "2026-12-11T16:22:03.324+09:00",
+   "sizeBytes": 394506
   },
   {
    "id": "theory-acc-fin-sf",
@@ -937,8 +937,8 @@
    "withExplanation": 0,
    "theoryBlockCount": 347,
    "createdAt": "2026-12-09T12:30:00+09:00",
-   "updatedAt": "2026-12-10T09:13:28+09:00",
-   "sizeBytes": 1137790
+   "updatedAt": "2026-12-11T16:22:03.324+09:00",
+   "sizeBytes": 1137798
   },
   {
    "id": "theory-acc-fin1-pilgi-sf",
@@ -951,8 +951,8 @@
    "withExplanation": 0,
    "theoryBlockCount": 47,
    "createdAt": "2026-12-09T17:50:00+09:00",
-   "updatedAt": "2026-12-09T17:50:00+09:00",
-   "sizeBytes": 215275,
+   "updatedAt": "2026-12-11T16:22:03.324+09:00",
+   "sizeBytes": 215311,
    "shelf": "theory"
   },
   {
@@ -966,8 +966,8 @@
    "withExplanation": 139,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-09T17:30:00+09:00",
-   "updatedAt": "2026-12-10T09:53:04+09:00",
-   "sizeBytes": 244607
+   "updatedAt": "2026-12-11T16:22:03.324+09:00",
+   "sizeBytes": 244613
   },
   {
    "id": "std-econ-mock-2024",
@@ -1025,7 +1025,7 @@
    "theoryBlockCount": 0,
    "createdAt": "2026-12-09T19:30:00+09:00",
    "updatedAt": "2026-12-11T15:13:52+09:00",
-   "sizeBytes": 272916
+   "sizeBytes": 273098
   },
   {
    "id": "std-realestate-simhwa-26-q",
@@ -1107,12 +1107,12 @@
    "subjectId": "realestate",
    "pageCount": 245,
    "questionCount": 678,
-   "withAnswer": 501,
-   "withExplanation": 184,
+   "withAnswer": 531,
+   "withExplanation": 188,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-09T23:00:00.000Z",
-   "updatedAt": "2026-12-11T15:13:52+09:00",
-   "sizeBytes": 570513,
+   "updatedAt": "2026-12-11T14:40:00+09:00",
+   "sizeBytes": 670151,
    "pairedBookId": "theory-realestate-park-therapy"
   }
  ],

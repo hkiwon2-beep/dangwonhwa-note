@@ -5,7 +5,7 @@
  "subjectId": "realestate",
  "pageCount": 56,
  "createdAt": "2026-12-08T07:00:00+09:00",
- "updatedAt": "2026-12-11T15:13:52+09:00",
+ "updatedAt": "2026-12-12T04:32:17+09:00",
  "formatVersion": 1,
  "questionCount": 89,
  "withAnswer": 89,
@@ -1569,7 +1569,7 @@
    "answer": "②",
    "explanations": [
     {
-     "text": "㉠ 초과부담=경제적순손실=하버거삼각형 = 조세로인해감소된수량×단위당세액÷2",
+     "text": "㉠ 초과부담=경제적순손실=하버거삼각형 = 조세로 인해 감소된 수량×단위당세액÷2",
      "source": "부동산학원론 계산문제(에듀윌)"
     },
     {

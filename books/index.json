@@ -1,7 +1,7 @@
 {
  "format": "dangwonhwa-books",
  "version": 1,
- "generatedAt": "2026-12-11T15:30:00+09:00",
+ "generatedAt": "2026-12-11T18:30:00+09:00",
  "source": {
   "fileName": "dangwonhwa-note-selective-backup.json",
   "sha256": "4990fe0965703f7cfdeef55cbae40bf00e5d596e7c46222328936f5750a417b5",
@@ -9,7 +9,7 @@
   "appVersion": "1.6.42"
  },
  "bookCount": 62,
- "totalBytes": 59241193,
+ "totalBytes": 59837711,
  "books": [
   {
    "id": "std-minbeop-past-merged",
@@ -72,8 +72,8 @@
    "withExplanation": 1242,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-02T06:20:24.414Z",
-   "updatedAt": "2026-12-11T06:10:00.000Z",
-   "sizeBytes": 1325075,
+   "updatedAt": "2026-12-12T04:30:00+09:00",
+   "sizeBytes": 1325096,
    "shelf": "theory"
   },
   {
@@ -103,8 +103,8 @@
    "withExplanation": 164,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-08T07:30:00.000Z",
-   "updatedAt": "2026-12-08T07:30:00.000Z",
-   "sizeBytes": 383678,
+   "updatedAt": "2026-12-12T04:30:00+09:00",
+   "sizeBytes": 383681,
    "pairedBookId": "theory-law-basic-sf"
   },
   {
@@ -118,8 +118,8 @@
    "withExplanation": 254,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-01T06:19:59.730Z",
-   "updatedAt": "2026-12-08T08:30:00+09:00",
-   "sizeBytes": 756420,
+   "updatedAt": "2026-12-12T04:30:00+09:00",
+   "sizeBytes": 758053,
    "hidden": true,
    "hiddenReason": "감정평가관계법규 기출 단원별 통합본(710문)이 같은 기출을 확정정답으로 담고 있어 서재에서 내렸다 — 회독·오답 키는 public/migrations로 옮긴다."
   },
@@ -361,8 +361,8 @@
    "withExplanation": 110,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-06T00:10:56Z",
-   "updatedAt": "2026-12-11T06:20:00.000Z",
-   "sizeBytes": 198963,
+   "updatedAt": "2026-12-12T04:30:00+09:00",
+   "sizeBytes": 198979,
    "pairedBookId": "theory-law-253-merged"
   },
   {
@@ -391,8 +391,8 @@
    "withExplanation": 0,
    "theoryBlockCount": 335,
    "createdAt": "2026-12-08T07:30:00.000Z",
-   "updatedAt": "2026-12-09T18:55:00+09:00",
-   "sizeBytes": 904973,
+   "updatedAt": "2026-12-12T04:30:00+09:00",
+   "sizeBytes": 904978,
    "pairedBookId": "bank-law2-basic-sf"
   },
   {
@@ -406,8 +406,8 @@
    "withExplanation": 0,
    "theoryBlockCount": 230,
    "createdAt": "2026-12-08T07:30:00.000Z",
-   "updatedAt": "2026-12-09T18:55:00+09:00",
-   "sizeBytes": 405933
+   "updatedAt": "2026-12-12T04:30:00+09:00",
+   "sizeBytes": 405935
   },
   {
    "id": "theory-law-gosangcheol-core",
@@ -420,8 +420,8 @@
    "withExplanation": 0,
    "theoryBlockCount": 168,
    "createdAt": "2026-12-08T07:30:00.000Z",
-   "updatedAt": "2026-12-09T18:55:00+09:00",
-   "sizeBytes": 505490
+   "updatedAt": "2026-12-12T04:30:00+09:00",
+   "sizeBytes": 505422
   },
   {
    "id": "theory-law-eduwill-core",
@@ -434,8 +434,8 @@
    "withExplanation": 0,
    "theoryBlockCount": 360,
    "createdAt": "2026-12-08T07:30:00.000Z",
-   "updatedAt": "2026-12-09T18:55:00+09:00",
-   "sizeBytes": 941700
+   "updatedAt": "2026-12-12T04:30:00+09:00",
+   "sizeBytes": 941793
   },
   {
    "id": "std-accounting-sf-8y-2018-2025",
@@ -464,8 +464,8 @@
    "withExplanation": 1592,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-06T06:40:00.000Z",
-   "updatedAt": "2026-12-11T14:40:00+09:00",
-   "sizeBytes": 2775923,
+   "updatedAt": "2026-12-12T04:32:17+09:00",
+   "sizeBytes": 2777062,
    "pairedBookId": "theory-realestate-1421-merged"
   },
   {
@@ -531,22 +531,22 @@
   },
   {
    "id": "bank-minbeop-hangwon-sd",
-   "title": "한권 민법 문제 (확인학습 226 + 핵심체크 OX 479)",
+   "title": "한권 민법 문제 (확인학습 230 + 핵심체크 OX 479)",
    "fileName": "한권_민법_시대에듀_스터디파이터_피클.pdf",
    "subjectId": "civil",
    "pageCount": 459,
-   "questionCount": 705,
-   "withAnswer": 705,
-   "withExplanation": 474,
+   "questionCount": 709,
+   "withAnswer": 709,
+   "withExplanation": 478,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-07T01:40:00.000Z",
-   "updatedAt": "2026-12-07T09:30:00.000Z",
-   "sizeBytes": 839037,
+   "updatedAt": "2026-12-11T20:10:00.000Z",
+   "sizeBytes": 846874,
    "pairedBookId": "theory-minbeop-hangwon-sd",
    "hidden": true,
-   "hiddenReason": "통합본으로 은퇴 — 확인학습 226문과 핵심체크 OX 479지문을 통합본에 넣었습니다(OX는 부록 단원).",
+   "hiddenReason": "통합본으로 은퇴 — 확인학습 230문과 핵심체크 OX 479지문을 통합본에 넣었습니다(OX는 부록 단원).",
    "duplicateOf": "std-civil-full-merged",
-   "duplicateNote": "확인학습 226문과 핵심체크 OX 479지문을 통합본에 넣었습니다(OX는 부록 단원)."
+   "duplicateNote": "확인학습 230문과 핵심체크 OX 479지문을 통합본에 넣었습니다(OX는 부록 단원)."
   },
   {
    "id": "theory-realestate-hangwon-sd",
@@ -575,8 +575,8 @@
    "withExplanation": 174,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-07T01:40:00.000Z",
-   "updatedAt": "2026-12-11T15:13:52+09:00",
-   "sizeBytes": 259033,
+   "updatedAt": "2026-12-12T04:32:17+09:00",
+   "sizeBytes": 259047,
    "pairedBookId": "theory-realestate-hangwon-sd"
   },
   {
@@ -664,8 +664,8 @@
    "withExplanation": 0,
    "theoryBlockCount": 414,
    "createdAt": "2026-12-07T01:55:00.000Z",
-   "updatedAt": "2026-12-09T18:55:00+09:00",
-   "sizeBytes": 781162,
+   "updatedAt": "2026-12-12T04:30:00+09:00",
+   "sizeBytes": 781855,
    "pairedBookId": "bank-law-hangwon-sd"
   },
   {
@@ -679,8 +679,8 @@
    "withExplanation": 241,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-07T01:55:00.000Z",
-   "updatedAt": "2026-12-07T01:55:00.000Z",
-   "sizeBytes": 484232,
+   "updatedAt": "2026-12-12T04:30:00+09:00",
+   "sizeBytes": 484642,
    "pairedBookId": "theory-law-hangwon-sd"
   },
   {
@@ -708,8 +708,8 @@
    "withExplanation": 89,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-08T07:00:00+09:00",
-   "updatedAt": "2026-12-11T15:13:52+09:00",
-   "sizeBytes": 252332
+   "updatedAt": "2026-12-12T04:32:17+09:00",
+   "sizeBytes": 252336
   },
   {
    "id": "year-realestate-2018-2025",
@@ -795,8 +795,8 @@
    "withExplanation": 284,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-08T07:20:00+09:00",
-   "updatedAt": "2026-12-09T11:00:00+09:00",
-   "sizeBytes": 1070309
+   "updatedAt": "2026-12-12T04:30:00+09:00",
+   "sizeBytes": 1070316
   },
   {
    "id": "std-civil-gichul-841",
@@ -985,17 +985,17 @@
   },
   {
    "id": "std-econ-gichul-2016",
-   "title": "경제학원론 기출 2016년 제27회 — 40문 (피클)",
+   "title": "경제학원론 기출(시대에듀) 2016~2023 + 최종모의 1·2회 — 400문 (피클)",
    "fileName": "경제학 기출 통합(시대에듀_1차 기출).pdf",
    "subjectId": "econ",
    "pageCount": 228,
-   "questionCount": 40,
-   "withAnswer": 40,
-   "withExplanation": 40,
+   "questionCount": 400,
+   "withAnswer": 400,
+   "withExplanation": 400,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-09T19:00:00+09:00",
-   "updatedAt": "2026-12-09T19:00:00+09:00",
-   "sizeBytes": 57562
+   "updatedAt": "2026-12-11T18:30:00+09:00",
+   "sizeBytes": 641673
   },
   {
    "id": "theory-realestate-simhwa-26",
@@ -1053,8 +1053,8 @@
    "withExplanation": 0,
    "theoryBlockCount": 104,
    "createdAt": "2026-12-09T21:55:00.000Z",
-   "updatedAt": "2026-12-10T23:59:00.000Z",
-   "sizeBytes": 490006
+   "updatedAt": "2026-12-12T04:30:00+09:00",
+   "sizeBytes": 489625
   },
   {
    "id": "theory-law-sikkokte",
@@ -1067,8 +1067,8 @@
    "withExplanation": 0,
    "theoryBlockCount": 103,
    "createdAt": "2026-12-09T21:55:00.000Z",
-   "updatedAt": "2026-12-10T14:40:00.000Z",
-   "sizeBytes": 294102
+   "updatedAt": "2026-12-12T04:30:00+09:00",
+   "sizeBytes": 294298
   },
   {
    "id": "theory-law-chegyedo",
@@ -1081,8 +1081,8 @@
    "withExplanation": 0,
    "theoryBlockCount": 20,
    "createdAt": "2026-12-09T21:55:00.000Z",
-   "updatedAt": "2026-12-10T19:04:00.000Z",
-   "sizeBytes": 139909
+   "updatedAt": "2026-12-12T04:30:00+09:00",
+   "sizeBytes": 140692
   },
   {
    "id": "theory-realestate-park-therapy",

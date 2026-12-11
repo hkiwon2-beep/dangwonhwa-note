@@ -1,15 +1,15 @@
 {
  "format": "dangwonhwa-books",
  "version": 1,
- "generatedAt": "2026-12-10T11:45:00+09:00",
+ "generatedAt": "2026-12-11T15:30:00+09:00",
  "source": {
   "fileName": "dangwonhwa-note-selective-backup.json",
   "sha256": "4990fe0965703f7cfdeef55cbae40bf00e5d596e7c46222328936f5750a417b5",
   "createdAt": "2026-12-03T23:25:08.999Z",
   "appVersion": "1.6.42"
  },
- "bookCount": 61,
- "totalBytes": 56709923,
+ "bookCount": 62,
+ "totalBytes": 58009775,
  "books": [
   {
    "id": "std-minbeop-past-merged",
@@ -63,17 +63,17 @@
   },
   {
    "id": "std-1796192424414",
-   "title": "감관법1·2 워크북 통합(1,324 OX) [합본: 감관법1 워크북 928(업데이트 26.02.17) + 감관법2 워크북 261(업데이트 26.02.03) · 2026-12-09 원본 대조로 빠진 지문 135 보탬] (피클)",
+   "title": "감관법1·2 워크북 통합(1,366문) [합본: 감관법1 워크북 928(업데이트 26.02.17) + 감관법2 워크북 261(업데이트 26.02.03) · 2026-12-09 원본 대조로 빠진 지문 135 보탬 · 2026-12-11 빈칸 44→36문·빠진 O/X 6 보탬] (피클)",
    "fileName": "감관법1 워크북 [해설] [업데이트일_26.02.17].pdf",
    "subjectId": "law",
    "pageCount": 175,
-   "questionCount": 1324,
-   "withAnswer": 1324,
-   "withExplanation": 1238,
+   "questionCount": 1366,
+   "withAnswer": 1366,
+   "withExplanation": 1242,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-02T06:20:24.414Z",
-   "updatedAt": "2026-12-09T04:40:00.000Z",
-   "sizeBytes": 1195109,
+   "updatedAt": "2026-12-11T06:10:00.000Z",
+   "sizeBytes": 1325075,
    "shelf": "theory"
   },
   {
@@ -90,7 +90,7 @@
    "updatedAt": "2026-12-08T08:30:00+09:00",
    "sizeBytes": 210750,
    "hidden": true,
-   "hiddenReason": "감관법1·2 워크북 통합본(1,324 OX)에 261지문을 그대로 이어 붙여 서재에서 내렸다 — 회독·오답 키는 통합본으로 옮긴다."
+   "hiddenReason": "감관법1·2 워크북 통합본(1,366문)에 261지문을 그대로 이어 붙여 서재에서 내렸다 — 회독·오답 키는 통합본으로 옮긴다."
   },
   {
    "id": "bank-law2-basic-sf",
@@ -181,8 +181,8 @@
    "withExplanation": 1044,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-05T21:30:00.000Z",
-   "updatedAt": "2026-12-09T04:10:00+09:00",
-   "sizeBytes": 1034493,
+   "updatedAt": "2026-12-11T15:13:52+09:00",
+   "sizeBytes": 1034524,
    "duplicateOf": "std-realestate-1421-merged",
    "duplicateNote": "문항 1,228개가 부동산학원론 1,666문 통합문제집에 모두 들어 있습니다(그중 고유 245문은 2026-12-08에 통합본 끝으로 옮겨 붙였고, 나머지는 같은 문항입니다). 워크북 이론 47블록도 통합본으로 옮겨 심었습니다. 중복 풀이를 피하려면 통합본을 쓰세요 — 문항별 대조표는 public/migrations/2026-12-08-realestate.json. 이 책의 워크북 이론 47블록(T001~T047)은 이론 책 theory-realestate-1421-merged와 md5 5cbb31edf659로 같은 사본이라, 2026-12-09에 이 책의 이론 칸을 비웠습니다(앱 전체 혼재 책 0건).",
    "hidden": true,
@@ -358,11 +358,11 @@
    "pageCount": 89,
    "questionCount": 253,
    "withAnswer": 253,
-   "withExplanation": 109,
+   "withExplanation": 110,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-06T00:10:56Z",
-   "updatedAt": "2026-12-08T03:53:19Z",
-   "sizeBytes": 198032,
+   "updatedAt": "2026-12-11T06:20:00.000Z",
+   "sizeBytes": 198963,
    "pairedBookId": "theory-law-253-merged"
   },
   {
@@ -464,8 +464,8 @@
    "withExplanation": 1592,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-06T06:40:00.000Z",
-   "updatedAt": "2026-12-10T11:45:00+09:00",
-   "sizeBytes": 2500338,
+   "updatedAt": "2026-12-11T15:13:52+09:00",
+   "sizeBytes": 2501451,
    "pairedBookId": "theory-realestate-1421-merged"
   },
   {
@@ -559,8 +559,8 @@
    "withExplanation": 0,
    "theoryBlockCount": 298,
    "createdAt": "2026-12-07T01:40:00.000Z",
-   "updatedAt": "2026-12-07T01:40:00.000Z",
-   "sizeBytes": 752226,
+   "updatedAt": "2026-12-11T15:13:52+09:00",
+   "sizeBytes": 762473,
    "pairedBookId": "bank-realestate-hangwon-sd",
    "shelf": "theory"
   },
@@ -575,8 +575,8 @@
    "withExplanation": 174,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-07T01:40:00.000Z",
-   "updatedAt": "2026-12-07T21:45:00.000Z",
-   "sizeBytes": 258059,
+   "updatedAt": "2026-12-11T15:13:52+09:00",
+   "sizeBytes": 259033,
    "pairedBookId": "theory-realestate-hangwon-sd"
   },
   {
@@ -708,8 +708,8 @@
    "withExplanation": 89,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-08T07:00:00+09:00",
-   "updatedAt": "2026-12-08T07:00:00+09:00",
-   "sizeBytes": 252328
+   "updatedAt": "2026-12-11T15:13:52+09:00",
+   "sizeBytes": 252332
   },
   {
    "id": "year-realestate-2018-2025",
@@ -722,8 +722,8 @@
    "withExplanation": 259,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-08T07:00:00+09:00",
-   "updatedAt": "2026-12-08T07:00:00+09:00",
-   "sizeBytes": 451633
+   "updatedAt": "2026-12-11T15:13:52+09:00",
+   "sizeBytes": 451639
   },
   {
    "id": "year-econ-2018-2026",
@@ -768,6 +768,21 @@
    "updatedAt": "2026-12-10T23:30:00+09:00",
    "sizeBytes": 249812,
    "pairedBookId": "ox-econ-yoon-workbook"
+  },
+  {
+   "id": "theory-econ-basic-2024",
+   "title": "1차 경제학 기본 이론 통합 최종본 (미시 1~15장 + 생산자·시장·요소·후생·공공 + 거시 09~16장, 553쪽)",
+   "fileName": "1차 경제학 기본 이론 통합 최종본.pdf",
+   "subjectId": "econ",
+   "pageCount": 553,
+   "questionCount": 0,
+   "withAnswer": 0,
+   "withExplanation": 0,
+   "theoryBlockCount": 327,
+   "createdAt": "2024-03-31T00:00:00.000Z",
+   "updatedAt": "2026-12-11T15:30:00+09:00",
+   "sizeBytes": 1156408,
+   "shelf": "theory"
   },
   {
    "id": "std-law-gichul-710",
@@ -876,8 +891,8 @@
    "withExplanation": 0,
    "theoryBlockCount": 292,
    "createdAt": "2026-12-09T03:30:00.000Z",
-   "updatedAt": "2026-12-09T03:30:00.000Z",
-   "sizeBytes": 647824,
+   "updatedAt": "2026-12-11T15:13:52+09:00",
+   "sizeBytes": 647924,
    "shelf": "theory"
   },
   {
@@ -891,8 +906,8 @@
    "withExplanation": 0,
    "theoryBlockCount": 121,
    "createdAt": "2026-12-09T03:30:00.000Z",
-   "updatedAt": "2026-12-09T03:30:00.000Z",
-   "sizeBytes": 205136,
+   "updatedAt": "2026-12-11T15:13:52+09:00",
+   "sizeBytes": 205157,
    "shelf": "theory"
   },
   {
@@ -993,8 +1008,8 @@
    "withExplanation": 0,
    "theoryBlockCount": 67,
    "createdAt": "2026-12-09T19:30:00+09:00",
-   "updatedAt": "2026-12-09T19:30:00+09:00",
-   "sizeBytes": 143830,
+   "updatedAt": "2026-12-11T15:13:52+09:00",
+   "sizeBytes": 143836,
    "shelf": "theory",
    "pairedBookId": "std-realestate-simhwa-26-q"
   },
@@ -1009,8 +1024,8 @@
    "withExplanation": 0,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-09T19:30:00+09:00",
-   "updatedAt": "2026-12-10T11:20:00+09:00",
-   "sizeBytes": 272913
+   "updatedAt": "2026-12-11T15:13:52+09:00",
+   "sizeBytes": 272916
   },
   {
    "id": "std-realestate-simhwa-26-q",
@@ -1080,8 +1095,8 @@
    "withExplanation": 0,
    "theoryBlockCount": 204,
    "createdAt": "2026-12-09T22:30:00.000Z",
-   "updatedAt": "2026-12-09T22:30:00.000Z",
-   "sizeBytes": 325802,
+   "updatedAt": "2026-12-11T15:13:52+09:00",
+   "sizeBytes": 325815,
    "shelf": "theory",
    "pairedBookId": "bank-realestate-park-therapy"
   },
@@ -1096,8 +1111,8 @@
    "withExplanation": 184,
    "theoryBlockCount": 0,
    "createdAt": "2026-12-09T23:00:00.000Z",
-   "updatedAt": "2026-12-10T11:45:00+09:00",
-   "sizeBytes": 570484,
+   "updatedAt": "2026-12-11T15:13:52+09:00",
+   "sizeBytes": 570513,
    "pairedBookId": "theory-realestate-park-therapy"
   }
  ],
@@ -1425,6 +1440,12 @@
    "title": "스파 민법 핵심요약서 (OX)",
    "from": "같은 PDF의 「중요 지문 정리」 14상자 320지문 — 왼쪽 단 지문 + 오른쪽 단 정답(O/X)·해설 그대로, 정답 320/320 · 해설 320/320 · 원서가 「4번지문과 중복으로 삭제」라 적은 1지문은 세우지 않음",
    "addedAt": "2026-12-09T12:30:00+09:00"
+  },
+  {
+   "id": "theory-econ-basic-2024",
+   "title": "1차 경제학 기본 이론 통합 최종본 (미시 1~15장 + 생산자·시장·요소·후생·공공 + 거시 09~16장, 553쪽)",
+   "from": "구글 드라이브 「1차 경제학 기본 이론 통합 최종본.pdf」(553쪽 · HWP 2020 PDF · 글자층) — 번호 절·(1) 소절 단위 327블록, 그림·표 589장 300dpi, 문항 0인 이론 전용 책. 원본 132~141쪽이 121~131쪽과 같은 내용이라 한 번만 실음",
+   "addedAt": "2026-12-11T15:30:00+09:00"
   }
  ]
 }

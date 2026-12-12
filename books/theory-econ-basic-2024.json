@@ -17,7 +17,7 @@
  "textPdf": true,
  "questions": [],
  "theoryBlocks": [
-  {
+  {"unitPath":["econ-mi","econ-mi-01","econ-mi-01-01","econ-mi-01-01-01"],
    "id": "mic-p01-s002",
    "sectionKey": "mic-p01-s002",
    "unit": "mic-p01",
@@ -36,7 +36,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-01","econ-mi-01-01","econ-mi-01-01-01"],
    "id": "mic-p01-s003",
    "sectionKey": "mic-p01-s003",
    "unit": "mic-p01",
@@ -59,7 +59,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-01","econ-mi-01-01","econ-mi-01-01-01"],
    "id": "mic-p01-s004",
    "sectionKey": "mic-p01-s004",
    "unit": "mic-p01",
@@ -89,7 +89,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-01","econ-mi-01-02","econ-mi-01-02-01"],
    "id": "mic-p01-s005",
    "sectionKey": "mic-p01-s005",
    "unit": "mic-p01",
@@ -120,7 +120,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-01","econ-mi-01-02","econ-mi-01-02-01"],
    "id": "mic-p01-s006",
    "sectionKey": "mic-p01-s006",
    "unit": "mic-p01",
@@ -150,7 +150,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-11","econ-mi-11-02","econ-mi-11-02-01"],
    "id": "mic-p01-s007",
    "sectionKey": "mic-p01-s007",
    "unit": "mic-p01",
@@ -170,7 +170,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-04"],
    "id": "mic-p01-s008",
    "sectionKey": "mic-p01-s008",
    "unit": "mic-p01",
@@ -205,7 +205,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-04"],
    "id": "mic-p01-s009",
    "sectionKey": "mic-p01-s009",
    "unit": "mic-p01",
@@ -245,7 +245,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-04"],
    "id": "mic-p01-s010",
    "sectionKey": "mic-p01-s010",
    "unit": "mic-p01",
@@ -276,7 +276,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12","econ-mi-12-01","econ-mi-12-01-01"],
    "id": "mic-p01-s011",
    "sectionKey": "mic-p01-s011",
    "unit": "mic-p01",
@@ -293,7 +293,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12","econ-mi-12-01","econ-mi-12-01-01"],
    "id": "mic-p01-s012",
    "sectionKey": "mic-p01-s012",
    "unit": "mic-p01",
@@ -322,7 +322,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12","econ-mi-12-01","econ-mi-12-01-01"],
    "id": "mic-p01-s013",
    "sectionKey": "mic-p01-s013",
    "unit": "mic-p01",
@@ -384,7 +384,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-11","econ-mi-11-02","econ-mi-11-02-01"],
    "id": "mic-p01-s014",
    "sectionKey": "mic-p01-s014",
    "unit": "mic-p01",
@@ -403,7 +403,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-11","econ-mi-11-02","econ-mi-11-02-01"],
    "id": "mic-p01-s015",
    "sectionKey": "mic-p01-s015",
    "unit": "mic-p01",
@@ -461,7 +461,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-11","econ-mi-11-02","econ-mi-11-02-01"],
    "id": "mic-p01-s016",
    "sectionKey": "mic-p01-s016",
    "unit": "mic-p01",
@@ -503,7 +503,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-11","econ-mi-11-02","econ-mi-11-02-01"],
    "id": "mic-p01-s017",
    "sectionKey": "mic-p01-s017",
    "unit": "mic-p01",
@@ -564,7 +564,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-01","econ-mi-01-02","econ-mi-01-02-02"],
    "id": "mic-p01-s018",
    "sectionKey": "mic-p01-s018",
    "unit": "mic-p01",
@@ -583,7 +583,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-01","econ-mi-01-02","econ-mi-01-02-02"],
    "id": "mic-p01-s019",
    "sectionKey": "mic-p01-s019",
    "unit": "mic-p01",
@@ -600,7 +600,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-01","econ-mi-01-01","econ-mi-01-01-01"],
    "id": "mic-p01-s020",
    "sectionKey": "mic-p01-s020",
    "unit": "mic-p01",
@@ -627,7 +627,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-01","econ-mi-01-02","econ-mi-01-02-02"],
    "id": "mic-p01-s021",
    "sectionKey": "mic-p01-s021",
    "unit": "mic-p01",
@@ -663,7 +663,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-01","econ-mi-01-02","econ-mi-01-02-02"],
    "id": "mic-p01-s022",
    "sectionKey": "mic-p01-s022",
    "unit": "mic-p01",
@@ -728,7 +728,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-02"],
    "id": "mic-p01-s023",
    "sectionKey": "mic-p01-s023",
    "unit": "mic-p01",
@@ -747,7 +747,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-03","econ-mi-02-03-01"],
    "id": "mic-p01-s024",
    "sectionKey": "mic-p01-s024",
    "unit": "mic-p01",
@@ -789,7 +789,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-04","econ-mi-04-01","econ-mi-04-01-01"],
    "id": "mic-p01-s025",
    "sectionKey": "mic-p01-s025",
    "unit": "mic-p01",
@@ -837,7 +837,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-03","econ-mi-02-03-01"],
    "id": "mic-p01-s026",
    "sectionKey": "mic-p01-s026",
    "unit": "mic-p01",
@@ -854,7 +854,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-03","econ-mi-02-03-01"],
    "id": "mic-p01-s027",
    "sectionKey": "mic-p01-s027",
    "unit": "mic-p01",
@@ -870,7 +870,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-20","econ-mi-20-01","econ-mi-20-01-02"],
    "id": "mic-p01-s028",
    "sectionKey": "mic-p01-s028",
    "unit": "mic-p01",
@@ -886,7 +886,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-20","econ-mi-20-01","econ-mi-20-01-03"],
    "id": "mic-p01-s029",
    "sectionKey": "mic-p01-s029",
    "unit": "mic-p01",
@@ -902,7 +902,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-04","econ-mi-04-02","econ-mi-04-02-01"],
    "id": "mic-p01-s031",
    "sectionKey": "mic-p01-s031",
    "unit": "mic-p01",
@@ -954,7 +954,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-04","econ-mi-04-02","econ-mi-04-02-02"],
    "id": "mic-p01-s032",
    "sectionKey": "mic-p01-s032",
    "unit": "mic-p01",
@@ -1000,7 +1000,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-01","econ-mi-02-01-01"],
    "id": "mic-p01-s033",
    "sectionKey": "mic-p01-s033",
    "unit": "mic-p01",
@@ -1019,7 +1019,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-01","econ-mi-02-01-01"],
    "id": "mic-p01-s034",
    "sectionKey": "mic-p01-s034",
    "unit": "mic-p01",
@@ -1050,7 +1050,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-01","econ-mi-02-01-01"],
    "id": "mic-p01-s035",
    "sectionKey": "mic-p01-s035",
    "unit": "mic-p01",
@@ -1086,7 +1086,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-01","econ-mi-02-01-01"],
    "id": "mic-p01-s036",
    "sectionKey": "mic-p01-s036",
    "unit": "mic-p01",
@@ -1121,7 +1121,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-01","econ-mi-02-01-01"],
    "id": "mic-p01-s037",
    "sectionKey": "mic-p01-s037",
    "unit": "mic-p01",
@@ -1159,7 +1159,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-02","econ-mi-02-02-01"],
    "id": "mic-p01-s038",
    "sectionKey": "mic-p01-s038",
    "unit": "mic-p01",
@@ -1177,7 +1177,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-02","econ-mi-02-02-01"],
    "id": "mic-p01-s039",
    "sectionKey": "mic-p01-s039",
    "unit": "mic-p01",
@@ -1206,7 +1206,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-02","econ-mi-02-02-01"],
    "id": "mic-p01-s040",
    "sectionKey": "mic-p01-s040",
    "unit": "mic-p01",
@@ -1264,7 +1264,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-02","econ-mi-02-02-01"],
    "id": "mic-p01-s041",
    "sectionKey": "mic-p01-s041",
    "unit": "mic-p01",
@@ -1294,7 +1294,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-03","econ-mi-03-03"],
    "id": "mic-p01-s042",
    "sectionKey": "mic-p01-s042",
    "unit": "mic-p01",
@@ -1315,7 +1315,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-03","econ-mi-03-01","econ-mi-03-01-01"],
    "id": "mic-p01-s043",
    "sectionKey": "mic-p01-s043",
    "unit": "mic-p01",
@@ -1376,7 +1376,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-03","econ-mi-03-01"],
    "id": "mic-p01-s044",
    "sectionKey": "mic-p01-s044",
    "unit": "mic-p01",
@@ -1404,7 +1404,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-03","econ-mi-03-01","econ-mi-03-01-01"],
    "id": "mic-p01-s045",
    "sectionKey": "mic-p01-s045",
    "unit": "mic-p01",
@@ -1465,7 +1465,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-03","econ-mi-03-01","econ-mi-03-01-01"],
    "id": "mic-p01-s046",
    "sectionKey": "mic-p01-s046",
    "unit": "mic-p01",
@@ -1524,7 +1524,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-03","econ-mi-03-01","econ-mi-03-01-01"],
    "id": "mic-p01-s047",
    "sectionKey": "mic-p01-s047",
    "unit": "mic-p01",
@@ -1558,7 +1558,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-03","econ-mi-03-03","econ-mi-03-03-01"],
    "id": "mic-p01-s048",
    "sectionKey": "mic-p01-s048",
    "unit": "mic-p01",
@@ -1578,7 +1578,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-03","econ-mi-03-03","econ-mi-03-03-02"],
    "id": "mic-p01-s049",
    "sectionKey": "mic-p01-s049",
    "unit": "mic-p01",
@@ -1595,7 +1595,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-03","econ-mi-03-03","econ-mi-03-03-03"],
    "id": "mic-p01-s050",
    "sectionKey": "mic-p01-s050",
    "unit": "mic-p01",
@@ -1666,7 +1666,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-05","econ-mi-05-01","econ-mi-05-01-01"],
    "id": "mic-p01-s051",
    "sectionKey": "mic-p01-s051",
    "unit": "mic-p01",
@@ -1685,7 +1685,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-05","econ-mi-05-01","econ-mi-05-01-01"],
    "id": "mic-p01-s052",
    "sectionKey": "mic-p01-s052",
    "unit": "mic-p01",
@@ -1753,7 +1753,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-05","econ-mi-05-01","econ-mi-05-01-01"],
    "id": "mic-p01-s053",
    "sectionKey": "mic-p01-s053",
    "unit": "mic-p01",
@@ -1770,7 +1770,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-05","econ-mi-05-01"],
    "id": "mic-p01-s054",
    "sectionKey": "mic-p01-s054",
    "unit": "mic-p01",
@@ -1806,7 +1806,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-05","econ-mi-05-01","econ-mi-05-01-02"],
    "id": "mic-p01-s055",
    "sectionKey": "mic-p01-s055",
    "unit": "mic-p01",
@@ -1872,7 +1872,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-05","econ-mi-05-01","econ-mi-05-01-01"],
    "id": "mic-p01-s056",
    "sectionKey": "mic-p01-s056",
    "unit": "mic-p01",
@@ -1921,7 +1921,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-01","econ-mi-06-01-01"],
    "id": "mic-p01-s057",
    "sectionKey": "mic-p01-s057",
    "unit": "mic-p01",
@@ -1939,7 +1939,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-02","econ-mi-06-02-01"],
    "id": "mic-p01-s058",
    "sectionKey": "mic-p01-s058",
    "unit": "mic-p01",
@@ -1958,7 +1958,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-04"],
    "id": "mic-p01-s059",
    "sectionKey": "mic-p01-s059",
    "unit": "mic-p01",
@@ -1986,7 +1986,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-01","econ-mi-06-01-01"],
    "id": "mic-p01-s060",
    "sectionKey": "mic-p01-s060",
    "unit": "mic-p01",
@@ -2071,7 +2071,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-01","econ-mi-06-01-02"],
    "id": "mic-p01-s061",
    "sectionKey": "mic-p01-s061",
    "unit": "mic-p01",
@@ -2089,7 +2089,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-01","econ-mi-06-01-02"],
    "id": "mic-p01-s062",
    "sectionKey": "mic-p01-s062",
    "unit": "mic-p01",
@@ -2168,7 +2168,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-01","econ-mi-06-01-02"],
    "id": "mic-p01-s063",
    "sectionKey": "mic-p01-s063",
    "unit": "mic-p01",
@@ -2292,7 +2292,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-01","econ-mi-06-01-02"],
    "id": "mic-p01-s064",
    "sectionKey": "mic-p01-s064",
    "unit": "mic-p01",
@@ -2342,7 +2342,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-01","econ-mi-06-01-02"],
    "id": "mic-p01-s065",
    "sectionKey": "mic-p01-s065",
    "unit": "mic-p01",
@@ -2428,7 +2428,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-03","econ-mi-06-03-01"],
    "id": "mic-p01-s066",
    "sectionKey": "mic-p01-s066",
    "unit": "mic-p01",
@@ -2483,7 +2483,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-01"],
    "id": "mic-p01-s067",
    "sectionKey": "mic-p01-s067",
    "unit": "mic-p01",
@@ -2607,7 +2607,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-02"],
    "id": "mic-p01-s068",
    "sectionKey": "mic-p01-s068",
    "unit": "mic-p01",
@@ -2640,7 +2640,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-02"],
    "id": "mic-p01-s069",
    "sectionKey": "mic-p01-s069",
    "unit": "mic-p01",
@@ -2713,7 +2713,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-02","econ-mi-06-02-02"],
    "id": "mic-p01-s070",
    "sectionKey": "mic-p01-s070",
    "unit": "mic-p01",
@@ -2772,7 +2772,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-02"],
    "id": "mic-p01-s071",
    "sectionKey": "mic-p01-s071",
    "unit": "mic-p01",
@@ -2876,7 +2876,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-01","econ-mi-06-01-02"],
    "id": "mic-p01-s072",
    "sectionKey": "mic-p01-s072",
    "unit": "mic-p01",
@@ -2894,7 +2894,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-04","econ-mi-06-04-01"],
    "id": "mic-p01-s073",
    "sectionKey": "mic-p01-s073",
    "unit": "mic-p01",
@@ -2997,7 +2997,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-01","econ-mi-06-01-02"],
    "id": "mic-p01-s074",
    "sectionKey": "mic-p01-s074",
    "unit": "mic-p01",
@@ -3051,7 +3051,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-04","econ-mi-06-04-02"],
    "id": "mic-p01-s075",
    "sectionKey": "mic-p01-s075",
    "unit": "mic-p01",
@@ -3233,7 +3233,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-01"],
    "id": "mic-p01-s076",
    "sectionKey": "mic-p01-s076",
    "unit": "mic-p01",
@@ -3340,7 +3340,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-01","econ-mi-06-01-02"],
    "id": "mic-p01-s077",
    "sectionKey": "mic-p01-s077",
    "unit": "mic-p01",
@@ -3444,7 +3444,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-07","econ-mi-07-01","econ-mi-07-01-01"],
    "id": "mic-p01-s080",
    "sectionKey": "mic-p01-s080",
    "unit": "mic-p01",
@@ -3462,7 +3462,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-07","econ-mi-07-01","econ-mi-07-01-01"],
    "id": "mic-p01-s081",
    "sectionKey": "mic-p01-s081",
    "unit": "mic-p01",
@@ -3512,7 +3512,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-07","econ-mi-07-01","econ-mi-07-01-01"],
    "id": "mic-p01-s082",
    "sectionKey": "mic-p01-s082",
    "unit": "mic-p01",
@@ -3663,7 +3663,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-08","econ-mi-08-01","econ-mi-08-01-01"],
    "id": "mic-p01-s083",
    "sectionKey": "mic-p01-s083",
    "unit": "mic-p01",
@@ -3684,7 +3684,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-08","econ-mi-08-01","econ-mi-08-01-01"],
    "id": "mic-p01-s084",
    "sectionKey": "mic-p01-s084",
    "unit": "mic-p01",
@@ -3717,7 +3717,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-08","econ-mi-08-01","econ-mi-08-01-01"],
    "id": "mic-p01-s085",
    "sectionKey": "mic-p01-s085",
    "unit": "mic-p01",
@@ -3772,7 +3772,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-08","econ-mi-08-01","econ-mi-08-01-01"],
    "id": "mic-p01-s086",
    "sectionKey": "mic-p01-s086",
    "unit": "mic-p01",
@@ -3908,7 +3908,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-08","econ-mi-08-01"],
    "id": "mic-p01-s087",
    "sectionKey": "mic-p01-s087",
    "unit": "mic-p01",
@@ -3998,7 +3998,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-01"],
    "id": "mic-p04-s089",
    "sectionKey": "mic-p04-s089",
    "unit": "mic-p04",
@@ -4017,7 +4017,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-01"],
    "id": "mic-p04-s090",
    "sectionKey": "mic-p04-s090",
    "unit": "mic-p04",
@@ -4045,7 +4045,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-01"],
    "id": "mic-p04-s091",
    "sectionKey": "mic-p04-s091",
    "unit": "mic-p04",
@@ -4097,7 +4097,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-01"],
    "id": "mic-p04-s092",
    "sectionKey": "mic-p04-s092",
    "unit": "mic-p04",
@@ -4150,7 +4150,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-11","econ-mi-11-02","econ-mi-11-02-01"],
    "id": "mic-p04-s093",
    "sectionKey": "mic-p04-s093",
    "unit": "mic-p04",
@@ -4169,7 +4169,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-11","econ-mi-11-01","econ-mi-11-01-01"],
    "id": "mic-p04-s094",
    "sectionKey": "mic-p04-s094",
    "unit": "mic-p04",
@@ -4213,7 +4213,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-11","econ-mi-11-02","econ-mi-11-02-01"],
    "id": "mic-p04-s095",
    "sectionKey": "mic-p04-s095",
    "unit": "mic-p04",
@@ -4243,7 +4243,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-11","econ-mi-11-02","econ-mi-11-02-01"],
    "id": "mic-p04-s096",
    "sectionKey": "mic-p04-s096",
    "unit": "mic-p04",
@@ -4385,7 +4385,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-02","econ-mi-10-02-02"],
    "id": "mic-p04-s097",
    "sectionKey": "mic-p04-s097",
    "unit": "mic-p04",
@@ -4432,7 +4432,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01"],
    "id": "mic-p04-s098",
    "sectionKey": "mic-p04-s098",
    "unit": "mic-p04",
@@ -4481,7 +4481,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-04"],
    "id": "mic-p04-s099",
    "sectionKey": "mic-p04-s099",
    "unit": "mic-p04",
@@ -4500,7 +4500,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-04"],
    "id": "mic-p04-s100",
    "sectionKey": "mic-p04-s100",
    "unit": "mic-p04",
@@ -4533,7 +4533,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-04"],
    "id": "mic-p04-s101",
    "sectionKey": "mic-p04-s101",
    "unit": "mic-p04",
@@ -4574,7 +4574,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-04"],
    "id": "mic-p04-s102",
    "sectionKey": "mic-p04-s102",
    "unit": "mic-p04",
@@ -4635,7 +4635,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-04"],
    "id": "mic-p04-s103",
    "sectionKey": "mic-p04-s103",
    "unit": "mic-p04",
@@ -4679,7 +4679,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-02","econ-mi-10-02-02"],
    "id": "mic-p04-s104",
    "sectionKey": "mic-p04-s104",
    "unit": "mic-p04",
@@ -4711,7 +4711,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-01"],
    "id": "mic-p04-s105",
    "sectionKey": "mic-p04-s105",
    "unit": "mic-p04",
@@ -4731,7 +4731,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-02"],
    "id": "mic-p04-s106",
    "sectionKey": "mic-p04-s106",
    "unit": "mic-p04",
@@ -4751,7 +4751,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-02"],
    "id": "mic-p04-s107",
    "sectionKey": "mic-p04-s107",
    "unit": "mic-p04",
@@ -4792,7 +4792,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-02"],
    "id": "mic-p04-s108",
    "sectionKey": "mic-p04-s108",
    "unit": "mic-p04",
@@ -4909,7 +4909,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-02"],
    "id": "mic-p04-s109",
    "sectionKey": "mic-p04-s109",
    "unit": "mic-p04",
@@ -4999,7 +4999,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12"],
    "id": "mic-p05-s111",
    "sectionKey": "mic-p05-s111",
    "unit": "mic-p05",
@@ -5018,7 +5018,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12"],
    "id": "mic-p05-s112",
    "sectionKey": "mic-p05-s112",
    "unit": "mic-p05",
@@ -5071,7 +5071,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12","econ-mi-12-01","econ-mi-12-01-01"],
    "id": "mic-p05-s113",
    "sectionKey": "mic-p05-s113",
    "unit": "mic-p05",
@@ -5110,7 +5110,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12","econ-mi-12-02"],
    "id": "mic-p05-s114",
    "sectionKey": "mic-p05-s114",
    "unit": "mic-p05",
@@ -5213,7 +5213,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12","econ-mi-12-02","econ-mi-12-02-02"],
    "id": "mic-p05-s115",
    "sectionKey": "mic-p05-s115",
    "unit": "mic-p05",
@@ -5262,7 +5262,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-13","econ-mi-13-03","econ-mi-13-03-02"],
    "id": "mic-p05-s116",
    "sectionKey": "mic-p05-s116",
    "unit": "mic-p05",
@@ -5283,7 +5283,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-13","econ-mi-13-02","econ-mi-13-02-01"],
    "id": "mic-p05-s117",
    "sectionKey": "mic-p05-s117",
    "unit": "mic-p05",
@@ -5385,7 +5385,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-13","econ-mi-13-01","econ-mi-13-01-01"],
    "id": "mic-p05-s118",
    "sectionKey": "mic-p05-s118",
    "unit": "mic-p05",
@@ -5424,7 +5424,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-13","econ-mi-13-03","econ-mi-13-03-02"],
    "id": "mic-p05-s119",
    "sectionKey": "mic-p05-s119",
    "unit": "mic-p05",
@@ -5505,7 +5505,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-13","econ-mi-13-03","econ-mi-13-03-02"],
    "id": "mic-p05-s120",
    "sectionKey": "mic-p05-s120",
    "unit": "mic-p05",
@@ -5576,7 +5576,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-13","econ-mi-13-02","econ-mi-13-02-02"],
    "id": "mic-p05-s121",
    "sectionKey": "mic-p05-s121",
    "unit": "mic-p05",
@@ -5643,7 +5643,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-13","econ-mi-13-01","econ-mi-13-01-01"],
    "id": "mic-p05-s122",
    "sectionKey": "mic-p05-s122",
    "unit": "mic-p05",
@@ -5684,7 +5684,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-13","econ-mi-13-02","econ-mi-13-02-02"],
    "id": "mic-p05-s123",
    "sectionKey": "mic-p05-s123",
    "unit": "mic-p05",
@@ -5713,7 +5713,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-14","econ-mi-14-01","econ-mi-14-01-01"],
    "id": "mic-p05-s124",
    "sectionKey": "mic-p05-s124",
    "unit": "mic-p05",
@@ -5743,7 +5743,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-15","econ-mi-15-01","econ-mi-15-01-01"],
    "id": "mic-p05-s125",
    "sectionKey": "mic-p05-s125",
    "unit": "mic-p05",
@@ -5763,7 +5763,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-15","econ-mi-15-01","econ-mi-15-01-01"],
    "id": "mic-p05-s126",
    "sectionKey": "mic-p05-s126",
    "unit": "mic-p05",
@@ -5794,7 +5794,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-15","econ-mi-15-01","econ-mi-15-01-01"],
    "id": "mic-p05-s127",
    "sectionKey": "mic-p05-s127",
    "unit": "mic-p05",
@@ -5901,7 +5901,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-15","econ-mi-15-01","econ-mi-15-01-01"],
    "id": "mic-p05-s128",
    "sectionKey": "mic-p05-s128",
    "unit": "mic-p05",
@@ -5924,7 +5924,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-16","econ-mi-16-01","econ-mi-16-01-01"],
    "id": "mic-p05-s129",
    "sectionKey": "mic-p05-s129",
    "unit": "mic-p05",
@@ -5943,7 +5943,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-16","econ-mi-16-01","econ-mi-16-01-01"],
    "id": "mic-p05-s130",
    "sectionKey": "mic-p05-s130",
    "unit": "mic-p05",
@@ -6028,7 +6028,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-16","econ-mi-16-01","econ-mi-16-01-02"],
    "id": "mic-p05-s131",
    "sectionKey": "mic-p05-s131",
    "unit": "mic-p05",
@@ -6180,7 +6180,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-16","econ-mi-16-02","econ-mi-16-02-01"],
    "id": "mic-p05-s132",
    "sectionKey": "mic-p05-s132",
    "unit": "mic-p05",
@@ -6233,7 +6233,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-16","econ-mi-16-02","econ-mi-16-02-02"],
    "id": "mic-p05-s133",
    "sectionKey": "mic-p05-s133",
    "unit": "mic-p05",
@@ -6343,7 +6343,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-17"],
    "id": "mic-p06-s135",
    "sectionKey": "mic-p06-s135",
    "unit": "mic-p06",
@@ -6360,7 +6360,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-04"],
    "id": "mic-p06-s136",
    "sectionKey": "mic-p06-s136",
    "unit": "mic-p06",
@@ -6458,7 +6458,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-04","econ-mi-06-04-03"],
    "id": "mic-p06-s137",
    "sectionKey": "mic-p06-s137",
    "unit": "mic-p06",
@@ -6537,7 +6537,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-04"],
    "id": "mic-p06-s138",
    "sectionKey": "mic-p06-s138",
    "unit": "mic-p06",
@@ -6648,7 +6648,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-17","econ-mi-17-02","econ-mi-17-02-03"],
    "id": "mic-p06-s139",
    "sectionKey": "mic-p06-s139",
    "unit": "mic-p06",
@@ -6667,7 +6667,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-17","econ-mi-17-01","econ-mi-17-01-02"],
    "id": "mic-p06-s140",
    "sectionKey": "mic-p06-s140",
    "unit": "mic-p06",
@@ -6702,7 +6702,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-04"],
    "id": "mic-p06-s141",
    "sectionKey": "mic-p06-s141",
    "unit": "mic-p06",
@@ -6739,7 +6739,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-17","econ-mi-17-03","econ-mi-17-03-01"],
    "id": "mic-p06-s142",
    "sectionKey": "mic-p06-s142",
    "unit": "mic-p06",
@@ -6784,7 +6784,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-17","econ-mi-17-02","econ-mi-17-02-03"],
    "id": "mic-p06-s143",
    "sectionKey": "mic-p06-s143",
    "unit": "mic-p06",
@@ -6829,7 +6829,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-18","econ-mi-18-01"],
    "id": "mic-p06-s144",
    "sectionKey": "mic-p06-s144",
    "unit": "mic-p06",
@@ -6848,7 +6848,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-18","econ-mi-18-01","econ-mi-18-01-01"],
    "id": "mic-p06-s145",
    "sectionKey": "mic-p06-s145",
    "unit": "mic-p06",
@@ -6869,7 +6869,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-18","econ-mi-18-01"],
    "id": "mic-p06-s146",
    "sectionKey": "mic-p06-s146",
    "unit": "mic-p06",
@@ -6888,7 +6888,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-18","econ-mi-18-01","econ-mi-18-01-02"],
    "id": "mic-p06-s147",
    "sectionKey": "mic-p06-s147",
    "unit": "mic-p06",
@@ -6938,7 +6938,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-01","econ-mi-19-01-02"],
    "id": "mic-p07-s149",
    "sectionKey": "mic-p07-s149",
    "unit": "mic-p07",
@@ -6958,7 +6958,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-01","econ-mi-19-01-02"],
    "id": "mic-p07-s150",
    "sectionKey": "mic-p07-s150",
    "unit": "mic-p07",
@@ -6975,7 +6975,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-01","econ-mi-19-01-02"],
    "id": "mic-p07-s151",
    "sectionKey": "mic-p07-s151",
    "unit": "mic-p07",
@@ -6994,7 +6994,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-01","econ-mi-19-01-02"],
    "id": "mic-p07-s152",
    "sectionKey": "mic-p07-s152",
    "unit": "mic-p07",
@@ -7028,7 +7028,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-01","econ-mi-19-01-02"],
    "id": "mic-p07-s153",
    "sectionKey": "mic-p07-s153",
    "unit": "mic-p07",
@@ -7078,7 +7078,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-01"],
    "id": "mic-p07-s154",
    "sectionKey": "mic-p07-s154",
    "unit": "mic-p07",
@@ -7094,7 +7094,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-01","econ-mi-19-01-02"],
    "id": "mic-p07-s155",
    "sectionKey": "mic-p07-s155",
    "unit": "mic-p07",
@@ -7135,7 +7135,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-02"],
    "id": "mic-p07-s156",
    "sectionKey": "mic-p07-s156",
    "unit": "mic-p07",
@@ -7155,7 +7155,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-01","econ-mi-19-01-03"],
    "id": "mic-p07-s157",
    "sectionKey": "mic-p07-s157",
    "unit": "mic-p07",
@@ -7208,7 +7208,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-01","econ-mi-19-01-03"],
    "id": "mic-p07-s158",
    "sectionKey": "mic-p07-s158",
    "unit": "mic-p07",
@@ -7257,7 +7257,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-01","econ-mi-19-01-03"],
    "id": "mic-p07-s159",
    "sectionKey": "mic-p07-s159",
    "unit": "mic-p07",
@@ -7283,7 +7283,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-02","econ-mi-19-02-01"],
    "id": "mic-p07-s160",
    "sectionKey": "mic-p07-s160",
    "unit": "mic-p07",
@@ -7321,7 +7321,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-01","econ-mi-19-01-03"],
    "id": "mic-p07-s161",
    "sectionKey": "mic-p07-s161",
    "unit": "mic-p07",
@@ -7358,7 +7358,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-21","econ-mi-21-02","econ-mi-21-02-02"],
    "id": "mic-p08-s163",
    "sectionKey": "mic-p08-s163",
    "unit": "mic-p08",
@@ -7377,7 +7377,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-21","econ-mi-21-01","econ-mi-21-01-01"],
    "id": "mic-p08-s164",
    "sectionKey": "mic-p08-s164",
    "unit": "mic-p08",
@@ -7397,7 +7397,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-21","econ-mi-21-01","econ-mi-21-01-01"],
    "id": "mic-p08-s165",
    "sectionKey": "mic-p08-s165",
    "unit": "mic-p08",
@@ -7466,7 +7466,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-21","econ-mi-21-02","econ-mi-21-02-01"],
    "id": "mic-p08-s166",
    "sectionKey": "mic-p08-s166",
    "unit": "mic-p08",
@@ -7507,7 +7507,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-21","econ-mi-21-02","econ-mi-21-02-02"],
    "id": "mic-p08-s167",
    "sectionKey": "mic-p08-s167",
    "unit": "mic-p08",
@@ -7557,7 +7557,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-20"],
    "id": "mic-p08-s168",
    "sectionKey": "mic-p08-s168",
    "unit": "mic-p08",
@@ -7576,7 +7576,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-20"],
    "id": "mic-p08-s169",
    "sectionKey": "mic-p08-s169",
    "unit": "mic-p08",
@@ -7591,7 +7591,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-20"],
    "id": "mic-p08-s170",
    "sectionKey": "mic-p08-s170",
    "unit": "mic-p08",
@@ -7621,7 +7621,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-20"],
    "id": "mic-p08-s171",
    "sectionKey": "mic-p08-s171",
    "unit": "mic-p08",
@@ -7638,7 +7638,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-20"],
    "id": "mic-p08-s172",
    "sectionKey": "mic-p08-s172",
    "unit": "mic-p08",
@@ -7654,7 +7654,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-20"],
    "id": "mic-p08-s173",
    "sectionKey": "mic-p08-s173",
    "unit": "mic-p08",
@@ -7717,7 +7717,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-20"],
    "id": "mic-p08-s174",
    "sectionKey": "mic-p08-s174",
    "unit": "mic-p08",
@@ -7735,7 +7735,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-20"],
    "id": "mic-p08-s175",
    "sectionKey": "mic-p08-s175",
    "unit": "mic-p08",
@@ -7752,7 +7752,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-20"],
    "id": "mic-p08-s176",
    "sectionKey": "mic-p08-s176",
    "unit": "mic-p08",
@@ -7768,7 +7768,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-20"],
    "id": "mic-p08-s177",
    "sectionKey": "mic-p08-s177",
    "unit": "mic-p08",
@@ -7800,7 +7800,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-03","econ-mi-03-03"],
    "id": "mic-p08-s178",
    "sectionKey": "mic-p08-s178",
    "unit": "mic-p08",
@@ -7865,7 +7865,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-20","econ-mi-20-01","econ-mi-20-01-02"],
    "id": "mic-p08-s179",
    "sectionKey": "mic-p08-s179",
    "unit": "mic-p08",
@@ -7885,7 +7885,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-20","econ-mi-20-01","econ-mi-20-01-02"],
    "id": "mic-p08-s180",
    "sectionKey": "mic-p08-s180",
    "unit": "mic-p08",
@@ -7900,7 +7900,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-20","econ-mi-20-01","econ-mi-20-01-02"],
    "id": "mic-p08-s181",
    "sectionKey": "mic-p08-s181",
    "unit": "mic-p08",
@@ -7930,7 +7930,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-20","econ-mi-20-01","econ-mi-20-01-02"],
    "id": "mic-p08-s182",
    "sectionKey": "mic-p08-s182",
    "unit": "mic-p08",
@@ -7966,7 +7966,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-20","econ-mi-20-01","econ-mi-20-01-02"],
    "id": "mic-p08-s183",
    "sectionKey": "mic-p08-s183",
    "unit": "mic-p08",
@@ -7983,7 +7983,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-20","econ-mi-20-01","econ-mi-20-01-02"],
    "id": "mic-p08-s184",
    "sectionKey": "mic-p08-s184",
    "unit": "mic-p08",
@@ -8000,7 +8000,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-20","econ-mi-20-01","econ-mi-20-01-02"],
    "id": "mic-p08-s185",
    "sectionKey": "mic-p08-s185",
    "unit": "mic-p08",
@@ -8023,7 +8023,7 @@
    "part": "미시경제학",
    "partKey": "mic"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-01","econ-ma-01-02","econ-ma-01-02-01"],
    "id": "mac-c09-s187",
    "sectionKey": "mac-c09-s187",
    "unit": "mac-c09",
@@ -8042,7 +8042,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-01","econ-ma-01-02","econ-ma-01-02-01"],
    "id": "mac-c09-s188",
    "sectionKey": "mac-c09-s188",
    "unit": "mac-c09",
@@ -8066,7 +8066,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-01","econ-ma-01-02","econ-ma-01-02-01"],
    "id": "mac-c09-s189",
    "sectionKey": "mac-c09-s189",
    "unit": "mac-c09",
@@ -8113,7 +8113,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-01","econ-ma-01-02","econ-ma-01-02-03"],
    "id": "mac-c09-s190",
    "sectionKey": "mac-c09-s190",
    "unit": "mac-c09",
@@ -8145,7 +8145,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-01","econ-ma-01-02","econ-ma-01-02-01"],
    "id": "mac-c09-s191",
    "sectionKey": "mac-c09-s191",
    "unit": "mac-c09",
@@ -8173,7 +8173,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-01","econ-ma-01-02","econ-ma-01-02-01"],
    "id": "mac-c09-s192",
    "sectionKey": "mac-c09-s192",
    "unit": "mac-c09",
@@ -8191,7 +8191,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-01","econ-ma-01-02","econ-ma-01-02-01"],
    "id": "mac-c09-s193",
    "sectionKey": "mac-c09-s193",
    "unit": "mac-c09",
@@ -8225,7 +8225,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-01","econ-ma-01-02","econ-ma-01-02-04"],
    "id": "mac-c09-s194",
    "sectionKey": "mac-c09-s194",
    "unit": "mac-c09",
@@ -8269,7 +8269,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-01"],
    "id": "mac-c09-s195",
    "sectionKey": "mac-c09-s195",
    "unit": "mac-c09",
@@ -8288,7 +8288,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-01","econ-ma-01-02","econ-ma-01-02-03"],
    "id": "mac-c09-s196",
    "sectionKey": "mac-c09-s196",
    "unit": "mac-c09",
@@ -8345,7 +8345,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-01","econ-ma-01-02","econ-ma-01-02-01"],
    "id": "mac-c09-s197",
    "sectionKey": "mac-c09-s197",
    "unit": "mac-c09",
@@ -8382,7 +8382,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-01","econ-ma-01-02","econ-ma-01-02-03"],
    "id": "mac-c09-s198",
    "sectionKey": "mac-c09-s198",
    "unit": "mac-c09",
@@ -8412,7 +8412,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-01","econ-ma-01-02","econ-ma-01-02-03"],
    "id": "mac-c09-s199",
    "sectionKey": "mac-c09-s199",
    "unit": "mac-c09",
@@ -8552,7 +8552,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-04","econ-ma-04-01","econ-ma-04-01-02"],
    "id": "mac-c09-s200",
    "sectionKey": "mac-c09-s200",
    "unit": "mac-c09",
@@ -8572,7 +8572,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-04","econ-ma-04-01","econ-ma-04-01-01"],
    "id": "mac-c09-s201",
    "sectionKey": "mac-c09-s201",
    "unit": "mac-c09",
@@ -8612,7 +8612,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-04","econ-ma-04-01","econ-ma-04-01-02"],
    "id": "mac-c09-s202",
    "sectionKey": "mac-c09-s202",
    "unit": "mac-c09",
@@ -8656,7 +8656,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-04","econ-ma-04-01","econ-ma-04-01-03"],
    "id": "mac-c09-s203",
    "sectionKey": "mac-c09-s203",
    "unit": "mac-c09",
@@ -8746,7 +8746,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-04","econ-ma-04-01"],
    "id": "mac-c09-s204",
    "sectionKey": "mac-c09-s204",
    "unit": "mac-c09",
@@ -8789,7 +8789,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-05","econ-ma-05-01","econ-ma-05-01-02"],
    "id": "mac-c09-s205",
    "sectionKey": "mac-c09-s205",
    "unit": "mac-c09",
@@ -8809,7 +8809,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-05","econ-ma-05-01"],
    "id": "mac-c09-s206",
    "sectionKey": "mac-c09-s206",
    "unit": "mac-c09",
@@ -8827,7 +8827,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-05","econ-ma-05-01","econ-ma-05-01-01"],
    "id": "mac-c09-s207",
    "sectionKey": "mac-c09-s207",
    "unit": "mac-c09",
@@ -8847,7 +8847,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-05","econ-ma-05-01","econ-ma-05-01-02"],
    "id": "mac-c09-s208",
    "sectionKey": "mac-c09-s208",
    "unit": "mac-c09",
@@ -8896,7 +8896,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-05","econ-ma-05-01","econ-ma-05-01-02"],
    "id": "mac-c09-s209",
    "sectionKey": "mac-c09-s209",
    "unit": "mac-c09",
@@ -8926,7 +8926,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-05","econ-ma-05-01","econ-ma-05-01-02"],
    "id": "mac-c09-s210",
    "sectionKey": "mac-c09-s210",
    "unit": "mac-c09",
@@ -8984,7 +8984,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-01"],
    "id": "mac-c09-s211",
    "sectionKey": "mac-c09-s211",
    "unit": "mac-c09",
@@ -9034,7 +9034,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-01"],
    "id": "mac-c09-s212",
    "sectionKey": "mac-c09-s212",
    "unit": "mac-c09",
@@ -9088,7 +9088,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-01"],
    "id": "mac-c09-s213",
    "sectionKey": "mac-c09-s213",
    "unit": "mac-c09",
@@ -9116,7 +9116,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-01"],
    "id": "mac-c09-s214",
    "sectionKey": "mac-c09-s214",
    "unit": "mac-c09",
@@ -9143,7 +9143,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-01","econ-ma-01-02","econ-ma-01-02-01"],
    "id": "mac-c09-s215",
    "sectionKey": "mac-c09-s215",
    "unit": "mac-c09",
@@ -9180,7 +9180,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-06","econ-ma-06-01","econ-ma-06-01-01"],
    "id": "mac-c10-s217",
    "sectionKey": "mac-c10-s217",
    "unit": "mac-c10",
@@ -9198,7 +9198,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-06","econ-ma-06-01"],
    "id": "mac-c10-s218",
    "sectionKey": "mac-c10-s218",
    "unit": "mac-c10",
@@ -9231,7 +9231,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-06","econ-ma-06-01","econ-ma-06-01-03"],
    "id": "mac-c10-s219",
    "sectionKey": "mac-c10-s219",
    "unit": "mac-c10",
@@ -9260,7 +9260,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-06","econ-ma-06-01","econ-ma-06-01-01"],
    "id": "mac-c10-s220",
    "sectionKey": "mac-c10-s220",
    "unit": "mac-c10",
@@ -9303,7 +9303,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-02","econ-ma-09-02-01"],
    "id": "mac-c10-s221",
    "sectionKey": "mac-c10-s221",
    "unit": "mac-c10",
@@ -9321,7 +9321,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-02","econ-ma-09-02-01"],
    "id": "mac-c10-s222",
    "sectionKey": "mac-c10-s222",
    "unit": "mac-c10",
@@ -9361,7 +9361,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-02","econ-ma-09-02-01"],
    "id": "mac-c10-s223",
    "sectionKey": "mac-c10-s223",
    "unit": "mac-c10",
@@ -9377,7 +9377,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-06","econ-ma-06-01","econ-ma-06-01-03"],
    "id": "mac-c10-s224",
    "sectionKey": "mac-c10-s224",
    "unit": "mac-c10",
@@ -9394,7 +9394,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-02","econ-ma-09-02-01"],
    "id": "mac-c10-s225",
    "sectionKey": "mac-c10-s225",
    "unit": "mac-c10",
@@ -9410,7 +9410,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-07","econ-ma-07-01","econ-ma-07-01-01"],
    "id": "mac-c10-s226",
    "sectionKey": "mac-c10-s226",
    "unit": "mac-c10",
@@ -9427,7 +9427,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-07","econ-ma-07-01","econ-ma-07-01-01"],
    "id": "mac-c10-s227",
    "sectionKey": "mac-c10-s227",
    "unit": "mac-c10",
@@ -9460,7 +9460,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-07","econ-ma-07-01","econ-ma-07-01-02"],
    "id": "mac-c10-s228",
    "sectionKey": "mac-c10-s228",
    "unit": "mac-c10",
@@ -9570,7 +9570,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-02","econ-ma-09-02-03"],
    "id": "mac-c10-s229",
    "sectionKey": "mac-c10-s229",
    "unit": "mac-c10",
@@ -9638,7 +9638,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-08","econ-ma-08-01","econ-ma-08-01-01"],
    "id": "mac-c11-s231",
    "sectionKey": "mac-c11-s231",
    "unit": "mac-c11",
@@ -9656,7 +9656,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-08","econ-ma-08-01","econ-ma-08-01-01"],
    "id": "mac-c11-s232",
    "sectionKey": "mac-c11-s232",
    "unit": "mac-c11",
@@ -9738,7 +9738,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-08","econ-ma-08-01","econ-ma-08-01-01"],
    "id": "mac-c11-s233",
    "sectionKey": "mac-c11-s233",
    "unit": "mac-c11",
@@ -9790,7 +9790,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-08","econ-ma-08-01","econ-ma-08-01-01"],
    "id": "mac-c11-s234",
    "sectionKey": "mac-c11-s234",
    "unit": "mac-c11",
@@ -9822,7 +9822,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-08","econ-ma-08-01","econ-ma-08-01-02"],
    "id": "mac-c11-s235",
    "sectionKey": "mac-c11-s235",
    "unit": "mac-c11",
@@ -9885,7 +9885,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-08","econ-ma-08-01","econ-ma-08-01-02"],
    "id": "mac-c11-s236",
    "sectionKey": "mac-c11-s236",
    "unit": "mac-c11",
@@ -9914,7 +9914,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-08","econ-ma-08-01","econ-ma-08-01-02"],
    "id": "mac-c11-s237",
    "sectionKey": "mac-c11-s237",
    "unit": "mac-c11",
@@ -9949,7 +9949,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-08","econ-ma-08-02"],
    "id": "mac-c11-s238",
    "sectionKey": "mac-c11-s238",
    "unit": "mac-c11",
@@ -9966,7 +9966,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-08","econ-ma-08-02"],
    "id": "mac-c11-s239",
    "sectionKey": "mac-c11-s239",
    "unit": "mac-c11",
@@ -10011,7 +10011,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-08","econ-ma-08-02"],
    "id": "mac-c11-s240",
    "sectionKey": "mac-c11-s240",
    "unit": "mac-c11",
@@ -10039,7 +10039,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-08","econ-ma-08-01","econ-ma-08-01-02"],
    "id": "mac-c11-s241",
    "sectionKey": "mac-c11-s241",
    "unit": "mac-c11",
@@ -10065,7 +10065,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-08","econ-ma-08-02"],
    "id": "mac-c11-s242",
    "sectionKey": "mac-c11-s242",
    "unit": "mac-c11",
@@ -10129,7 +10129,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-01","econ-ma-10-01-01"],
    "id": "mac-c12-s244",
    "sectionKey": "mac-c12-s244",
    "unit": "mac-c12",
@@ -10147,7 +10147,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-01","econ-ma-10-01-01"],
    "id": "mac-c12-s245",
    "sectionKey": "mac-c12-s245",
    "unit": "mac-c12",
@@ -10176,7 +10176,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-01","econ-ma-10-01-01"],
    "id": "mac-c12-s246",
    "sectionKey": "mac-c12-s246",
    "unit": "mac-c12",
@@ -10215,7 +10215,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-02","econ-ma-10-02-01"],
    "id": "mac-c12-s247",
    "sectionKey": "mac-c12-s247",
    "unit": "mac-c12",
@@ -10232,7 +10232,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-02","econ-ma-10-02-01"],
    "id": "mac-c12-s248",
    "sectionKey": "mac-c12-s248",
    "unit": "mac-c12",
@@ -10293,7 +10293,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-02","econ-ma-10-02-01"],
    "id": "mac-c12-s249",
    "sectionKey": "mac-c12-s249",
    "unit": "mac-c12",
@@ -10342,7 +10342,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-02","econ-ma-10-02-01"],
    "id": "mac-c12-s250",
    "sectionKey": "mac-c12-s250",
    "unit": "mac-c12",
@@ -10360,7 +10360,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-02","econ-ma-10-02-01"],
    "id": "mac-c12-s251",
    "sectionKey": "mac-c12-s251",
    "unit": "mac-c12",
@@ -10404,7 +10404,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-02","econ-ma-10-02-01"],
    "id": "mac-c12-s252",
    "sectionKey": "mac-c12-s252",
    "unit": "mac-c12",
@@ -10444,7 +10444,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-02","econ-ma-10-02-01"],
    "id": "mac-c12-s253",
    "sectionKey": "mac-c12-s253",
    "unit": "mac-c12",
@@ -10471,7 +10471,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-02","econ-ma-10-02-01"],
    "id": "mac-c12-s254",
    "sectionKey": "mac-c12-s254",
    "unit": "mac-c12",
@@ -10489,7 +10489,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-02","econ-ma-10-02-01"],
    "id": "mac-c12-s255",
    "sectionKey": "mac-c12-s255",
    "unit": "mac-c12",
@@ -10532,7 +10532,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-02","econ-ma-10-02-01"],
    "id": "mac-c12-s256",
    "sectionKey": "mac-c12-s256",
    "unit": "mac-c12",
@@ -10548,7 +10548,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-02","econ-ma-10-02-01"],
    "id": "mac-c12-s257",
    "sectionKey": "mac-c12-s257",
    "unit": "mac-c12",
@@ -10590,7 +10590,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-02","econ-ma-10-02-01"],
    "id": "mac-c12-s258",
    "sectionKey": "mac-c12-s258",
    "unit": "mac-c12",
@@ -10656,7 +10656,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-02","econ-ma-10-02-01"],
    "id": "mac-c12-s259",
    "sectionKey": "mac-c12-s259",
    "unit": "mac-c12",
@@ -10674,7 +10674,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-02","econ-ma-10-02-01"],
    "id": "mac-c12-s260",
    "sectionKey": "mac-c12-s260",
    "unit": "mac-c12",
@@ -10695,7 +10695,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-02","econ-ma-10-02-01"],
    "id": "mac-c12-s261",
    "sectionKey": "mac-c12-s261",
    "unit": "mac-c12",
@@ -10718,7 +10718,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-02","econ-ma-10-02-01"],
    "id": "mac-c12-s262",
    "sectionKey": "mac-c12-s262",
    "unit": "mac-c12",
@@ -10761,7 +10761,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-02","econ-ma-10-02-01"],
    "id": "mac-c12-s263",
    "sectionKey": "mac-c12-s263",
    "unit": "mac-c12",
@@ -10814,7 +10814,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-01"],
    "id": "mac-c12-s264",
    "sectionKey": "mac-c12-s264",
    "unit": "mac-c12",
@@ -10832,7 +10832,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-01","econ-ma-10-01-01"],
    "id": "mac-c12-s265",
    "sectionKey": "mac-c12-s265",
    "unit": "mac-c12",
@@ -10870,7 +10870,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-01","econ-ma-10-01-01"],
    "id": "mac-c12-s266",
    "sectionKey": "mac-c12-s266",
    "unit": "mac-c12",
@@ -10906,7 +10906,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-01"],
    "id": "mac-c12-s267",
    "sectionKey": "mac-c12-s267",
    "unit": "mac-c12",
@@ -10938,7 +10938,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-01"],
    "id": "mac-c12-s268",
    "sectionKey": "mac-c12-s268",
    "unit": "mac-c12",
@@ -10956,7 +10956,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-01","econ-ma-12-01-03"],
    "id": "mac-c13-s270",
    "sectionKey": "mac-c13-s270",
    "unit": "mac-c13",
@@ -10974,7 +10974,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-01","econ-ma-12-01-02"],
    "id": "mac-c13-s271",
    "sectionKey": "mac-c13-s271",
    "unit": "mac-c13",
@@ -10990,7 +10990,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-01","econ-ma-12-01-02"],
    "id": "mac-c13-s272",
    "sectionKey": "mac-c13-s272",
    "unit": "mac-c13",
@@ -11047,7 +11047,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-01","econ-ma-12-01-01"],
    "id": "mac-c13-s273",
    "sectionKey": "mac-c13-s273",
    "unit": "mac-c13",
@@ -11082,7 +11082,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-01","econ-ma-12-01-03"],
    "id": "mac-c13-s274",
    "sectionKey": "mac-c13-s274",
    "unit": "mac-c13",
@@ -11124,7 +11124,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12"],
    "id": "mac-c13-s275",
    "sectionKey": "mac-c13-s275",
    "unit": "mac-c13",
@@ -11142,7 +11142,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12"],
    "id": "mac-c13-s276",
    "sectionKey": "mac-c13-s276",
    "unit": "mac-c13",
@@ -11178,7 +11178,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12"],
    "id": "mac-c13-s277",
    "sectionKey": "mac-c13-s277",
    "unit": "mac-c13",
@@ -11212,7 +11212,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12"],
    "id": "mac-c13-s278",
    "sectionKey": "mac-c13-s278",
    "unit": "mac-c13",
@@ -11255,7 +11255,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12"],
    "id": "mac-c13-s279",
    "sectionKey": "mac-c13-s279",
    "unit": "mac-c13",
@@ -11278,7 +11278,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-02","econ-ma-12-02-01"],
    "id": "mac-c13-s280",
    "sectionKey": "mac-c13-s280",
    "unit": "mac-c13",
@@ -11295,7 +11295,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-02","econ-ma-12-02-01"],
    "id": "mac-c13-s281",
    "sectionKey": "mac-c13-s281",
    "unit": "mac-c13",
@@ -11340,7 +11340,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-02","econ-ma-12-02-01"],
    "id": "mac-c13-s282",
    "sectionKey": "mac-c13-s282",
    "unit": "mac-c13",
@@ -11380,7 +11380,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-03","econ-ma-09-03-01"],
    "id": "mac-c14-s284",
    "sectionKey": "mac-c14-s284",
    "unit": "mac-c14",
@@ -11397,7 +11397,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-07","econ-ma-07-01","econ-ma-07-01-01"],
    "id": "mac-c14-s285",
    "sectionKey": "mac-c14-s285",
    "unit": "mac-c14",
@@ -11432,7 +11432,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-11","econ-ma-11-02","econ-ma-11-02-01"],
    "id": "mac-c14-s286",
    "sectionKey": "mac-c14-s286",
    "unit": "mac-c14",
@@ -11453,7 +11453,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-03","econ-ma-09-03-01"],
    "id": "mac-c14-s287",
    "sectionKey": "mac-c14-s287",
    "unit": "mac-c14",
@@ -11470,7 +11470,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-02"],
    "id": "mac-c14-s288",
    "sectionKey": "mac-c14-s288",
    "unit": "mac-c14",
@@ -11503,7 +11503,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-01","econ-ma-12-01-03"],
    "id": "mac-c14-s289",
    "sectionKey": "mac-c14-s289",
    "unit": "mac-c14",
@@ -11551,7 +11551,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-02"],
    "id": "mac-c14-s290",
    "sectionKey": "mac-c14-s290",
    "unit": "mac-c14",
@@ -11579,7 +11579,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-03","econ-ma-09-03-01"],
    "id": "mac-c14-s291",
    "sectionKey": "mac-c14-s291",
    "unit": "mac-c14",
@@ -11596,7 +11596,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-03","econ-ma-09-03-01"],
    "id": "mac-c14-s292",
    "sectionKey": "mac-c14-s292",
    "unit": "mac-c14",
@@ -11615,7 +11615,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-03","econ-ma-09-03-01"],
    "id": "mac-c14-s293",
    "sectionKey": "mac-c14-s293",
    "unit": "mac-c14",
@@ -11636,7 +11636,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-03","econ-ma-09-03-01"],
    "id": "mac-c14-s294",
    "sectionKey": "mac-c14-s294",
    "unit": "mac-c14",
@@ -11660,7 +11660,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-03","econ-ma-09-03-01"],
    "id": "mac-c14-s295",
    "sectionKey": "mac-c14-s295",
    "unit": "mac-c14",
@@ -11689,7 +11689,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-14","econ-ma-14-01","econ-ma-14-01-01"],
    "id": "mac-c15-s297",
    "sectionKey": "mac-c15-s297",
    "unit": "mac-c15",
@@ -11707,7 +11707,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-14","econ-ma-14-01","econ-ma-14-01-01"],
    "id": "mac-c15-s298",
    "sectionKey": "mac-c15-s298",
    "unit": "mac-c15",
@@ -11762,7 +11762,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-14","econ-ma-14-01","econ-ma-14-01-02"],
    "id": "mac-c15-s299",
    "sectionKey": "mac-c15-s299",
    "unit": "mac-c15",
@@ -11782,7 +11782,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-14","econ-ma-14-01","econ-ma-14-01-02"],
    "id": "mac-c15-s300",
    "sectionKey": "mac-c15-s300",
    "unit": "mac-c15",
@@ -11823,7 +11823,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-14","econ-ma-14-01","econ-ma-14-01-01"],
    "id": "mac-c15-s301",
    "sectionKey": "mac-c15-s301",
    "unit": "mac-c15",
@@ -11923,7 +11923,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-15","econ-ma-15-01","econ-ma-15-01-01"],
    "id": "mac-c15-s302",
    "sectionKey": "mac-c15-s302",
    "unit": "mac-c15",
@@ -11943,7 +11943,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-14","econ-ma-14-01","econ-ma-14-01-01"],
    "id": "mac-c15-s303",
    "sectionKey": "mac-c15-s303",
    "unit": "mac-c15",
@@ -11977,7 +11977,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-14","econ-ma-14-01","econ-ma-14-01-01"],
    "id": "mac-c15-s304",
    "sectionKey": "mac-c15-s304",
    "unit": "mac-c15",
@@ -12043,7 +12043,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-15","econ-ma-15-01","econ-ma-15-01-01"],
    "id": "mac-c15-s305",
    "sectionKey": "mac-c15-s305",
    "unit": "mac-c15",
@@ -12084,7 +12084,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-15","econ-ma-15-01","econ-ma-15-01-01"],
    "id": "mac-c15-s306",
    "sectionKey": "mac-c15-s306",
    "unit": "mac-c15",
@@ -12123,7 +12123,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-15","econ-ma-15-01","econ-ma-15-01-02"],
    "id": "mac-c15-s307",
    "sectionKey": "mac-c15-s307",
    "unit": "mac-c15",
@@ -12213,7 +12213,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-15","econ-ma-15-01","econ-ma-15-01-01"],
    "id": "mac-c15-s308",
    "sectionKey": "mac-c15-s308",
    "unit": "mac-c15",
@@ -12231,7 +12231,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-15","econ-ma-15-01","econ-ma-15-01-01"],
    "id": "mac-c15-s309",
    "sectionKey": "mac-c15-s309",
    "unit": "mac-c15",
@@ -12247,7 +12247,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-15","econ-ma-15-01","econ-ma-15-01-01"],
    "id": "mac-c15-s310",
    "sectionKey": "mac-c15-s310",
    "unit": "mac-c15",
@@ -12277,7 +12277,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-15","econ-ma-15-01","econ-ma-15-01-01"],
    "id": "mac-c15-s311",
    "sectionKey": "mac-c15-s311",
    "unit": "mac-c15",
@@ -12303,7 +12303,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-16","econ-ma-16-01","econ-ma-16-01-02"],
    "id": "mac-c16-s313",
    "sectionKey": "mac-c16-s313",
    "unit": "mac-c16",
@@ -12321,7 +12321,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-16","econ-ma-16-01","econ-ma-16-01-02"],
    "id": "mac-c16-s314",
    "sectionKey": "mac-c16-s314",
    "unit": "mac-c16",
@@ -12376,7 +12376,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-16","econ-ma-16-01","econ-ma-16-01-02"],
    "id": "mac-c16-s315",
    "sectionKey": "mac-c16-s315",
    "unit": "mac-c16",
@@ -12502,7 +12502,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-16","econ-ma-16-01","econ-ma-16-01-03"],
    "id": "mac-c16-s316",
    "sectionKey": "mac-c16-s316",
    "unit": "mac-c16",
@@ -12520,7 +12520,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-16","econ-ma-16-01","econ-ma-16-01-03"],
    "id": "mac-c16-s317",
    "sectionKey": "mac-c16-s317",
    "unit": "mac-c16",
@@ -12546,7 +12546,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-01","econ-mi-19-01-03"],
    "id": "mac-c16-s318",
    "sectionKey": "mac-c16-s318",
    "unit": "mac-c16",
@@ -12583,7 +12583,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-16","econ-ma-16-01","econ-ma-16-01-03"],
    "id": "mac-c16-s319",
    "sectionKey": "mac-c16-s319",
    "unit": "mac-c16",
@@ -12603,7 +12603,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-16","econ-ma-16-01","econ-ma-16-01-03"],
    "id": "mac-c16-s320",
    "sectionKey": "mac-c16-s320",
    "unit": "mac-c16",
@@ -12621,7 +12621,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-16","econ-ma-16-01","econ-ma-16-01-03"],
    "id": "mac-c16-s321",
    "sectionKey": "mac-c16-s321",
    "unit": "mac-c16",
@@ -12637,7 +12637,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-16","econ-ma-16-01","econ-ma-16-01-03"],
    "id": "mac-c16-s322",
    "sectionKey": "mac-c16-s322",
    "unit": "mac-c16",
@@ -12659,7 +12659,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-16","econ-ma-16-02","econ-ma-16-02-01"],
    "id": "mac-c16-s323",
    "sectionKey": "mac-c16-s323",
    "unit": "mac-c16",
@@ -12677,7 +12677,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-16","econ-ma-16-02"],
    "id": "mac-c16-s324",
    "sectionKey": "mac-c16-s324",
    "unit": "mac-c16",
@@ -12708,7 +12708,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-16","econ-ma-16-02","econ-ma-16-02-01"],
    "id": "mac-c16-s325",
    "sectionKey": "mac-c16-s325",
    "unit": "mac-c16",
@@ -12736,7 +12736,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-16","econ-ma-16-02","econ-ma-16-02-02"],
    "id": "mac-c16-s326",
    "sectionKey": "mac-c16-s326",
    "unit": "mac-c16",
@@ -12772,7 +12772,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-16","econ-ma-16-02","econ-ma-16-02-01"],
    "id": "mac-c16-s327",
    "sectionKey": "mac-c16-s327",
    "unit": "mac-c16",
@@ -12799,7 +12799,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-17","econ-ma-17-01","econ-ma-17-01-02"],
    "id": "mac-c16-s328",
    "sectionKey": "mac-c16-s328",
    "unit": "mac-c16",
@@ -12818,7 +12818,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-17","econ-ma-17-01","econ-ma-17-01-01"],
    "id": "mac-c16-s329",
    "sectionKey": "mac-c16-s329",
    "unit": "mac-c16",
@@ -12844,7 +12844,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-17","econ-ma-17-01","econ-ma-17-01-01"],
    "id": "mac-c16-s330",
    "sectionKey": "mac-c16-s330",
    "unit": "mac-c16",
@@ -12888,7 +12888,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-17","econ-ma-17-01","econ-ma-17-01-02"],
    "id": "mac-c16-s331",
    "sectionKey": "mac-c16-s331",
    "unit": "mac-c16",
@@ -12920,7 +12920,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-17","econ-ma-17-01"],
    "id": "mac-c16-s332",
    "sectionKey": "mac-c16-s332",
    "unit": "mac-c16",
@@ -12955,7 +12955,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-18","econ-ma-18-01","econ-ma-18-01-01"],
    "id": "mac-c16-s333",
    "sectionKey": "mac-c16-s333",
    "unit": "mac-c16",
@@ -12973,7 +12973,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-18","econ-ma-18-01","econ-ma-18-01-01"],
    "id": "mac-c16-s334",
    "sectionKey": "mac-c16-s334",
    "unit": "mac-c16",
@@ -13017,7 +13017,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-18","econ-ma-18-01","econ-ma-18-01-01"],
    "id": "mac-c16-s335",
    "sectionKey": "mac-c16-s335",
    "unit": "mac-c16",
@@ -13040,7 +13040,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-18","econ-ma-18-02","econ-ma-18-02-01"],
    "id": "mac-c16-s336",
    "sectionKey": "mac-c16-s336",
    "unit": "mac-c16",
@@ -13060,7 +13060,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-18","econ-ma-18-02","econ-ma-18-02-01"],
    "id": "mac-c16-s337",
    "sectionKey": "mac-c16-s337",
    "unit": "mac-c16",
@@ -13111,7 +13111,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-01","econ-ma-09-01-02"],
    "id": "mac-c16-s338",
    "sectionKey": "mac-c16-s338",
    "unit": "mac-c16",
@@ -13141,7 +13141,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-17","econ-ma-17-01","econ-ma-17-01-03"],
    "id": "mac-c16-s339",
    "sectionKey": "mac-c16-s339",
    "unit": "mac-c16",
@@ -13169,7 +13169,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-01","econ-ma-09-01-02"],
    "id": "mac-c16-s340",
    "sectionKey": "mac-c16-s340",
    "unit": "mac-c16",
@@ -13206,7 +13206,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-02","econ-ma-09-02-02"],
    "id": "mac-c16-s341",
    "sectionKey": "mac-c16-s341",
    "unit": "mac-c16",
@@ -13233,7 +13233,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-18","econ-ma-18-02","econ-ma-18-02-01"],
    "id": "mac-c16-s342",
    "sectionKey": "mac-c16-s342",
    "unit": "mac-c16",
@@ -13250,7 +13250,7 @@
    "part": "거시경제학",
    "partKey": "mac"
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-01","econ-ma-09-01-02"],
    "id": "mac-c16-s343",
    "sectionKey": "mac-c16-s343",
    "unit": "mac-c16",
@@ -13289,7 +13289,7 @@
     ]
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-18","econ-ma-18-02"],
    "id": "mac-c16-s344",
    "sectionKey": "mac-c16-s344",
    "unit": "mac-c16",

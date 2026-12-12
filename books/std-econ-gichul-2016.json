@@ -16,7 +16,7 @@
  "theoryBlockCount": 0,
  "textPdf": false,
  "questions": [
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-02","econ-mi-02-02-01"],
    "number": "01",
    "section": "2016년 제27회 기출문제",
    "subjectId": "econ",
@@ -64,7 +64,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-01","econ-mi-02-01-01"],
    "number": "02",
    "section": "2016년 제27회 기출문제",
    "subjectId": "econ",
@@ -112,7 +112,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-01","econ-mi-02-01-01"],
    "number": "03",
    "section": "2016년 제27회 기출문제",
    "subjectId": "econ",
@@ -160,7 +160,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-01","econ-mi-06-01-02"],
    "number": "04",
    "section": "2016년 제27회 기출문제",
    "subjectId": "econ",
@@ -208,7 +208,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-02","econ-mi-06-02-01"],
    "number": "05",
    "section": "2016년 제27회 기출문제",
    "subjectId": "econ",
@@ -256,7 +256,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-03"],
    "number": "06",
    "section": "2016년 제27회 기출문제",
    "subjectId": "econ",
@@ -304,7 +304,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-04"],
    "number": "07",
    "section": "2016년 제27회 기출문제",
    "subjectId": "econ",
@@ -352,7 +352,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-11","econ-mi-11-02","econ-mi-11-02-01"],
    "number": "08",
    "section": "2016년 제27회 기출문제",
    "subjectId": "econ",
@@ -394,7 +394,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12","econ-mi-12-01","econ-mi-12-01-01"],
    "number": "09",
    "section": "2016년 제27회 기출문제",
    "subjectId": "econ",
@@ -441,7 +441,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12","econ-mi-12-01","econ-mi-12-01-01"],
    "number": "10",
    "section": "2016년 제27회 기출문제",
    "subjectId": "econ",
@@ -489,7 +489,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-04","econ-mi-06-04-03"],
    "number": "11",
    "section": "2016년 제27회 기출문제",
    "subjectId": "econ",
@@ -535,7 +535,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-01","econ-mi-02-01-01"],
    "number": "12",
    "section": "2016년 제27회 기출문제",
    "subjectId": "econ",
@@ -583,7 +583,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-11","econ-mi-11-03","econ-mi-11-03-01"],
    "number": "13",
    "section": "2016년 제27회 기출문제",
    "subjectId": "econ",
@@ -631,7 +631,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12","econ-mi-12-01","econ-mi-12-01-01"],
    "number": "14",
    "section": "2016년 제27회 기출문제",
    "subjectId": "econ",
@@ -679,7 +679,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-01"],
    "number": "15",
    "section": "2016년 제27회 기출문제",
    "subjectId": "econ",
@@ -727,7 +727,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-16","econ-mi-16-01","econ-mi-16-01-02"],
    "number": "16",
    "section": "2016년 제27회 기출문제",
    "subjectId": "econ",
@@ -774,7 +774,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-02","econ-mi-02-02-01"],
    "number": "17",
    "section": "2016년 제27회 기출문제",
    "subjectId": "econ",
@@ -822,7 +822,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-02","econ-mi-06-02-02"],
    "number": "18",
    "section": "2016년 제27회 기출문제",
    "subjectId": "econ",
@@ -864,7 +864,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-18","econ-mi-18-01","econ-mi-18-01-02"],
    "number": "19",
    "section": "2016년 제27회 기출문제",
    "subjectId": "econ",
@@ -910,7 +910,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12","econ-mi-12-01","econ-mi-12-01-01"],
    "number": "20",
    "section": "2016년 제27회 기출문제",
    "subjectId": "econ",
@@ -958,7 +958,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-07","econ-ma-07-02","econ-ma-07-02-01"],
    "number": "21",
    "section": "2016년 제27회 기출문제",
    "subjectId": "econ",
@@ -984,9 +984,23 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2016년 제27회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mic-ch09-s07",
+     "chapterKey": "mic-ch09",
+     "label": "2. 이자와 이자율"
+    },
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mac-ch05-s12",
+     "chapterKey": "mac-ch05",
+     "label": "2. 이자율의 종류"
+    }
+   ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-18","econ-ma-18-01","econ-ma-18-01-01"],
    "number": "22",
    "section": "2016년 제27회 기출문제",
    "subjectId": "econ",
@@ -1028,7 +1042,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-01","econ-ma-01-02","econ-ma-01-02-03"],
    "number": "23",
    "section": "2016년 제27회 기출문제",
    "subjectId": "econ",
@@ -1076,7 +1090,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-01"],
    "number": "24",
    "section": "2016년 제27회 기출문제",
    "subjectId": "econ",
@@ -1118,7 +1132,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-08","econ-ma-08-01"],
    "number": "25",
    "section": "2016년 제27회 기출문제",
    "subjectId": "econ",
@@ -1166,7 +1180,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-01","econ-ma-12-01-02"],
    "number": "26",
    "section": "2016년 제27회 기출문제",
    "subjectId": "econ",
@@ -1214,7 +1228,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-09","econ-mi-09-01","econ-mi-09-01-01"],
    "number": "27",
    "section": "2016년 제27회 기출문제",
    "subjectId": "econ",
@@ -1262,7 +1276,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-01"],
    "number": "28",
    "section": "2016년 제27회 기출문제",
    "subjectId": "econ",
@@ -1309,7 +1323,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-01"],
    "number": "29",
    "section": "2016년 제27회 기출문제",
    "subjectId": "econ",
@@ -1361,7 +1375,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-18","econ-ma-18-01","econ-ma-18-01-02"],
    "number": "30",
    "section": "2016년 제27회 기출문제",
    "subjectId": "econ",
@@ -1403,7 +1417,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-14","econ-ma-14-01","econ-ma-14-01-02"],
    "number": "31",
    "section": "2016년 제27회 기출문제",
    "subjectId": "econ",
@@ -1450,7 +1464,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-01"],
    "number": "32",
    "section": "2016년 제27회 기출문제",
    "subjectId": "econ",
@@ -1502,7 +1516,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-06","econ-ma-06-01","econ-ma-06-01-03"],
    "number": "33",
    "section": "2016년 제27회 기출문제",
    "subjectId": "econ",
@@ -1549,7 +1563,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-01","econ-ma-12-01-01"],
    "number": "34",
    "section": "2016년 제27회 기출문제",
    "subjectId": "econ",
@@ -1591,7 +1605,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-01","econ-ma-01-02","econ-ma-01-02-03"],
    "number": "35",
    "section": "2016년 제27회 기출문제",
    "subjectId": "econ",
@@ -1644,7 +1658,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-06","econ-ma-06-01","econ-ma-06-01-03"],
    "number": "36",
    "section": "2016년 제27회 기출문제",
    "subjectId": "econ",
@@ -1686,7 +1700,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-01","econ-ma-09-01-01"],
    "number": "37",
    "section": "2016년 제27회 기출문제",
    "subjectId": "econ",
@@ -1735,7 +1749,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-08","econ-ma-08-01"],
    "number": "38",
    "section": "2016년 제27회 기출문제",
    "subjectId": "econ",
@@ -1787,7 +1801,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-02","econ-ma-12-02-01"],
    "number": "39",
    "section": "2016년 제27회 기출문제",
    "subjectId": "econ",
@@ -1835,7 +1849,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-15","econ-ma-15-01"],
    "number": "40",
    "section": "2016년 제27회 기출문제",
    "subjectId": "econ",
@@ -1883,7 +1897,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-02","econ-mi-06-02-01"],
    "number": "01",
    "section": "2017년 제28회 기출문제",
    "subjectId": "econ",
@@ -1925,7 +1939,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-01","econ-mi-01-02","econ-mi-01-02-01"],
    "number": "02",
    "section": "2017년 제28회 기출문제",
    "subjectId": "econ",
@@ -1956,9 +1970,29 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2017년 제28회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mic-ch04-s19",
+     "chapterKey": "mic-ch04",
+     "label": "1. 생산비, 기회비용, 매몰비용"
+    },
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mic-ch04-s20",
+     "chapterKey": "mic-ch04",
+     "label": "2. 단기 비용함수가 31회 - 30회 2…"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c11-s01",
+     "chapterKey": "ec-yoon-p1c11",
+     "label": "논점 11-1 단기비용"
+    }
+   ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-11","econ-mi-11-02"],
    "number": "03",
    "section": "2017년 제28회 기출문제",
    "subjectId": "econ",
@@ -1991,7 +2025,7 @@
    "originMissingExplanation": false,
    "answerOrigin": "answer-key"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-11","econ-mi-11-03","econ-mi-11-03-01"],
    "number": "04",
    "section": "2017년 제28회 기출문제",
    "subjectId": "econ",
@@ -2033,7 +2067,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-02"],
    "number": "05",
    "section": "2017년 제28회 기출문제",
    "subjectId": "econ",
@@ -2078,7 +2112,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-03","econ-mi-03-03"],
    "number": "06",
    "section": "2017년 제28회 기출문제",
    "subjectId": "econ",
@@ -2125,7 +2159,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-02","econ-mi-06-02-01"],
    "number": "07",
    "section": "2017년 제28회 기출문제",
    "subjectId": "econ",
@@ -2167,7 +2201,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-03","econ-mi-03-01","econ-mi-03-01-01"],
    "number": "08",
    "section": "2017년 제28회 기출문제",
    "subjectId": "econ",
@@ -2215,7 +2249,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-15","econ-mi-15-03","econ-mi-15-03-01"],
    "number": "09",
    "section": "2017년 제28회 기출문제",
    "subjectId": "econ",
@@ -2266,7 +2300,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12","econ-mi-12-01","econ-mi-12-01-01"],
    "number": "10",
    "section": "2017년 제28회 기출문제",
    "subjectId": "econ",
@@ -2308,7 +2342,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-02","econ-mi-02-02-01"],
    "number": "11",
    "section": "2017년 제28회 기출문제",
    "subjectId": "econ",
@@ -2359,7 +2393,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-21","econ-mi-21-01","econ-mi-21-01-01"],
    "number": "12",
    "section": "2017년 제28회 기출문제",
    "subjectId": "econ",
@@ -2389,7 +2423,7 @@
    "originMissingExplanation": false,
    "answerOrigin": "answer-key"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-16","econ-mi-16-01","econ-mi-16-01-01"],
    "number": "13",
    "section": "2017년 제28회 기출문제",
    "subjectId": "econ",
@@ -2437,7 +2471,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12","econ-mi-12-01","econ-mi-12-01-01"],
    "number": "14",
    "section": "2017년 제28회 기출문제",
    "subjectId": "econ",
@@ -2479,7 +2513,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-21","econ-mi-21-02","econ-mi-21-02-02"],
    "number": "15",
    "section": "2017년 제28회 기출문제",
    "subjectId": "econ",
@@ -2505,9 +2539,23 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2017년 제28회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mic-ch10-s12",
+     "chapterKey": "mic-ch10",
+     "label": "2. 시장의 실패 원인"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c21-s01",
+     "chapterKey": "ec-yoon-p1c21",
+     "label": "논점 21-1 외부성과 자원배분"
+    }
+   ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-03","econ-mi-02-03-01"],
    "number": "16",
    "section": "2017년 제28회 기출문제",
    "subjectId": "econ",
@@ -2543,7 +2591,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-04","econ-mi-04-03","econ-mi-04-03-04"],
    "number": "17",
    "section": "2017년 제28회 기출문제",
    "subjectId": "econ",
@@ -2585,7 +2633,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-20","econ-mi-20-01","econ-mi-20-01-02"],
    "number": "18",
    "section": "2017년 제28회 기출문제",
    "subjectId": "econ",
@@ -2627,7 +2675,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-11","econ-mi-11-02","econ-mi-11-02-01"],
    "number": "19",
    "section": "2017년 제28회 기출문제",
    "subjectId": "econ",
@@ -2669,7 +2717,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-03","econ-mi-06-03-01"],
    "number": "20",
    "section": "2017년 제28회 기출문제",
    "subjectId": "econ",
@@ -2711,7 +2759,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-01"],
    "number": "21",
    "section": "2017년 제28회 기출문제",
    "subjectId": "econ",
@@ -2753,7 +2801,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-13","econ-ma-13-01"],
    "number": "22",
    "section": "2017년 제28회 기출문제",
    "subjectId": "econ",
@@ -2795,7 +2843,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-18","econ-ma-18-02","econ-ma-18-02-01"],
    "number": "23",
    "section": "2017년 제28회 기출문제",
    "subjectId": "econ",
@@ -2831,7 +2879,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-15","econ-ma-15-01","econ-ma-15-01-02"],
    "number": "24",
    "section": "2017년 제28회 기출문제",
    "subjectId": "econ",
@@ -2878,7 +2926,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-01"],
    "number": "25",
    "section": "2017년 제28회 기출문제",
    "subjectId": "econ",
@@ -2920,7 +2968,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-06","econ-ma-06-01","econ-ma-06-01-01"],
    "number": "26",
    "section": "2017년 제28회 기출문제",
    "subjectId": "econ",
@@ -2962,7 +3010,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-17","econ-mi-17-02","econ-mi-17-02-01"],
    "number": "27",
    "section": "2017년 제28회 기출문제",
    "subjectId": "econ",
@@ -2992,9 +3040,17 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2017년 제28회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mic-ch09-s05",
+     "chapterKey": "mic-ch09",
+     "label": "4. 임금격차와 그 원인"
+    }
+   ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-02","econ-ma-02-01","econ-ma-02-01-01"],
    "number": "28",
    "section": "2017년 제28회 기출문제",
    "subjectId": "econ",
@@ -3020,9 +3076,23 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2017년 제28회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mac-ch03-s07",
+     "chapterKey": "mac-ch03",
+     "label": "2. 투자수준의 결정"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c05-s03",
+     "chapterKey": "ec-yoon-p2c05",
+     "label": "논점 5-3 신고전학파의 투자이론"
+    }
+   ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-03","econ-ma-09-03-01"],
    "number": "29",
    "section": "2017년 제28회 기출문제",
    "subjectId": "econ",
@@ -3064,7 +3134,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-07","econ-ma-07-01"],
    "number": "30",
    "section": "2017년 제28회 기출문제",
    "subjectId": "econ",
@@ -3111,7 +3181,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-08","econ-ma-08-01"],
    "number": "31",
    "section": "2017년 제28회 기출문제",
    "subjectId": "econ",
@@ -3162,7 +3232,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-17","econ-ma-17-01","econ-ma-17-01-02"],
    "number": "32",
    "section": "2017년 제28회 기출문제",
    "subjectId": "econ",
@@ -3218,7 +3288,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-01","econ-ma-09-01-01"],
    "number": "33",
    "section": "2017년 제28회 기출문제",
    "subjectId": "econ",
@@ -3265,7 +3335,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-11","econ-ma-11-01","econ-ma-11-01-01"],
    "number": "34",
    "section": "2017년 제28회 기출문제",
    "subjectId": "econ",
@@ -3313,7 +3383,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-02","econ-ma-12-02-01"],
    "number": "35",
    "section": "2017년 제28회 기출문제",
    "subjectId": "econ",
@@ -3355,7 +3425,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-01"],
    "number": "36",
    "section": "2017년 제28회 기출문제",
    "subjectId": "econ",
@@ -3397,7 +3467,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-13","econ-ma-13-01"],
    "number": "37",
    "section": "2017년 제28회 기출문제",
    "subjectId": "econ",
@@ -3439,7 +3509,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-17","econ-ma-17-01","econ-ma-17-01-01"],
    "number": "38",
    "section": "2017년 제28회 기출문제",
    "subjectId": "econ",
@@ -3481,7 +3551,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-01","econ-ma-09-01-01"],
    "number": "39",
    "section": "2017년 제28회 기출문제",
    "subjectId": "econ",
@@ -3528,7 +3598,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-07","econ-ma-07-01","econ-ma-07-01-01"],
    "number": "40",
    "section": "2017년 제28회 기출문제",
    "subjectId": "econ",
@@ -3576,7 +3646,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-03","econ-mi-02-03-01"],
    "number": "01",
    "section": "2018년 제29회 기출문제",
    "subjectId": "econ",
@@ -3624,7 +3694,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-03"],
    "number": "02",
    "section": "2018년 제29회 기출문제",
    "subjectId": "econ",
@@ -3663,7 +3733,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-03","econ-mi-02-03-01"],
    "number": "03",
    "section": "2018년 제29회 기출문제",
    "subjectId": "econ",
@@ -3702,7 +3772,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-03","econ-mi-02-03-02"],
    "number": "04",
    "section": "2018년 제29회 기출문제",
    "subjectId": "econ",
@@ -3750,7 +3820,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-11","econ-mi-11-02","econ-mi-11-02-01"],
    "number": "05",
    "section": "2018년 제29회 기출문제",
    "subjectId": "econ",
@@ -3802,7 +3872,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-03"],
    "number": "06",
    "section": "2018년 제29회 기출문제",
    "subjectId": "econ",
@@ -3844,7 +3914,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-13","econ-mi-13-02","econ-mi-13-02-02"],
    "number": "07",
    "section": "2018년 제29회 기출문제",
    "subjectId": "econ",
@@ -3886,7 +3956,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12","econ-mi-12-01","econ-mi-12-01-01"],
    "number": "08",
    "section": "2018년 제29회 기출문제",
    "subjectId": "econ",
@@ -3934,7 +4004,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-11","econ-mi-11-03","econ-mi-11-03-01"],
    "number": "09",
    "section": "2018년 제29회 기출문제",
    "subjectId": "econ",
@@ -3976,7 +4046,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-11","econ-mi-11-02","econ-mi-11-02-01"],
    "number": "10",
    "section": "2018년 제29회 기출문제",
    "subjectId": "econ",
@@ -4018,7 +4088,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-16","econ-mi-16-01","econ-mi-16-01-02"],
    "number": "11",
    "section": "2018년 제29회 기출문제",
    "subjectId": "econ",
@@ -4065,7 +4135,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-02","econ-mi-06-02-01"],
    "number": "12",
    "section": "2018년 제29회 기출문제",
    "subjectId": "econ",
@@ -4107,7 +4177,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-01"],
    "number": "13",
    "section": "2018년 제29회 기출문제",
    "subjectId": "econ",
@@ -4163,7 +4233,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-01"],
    "number": "14",
    "section": "2018년 제29회 기출문제",
    "subjectId": "econ",
@@ -4209,7 +4279,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-03"],
    "number": "15",
    "section": "2018년 제29회 기출문제",
    "subjectId": "econ",
@@ -4251,7 +4321,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-01","econ-mi-02-01-01"],
    "number": "16",
    "section": "2018년 제29회 기출문제",
    "subjectId": "econ",
@@ -4299,7 +4369,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-01"],
    "number": "17",
    "section": "2018년 제29회 기출문제",
    "subjectId": "econ",
@@ -4341,7 +4411,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-01","econ-mi-06-01-02"],
    "number": "18",
    "section": "2018년 제29회 기출문제",
    "subjectId": "econ",
@@ -4383,7 +4453,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-01"],
    "number": "19",
    "section": "2018년 제29회 기출문제",
    "subjectId": "econ",
@@ -4425,7 +4495,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-21","econ-mi-21-01","econ-mi-21-01-01"],
    "number": "20",
    "section": "2018년 제29회 기출문제",
    "subjectId": "econ",
@@ -4470,7 +4540,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-01","econ-ma-01-02","econ-ma-01-02-01"],
    "number": "21",
    "section": "2018년 제29회 기출문제",
    "subjectId": "econ",
@@ -4516,7 +4586,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-11","econ-ma-11-01","econ-ma-11-01-01"],
    "number": "22",
    "section": "2018년 제29회 기출문제",
    "subjectId": "econ",
@@ -4558,7 +4628,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-01","econ-ma-12-01-02"],
    "number": "23",
    "section": "2018년 제29회 기출문제",
    "subjectId": "econ",
@@ -4600,7 +4670,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-01","econ-ma-12-01-01"],
    "number": "24",
    "section": "2018년 제29회 기출문제",
    "subjectId": "econ",
@@ -4642,7 +4712,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-04","econ-ma-04-01"],
    "number": "25",
    "section": "2018년 제29회 기출문제",
    "subjectId": "econ",
@@ -4695,7 +4765,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-05","econ-ma-05-01","econ-ma-05-01-02"],
    "number": "26",
    "section": "2018년 제29회 기출문제",
    "subjectId": "econ",
@@ -4737,7 +4807,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-13","econ-ma-13-01","econ-ma-13-01-01"],
    "number": "27",
    "section": "2018년 제29회 기출문제",
    "subjectId": "econ",
@@ -4778,7 +4848,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-03"],
    "number": "28",
    "section": "2018년 제29회 기출문제",
    "subjectId": "econ",
@@ -4833,7 +4903,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-07"],
    "number": "29",
    "section": "2018년 제29회 기출문제",
    "subjectId": "econ",
@@ -4885,7 +4955,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-15","econ-ma-15-01"],
    "number": "30",
    "section": "2018년 제29회 기출문제",
    "subjectId": "econ",
@@ -4927,7 +4997,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-01","econ-ma-09-01-01"],
    "number": "31",
    "section": "2018년 제29회 기출문제",
    "subjectId": "econ",
@@ -4974,7 +5044,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-02","econ-ma-12-02-01"],
    "number": "32",
    "section": "2018년 제29회 기출문제",
    "subjectId": "econ",
@@ -5025,7 +5095,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-05"],
    "number": "33",
    "section": "2018년 제29회 기출문제",
    "subjectId": "econ",
@@ -5056,9 +5126,23 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2018년 제29회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c08-s01",
+     "chapterKey": "ec-yoon-p1c08",
+     "label": "논점 8-1 기대효용이론"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c08-s02",
+     "chapterKey": "ec-yoon-p1c08",
+     "label": "논점 8-2 위험에 대한 태도"
+    }
+   ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-17","econ-ma-17-01","econ-ma-17-01-01"],
    "number": "34",
    "section": "2018년 제29회 기출문제",
    "subjectId": "econ",
@@ -5104,7 +5188,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-02"],
    "number": "35",
    "section": "2018년 제29회 기출문제",
    "subjectId": "econ",
@@ -5156,7 +5240,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-01","econ-mi-06-01-02"],
    "number": "36",
    "section": "2018년 제29회 기출문제",
    "subjectId": "econ",
@@ -5200,7 +5284,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-18","econ-ma-18-01","econ-ma-18-01-01"],
    "number": "37",
    "section": "2018년 제29회 기출문제",
    "subjectId": "econ",
@@ -5242,7 +5326,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-01","econ-ma-10-01-01"],
    "number": "38",
    "section": "2018년 제29회 기출문제",
    "subjectId": "econ",
@@ -5289,7 +5373,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-02","econ-ma-10-02-01"],
    "number": "39",
    "section": "2018년 제29회 기출문제",
    "subjectId": "econ",
@@ -5337,7 +5421,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-03"],
    "number": "40",
    "section": "2018년 제29회 기출문제",
    "subjectId": "econ",
@@ -5385,7 +5469,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-03","econ-mi-03-03","econ-mi-03-03-03"],
    "number": "01",
    "section": "2019년 제30회 기출문제",
    "subjectId": "econ",
@@ -5438,7 +5522,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-02","econ-mi-06-02-01"],
    "number": "02",
    "section": "2019년 제30회 기출문제",
    "subjectId": "econ",
@@ -5480,7 +5564,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-07","econ-mi-07-01","econ-mi-07-01-01"],
    "number": "03",
    "section": "2019년 제30회 기출문제",
    "subjectId": "econ",
@@ -5522,7 +5606,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-01"],
    "number": "04",
    "section": "2019년 제30회 기출문제",
    "subjectId": "econ",
@@ -5564,7 +5648,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-11","econ-mi-11-02","econ-mi-11-02-01"],
    "number": "05",
    "section": "2019년 제30회 기출문제",
    "subjectId": "econ",
@@ -5595,9 +5679,23 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2019년 제30회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mic-ch04-s18",
+     "chapterKey": "mic-ch04",
+     "label": "6. 기술진보와 생산자 균형점의 이동"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c10-s04",
+     "chapterKey": "ec-yoon-p1c10",
+     "label": "논점 10-4 등비용선과 생산자균형"
+    }
+   ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12","econ-mi-12-01","econ-mi-12-01-01"],
    "number": "06",
    "section": "2019년 제30회 기출문제",
    "subjectId": "econ",
@@ -5645,7 +5743,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12","econ-mi-12-01","econ-mi-12-01-01"],
    "number": "07",
    "section": "2019년 제30회 기출문제",
    "subjectId": "econ",
@@ -5687,7 +5785,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-11","econ-mi-11-02","econ-mi-11-02-01"],
    "number": "08",
    "section": "2019년 제30회 기출문제",
    "subjectId": "econ",
@@ -5734,7 +5832,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-04","econ-mi-06-04-05"],
    "number": "09",
    "section": "2019년 제30회 기출문제",
    "subjectId": "econ",
@@ -5776,7 +5874,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-01","econ-mi-01-02"],
    "number": "10",
    "section": "2019년 제30회 기출문제",
    "subjectId": "econ",
@@ -5823,7 +5921,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-02","econ-mi-06-02-02"],
    "number": "11",
    "section": "2019년 제30회 기출문제",
    "subjectId": "econ",
@@ -5851,7 +5949,7 @@
    "originMissingExplanation": false,
    "answerOrigin": "answer-key"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-04"],
    "number": "12",
    "section": "2019년 제30회 기출문제",
    "subjectId": "econ",
@@ -5893,7 +5991,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-11","econ-mi-11-02","econ-mi-11-02-01"],
    "number": "13",
    "section": "2019년 제30회 기출문제",
    "subjectId": "econ",
@@ -5940,7 +6038,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-17","econ-mi-17-02","econ-mi-17-02-01"],
    "number": "14",
    "section": "2019년 제30회 기출문제",
    "subjectId": "econ",
@@ -5966,9 +6064,23 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2019년 제30회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mic-ch09-s05",
+     "chapterKey": "mic-ch09",
+     "label": "4. 임금격차와 그 원인"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c18-s01",
+     "chapterKey": "ec-yoon-p1c18",
+     "label": "논점 18-1 기능별 소득분배이론"
+    }
+   ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-11","econ-mi-11-02","econ-mi-11-02-01"],
    "number": "15",
    "section": "2019년 제30회 기출문제",
    "subjectId": "econ",
@@ -5994,9 +6106,23 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2019년 제30회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mic-ch04-s20",
+     "chapterKey": "mic-ch04",
+     "label": "2. 단기 비용함수가 31회 - 30회 2…"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c11-s01",
+     "chapterKey": "ec-yoon-p1c11",
+     "label": "논점 11-1 단기비용"
+    }
+   ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-16","econ-mi-16-01","econ-mi-16-01-02"],
    "number": "16",
    "section": "2019년 제30회 기출문제",
    "subjectId": "econ",
@@ -6049,7 +6175,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-03","econ-mi-03-01","econ-mi-03-01-01"],
    "number": "17",
    "section": "2019년 제30회 기출문제",
    "subjectId": "econ",
@@ -6091,7 +6217,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-13","econ-mi-13-02","econ-mi-13-02-02"],
    "number": "18",
    "section": "2019년 제30회 기출문제",
    "subjectId": "econ",
@@ -6133,7 +6259,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-17","econ-mi-17-01","econ-mi-17-01-02"],
    "number": "19",
    "section": "2019년 제30회 기출문제",
    "subjectId": "econ",
@@ -6175,7 +6301,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-04","econ-mi-06-04-03"],
    "number": "20",
    "section": "2019년 제30회 기출문제",
    "subjectId": "econ",
@@ -6217,7 +6343,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-17"],
    "number": "21",
    "section": "2019년 제30회 기출문제",
    "subjectId": "econ",
@@ -6265,7 +6391,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-01","econ-ma-10-01-01"],
    "number": "22",
    "section": "2019년 제30회 기출문제",
    "subjectId": "econ",
@@ -6312,7 +6438,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-17","econ-ma-17-01","econ-ma-17-01-01"],
    "number": "23",
    "section": "2019년 제30회 기출문제",
    "subjectId": "econ",
@@ -6354,7 +6480,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-01"],
    "number": "24",
    "section": "2019년 제30회 기출문제",
    "subjectId": "econ",
@@ -6404,7 +6530,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-01","econ-ma-09-01-01"],
    "number": "25",
    "section": "2019년 제30회 기출문제",
    "subjectId": "econ",
@@ -6459,7 +6585,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-04","econ-mi-06-04-03"],
    "number": "26",
    "section": "2019년 제30회 기출문제",
    "subjectId": "econ",
@@ -6506,7 +6632,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-01"],
    "number": "27",
    "section": "2019년 제30회 기출문제",
    "subjectId": "econ",
@@ -6553,7 +6679,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-11","econ-ma-11-01","econ-ma-11-01-01"],
    "number": "28",
    "section": "2019년 제30회 기출문제",
    "subjectId": "econ",
@@ -6595,7 +6721,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-11","econ-ma-11-02","econ-ma-11-02-03"],
    "number": "29",
    "section": "2019년 제30회 기출문제",
    "subjectId": "econ",
@@ -6642,7 +6768,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-13","econ-ma-13-01","econ-ma-13-01-05"],
    "number": "30",
    "section": "2019년 제30회 기출문제",
    "subjectId": "econ",
@@ -6689,7 +6815,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-01","econ-ma-12-01-02"],
    "number": "31",
    "section": "2019년 제30회 기출문제",
    "subjectId": "econ",
@@ -6737,7 +6863,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-08"],
    "number": "32",
    "section": "2019년 제30회 기출문제",
    "subjectId": "econ",
@@ -6770,9 +6896,23 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2019년 제30회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c08-s02",
+     "chapterKey": "ec-yoon-p2c08",
+     "label": "논점 8-2 화폐시장과 LM곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c08-s03",
+     "chapterKey": "ec-yoon-p2c08",
+     "label": "논점 8-3 생산물시장과 화폐시장의 동시균형"
+    }
+   ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-01","econ-ma-01-02","econ-ma-01-02-03"],
    "number": "33",
    "section": "2019년 제30회 기출문제",
    "subjectId": "econ",
@@ -6814,7 +6954,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-07","econ-ma-07-01","econ-ma-07-01-01"],
    "number": "34",
    "section": "2019년 제30회 기출문제",
    "subjectId": "econ",
@@ -6856,7 +6996,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-08","econ-ma-08-01"],
    "number": "35",
    "section": "2019년 제30회 기출문제",
    "subjectId": "econ",
@@ -6898,7 +7038,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-01","econ-ma-01-02","econ-ma-01-02-03"],
    "number": "36",
    "section": "2019년 제30회 기출문제",
    "subjectId": "econ",
@@ -6940,7 +7080,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-06","econ-ma-06-01","econ-ma-06-01-04"],
    "number": "37",
    "section": "2019년 제30회 기출문제",
    "subjectId": "econ",
@@ -6992,7 +7132,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-01","econ-ma-12-01-02"],
    "number": "38",
    "section": "2019년 제30회 기출문제",
    "subjectId": "econ",
@@ -7034,7 +7174,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-07","econ-ma-07-01","econ-ma-07-01-01"],
    "number": "39",
    "section": "2019년 제30회 기출문제",
    "subjectId": "econ",
@@ -7082,7 +7222,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12","econ-mi-12-01","econ-mi-12-01-01"],
    "number": "40",
    "section": "2019년 제30회 기출문제",
    "subjectId": "econ",
@@ -7124,7 +7264,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-01","econ-mi-02-01-01"],
    "number": "01",
    "section": "2020년 제31회 기출문제",
    "subjectId": "econ",
@@ -7166,7 +7306,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-11","econ-mi-11-02","econ-mi-11-02-01"],
    "number": "02",
    "section": "2020년 제31회 기출문제",
    "subjectId": "econ",
@@ -7208,7 +7348,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-17"],
    "number": "03",
    "section": "2020년 제31회 기출문제",
    "subjectId": "econ",
@@ -7234,9 +7374,23 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2020년 제31회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c17-s02",
+     "chapterKey": "ec-yoon-p1c17",
+     "label": "논점 17-2 요소공급곡선"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c17-s03",
+     "chapterKey": "ec-yoon-p1c17",
+     "label": "논점 17-3 생산요소시장의 균형성립"
+    }
+   ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-03"],
    "number": "04",
    "section": "2020년 제31회 기출문제",
    "subjectId": "econ",
@@ -7284,7 +7438,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-01"],
    "number": "05",
    "section": "2020년 제31회 기출문제",
    "subjectId": "econ",
@@ -7326,7 +7480,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-01","econ-mi-02-01-01"],
    "number": "06",
    "section": "2020년 제31회 기출문제",
    "subjectId": "econ",
@@ -7378,7 +7532,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-02","econ-mi-06-02-01"],
    "number": "07",
    "section": "2020년 제31회 기출문제",
    "subjectId": "econ",
@@ -7420,7 +7574,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-03"],
    "number": "08",
    "section": "2020년 제31회 기출문제",
    "subjectId": "econ",
@@ -7468,7 +7622,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-11","econ-mi-11-02","econ-mi-11-02-01"],
    "number": "09",
    "section": "2020년 제31회 기출문제",
    "subjectId": "econ",
@@ -7510,7 +7664,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-02","econ-mi-06-02-02"],
    "number": "10",
    "section": "2020년 제31회 기출문제",
    "subjectId": "econ",
@@ -7557,7 +7711,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-04","econ-mi-04-01","econ-mi-04-01-01"],
    "number": "11",
    "section": "2020년 제31회 기출문제",
    "subjectId": "econ",
@@ -7609,7 +7763,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-16","econ-mi-16-01","econ-mi-16-01-02"],
    "number": "12",
    "section": "2020년 제31회 기출문제",
    "subjectId": "econ",
@@ -7656,7 +7810,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-01","econ-mi-02-01-01"],
    "number": "13",
    "section": "2020년 제31회 기출문제",
    "subjectId": "econ",
@@ -7709,7 +7863,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-07","econ-mi-07-01","econ-mi-07-01-01"],
    "number": "14",
    "section": "2020년 제31회 기출문제",
    "subjectId": "econ",
@@ -7740,9 +7894,23 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2020년 제31회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mic-ch03-s10",
+     "chapterKey": "mic-ch03",
+     "label": "4. 소비자 균형점: 합리적 소비"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c06-s06",
+     "chapterKey": "ec-yoon-p1c06",
+     "label": "논점 6-6 가격효과"
+    }
+   ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-01","econ-mi-02-01-01"],
    "number": "15",
    "section": "2020년 제31회 기출문제",
    "subjectId": "econ",
@@ -7788,7 +7956,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-11","econ-mi-11-03"],
    "number": "16",
    "section": "2020년 제31회 기출문제",
    "subjectId": "econ",
@@ -7836,7 +8004,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01"],
    "number": "17",
    "section": "2020년 제31회 기출문제",
    "subjectId": "econ",
@@ -7884,7 +8052,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-01","econ-mi-06-01-02"],
    "number": "18",
    "section": "2020년 제31회 기출문제",
    "subjectId": "econ",
@@ -7931,7 +8099,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-03","econ-mi-02-03-01"],
    "number": "19",
    "section": "2020년 제31회 기출문제",
    "subjectId": "econ",
@@ -7973,7 +8141,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-01"],
    "number": "20",
    "section": "2020년 제31회 기출문제",
    "subjectId": "econ",
@@ -8015,7 +8183,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12","econ-mi-12-01","econ-mi-12-01-01"],
    "number": "21",
    "section": "2020년 제31회 기출문제",
    "subjectId": "econ",
@@ -8062,7 +8230,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-03","econ-mi-02-03-01"],
    "number": "22",
    "section": "2020년 제31회 기출문제",
    "subjectId": "econ",
@@ -8088,9 +8256,17 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2020년 제31회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mic-ch09-s05",
+     "chapterKey": "mic-ch09",
+     "label": "4. 임금격차와 그 원인"
+    }
+   ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-01"],
    "number": "23",
    "section": "2020년 제31회 기출문제",
    "subjectId": "econ",
@@ -8129,10 +8305,16 @@
      "blockId": "mac-ch09-s02",
      "chapterKey": "mac-ch09",
      "label": "1. 경제성장의 의의"
+    },
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mic-ch04-s07",
+     "chapterKey": "mic-ch04",
+     "label": "4. 콥-더글러스(Cobb-Douglas)…"
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-04","econ-ma-04-01"],
    "number": "24",
    "section": "2020년 제31회 기출문제",
    "subjectId": "econ",
@@ -8158,9 +8340,23 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2020년 제31회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mac-ch03-s05",
+     "chapterKey": "mac-ch03",
+     "label": "4. 소비함수에 관한 이론가 33회 31회…"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c04-s01",
+     "chapterKey": "ec-yoon-p2c04",
+     "label": "논점 4-1 절대소득가설"
+    }
+   ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-11","econ-ma-11-02","econ-ma-11-02-01"],
    "number": "25",
    "section": "2020년 제31회 기출문제",
    "subjectId": "econ",
@@ -8202,7 +8398,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-15","econ-ma-15-01","econ-ma-15-01-02"],
    "number": "26",
    "section": "2020년 제31회 기출문제",
    "subjectId": "econ",
@@ -8250,7 +8446,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-01"],
    "number": "27",
    "section": "2020년 제31회 기출문제",
    "subjectId": "econ",
@@ -8288,10 +8484,22 @@
      "blockId": "mac-ch05-s08",
      "chapterKey": "mac-ch05",
      "label": "3. 유동성 선호이론"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c07-s02",
+     "chapterKey": "ec-yoon-p2c07",
+     "label": "논점 7-2 케인즈의 화폐수요이론"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c09-s03",
+     "chapterKey": "ec-yoon-p2c09",
+     "label": "논점 9-3 금융정책(=통화정책)"
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-17","econ-ma-17-01","econ-ma-17-01-01"],
    "number": "28",
    "section": "2020년 제31회 기출문제",
    "subjectId": "econ",
@@ -8338,7 +8546,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-17","econ-ma-17-01","econ-ma-17-01-02"],
    "number": "29",
    "section": "2020년 제31회 기출문제",
    "subjectId": "econ",
@@ -8384,7 +8592,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-02","econ-ma-10-02-01"],
    "number": "30",
    "section": "2020년 제31회 기출문제",
    "subjectId": "econ",
@@ -8432,7 +8640,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-09","econ-mi-09-01","econ-mi-09-01-01"],
    "number": "31",
    "section": "2020년 제31회 기출문제",
    "subjectId": "econ",
@@ -8474,7 +8682,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-01","econ-ma-09-01-01"],
    "number": "32",
    "section": "2020년 제31회 기출문제",
    "subjectId": "econ",
@@ -8523,7 +8731,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-17","econ-ma-17-01","econ-ma-17-01-03"],
    "number": "33",
    "section": "2020년 제31회 기출문제",
    "subjectId": "econ",
@@ -8571,7 +8779,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-06","econ-ma-06-01"],
    "number": "34",
    "section": "2020년 제31회 기출문제",
    "subjectId": "econ",
@@ -8613,7 +8821,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-18","econ-ma-18-01","econ-ma-18-01-02"],
    "number": "35",
    "section": "2020년 제31회 기출문제",
    "subjectId": "econ",
@@ -8655,7 +8863,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-18","econ-ma-18-02"],
    "number": "36",
    "section": "2020년 제31회 기출문제",
    "subjectId": "econ",
@@ -8702,7 +8910,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-03","econ-ma-03-01","econ-ma-03-01-01"],
    "number": "37",
    "section": "2020년 제31회 기출문제",
    "subjectId": "econ",
@@ -8744,7 +8952,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-13","econ-ma-13-01","econ-ma-13-01-01"],
    "number": "38",
    "section": "2020년 제31회 기출문제",
    "subjectId": "econ",
@@ -8786,7 +8994,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-08","econ-ma-08-01"],
    "number": "39",
    "section": "2020년 제31회 기출문제",
    "subjectId": "econ",
@@ -8838,7 +9046,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-01","econ-ma-09-01-01"],
    "number": "40",
    "section": "2020년 제31회 기출문제",
    "subjectId": "econ",
@@ -8880,7 +9088,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-01","econ-mi-06-01-02"],
    "number": "01",
    "section": "2021년 제32회 기출문제",
    "subjectId": "econ",
@@ -8922,7 +9130,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-02","econ-mi-19-02-01"],
    "number": "02",
    "section": "2021년 제32회 기출문제",
    "subjectId": "econ",
@@ -8970,7 +9178,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-04","econ-mi-06-04-03"],
    "number": "03",
    "section": "2021년 제32회 기출문제",
    "subjectId": "econ",
@@ -9018,7 +9226,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-03","econ-mi-03-03"],
    "number": "04",
    "section": "2021년 제32회 기출문제",
    "subjectId": "econ",
@@ -9066,7 +9274,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-04","econ-mi-04-01"],
    "number": "05",
    "section": "2021년 제32회 기출문제",
    "subjectId": "econ",
@@ -9114,7 +9322,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-01","econ-mi-01-02","econ-mi-01-02-02"],
    "number": "06",
    "section": "2021년 제32회 기출문제",
    "subjectId": "econ",
@@ -9156,7 +9364,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-04","econ-mi-06-04-03"],
    "number": "07",
    "section": "2021년 제32회 기출문제",
    "subjectId": "econ",
@@ -9197,7 +9405,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10"],
    "number": "08",
    "section": "2021년 제32회 기출문제",
    "subjectId": "econ",
@@ -9228,9 +9436,23 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2021년 제32회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mic-ch04-s03",
+     "chapterKey": "mic-ch04",
+     "label": "2. 생산함수와 생산방법"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c10-s03",
+     "chapterKey": "ec-yoon-p1c10",
+     "label": "논점 10-3 여러 가지 생산함수"
+    }
+   ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-01"],
    "number": "09",
    "section": "2021년 제32회 기출문제",
    "subjectId": "econ",
@@ -9272,7 +9494,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-03"],
    "number": "10",
    "section": "2021년 제32회 기출문제",
    "subjectId": "econ",
@@ -9320,7 +9542,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-16","econ-mi-16-01","econ-mi-16-01-02"],
    "number": "11",
    "section": "2021년 제32회 기출문제",
    "subjectId": "econ",
@@ -9367,7 +9589,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-01","econ-mi-02-01-01"],
    "number": "12",
    "section": "2021년 제32회 기출문제",
    "subjectId": "econ",
@@ -9409,7 +9631,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-15","econ-mi-15-02","econ-mi-15-02-01"],
    "number": "13",
    "section": "2021년 제32회 기출문제",
    "subjectId": "econ",
@@ -9447,10 +9669,16 @@
      "blockId": "ec-yoon-p1c15-s02",
      "chapterKey": "ec-yoon-p1c15",
      "label": "논점 15-2 꾸르노 모형"
+    },
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mic-ch07-s08",
+     "chapterKey": "mic-ch07",
+     "label": "4. 과점시장 이론: 이윤 극대화를 목표로…"
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-20","econ-mi-20-01","econ-mi-20-01-02"],
    "number": "14",
    "section": "2021년 제32회 기출문제",
    "subjectId": "econ",
@@ -9492,7 +9720,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-22","econ-mi-22-01","econ-mi-22-01-01"],
    "number": "15",
    "section": "2021년 제32회 기출문제",
    "subjectId": "econ",
@@ -9534,7 +9762,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-13","econ-mi-13-02"],
    "number": "16",
    "section": "2021년 제32회 기출문제",
    "subjectId": "econ",
@@ -9581,7 +9809,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-21","econ-mi-21-02","econ-mi-21-02-02"],
    "number": "17",
    "section": "2021년 제32회 기출문제",
    "subjectId": "econ",
@@ -9607,9 +9835,23 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2021년 제32회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mic-ch10-s12",
+     "chapterKey": "mic-ch10",
+     "label": "2. 시장의 실패 원인"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c21-s03",
+     "chapterKey": "ec-yoon-p1c21",
+     "label": "논점 21-3 외부성의 공적인 해결방안"
+    }
+   ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-11","econ-mi-11-03","econ-mi-11-03-01"],
    "number": "18",
    "section": "2021년 제32회 기출문제",
    "subjectId": "econ",
@@ -9651,7 +9893,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-21","econ-mi-21-01","econ-mi-21-01-01"],
    "number": "19",
    "section": "2021년 제32회 기출문제",
    "subjectId": "econ",
@@ -9699,7 +9941,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-01"],
    "number": "20",
    "section": "2021년 제32회 기출문제",
    "subjectId": "econ",
@@ -9741,7 +9983,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-08","econ-ma-08-02"],
    "number": "21",
    "section": "2021년 제32회 기출문제",
    "subjectId": "econ",
@@ -9792,7 +10034,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-02","econ-ma-09-02-01"],
    "number": "22",
    "section": "2021년 제32회 기출문제",
    "subjectId": "econ",
@@ -9834,7 +10076,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-06","econ-ma-06-01","econ-ma-06-01-01"],
    "number": "23",
    "section": "2021년 제32회 기출문제",
    "subjectId": "econ",
@@ -9860,9 +10102,23 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2021년 제32회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mac-ch05-s02",
+     "chapterKey": "mac-ch05",
+     "label": "1. 화폐의 기능"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c06-s01",
+     "chapterKey": "ec-yoon-p2c06",
+     "label": "논점 6-1 통화량과 통화지표"
+    }
+   ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-02","econ-ma-02-01","econ-ma-02-01-02"],
    "number": "24",
    "section": "2021년 제32회 기출문제",
    "subjectId": "econ",
@@ -9904,7 +10160,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-15","econ-ma-15-01","econ-ma-15-01-01"],
    "number": "25",
    "section": "2021년 제32회 기출문제",
    "subjectId": "econ",
@@ -9946,7 +10202,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-07","econ-ma-07-01","econ-ma-07-01-02"],
    "number": "26",
    "section": "2021년 제32회 기출문제",
    "subjectId": "econ",
@@ -9988,7 +10244,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-11","econ-ma-11-01","econ-ma-11-01-01"],
    "number": "27",
    "section": "2021년 제32회 기출문제",
    "subjectId": "econ",
@@ -10030,7 +10286,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-01"],
    "number": "28",
    "section": "2021년 제32회 기출문제",
    "subjectId": "econ",
@@ -10076,7 +10332,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-02","econ-mi-02-02-01"],
    "number": "29",
    "section": "2021년 제32회 기출문제",
    "subjectId": "econ",
@@ -10125,7 +10381,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-01","econ-ma-01-02","econ-ma-01-02-01"],
    "number": "30",
    "section": "2021년 제32회 기출문제",
    "subjectId": "econ",
@@ -10162,9 +10418,23 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2021년 제32회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mac-ch01-s12",
+     "chapterKey": "mac-ch01",
+     "label": "5. 국민소득의 다른 지표가 34회 25회"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c01-s02",
+     "chapterKey": "ec-yoon-p2c01",
+     "label": "논점 1-2 여러 가지 국민소득"
+    }
+   ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-02","econ-ma-12-02-01"],
    "number": "31",
    "section": "2021년 제32회 기출문제",
    "subjectId": "econ",
@@ -10206,7 +10476,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-01","econ-ma-12-01-02"],
    "number": "32",
    "section": "2021년 제32회 기출문제",
    "subjectId": "econ",
@@ -10232,9 +10502,23 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2021년 제32회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mac-ch07-s03",
+     "chapterKey": "mac-ch07",
+     "label": "2. 실업의 측정 가 33회 • 32회 3…"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c12-s01",
+     "chapterKey": "ec-yoon-p2c12",
+     "label": "논점 12-1 실업의 개념과 유형"
+    }
+   ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-11","econ-ma-11-02","econ-ma-11-02-01"],
    "number": "33",
    "section": "2021년 제32회 기출문제",
    "subjectId": "econ",
@@ -10281,7 +10565,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-18","econ-ma-18-02","econ-ma-18-02-01"],
    "number": "34",
    "section": "2021년 제32회 기출문제",
    "subjectId": "econ",
@@ -10322,7 +10606,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-15","econ-ma-15-01","econ-ma-15-01-02"],
    "number": "35",
    "section": "2021년 제32회 기출문제",
    "subjectId": "econ",
@@ -10364,7 +10648,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-08","econ-ma-08-01"],
    "number": "36",
    "section": "2021년 제32회 기출문제",
    "subjectId": "econ",
@@ -10417,7 +10701,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-08","econ-ma-08-01"],
    "number": "37",
    "section": "2021년 제32회 기출문제",
    "subjectId": "econ",
@@ -10464,7 +10748,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-01"],
    "number": "38",
    "section": "2021년 제32회 기출문제",
    "subjectId": "econ",
@@ -10512,7 +10796,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-11","econ-ma-11-02","econ-ma-11-02-01"],
    "number": "39",
    "section": "2021년 제32회 기출문제",
    "subjectId": "econ",
@@ -10554,7 +10838,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-04"],
    "number": "40",
    "section": "2021년 제32회 기출문제",
    "subjectId": "econ",
@@ -10602,7 +10886,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-03","econ-mi-02-03-01"],
    "number": "01",
    "section": "2022년 제33회 기출문제",
    "subjectId": "econ",
@@ -10660,7 +10944,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-01"],
    "number": "02",
    "section": "2022년 제33회 기출문제",
    "subjectId": "econ",
@@ -10702,7 +10986,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12","econ-mi-12-01","econ-mi-12-01-01"],
    "number": "03",
    "section": "2022년 제33회 기출문제",
    "subjectId": "econ",
@@ -10747,7 +11031,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-17","econ-mi-17-01","econ-mi-17-01-02"],
    "number": "04",
    "section": "2022년 제33회 기출문제",
    "subjectId": "econ",
@@ -10789,7 +11073,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-03"],
    "number": "05",
    "section": "2022년 제33회 기출문제",
    "subjectId": "econ",
@@ -10833,7 +11117,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12","econ-mi-12-01"],
    "number": "06",
    "section": "2022년 제33회 기출문제",
    "subjectId": "econ",
@@ -10885,7 +11169,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-17","econ-mi-17-02","econ-mi-17-02-01"],
    "number": "07",
    "section": "2022년 제33회 기출문제",
    "subjectId": "econ",
@@ -10927,7 +11211,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12","econ-mi-12-01","econ-mi-12-01-01"],
    "number": "08",
    "section": "2022년 제33회 기출문제",
    "subjectId": "econ",
@@ -10981,7 +11265,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-16","econ-mi-16-01"],
    "number": "09",
    "section": "2022년 제33회 기출문제",
    "subjectId": "econ",
@@ -11018,7 +11302,7 @@
    "originMissingExplanation": false,
    "answerOrigin": "answer-key"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-04","econ-mi-04-01","econ-mi-04-01-01"],
    "number": "10",
    "section": "2022년 제33회 기출문제",
    "subjectId": "econ",
@@ -11071,7 +11355,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-05","econ-mi-05-01","econ-mi-05-01-02"],
    "number": "11",
    "section": "2022년 제33회 기출문제",
    "subjectId": "econ",
@@ -11113,7 +11397,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-03","econ-mi-03-01","econ-mi-03-01-01"],
    "number": "12",
    "section": "2022년 제33회 기출문제",
    "subjectId": "econ",
@@ -11157,7 +11441,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-04","econ-mi-06-04-03"],
    "number": "13",
    "section": "2022년 제33회 기출문제",
    "subjectId": "econ",
@@ -11203,7 +11487,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-04"],
    "number": "14",
    "section": "2022년 제33회 기출문제",
    "subjectId": "econ",
@@ -11245,7 +11529,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-07","econ-mi-07-01","econ-mi-07-01-01"],
    "number": "15",
    "section": "2022년 제33회 기출문제",
    "subjectId": "econ",
@@ -11292,7 +11576,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-02","econ-mi-06-02-02"],
    "number": "16",
    "section": "2022년 제33회 기출문제",
    "subjectId": "econ",
@@ -11334,7 +11618,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-15","econ-mi-15-02","econ-mi-15-02-01"],
    "number": "17",
    "section": "2022년 제33회 기출문제",
    "subjectId": "econ",
@@ -11370,7 +11654,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-01"],
    "number": "18",
    "section": "2022년 제33회 기출문제",
    "subjectId": "econ",
@@ -11396,9 +11680,23 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2022년 제33회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "intl-ch01-s03",
+     "chapterKey": "intl-ch01",
+     "label": "2. 국제무역의 발생원리"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c16-s01",
+     "chapterKey": "ec-yoon-p2c16",
+     "label": "논점 16-1 절대우위와 비교우위"
+    }
+   ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-17","econ-mi-17-01","econ-mi-17-01-02"],
    "number": "19",
    "section": "2022년 제33회 기출문제",
    "subjectId": "econ",
@@ -11451,7 +11749,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-21","econ-mi-21-01","econ-mi-21-01-01"],
    "number": "20",
    "section": "2022년 제33회 기출문제",
    "subjectId": "econ",
@@ -11493,7 +11791,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-18"],
    "number": "21",
    "section": "2022년 제33회 기출문제",
    "subjectId": "econ",
@@ -11541,7 +11839,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-11","econ-ma-11-01","econ-ma-11-01-01"],
    "number": "22",
    "section": "2022년 제33회 기출문제",
    "subjectId": "econ",
@@ -11587,7 +11885,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-01","econ-ma-12-01-02"],
    "number": "23",
    "section": "2022년 제33회 기출문제",
    "subjectId": "econ",
@@ -11629,7 +11927,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-02"],
    "number": "24",
    "section": "2022년 제33회 기출문제",
    "subjectId": "econ",
@@ -11673,7 +11971,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-11","econ-ma-11-02","econ-ma-11-02-01"],
    "number": "25",
    "section": "2022년 제33회 기출문제",
    "subjectId": "econ",
@@ -11723,7 +12021,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-18"],
    "number": "26",
    "section": "2022년 제33회 기출문제",
    "subjectId": "econ",
@@ -11778,7 +12076,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-01","econ-ma-09-01-02"],
    "number": "27",
    "section": "2022년 제33회 기출문제",
    "subjectId": "econ",
@@ -11820,7 +12118,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-08","econ-ma-08-01"],
    "number": "28",
    "section": "2022년 제33회 기출문제",
    "subjectId": "econ",
@@ -11868,7 +12166,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-01","econ-ma-09-01-02"],
    "number": "29",
    "section": "2022년 제33회 기출문제",
    "subjectId": "econ",
@@ -11920,7 +12218,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-18","econ-ma-18-02","econ-ma-18-02-01"],
    "number": "30",
    "section": "2022년 제33회 기출문제",
    "subjectId": "econ",
@@ -11961,7 +12259,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-15","econ-ma-15-01","econ-ma-15-01-03"],
    "number": "31",
    "section": "2022년 제33회 기출문제",
    "subjectId": "econ",
@@ -12003,7 +12301,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-14","econ-ma-14-01","econ-ma-14-01-02"],
    "number": "32",
    "section": "2022년 제33회 기출문제",
    "subjectId": "econ",
@@ -12045,7 +12343,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-15","econ-ma-15-01"],
    "number": "33",
    "section": "2022년 제33회 기출문제",
    "subjectId": "econ",
@@ -12087,7 +12385,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-04","econ-ma-04-01","econ-ma-04-01-01"],
    "number": "34",
    "section": "2022년 제33회 기출문제",
    "subjectId": "econ",
@@ -12129,7 +12427,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-05","econ-ma-05-01","econ-ma-05-01-02"],
    "number": "35",
    "section": "2022년 제33회 기출문제",
    "subjectId": "econ",
@@ -12171,7 +12469,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-08","econ-ma-08-02"],
    "number": "36",
    "section": "2022년 제33회 기출문제",
    "subjectId": "econ",
@@ -12217,7 +12515,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-01","econ-ma-12-01-02"],
    "number": "37",
    "section": "2022년 제33회 기출문제",
    "subjectId": "econ",
@@ -12259,7 +12557,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-01"],
    "number": "38",
    "section": "2022년 제33회 기출문제",
    "subjectId": "econ",
@@ -12309,7 +12607,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-01"],
    "number": "39",
    "section": "2022년 제33회 기출문제",
    "subjectId": "econ",
@@ -12351,7 +12649,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-08","econ-ma-08-01"],
    "number": "40",
    "section": "2022년 제33회 기출문제",
    "subjectId": "econ",
@@ -12407,7 +12705,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-01"],
    "number": "01",
    "section": "2023년 제34회 기출문제",
    "subjectId": "econ",
@@ -12449,7 +12747,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-03","econ-mi-03-03"],
    "number": "02",
    "section": "2023년 제34회 기출문제",
    "subjectId": "econ",
@@ -12491,7 +12789,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-03"],
    "number": "03",
    "section": "2023년 제34회 기출문제",
    "subjectId": "econ",
@@ -12539,7 +12837,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-02","econ-mi-06-02-01"],
    "number": "04",
    "section": "2023년 제34회 기출문제",
    "subjectId": "econ",
@@ -12581,7 +12879,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-04","econ-mi-06-04-03"],
    "number": "05",
    "section": "2023년 제34회 기출문제",
    "subjectId": "econ",
@@ -12628,7 +12926,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-04"],
    "number": "06",
    "section": "2023년 제34회 기출문제",
    "subjectId": "econ",
@@ -12676,7 +12974,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12","econ-mi-12-01","econ-mi-12-01-01"],
    "number": "07",
    "section": "2023년 제34회 기출문제",
    "subjectId": "econ",
@@ -12724,7 +13022,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-11","econ-mi-11-03","econ-mi-11-03-01"],
    "number": "08",
    "section": "2023년 제34회 기출문제",
    "subjectId": "econ",
@@ -12766,7 +13064,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12","econ-mi-12-01","econ-mi-12-01-01"],
    "number": "09",
    "section": "2023년 제34회 기출문제",
    "subjectId": "econ",
@@ -12802,7 +13100,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-16","econ-mi-16-01","econ-mi-16-01-02"],
    "number": "10",
    "section": "2023년 제34회 기출문제",
    "subjectId": "econ",
@@ -12844,7 +13142,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-16","econ-mi-16-01","econ-mi-16-01-01"],
    "number": "11",
    "section": "2023년 제34회 기출문제",
    "subjectId": "econ",
@@ -12891,7 +13189,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-11","econ-mi-11-03"],
    "number": "12",
    "section": "2023년 제34회 기출문제",
    "subjectId": "econ",
@@ -12939,7 +13237,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-17","econ-mi-17-03","econ-mi-17-03-01"],
    "number": "13",
    "section": "2023년 제34회 기출문제",
    "subjectId": "econ",
@@ -12986,7 +13284,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-18","econ-mi-18-01","econ-mi-18-01-02"],
    "number": "14",
    "section": "2023년 제34회 기출문제",
    "subjectId": "econ",
@@ -13033,7 +13331,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-01","econ-mi-19-01-02"],
    "number": "15",
    "section": "2023년 제34회 기출문제",
    "subjectId": "econ",
@@ -13081,7 +13379,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-21","econ-mi-21-02","econ-mi-21-02-01"],
    "number": "16",
    "section": "2023년 제34회 기출문제",
    "subjectId": "econ",
@@ -13123,7 +13421,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-13","econ-mi-13-02","econ-mi-13-02-02"],
    "number": "17",
    "section": "2023년 제34회 기출문제",
    "subjectId": "econ",
@@ -13165,7 +13463,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-11","econ-mi-11-03","econ-mi-11-03-01"],
    "number": "18",
    "section": "2023년 제34회 기출문제",
    "subjectId": "econ",
@@ -13198,7 +13496,7 @@
    "originMissingExplanation": false,
    "answerOrigin": "answer-key"
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-20","econ-mi-20-01","econ-mi-20-01-02"],
    "number": "19",
    "section": "2023년 제34회 기출문제",
    "subjectId": "econ",
@@ -13240,7 +13538,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12","econ-mi-12-01","econ-mi-12-01-01"],
    "number": "20",
    "section": "2023년 제34회 기출문제",
    "subjectId": "econ",
@@ -13282,7 +13580,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-02","econ-ma-02-01","econ-ma-02-01-01"],
    "number": "21",
    "section": "2023년 제34회 기출문제",
    "subjectId": "econ",
@@ -13330,7 +13628,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-01","econ-ma-01-02","econ-ma-01-02-01"],
    "number": "22",
    "section": "2023년 제34회 기출문제",
    "subjectId": "econ",
@@ -13372,7 +13670,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-01","econ-ma-09-01-01"],
    "number": "23",
    "section": "2023년 제34회 기출문제",
    "subjectId": "econ",
@@ -13427,7 +13725,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-01","econ-ma-01-02","econ-ma-01-02-03"],
    "number": "24",
    "section": "2023년 제34회 기출문제",
    "subjectId": "econ",
@@ -13473,7 +13771,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-04","econ-ma-04-01","econ-ma-04-01-01"],
    "number": "25",
    "section": "2023년 제34회 기출문제",
    "subjectId": "econ",
@@ -13515,7 +13813,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-06","econ-ma-06-01","econ-ma-06-01-03"],
    "number": "26",
    "section": "2023년 제34회 기출문제",
    "subjectId": "econ",
@@ -13557,7 +13855,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-08","econ-ma-08-01"],
    "number": "27",
    "section": "2023년 제34회 기출문제",
    "subjectId": "econ",
@@ -13604,7 +13902,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-08","econ-ma-08-01"],
    "number": "28",
    "section": "2023년 제34회 기출문제",
    "subjectId": "econ",
@@ -13658,7 +13956,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-08","econ-ma-08-01","econ-ma-08-01-01"],
    "number": "29",
    "section": "2023년 제34회 기출문제",
    "subjectId": "econ",
@@ -13712,7 +14010,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-08","econ-ma-08-01","econ-ma-08-01-02"],
    "number": "30",
    "section": "2023년 제34회 기출문제",
    "subjectId": "econ",
@@ -13760,7 +14058,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-01"],
    "number": "31",
    "section": "2023년 제34회 기출문제",
    "subjectId": "econ",
@@ -13808,7 +14106,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-08","econ-ma-08-01"],
    "number": "32",
    "section": "2023년 제34회 기출문제",
    "subjectId": "econ",
@@ -13861,7 +14159,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-11","econ-ma-11-02","econ-ma-11-02-01"],
    "number": "33",
    "section": "2023년 제34회 기출문제",
    "subjectId": "econ",
@@ -13903,7 +14201,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-02","econ-ma-12-02-01"],
    "number": "34",
    "section": "2023년 제34회 기출문제",
    "subjectId": "econ",
@@ -13945,7 +14243,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-02","econ-ma-12-02-01"],
    "number": "35",
    "section": "2023년 제34회 기출문제",
    "subjectId": "econ",
@@ -13992,7 +14290,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-01","econ-ma-10-01-01"],
    "number": "36",
    "section": "2023년 제34회 기출문제",
    "subjectId": "econ",
@@ -14039,7 +14337,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-15","econ-ma-15-01"],
    "number": "37",
    "section": "2023년 제34회 기출문제",
    "subjectId": "econ",
@@ -14086,7 +14384,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-15","econ-ma-15-01","econ-ma-15-01-02"],
    "number": "38",
    "section": "2023년 제34회 기출문제",
    "subjectId": "econ",
@@ -14132,7 +14430,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-16","econ-ma-16-02","econ-ma-16-02-03"],
    "number": "39",
    "section": "2023년 제34회 기출문제",
    "subjectId": "econ",
@@ -14174,7 +14472,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-17","econ-ma-17-01","econ-ma-17-01-03"],
    "number": "40",
    "section": "2023년 제34회 기출문제",
    "subjectId": "econ",
@@ -14210,7 +14508,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-03","econ-mi-03-03"],
    "number": "01",
    "section": "제1회 최종모의고사",
    "subjectId": "econ",
@@ -14252,7 +14550,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-02","econ-mi-02-02-01"],
    "number": "02",
    "section": "제1회 최종모의고사",
    "subjectId": "econ",
@@ -14297,7 +14595,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-03","econ-mi-02-03-01"],
    "number": "03",
    "section": "제1회 최종모의고사",
    "subjectId": "econ",
@@ -14345,7 +14643,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-04","econ-mi-04-01","econ-mi-04-01-01"],
    "number": "04",
    "section": "제1회 최종모의고사",
    "subjectId": "econ",
@@ -14381,9 +14679,23 @@
      1127
     ]
    ],
-   "imageCaption": "『경제학원론 기출문제집+최종모의고사(SD에듀)』 원문 도해 — PDF 182쪽(인쇄 181쪽)"
+   "imageCaption": "『경제학원론 기출문제집+최종모의고사(SD에듀)』 원문 도해 — PDF 182쪽(인쇄 181쪽)",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mic-ch02-s14",
+     "chapterKey": "mic-ch02",
+     "label": "2. 조세부담의 귀착"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c04-s04",
+     "chapterKey": "ec-yoon-p1c04",
+     "label": "논점 4-4 조세의 전가와 귀착"
+    }
+   ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-02","econ-mi-06-02-01"],
    "number": "05",
    "section": "제1회 최종모의고사",
    "subjectId": "econ",
@@ -14425,7 +14737,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-01","econ-mi-06-01-02"],
    "number": "06",
    "section": "제1회 최종모의고사",
    "subjectId": "econ",
@@ -14472,7 +14784,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-04","econ-mi-06-04-03"],
    "number": "07",
    "section": "제1회 최종모의고사",
    "subjectId": "econ",
@@ -14505,10 +14817,16 @@
      "blockId": "mic-ch01-s03",
      "chapterKey": "mic-ch01",
      "label": "3. 재화의 종류"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c06-s06",
+     "chapterKey": "ec-yoon-p1c06",
+     "label": "논점 6-6 가격효과"
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-17","econ-mi-17-02","econ-mi-17-02-01"],
    "number": "08",
    "section": "제1회 최종모의고사",
    "subjectId": "econ",
@@ -14550,7 +14868,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01"],
    "number": "09",
    "section": "제1회 최종모의고사",
    "subjectId": "econ",
@@ -14592,7 +14910,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-04"],
    "number": "10",
    "section": "제1회 최종모의고사",
    "subjectId": "econ",
@@ -14634,7 +14952,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-11","econ-mi-11-02","econ-mi-11-02-01"],
    "number": "11",
    "section": "제1회 최종모의고사",
    "subjectId": "econ",
@@ -14676,7 +14994,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12"],
    "number": "12",
    "section": "제1회 최종모의고사",
    "subjectId": "econ",
@@ -14718,7 +15036,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-11","econ-mi-11-03","econ-mi-11-03-01"],
    "number": "13",
    "section": "제1회 최종모의고사",
    "subjectId": "econ",
@@ -14760,7 +15078,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-03","econ-mi-03-01","econ-mi-03-01-01"],
    "number": "14",
    "section": "제1회 최종모의고사",
    "subjectId": "econ",
@@ -14813,7 +15131,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-13","econ-mi-13-02","econ-mi-13-02-02"],
    "number": "15",
    "section": "제1회 최종모의고사",
    "subjectId": "econ",
@@ -14855,7 +15173,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-11","econ-mi-11-02","econ-mi-11-02-01"],
    "number": "16",
    "section": "제1회 최종모의고사",
    "subjectId": "econ",
@@ -14897,7 +15215,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-16","econ-mi-16-01","econ-mi-16-01-02"],
    "number": "17",
    "section": "제1회 최종모의고사",
    "subjectId": "econ",
@@ -14944,7 +15262,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-18","econ-mi-18-01","econ-mi-18-01-02"],
    "number": "18",
    "section": "제1회 최종모의고사",
    "subjectId": "econ",
@@ -14991,7 +15309,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-17","econ-mi-17-02","econ-mi-17-02-01"],
    "number": "19",
    "section": "제1회 최종모의고사",
    "subjectId": "econ",
@@ -15036,7 +15354,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-02","econ-mi-06-02-01"],
    "number": "20",
    "section": "제1회 최종모의고사",
    "subjectId": "econ",
@@ -15078,7 +15396,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-03","econ-mi-03-02","econ-mi-03-02-01"],
    "number": "21",
    "section": "제1회 최종모의고사",
    "subjectId": "econ",
@@ -15104,9 +15422,23 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 최종모의고사 제1회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mic-ch10-s12",
+     "chapterKey": "mic-ch10",
+     "label": "2. 시장의 실패 원인"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c21-s01",
+     "chapterKey": "ec-yoon-p1c21",
+     "label": "논점 21-1 외부성과 자원배분"
+    }
+   ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-18","econ-ma-18-01","econ-ma-18-01-02"],
    "number": "22",
    "section": "제1회 최종모의고사",
    "subjectId": "econ",
@@ -15148,7 +15480,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-02","econ-ma-02-01"],
    "number": "23",
    "section": "제1회 최종모의고사",
    "subjectId": "econ",
@@ -15200,7 +15532,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-04","econ-ma-04-01","econ-ma-04-01-04"],
    "number": "24",
    "section": "제1회 최종모의고사",
    "subjectId": "econ",
@@ -15242,7 +15574,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-01","econ-ma-09-01-01"],
    "number": "25",
    "section": "제1회 최종모의고사",
    "subjectId": "econ",
@@ -15290,7 +15622,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-06","econ-ma-06-01"],
    "number": "26",
    "section": "제1회 최종모의고사",
    "subjectId": "econ",
@@ -15332,7 +15664,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-11","econ-ma-11-02"],
    "number": "27",
    "section": "제1회 최종모의고사",
    "subjectId": "econ",
@@ -15374,7 +15706,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-08","econ-ma-08-01","econ-ma-08-01-01"],
    "number": "28",
    "section": "제1회 최종모의고사",
    "subjectId": "econ",
@@ -15416,7 +15748,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-08","econ-ma-08-01"],
    "number": "29",
    "section": "제1회 최종모의고사",
    "subjectId": "econ",
@@ -15471,7 +15803,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-08","econ-ma-08-01"],
    "number": "30",
    "section": "제1회 최종모의고사",
    "subjectId": "econ",
@@ -15526,7 +15858,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-03","econ-mi-02-03-01"],
    "number": "31",
    "section": "제1회 최종모의고사",
    "subjectId": "econ",
@@ -15584,7 +15916,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-01"],
    "number": "32",
    "section": "제1회 최종모의고사",
    "subjectId": "econ",
@@ -15625,7 +15957,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-11","econ-ma-11-01","econ-ma-11-01-01"],
    "number": "33",
    "section": "제1회 최종모의고사",
    "subjectId": "econ",
@@ -15672,7 +16004,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-01","econ-ma-12-01-02"],
    "number": "34",
    "section": "제1회 최종모의고사",
    "subjectId": "econ",
@@ -15714,7 +16046,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-02","econ-ma-12-02-01"],
    "number": "35",
    "section": "제1회 최종모의고사",
    "subjectId": "econ",
@@ -15760,7 +16092,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-03","econ-ma-09-03-01"],
    "number": "36",
    "section": "제1회 최종모의고사",
    "subjectId": "econ",
@@ -15802,7 +16134,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-01"],
    "number": "37",
    "section": "제1회 최종모의고사",
    "subjectId": "econ",
@@ -15847,7 +16179,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-02"],
    "number": "38",
    "section": "제1회 최종모의고사",
    "subjectId": "econ",
@@ -15889,7 +16221,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-01","econ-mi-01-02"],
    "number": "39",
    "section": "제1회 최종모의고사",
    "subjectId": "econ",
@@ -15942,7 +16274,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-17","econ-ma-17-01","econ-ma-17-01-01"],
    "number": "40",
    "section": "제1회 최종모의고사",
    "subjectId": "econ",
@@ -15989,7 +16321,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-03","econ-mi-03-01","econ-mi-03-01-01"],
    "number": "01",
    "section": "제2회 최종모의고사",
    "subjectId": "econ",
@@ -16031,7 +16363,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-03","econ-mi-02-03-01"],
    "number": "02",
    "section": "제2회 최종모의고사",
    "subjectId": "econ",
@@ -16073,7 +16405,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02"],
    "number": "03",
    "section": "제2회 최종모의고사",
    "subjectId": "econ",
@@ -16115,7 +16447,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-01","econ-mi-02-01-01"],
    "number": "04",
    "section": "제2회 최종모의고사",
    "subjectId": "econ",
@@ -16157,7 +16489,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-03","econ-mi-06-03-01"],
    "number": "05",
    "section": "제2회 최종모의고사",
    "subjectId": "econ",
@@ -16199,7 +16531,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-03","econ-mi-06-03-01"],
    "number": "06",
    "section": "제2회 최종모의고사",
    "subjectId": "econ",
@@ -16247,7 +16579,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-06","econ-mi-06-02","econ-mi-06-02-01"],
    "number": "07",
    "section": "제2회 최종모의고사",
    "subjectId": "econ",
@@ -16289,7 +16621,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-02","econ-mi-10-02-01"],
    "number": "08",
    "section": "제2회 최종모의고사",
    "subjectId": "econ",
@@ -16331,7 +16663,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-04"],
    "number": "09",
    "section": "제2회 최종모의고사",
    "subjectId": "econ",
@@ -16373,7 +16705,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-01"],
    "number": "10",
    "section": "제2회 최종모의고사",
    "subjectId": "econ",
@@ -16420,7 +16752,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-11","econ-mi-11-03","econ-mi-11-03-01"],
    "number": "11",
    "section": "제2회 최종모의고사",
    "subjectId": "econ",
@@ -16462,7 +16794,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-11","econ-mi-11-02","econ-mi-11-02-01"],
    "number": "12",
    "section": "제2회 최종모의고사",
    "subjectId": "econ",
@@ -16510,7 +16842,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-01"],
    "number": "13",
    "section": "제2회 최종모의고사",
    "subjectId": "econ",
@@ -16551,7 +16883,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12","econ-mi-12-01","econ-mi-12-01-01"],
    "number": "14",
    "section": "제2회 최종모의고사",
    "subjectId": "econ",
@@ -16593,7 +16925,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12","econ-mi-12-01","econ-mi-12-01-01"],
    "number": "15",
    "section": "제2회 최종모의고사",
    "subjectId": "econ",
@@ -16641,7 +16973,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12","econ-mi-12-02","econ-mi-12-02-01"],
    "number": "16",
    "section": "제2회 최종모의고사",
    "subjectId": "econ",
@@ -16689,7 +17021,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-01"],
    "number": "17",
    "section": "제2회 최종모의고사",
    "subjectId": "econ",
@@ -16725,7 +17057,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-18","econ-mi-18-01","econ-mi-18-01-02"],
    "number": "18",
    "section": "제2회 최종모의고사",
    "subjectId": "econ",
@@ -16767,7 +17099,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-17","econ-mi-17-02","econ-mi-17-02-01"],
    "number": "19",
    "section": "제2회 최종모의고사",
    "subjectId": "econ",
@@ -16809,7 +17141,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-01","econ-mi-19-01-02"],
    "number": "20",
    "section": "제2회 최종모의고사",
    "subjectId": "econ",
@@ -16856,7 +17188,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-20","econ-mi-20-01","econ-mi-20-01-02"],
    "number": "21",
    "section": "제2회 최종모의고사",
    "subjectId": "econ",
@@ -16898,7 +17230,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-01","econ-ma-01-02","econ-ma-01-02-03"],
    "number": "22",
    "section": "제2회 최종모의고사",
    "subjectId": "econ",
@@ -16946,7 +17278,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-01"],
    "number": "23",
    "section": "제2회 최종모의고사",
    "subjectId": "econ",
@@ -16995,7 +17327,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-04","econ-ma-04-01","econ-ma-04-01-03"],
    "number": "24",
    "section": "제2회 최종모의고사",
    "subjectId": "econ",
@@ -17021,9 +17353,23 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 최종모의고사 제2회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mac-ch03-s05",
+     "chapterKey": "mac-ch03",
+     "label": "4. 소비함수에 관한 이론가 33회 31회…"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c04-s01",
+     "chapterKey": "ec-yoon-p2c04",
+     "label": "논점 4-1 절대소득가설"
+    }
+   ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-08","econ-ma-08-01","econ-ma-08-01-02"],
    "number": "25",
    "section": "제2회 최종모의고사",
    "subjectId": "econ",
@@ -17071,7 +17417,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-06","econ-ma-06-01","econ-ma-06-01-01"],
    "number": "26",
    "section": "제2회 최종모의고사",
    "subjectId": "econ",
@@ -17113,7 +17459,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-08","econ-ma-08-01","econ-ma-08-01-02"],
    "number": "27",
    "section": "제2회 최종모의고사",
    "subjectId": "econ",
@@ -17146,10 +17492,22 @@
      "blockId": "mac-ch05-s08",
      "chapterKey": "mac-ch05",
      "label": "3. 유동성 선호이론"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c07-s02",
+     "chapterKey": "ec-yoon-p2c07",
+     "label": "논점 7-2 케인즈의 화폐수요이론"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c09-s03",
+     "chapterKey": "ec-yoon-p2c09",
+     "label": "논점 9-3 금융정책(=통화정책)"
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-02","econ-ma-09-02-03"],
    "number": "28",
    "section": "제2회 최종모의고사",
    "subjectId": "econ",
@@ -17196,7 +17554,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-08","econ-ma-08-01"],
    "number": "29",
    "section": "제2회 최종모의고사",
    "subjectId": "econ",
@@ -17249,7 +17607,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-08","econ-ma-08-01"],
    "number": "30",
    "section": "제2회 최종모의고사",
    "subjectId": "econ",
@@ -17302,7 +17660,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-03","econ-mi-02-03-02"],
    "number": "31",
    "section": "제2회 최종모의고사",
    "subjectId": "econ",
@@ -17350,7 +17708,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-02","econ-ma-10-02-01"],
    "number": "32",
    "section": "제2회 최종모의고사",
    "subjectId": "econ",
@@ -17392,7 +17750,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-11","econ-ma-11-02"],
    "number": "33",
    "section": "제2회 최종모의고사",
    "subjectId": "econ",
@@ -17434,7 +17792,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12"],
    "number": "34",
    "section": "제2회 최종모의고사",
    "subjectId": "econ",
@@ -17476,7 +17834,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-02","econ-ma-12-02-01"],
    "number": "35",
    "section": "제2회 최종모의고사",
    "subjectId": "econ",
@@ -17518,7 +17876,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-14","econ-ma-14-01","econ-ma-14-01-02"],
    "number": "36",
    "section": "제2회 최종모의고사",
    "subjectId": "econ",
@@ -17560,7 +17918,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-15","econ-ma-15-01","econ-ma-15-01-03"],
    "number": "37",
    "section": "제2회 최종모의고사",
    "subjectId": "econ",
@@ -17602,7 +17960,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-15","econ-ma-15-01","econ-ma-15-01-01"],
    "number": "38",
    "section": "제2회 최종모의고사",
    "subjectId": "econ",
@@ -17647,7 +18005,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-16","econ-ma-16-01","econ-ma-16-01-02"],
    "number": "39",
    "section": "제2회 최종모의고사",
    "subjectId": "econ",
@@ -17673,9 +18031,23 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 최종모의고사 제2회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "intl-ch01-s05",
+     "chapterKey": "intl-ch01",
+     "label": "2. 비교우위설"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c16-s01",
+     "chapterKey": "ec-yoon-p2c16",
+     "label": "논점 16-1 절대우위와 비교우위"
+    }
+   ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-18","econ-ma-18-02","econ-ma-18-02-01"],
    "number": "40",
    "section": "제2회 최종모의고사",
    "subjectId": "econ",

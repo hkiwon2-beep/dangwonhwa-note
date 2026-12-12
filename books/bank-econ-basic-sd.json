@@ -17,7 +17,7 @@
  "theoryBlockCount": 0,
  "textPdf": true,
  "questions": [
-  {
+  {"unitPath":["econ-mi","econ-mi-01","econ-mi-01-02","econ-mi-01-02-02"],
    "number": "01",
    "section": "제1편 미시경제학 · Chapter 01 경제학의 기초",
    "subtopic": "mic-ch01",
@@ -66,7 +66,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-01","econ-mi-01-02","econ-mi-01-02-01"],
    "number": "02",
    "section": "제1편 미시경제학 · Chapter 01 경제학의 기초",
    "subtopic": "mic-ch01",
@@ -103,7 +103,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-01","econ-mi-01-01","econ-mi-01-01-02"],
    "number": "03",
    "section": "제1편 미시경제학 · Chapter 01 경제학의 기초",
    "subtopic": "mic-ch01",
@@ -146,7 +146,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-01","econ-mi-01-01","econ-mi-01-01-01"],
    "number": "04",
    "section": "제1편 미시경제학 · Chapter 01 경제학의 기초",
    "subtopic": "mic-ch01",
@@ -189,7 +189,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-01","econ-mi-01-02","econ-mi-01-02-01"],
    "number": "05",
    "section": "제1편 미시경제학 · Chapter 01 경제학의 기초",
    "subtopic": "mic-ch01",
@@ -238,7 +238,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-01"],
    "number": "06",
    "section": "제1편 미시경제학 · Chapter 01 경제학의 기초",
    "subtopic": "mic-ch01",
@@ -287,7 +287,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-01","econ-mi-01-02","econ-mi-01-02-02"],
    "number": "07",
    "section": "제1편 미시경제학 · Chapter 01 경제학의 기초",
    "subtopic": "mic-ch01",
@@ -336,7 +336,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-01","econ-mi-01-02","econ-mi-01-02-02"],
    "number": "08",
    "section": "제1편 미시경제학 · Chapter 01 경제학의 기초",
    "subtopic": "mic-ch01",
@@ -385,7 +385,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-01","econ-mi-01-02","econ-mi-01-02-03"],
    "number": "09",
    "section": "제1편 미시경제학 · Chapter 01 경제학의 기초",
    "subtopic": "mic-ch01",
@@ -428,7 +428,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-01","econ-mi-01-02","econ-mi-01-02-02"],
    "number": "10",
    "section": "제1편 미시경제학 · Chapter 01 경제학의 기초",
    "subtopic": "mic-ch01",
@@ -477,7 +477,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-01"],
    "number": "11",
    "section": "제1편 미시경제학 · Chapter 01 경제학의 기초",
    "subtopic": "mic-ch01",
@@ -526,7 +526,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-01","econ-mi-02-01-01"],
    "number": "01",
    "section": "제1편 미시경제학 · Chapter 02 수요·공급 이론",
    "subtopic": "mic-ch02",
@@ -575,7 +575,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-03","econ-mi-02-03-01"],
    "number": "02",
    "section": "제1편 미시경제학 · Chapter 02 수요·공급 이론",
    "subtopic": "mic-ch02",
@@ -624,7 +624,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-01","econ-mi-02-01-01"],
    "number": "03",
    "section": "제1편 미시경제학 · Chapter 02 수요·공급 이론",
    "subtopic": "mic-ch02",
@@ -678,7 +678,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-01","econ-mi-02-01-01"],
    "number": "04",
    "section": "제1편 미시경제학 · Chapter 02 수요·공급 이론",
    "subtopic": "mic-ch02",
@@ -731,7 +731,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-03","econ-mi-02-03-01"],
    "number": "05",
    "section": "제1편 미시경제학 · Chapter 02 수요·공급 이론",
    "subtopic": "mic-ch02",
@@ -780,7 +780,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-03","econ-mi-02-03-02"],
    "number": "06",
    "section": "제1편 미시경제학 · Chapter 02 수요·공급 이론",
    "subtopic": "mic-ch02",
@@ -829,7 +829,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-03","econ-mi-03-03"],
    "number": "07",
    "section": "제1편 미시경제학 · Chapter 02 수요·공급 이론",
    "subtopic": "mic-ch02",
@@ -883,7 +883,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-01"],
    "number": "08",
    "section": "제1편 미시경제학 · Chapter 02 수요·공급 이론",
    "subtopic": "mic-ch02",
@@ -932,7 +932,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-01"],
    "number": "09",
    "section": "제1편 미시경제학 · Chapter 02 수요·공급 이론",
    "subtopic": "mic-ch02",
@@ -981,7 +981,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-02","econ-mi-02-02-01"],
    "number": "10",
    "section": "제1편 미시경제학 · Chapter 02 수요·공급 이론",
    "subtopic": "mic-ch02",
@@ -1030,7 +1030,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-01","econ-mi-02-01-01"],
    "number": "11",
    "section": "제1편 미시경제학 · Chapter 02 수요·공급 이론",
    "subtopic": "mic-ch02",
@@ -1079,7 +1079,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-03","econ-mi-03-01"],
    "number": "12",
    "section": "제1편 미시경제학 · Chapter 02 수요·공급 이론",
    "subtopic": "mic-ch02",
@@ -1128,7 +1128,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-01"],
    "number": "13",
    "section": "제1편 미시경제학 · Chapter 02 수요·공급 이론",
    "subtopic": "mic-ch02",
@@ -1177,7 +1177,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-03","econ-mi-03-01","econ-mi-03-01-01"],
    "number": "14",
    "section": "제1편 미시경제학 · Chapter 02 수요·공급 이론",
    "subtopic": "mic-ch02",
@@ -1226,7 +1226,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-01"],
    "number": "15",
    "section": "제1편 미시경제학 · Chapter 02 수요·공급 이론",
    "subtopic": "mic-ch02",
@@ -1275,7 +1275,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-01"],
    "number": "16",
    "section": "제1편 미시경제학 · Chapter 02 수요·공급 이론",
    "subtopic": "mic-ch02",
@@ -1324,7 +1324,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-02","econ-mi-02-02-01"],
    "number": "17",
    "section": "제1편 미시경제학 · Chapter 02 수요·공급 이론",
    "subtopic": "mic-ch02",
@@ -1373,7 +1373,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-02","econ-mi-02-02-01"],
    "number": "18",
    "section": "제1편 미시경제학 · Chapter 02 수요·공급 이론",
    "subtopic": "mic-ch02",
@@ -1422,7 +1422,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-01","econ-mi-02-01-01"],
    "number": "19",
    "section": "제1편 미시경제학 · Chapter 02 수요·공급 이론",
    "subtopic": "mic-ch02",
@@ -1471,7 +1471,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-01","econ-mi-02-01-01"],
    "number": "20",
    "section": "제1편 미시경제학 · Chapter 02 수요·공급 이론",
    "subtopic": "mic-ch02",
@@ -1520,7 +1520,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-03","econ-mi-03-01","econ-mi-03-01-01"],
    "number": "21",
    "section": "제1편 미시경제학 · Chapter 02 수요·공급 이론",
    "subtopic": "mic-ch02",
@@ -1567,7 +1567,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-01","econ-mi-02-01-01"],
    "number": "22",
    "section": "제1편 미시경제학 · Chapter 02 수요·공급 이론",
    "subtopic": "mic-ch02",
@@ -1616,7 +1616,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-01"],
    "number": "23",
    "section": "제1편 미시경제학 · Chapter 02 수요·공급 이론",
    "subtopic": "mic-ch02",
@@ -1659,7 +1659,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-04","econ-mi-04-02","econ-mi-04-02-01"],
    "number": "24",
    "section": "제1편 미시경제학 · Chapter 02 수요·공급 이론",
    "subtopic": "mic-ch02",
@@ -1702,7 +1702,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-01","econ-mi-02-01-01"],
    "number": "25",
    "section": "제1편 미시경제학 · Chapter 02 수요·공급 이론",
    "subtopic": "mic-ch02",
@@ -1739,7 +1739,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-04","econ-mi-04-01","econ-mi-04-01-01"],
    "number": "26",
    "section": "제1편 미시경제학 · Chapter 02 수요·공급 이론",
    "subtopic": "mic-ch02",
@@ -1782,7 +1782,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-01"],
    "number": "27",
    "section": "제1편 미시경제학 · Chapter 02 수요·공급 이론",
    "subtopic": "mic-ch02",
@@ -1825,7 +1825,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-03","econ-mi-03-01","econ-mi-03-01-01"],
    "number": "28",
    "section": "제1편 미시경제학 · Chapter 02 수요·공급 이론",
    "subtopic": "mic-ch02",
@@ -1874,7 +1874,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-03","econ-mi-02-03-01"],
    "number": "29",
    "section": "제1편 미시경제학 · Chapter 02 수요·공급 이론",
    "subtopic": "mic-ch02",
@@ -1923,7 +1923,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-01"],
    "number": "30",
    "section": "제1편 미시경제학 · Chapter 02 수요·공급 이론",
    "subtopic": "mic-ch02",
@@ -1960,7 +1960,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-01"],
    "number": "31",
    "section": "제1편 미시경제학 · Chapter 02 수요·공급 이론",
    "subtopic": "mic-ch02",
@@ -2009,7 +2009,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-01","econ-mi-02-01-01"],
    "number": "32",
    "section": "제1편 미시경제학 · Chapter 02 수요·공급 이론",
    "subtopic": "mic-ch02",
@@ -2073,7 +2073,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-02","econ-mi-02-02-01"],
    "number": "33",
    "section": "제1편 미시경제학 · Chapter 02 수요·공급 이론",
    "subtopic": "mic-ch02",
@@ -2122,7 +2122,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-05","econ-mi-05-01","econ-mi-05-01-01"],
    "number": "01",
    "section": "제1편 미시경제학 · Chapter 03 소비자선택이론",
    "subtopic": "mic-ch03",
@@ -2171,7 +2171,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-05","econ-mi-05-01","econ-mi-05-01-01"],
    "number": "02",
    "section": "제1편 미시경제학 · Chapter 03 소비자선택이론",
    "subtopic": "mic-ch03",
@@ -2220,7 +2220,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-05","econ-mi-05-01","econ-mi-05-01-01"],
    "number": "03",
    "section": "제1편 미시경제학 · Chapter 03 소비자선택이론",
    "subtopic": "mic-ch03",
@@ -2269,7 +2269,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-05","econ-mi-05-01","econ-mi-05-01-01"],
    "number": "04",
    "section": "제1편 미시경제학 · Chapter 03 소비자선택이론",
    "subtopic": "mic-ch03",
@@ -2318,7 +2318,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-05","econ-mi-05-01","econ-mi-05-01-01"],
    "number": "05",
    "section": "제1편 미시경제학 · Chapter 03 소비자선택이론",
    "subtopic": "mic-ch03",
@@ -2367,7 +2367,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-05","econ-mi-05-01","econ-mi-05-01-01"],
    "number": "06",
    "section": "제1편 미시경제학 · Chapter 03 소비자선택이론",
    "subtopic": "mic-ch03",
@@ -2416,7 +2416,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-05","econ-mi-05-01","econ-mi-05-01-01"],
    "number": "07",
    "section": "제1편 미시경제학 · Chapter 03 소비자선택이론",
    "subtopic": "mic-ch03",
@@ -2465,7 +2465,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-05","econ-mi-05-01","econ-mi-05-01-01"],
    "number": "08",
    "section": "제1편 미시경제학 · Chapter 03 소비자선택이론",
    "subtopic": "mic-ch03",
@@ -2514,7 +2514,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-05","econ-mi-05-01","econ-mi-05-01-01"],
    "number": "09",
    "section": "제1편 미시경제학 · Chapter 03 소비자선택이론",
    "subtopic": "mic-ch03",
@@ -2563,7 +2563,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-05","econ-mi-05-01"],
    "number": "10",
    "section": "제1편 미시경제학 · Chapter 03 소비자선택이론",
    "subtopic": "mic-ch03",
@@ -2612,7 +2612,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-05","econ-mi-05-01"],
    "number": "11",
    "section": "제1편 미시경제학 · Chapter 03 소비자선택이론",
    "subtopic": "mic-ch03",
@@ -2661,7 +2661,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-05","econ-mi-05-01","econ-mi-05-01-01"],
    "number": "12",
    "section": "제1편 미시경제학 · Chapter 03 소비자선택이론",
    "subtopic": "mic-ch03",
@@ -2704,7 +2704,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-05","econ-mi-05-01","econ-mi-05-01-01"],
    "number": "13",
    "section": "제1편 미시경제학 · Chapter 03 소비자선택이론",
    "subtopic": "mic-ch03",
@@ -2753,7 +2753,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-05","econ-mi-05-01","econ-mi-05-01-01"],
    "number": "14",
    "section": "제1편 미시경제학 · Chapter 03 소비자선택이론",
    "subtopic": "mic-ch03",
@@ -2802,7 +2802,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-05","econ-mi-05-01"],
    "number": "15",
    "section": "제1편 미시경제학 · Chapter 03 소비자선택이론",
    "subtopic": "mic-ch03",
@@ -2851,7 +2851,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-05","econ-mi-05-01","econ-mi-05-01-01"],
    "number": "16",
    "section": "제1편 미시경제학 · Chapter 03 소비자선택이론",
    "subtopic": "mic-ch03",
@@ -2893,7 +2893,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-05","econ-mi-05-01","econ-mi-05-01-01"],
    "number": "17",
    "section": "제1편 미시경제학 · Chapter 03 소비자선택이론",
    "subtopic": "mic-ch03",
@@ -2942,7 +2942,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-05","econ-mi-05-01","econ-mi-05-01-01"],
    "number": "18",
    "section": "제1편 미시경제학 · Chapter 03 소비자선택이론",
    "subtopic": "mic-ch03",
@@ -2991,7 +2991,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-05","econ-mi-05-01","econ-mi-05-01-01"],
    "number": "19",
    "section": "제1편 미시경제학 · Chapter 03 소비자선택이론",
    "subtopic": "mic-ch03",
@@ -3034,7 +3034,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-05","econ-mi-05-01","econ-mi-05-01-01"],
    "number": "20",
    "section": "제1편 미시경제학 · Chapter 03 소비자선택이론",
    "subtopic": "mic-ch03",
@@ -3083,7 +3083,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-05","econ-mi-05-01","econ-mi-05-01-01"],
    "number": "21",
    "section": "제1편 미시경제학 · Chapter 03 소비자선택이론",
    "subtopic": "mic-ch03",
@@ -3136,7 +3136,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-05","econ-mi-05-01","econ-mi-05-01-01"],
    "number": "22",
    "section": "제1편 미시경제학 · Chapter 03 소비자선택이론",
    "subtopic": "mic-ch03",
@@ -3185,7 +3185,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-05","econ-mi-05-01","econ-mi-05-01-01"],
    "number": "23",
    "section": "제1편 미시경제학 · Chapter 03 소비자선택이론",
    "subtopic": "mic-ch03",
@@ -3228,7 +3228,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-05","econ-mi-05-01","econ-mi-05-01-01"],
    "number": "24",
    "section": "제1편 미시경제학 · Chapter 03 소비자선택이론",
    "subtopic": "mic-ch03",
@@ -3277,7 +3277,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-05","econ-mi-05-01","econ-mi-05-01-01"],
    "number": "25",
    "section": "제1편 미시경제학 · Chapter 03 소비자선택이론",
    "subtopic": "mic-ch03",
@@ -3326,7 +3326,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-05","econ-mi-05-01","econ-mi-05-01-01"],
    "number": "26",
    "section": "제1편 미시경제학 · Chapter 03 소비자선택이론",
    "subtopic": "mic-ch03",
@@ -3369,7 +3369,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-05","econ-mi-05-01","econ-mi-05-01-01"],
    "number": "27",
    "section": "제1편 미시경제학 · Chapter 03 소비자선택이론",
    "subtopic": "mic-ch03",
@@ -3418,7 +3418,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-05","econ-mi-05-01","econ-mi-05-01-01"],
    "number": "28",
    "section": "제1편 미시경제학 · Chapter 03 소비자선택이론",
    "subtopic": "mic-ch03",
@@ -3467,7 +3467,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-05","econ-mi-05-01","econ-mi-05-01-01"],
    "number": "29",
    "section": "제1편 미시경제학 · Chapter 03 소비자선택이론",
    "subtopic": "mic-ch03",
@@ -3516,7 +3516,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-05","econ-mi-05-01","econ-mi-05-01-01"],
    "number": "30",
    "section": "제1편 미시경제학 · Chapter 03 소비자선택이론",
    "subtopic": "mic-ch03",
@@ -3570,7 +3570,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-05","econ-mi-05-01","econ-mi-05-01-01"],
    "number": "31",
    "section": "제1편 미시경제학 · Chapter 03 소비자선택이론",
    "subtopic": "mic-ch03",
@@ -3619,7 +3619,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-05","econ-mi-05-01","econ-mi-05-01-01"],
    "number": "32",
    "section": "제1편 미시경제학 · Chapter 03 소비자선택이론",
    "subtopic": "mic-ch03",
@@ -3672,7 +3672,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-05","econ-mi-05-01","econ-mi-05-01-01"],
    "number": "33",
    "section": "제1편 미시경제학 · Chapter 03 소비자선택이론",
    "subtopic": "mic-ch03",
@@ -3721,7 +3721,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-01"],
    "number": "01",
    "section": "제1편 미시경제학 · Chapter 04 생산과 생산함수, 생산비",
    "subtopic": "mic-ch04",
@@ -3770,7 +3770,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-04"],
    "number": "02",
    "section": "제1편 미시경제학 · Chapter 04 생산과 생산함수, 생산비",
    "subtopic": "mic-ch04",
@@ -3819,7 +3819,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-01"],
    "number": "03",
    "section": "제1편 미시경제학 · Chapter 04 생산과 생산함수, 생산비",
    "subtopic": "mic-ch04",
@@ -3868,7 +3868,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10"],
    "number": "04",
    "section": "제1편 미시경제학 · Chapter 04 생산과 생산함수, 생산비",
    "subtopic": "mic-ch04",
@@ -3916,7 +3916,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10"],
    "number": "05",
    "section": "제1편 미시경제학 · Chapter 04 생산과 생산함수, 생산비",
    "subtopic": "mic-ch04",
@@ -3965,7 +3965,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-01"],
    "number": "06",
    "section": "제1편 미시경제학 · Chapter 04 생산과 생산함수, 생산비",
    "subtopic": "mic-ch04",
@@ -4018,7 +4018,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10"],
    "number": "07",
    "section": "제1편 미시경제학 · Chapter 04 생산과 생산함수, 생산비",
    "subtopic": "mic-ch04",
@@ -4067,7 +4067,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10"],
    "number": "08",
    "section": "제1편 미시경제학 · Chapter 04 생산과 생산함수, 생산비",
    "subtopic": "mic-ch04",
@@ -4121,7 +4121,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10"],
    "number": "09",
    "section": "제1편 미시경제학 · Chapter 04 생산과 생산함수, 생산비",
    "subtopic": "mic-ch04",
@@ -4170,7 +4170,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01"],
    "number": "10",
    "section": "제1편 미시경제학 · Chapter 04 생산과 생산함수, 생산비",
    "subtopic": "mic-ch04",
@@ -4219,7 +4219,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-01"],
    "number": "11",
    "section": "제1편 미시경제학 · Chapter 04 생산과 생산함수, 생산비",
    "subtopic": "mic-ch04",
@@ -4268,7 +4268,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10"],
    "number": "12",
    "section": "제1편 미시경제학 · Chapter 04 생산과 생산함수, 생산비",
    "subtopic": "mic-ch04",
@@ -4317,7 +4317,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10"],
    "number": "13",
    "section": "제1편 미시경제학 · Chapter 04 생산과 생산함수, 생산비",
    "subtopic": "mic-ch04",
@@ -4365,7 +4365,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-01"],
    "number": "14",
    "section": "제1편 미시경제학 · Chapter 04 생산과 생산함수, 생산비",
    "subtopic": "mic-ch04",
@@ -4408,7 +4408,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-01"],
    "number": "15",
    "section": "제1편 미시경제학 · Chapter 04 생산과 생산함수, 생산비",
    "subtopic": "mic-ch04",
@@ -4457,7 +4457,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10"],
    "number": "16",
    "section": "제1편 미시경제학 · Chapter 04 생산과 생산함수, 생산비",
    "subtopic": "mic-ch04",
@@ -4500,7 +4500,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-02"],
    "number": "17",
    "section": "제1편 미시경제학 · Chapter 04 생산과 생산함수, 생산비",
    "subtopic": "mic-ch04",
@@ -4553,7 +4553,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01"],
    "number": "18",
    "section": "제1편 미시경제학 · Chapter 04 생산과 생산함수, 생산비",
    "subtopic": "mic-ch04",
@@ -4602,7 +4602,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-04"],
    "number": "19",
    "section": "제1편 미시경제학 · Chapter 04 생산과 생산함수, 생산비",
    "subtopic": "mic-ch04",
@@ -4651,7 +4651,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-01"],
    "number": "20",
    "section": "제1편 미시경제학 · Chapter 04 생산과 생산함수, 생산비",
    "subtopic": "mic-ch04",
@@ -4700,7 +4700,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10"],
    "number": "21",
    "section": "제1편 미시경제학 · Chapter 04 생산과 생산함수, 생산비",
    "subtopic": "mic-ch04",
@@ -4749,7 +4749,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10"],
    "number": "22",
    "section": "제1편 미시경제학 · Chapter 04 생산과 생산함수, 생산비",
    "subtopic": "mic-ch04",
@@ -4798,7 +4798,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-01"],
    "number": "23",
    "section": "제1편 미시경제학 · Chapter 04 생산과 생산함수, 생산비",
    "subtopic": "mic-ch04",
@@ -4847,7 +4847,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-04"],
    "number": "24",
    "section": "제1편 미시경제학 · Chapter 04 생산과 생산함수, 생산비",
    "subtopic": "mic-ch04",
@@ -4896,7 +4896,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-02"],
    "number": "25",
    "section": "제1편 미시경제학 · Chapter 04 생산과 생산함수, 생산비",
    "subtopic": "mic-ch04",
@@ -4944,7 +4944,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-02"],
    "number": "26",
    "section": "제1편 미시경제학 · Chapter 04 생산과 생산함수, 생산비",
    "subtopic": "mic-ch04",
@@ -4985,7 +4985,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10"],
    "number": "27",
    "section": "제1편 미시경제학 · Chapter 04 생산과 생산함수, 생산비",
    "subtopic": "mic-ch04",
@@ -5034,7 +5034,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10"],
    "number": "28",
    "section": "제1편 미시경제학 · Chapter 04 생산과 생산함수, 생산비",
    "subtopic": "mic-ch04",
@@ -5077,7 +5077,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-01"],
    "number": "29",
    "section": "제1편 미시경제학 · Chapter 04 생산과 생산함수, 생산비",
    "subtopic": "mic-ch04",
@@ -5126,7 +5126,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-04"],
    "number": "30",
    "section": "제1편 미시경제학 · Chapter 04 생산과 생산함수, 생산비",
    "subtopic": "mic-ch04",
@@ -5175,7 +5175,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12","econ-mi-12-01","econ-mi-12-01-01"],
    "number": "01",
    "section": "제1편 미시경제학 · Chapter 05 완전경쟁시장",
    "subtopic": "mic-ch05",
@@ -5224,7 +5224,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12","econ-mi-12-01","econ-mi-12-01-01"],
    "number": "02",
    "section": "제1편 미시경제학 · Chapter 05 완전경쟁시장",
    "subtopic": "mic-ch05",
@@ -5278,7 +5278,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12","econ-mi-12-01","econ-mi-12-01-01"],
    "number": "03",
    "section": "제1편 미시경제학 · Chapter 05 완전경쟁시장",
    "subtopic": "mic-ch05",
@@ -5332,7 +5332,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12","econ-mi-12-02","econ-mi-12-02-02"],
    "number": "04",
    "section": "제1편 미시경제학 · Chapter 05 완전경쟁시장",
    "subtopic": "mic-ch05",
@@ -5381,7 +5381,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12","econ-mi-12-01","econ-mi-12-01-01"],
    "number": "05",
    "section": "제1편 미시경제학 · Chapter 05 완전경쟁시장",
    "subtopic": "mic-ch05",
@@ -5430,7 +5430,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12","econ-mi-12-01","econ-mi-12-01-02"],
    "number": "06",
    "section": "제1편 미시경제학 · Chapter 05 완전경쟁시장",
    "subtopic": "mic-ch05",
@@ -5479,7 +5479,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12","econ-mi-12-01"],
    "number": "07",
    "section": "제1편 미시경제학 · Chapter 05 완전경쟁시장",
    "subtopic": "mic-ch05",
@@ -5528,7 +5528,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12","econ-mi-12-02","econ-mi-12-02-02"],
    "number": "08",
    "section": "제1편 미시경제학 · Chapter 05 완전경쟁시장",
    "subtopic": "mic-ch05",
@@ -5577,7 +5577,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12"],
    "number": "09",
    "section": "제1편 미시경제학 · Chapter 05 완전경쟁시장",
    "subtopic": "mic-ch05",
@@ -5631,7 +5631,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12","econ-mi-12-02"],
    "number": "10",
    "section": "제1편 미시경제학 · Chapter 05 완전경쟁시장",
    "subtopic": "mic-ch05",
@@ -5680,7 +5680,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12","econ-mi-12-01"],
    "number": "11",
    "section": "제1편 미시경제학 · Chapter 05 완전경쟁시장",
    "subtopic": "mic-ch05",
@@ -5729,7 +5729,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12","econ-mi-12-02"],
    "number": "12",
    "section": "제1편 미시경제학 · Chapter 05 완전경쟁시장",
    "subtopic": "mic-ch05",
@@ -5778,7 +5778,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12","econ-mi-12-01","econ-mi-12-01-01"],
    "number": "13",
    "section": "제1편 미시경제학 · Chapter 05 완전경쟁시장",
    "subtopic": "mic-ch05",
@@ -5827,7 +5827,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12","econ-mi-12-01","econ-mi-12-01-01"],
    "number": "14",
    "section": "제1편 미시경제학 · Chapter 05 완전경쟁시장",
    "subtopic": "mic-ch05",
@@ -5876,7 +5876,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12","econ-mi-12-01","econ-mi-12-01-01"],
    "number": "15",
    "section": "제1편 미시경제학 · Chapter 05 완전경쟁시장",
    "subtopic": "mic-ch05",
@@ -5925,7 +5925,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-12","econ-mi-12-01","econ-mi-12-01-01"],
    "number": "16",
    "section": "제1편 미시경제학 · Chapter 05 완전경쟁시장",
    "subtopic": "mic-ch05",
@@ -5974,7 +5974,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-13","econ-mi-13-01","econ-mi-13-01-01"],
    "number": "01",
    "section": "제1편 미시경제학 · Chapter 06 독점시장",
    "subtopic": "mic-ch06",
@@ -6023,7 +6023,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-13","econ-mi-13-01","econ-mi-13-01-01"],
    "number": "02",
    "section": "제1편 미시경제학 · Chapter 06 독점시장",
    "subtopic": "mic-ch06",
@@ -6072,7 +6072,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-13","econ-mi-13-01","econ-mi-13-01-01"],
    "number": "03",
    "section": "제1편 미시경제학 · Chapter 06 독점시장",
    "subtopic": "mic-ch06",
@@ -6121,7 +6121,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-13","econ-mi-13-02"],
    "number": "04",
    "section": "제1편 미시경제학 · Chapter 06 독점시장",
    "subtopic": "mic-ch06",
@@ -6170,7 +6170,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-13","econ-mi-13-01","econ-mi-13-01-01"],
    "number": "05",
    "section": "제1편 미시경제학 · Chapter 06 독점시장",
    "subtopic": "mic-ch06",
@@ -6219,7 +6219,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-13","econ-mi-13-02","econ-mi-13-02-01"],
    "number": "06",
    "section": "제1편 미시경제학 · Chapter 06 독점시장",
    "subtopic": "mic-ch06",
@@ -6268,7 +6268,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-13","econ-mi-13-01","econ-mi-13-01-01"],
    "number": "07",
    "section": "제1편 미시경제학 · Chapter 06 독점시장",
    "subtopic": "mic-ch06",
@@ -6317,7 +6317,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-13","econ-mi-13-01","econ-mi-13-01-01"],
    "number": "08",
    "section": "제1편 미시경제학 · Chapter 06 독점시장",
    "subtopic": "mic-ch06",
@@ -6360,7 +6360,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-13","econ-mi-13-02","econ-mi-13-02-02"],
    "number": "09",
    "section": "제1편 미시경제학 · Chapter 06 독점시장",
    "subtopic": "mic-ch06",
@@ -6409,7 +6409,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-13","econ-mi-13-01","econ-mi-13-01-01"],
    "number": "10",
    "section": "제1편 미시경제학 · Chapter 06 독점시장",
    "subtopic": "mic-ch06",
@@ -6451,7 +6451,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-13"],
    "number": "11",
    "section": "제1편 미시경제학 · Chapter 06 독점시장",
    "subtopic": "mic-ch06",
@@ -6500,7 +6500,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-13","econ-mi-13-01","econ-mi-13-01-01"],
    "number": "12",
    "section": "제1편 미시경제학 · Chapter 06 독점시장",
    "subtopic": "mic-ch06",
@@ -6559,7 +6559,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-13","econ-mi-13-01","econ-mi-13-01-01"],
    "number": "13",
    "section": "제1편 미시경제학 · Chapter 06 독점시장",
    "subtopic": "mic-ch06",
@@ -6608,7 +6608,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-13","econ-mi-13-01","econ-mi-13-01-01"],
    "number": "14",
    "section": "제1편 미시경제학 · Chapter 06 독점시장",
    "subtopic": "mic-ch06",
@@ -6657,7 +6657,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-13","econ-mi-13-01","econ-mi-13-01-01"],
    "number": "15",
    "section": "제1편 미시경제학 · Chapter 06 독점시장",
    "subtopic": "mic-ch06",
@@ -6706,7 +6706,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-13"],
    "number": "16",
    "section": "제1편 미시경제학 · Chapter 06 독점시장",
    "subtopic": "mic-ch06",
@@ -6755,7 +6755,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-13"],
    "number": "17",
    "section": "제1편 미시경제학 · Chapter 06 독점시장",
    "subtopic": "mic-ch06",
@@ -6804,7 +6804,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-13","econ-mi-13-02","econ-mi-13-02-02"],
    "number": "18",
    "section": "제1편 미시경제학 · Chapter 06 독점시장",
    "subtopic": "mic-ch06",
@@ -6853,7 +6853,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-13","econ-mi-13-01","econ-mi-13-01-01"],
    "number": "19",
    "section": "제1편 미시경제학 · Chapter 06 독점시장",
    "subtopic": "mic-ch06",
@@ -6902,7 +6902,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-13","econ-mi-13-02","econ-mi-13-02-02"],
    "number": "20",
    "section": "제1편 미시경제학 · Chapter 06 독점시장",
    "subtopic": "mic-ch06",
@@ -6951,7 +6951,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-13"],
    "number": "21",
    "section": "제1편 미시경제학 · Chapter 06 독점시장",
    "subtopic": "mic-ch06",
@@ -7000,7 +7000,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-13","econ-mi-13-01","econ-mi-13-01-01"],
    "number": "22",
    "section": "제1편 미시경제학 · Chapter 06 독점시장",
    "subtopic": "mic-ch06",
@@ -7049,7 +7049,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-13"],
    "number": "23",
    "section": "제1편 미시경제학 · Chapter 06 독점시장",
    "subtopic": "mic-ch06",
@@ -7098,7 +7098,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-13","econ-mi-13-01","econ-mi-13-01-01"],
    "number": "24",
    "section": "제1편 미시경제학 · Chapter 06 독점시장",
    "subtopic": "mic-ch06",
@@ -7152,7 +7152,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-13","econ-mi-13-02","econ-mi-13-02-02"],
    "number": "25",
    "section": "제1편 미시경제학 · Chapter 06 독점시장",
    "subtopic": "mic-ch06",
@@ -7201,7 +7201,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-13","econ-mi-13-01","econ-mi-13-01-01"],
    "number": "26",
    "section": "제1편 미시경제학 · Chapter 06 독점시장",
    "subtopic": "mic-ch06",
@@ -7250,7 +7250,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-13","econ-mi-13-01","econ-mi-13-01-01"],
    "number": "27",
    "section": "제1편 미시경제학 · Chapter 06 독점시장",
    "subtopic": "mic-ch06",
@@ -7299,7 +7299,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-13","econ-mi-13-01","econ-mi-13-01-01"],
    "number": "28",
    "section": "제1편 미시경제학 · Chapter 06 독점시장",
    "subtopic": "mic-ch06",
@@ -7347,7 +7347,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-13","econ-mi-13-02","econ-mi-13-02-02"],
    "number": "29",
    "section": "제1편 미시경제학 · Chapter 06 독점시장",
    "subtopic": "mic-ch06",
@@ -7396,7 +7396,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-14","econ-mi-14-01","econ-mi-14-01-01"],
    "number": "01",
    "section": "제1편 미시경제학 · Chapter 07 독점적 경쟁시장과 과점시장",
    "subtopic": "mic-ch07",
@@ -7450,7 +7450,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-14","econ-mi-14-01","econ-mi-14-01-01"],
    "number": "02",
    "section": "제1편 미시경제학 · Chapter 07 독점적 경쟁시장과 과점시장",
    "subtopic": "mic-ch07",
@@ -7499,7 +7499,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-14","econ-mi-14-01","econ-mi-14-01-01"],
    "number": "03",
    "section": "제1편 미시경제학 · Chapter 07 독점적 경쟁시장과 과점시장",
    "subtopic": "mic-ch07",
@@ -7548,7 +7548,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-14","econ-mi-14-01","econ-mi-14-01-01"],
    "number": "04",
    "section": "제1편 미시경제학 · Chapter 07 독점적 경쟁시장과 과점시장",
    "subtopic": "mic-ch07",
@@ -7603,7 +7603,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-14","econ-mi-14-01","econ-mi-14-01-01"],
    "number": "05",
    "section": "제1편 미시경제학 · Chapter 07 독점적 경쟁시장과 과점시장",
    "subtopic": "mic-ch07",
@@ -7646,7 +7646,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-14","econ-mi-14-01","econ-mi-14-01-01"],
    "number": "06",
    "section": "제1편 미시경제학 · Chapter 07 독점적 경쟁시장과 과점시장",
    "subtopic": "mic-ch07",
@@ -7695,7 +7695,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-14","econ-mi-14-01","econ-mi-14-01-01"],
    "number": "07",
    "section": "제1편 미시경제학 · Chapter 07 독점적 경쟁시장과 과점시장",
    "subtopic": "mic-ch07",
@@ -7749,7 +7749,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-14","econ-mi-14-01","econ-mi-14-01-01"],
    "number": "08",
    "section": "제1편 미시경제학 · Chapter 07 독점적 경쟁시장과 과점시장",
    "subtopic": "mic-ch07",
@@ -7798,7 +7798,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-14","econ-mi-14-01","econ-mi-14-01-01"],
    "number": "09",
    "section": "제1편 미시경제학 · Chapter 07 독점적 경쟁시장과 과점시장",
    "subtopic": "mic-ch07",
@@ -7847,7 +7847,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-14","econ-mi-14-01","econ-mi-14-01-01"],
    "number": "10",
    "section": "제1편 미시경제학 · Chapter 07 독점적 경쟁시장과 과점시장",
    "subtopic": "mic-ch07",
@@ -7896,7 +7896,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-14","econ-mi-14-01","econ-mi-14-01-01"],
    "number": "11",
    "section": "제1편 미시경제학 · Chapter 07 독점적 경쟁시장과 과점시장",
    "subtopic": "mic-ch07",
@@ -7950,7 +7950,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-14","econ-mi-14-01","econ-mi-14-01-01"],
    "number": "12",
    "section": "제1편 미시경제학 · Chapter 07 독점적 경쟁시장과 과점시장",
    "subtopic": "mic-ch07",
@@ -8004,7 +8004,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-14","econ-mi-14-01","econ-mi-14-01-01"],
    "number": "13",
    "section": "제1편 미시경제학 · Chapter 07 독점적 경쟁시장과 과점시장",
    "subtopic": "mic-ch07",
@@ -8053,7 +8053,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-14","econ-mi-14-01","econ-mi-14-01-01"],
    "number": "14",
    "section": "제1편 미시경제학 · Chapter 07 독점적 경쟁시장과 과점시장",
    "subtopic": "mic-ch07",
@@ -8102,7 +8102,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-14","econ-mi-14-01","econ-mi-14-01-01"],
    "number": "15",
    "section": "제1편 미시경제학 · Chapter 07 독점적 경쟁시장과 과점시장",
    "subtopic": "mic-ch07",
@@ -8151,7 +8151,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-14","econ-mi-14-01","econ-mi-14-01-01"],
    "number": "16",
    "section": "제1편 미시경제학 · Chapter 07 독점적 경쟁시장과 과점시장",
    "subtopic": "mic-ch07",
@@ -8194,7 +8194,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-14","econ-mi-14-01","econ-mi-14-01-01"],
    "number": "17",
    "section": "제1편 미시경제학 · Chapter 07 독점적 경쟁시장과 과점시장",
    "subtopic": "mic-ch07",
@@ -8243,7 +8243,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-18","econ-mi-18-01","econ-mi-18-01-02"],
    "number": "01",
    "section": "제1편 미시경제학 · Chapter 08 소득분배",
    "subtopic": "mic-ch08",
@@ -8292,7 +8292,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-18","econ-mi-18-01","econ-mi-18-01-02"],
    "number": "02",
    "section": "제1편 미시경제학 · Chapter 08 소득분배",
    "subtopic": "mic-ch08",
@@ -8345,7 +8345,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-18","econ-mi-18-01","econ-mi-18-01-02"],
    "number": "03",
    "section": "제1편 미시경제학 · Chapter 08 소득분배",
    "subtopic": "mic-ch08",
@@ -8394,7 +8394,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-18","econ-mi-18-01","econ-mi-18-01-02"],
    "number": "04",
    "section": "제1편 미시경제학 · Chapter 08 소득분배",
    "subtopic": "mic-ch08",
@@ -8443,7 +8443,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-18","econ-mi-18-01","econ-mi-18-01-01"],
    "number": "05",
    "section": "제1편 미시경제학 · Chapter 08 소득분배",
    "subtopic": "mic-ch08",
@@ -8492,7 +8492,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-17","econ-mi-17-02","econ-mi-17-02-01"],
    "number": "01",
    "section": "제1편 미시경제학 · Chapter 09 임금, 이자, 지대",
    "subtopic": "mic-ch09",
@@ -8541,7 +8541,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-10","econ-mi-10-01","econ-mi-10-01-01"],
    "number": "02",
    "section": "제1편 미시경제학 · Chapter 09 임금, 이자, 지대",
    "subtopic": "mic-ch09",
@@ -8590,7 +8590,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-17","econ-mi-17-02","econ-mi-17-02-01"],
    "number": "03",
    "section": "제1편 미시경제학 · Chapter 09 임금, 이자, 지대",
    "subtopic": "mic-ch09",
@@ -8644,7 +8644,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-17","econ-mi-17-02","econ-mi-17-02-01"],
    "number": "04",
    "section": "제1편 미시경제학 · Chapter 09 임금, 이자, 지대",
    "subtopic": "mic-ch09",
@@ -8681,7 +8681,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-03"],
    "number": "05",
    "section": "제1편 미시경제학 · Chapter 09 임금, 이자, 지대",
    "subtopic": "mic-ch09",
@@ -8730,7 +8730,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-17","econ-mi-17-02","econ-mi-17-02-01"],
    "number": "06",
    "section": "제1편 미시경제학 · Chapter 09 임금, 이자, 지대",
    "subtopic": "mic-ch09",
@@ -8779,7 +8779,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-17","econ-mi-17-02","econ-mi-17-02-01"],
    "number": "07",
    "section": "제1편 미시경제학 · Chapter 09 임금, 이자, 지대",
    "subtopic": "mic-ch09",
@@ -8828,7 +8828,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-17","econ-mi-17-02","econ-mi-17-02-01"],
    "number": "08",
    "section": "제1편 미시경제학 · Chapter 09 임금, 이자, 지대",
    "subtopic": "mic-ch09",
@@ -8877,7 +8877,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-17","econ-mi-17-02","econ-mi-17-02-01"],
    "number": "09",
    "section": "제1편 미시경제학 · Chapter 09 임금, 이자, 지대",
    "subtopic": "mic-ch09",
@@ -8926,7 +8926,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-17","econ-mi-17-02","econ-mi-17-02-01"],
    "number": "10",
    "section": "제1편 미시경제학 · Chapter 09 임금, 이자, 지대",
    "subtopic": "mic-ch09",
@@ -8975,7 +8975,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-17","econ-mi-17-02","econ-mi-17-02-01"],
    "number": "11",
    "section": "제1편 미시경제학 · Chapter 09 임금, 이자, 지대",
    "subtopic": "mic-ch09",
@@ -9024,7 +9024,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-17","econ-mi-17-02","econ-mi-17-02-01"],
    "number": "12",
    "section": "제1편 미시경제학 · Chapter 09 임금, 이자, 지대",
    "subtopic": "mic-ch09",
@@ -9073,7 +9073,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-17","econ-mi-17-02","econ-mi-17-02-01"],
    "number": "13",
    "section": "제1편 미시경제학 · Chapter 09 임금, 이자, 지대",
    "subtopic": "mic-ch09",
@@ -9121,7 +9121,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-17","econ-mi-17-02","econ-mi-17-02-01"],
    "number": "14",
    "section": "제1편 미시경제학 · Chapter 09 임금, 이자, 지대",
    "subtopic": "mic-ch09",
@@ -9170,7 +9170,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-17","econ-mi-17-02","econ-mi-17-02-01"],
    "number": "15",
    "section": "제1편 미시경제학 · Chapter 09 임금, 이자, 지대",
    "subtopic": "mic-ch09",
@@ -9219,7 +9219,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-17","econ-mi-17-02","econ-mi-17-02-01"],
    "number": "16",
    "section": "제1편 미시경제학 · Chapter 09 임금, 이자, 지대",
    "subtopic": "mic-ch09",
@@ -9256,7 +9256,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-17","econ-mi-17-02","econ-mi-17-02-01"],
    "number": "17",
    "section": "제1편 미시경제학 · Chapter 09 임금, 이자, 지대",
    "subtopic": "mic-ch09",
@@ -9305,7 +9305,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-17","econ-mi-17-02","econ-mi-17-02-01"],
    "number": "18",
    "section": "제1편 미시경제학 · Chapter 09 임금, 이자, 지대",
    "subtopic": "mic-ch09",
@@ -9354,7 +9354,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-17","econ-mi-17-02","econ-mi-17-02-01"],
    "number": "19",
    "section": "제1편 미시경제학 · Chapter 09 임금, 이자, 지대",
    "subtopic": "mic-ch09",
@@ -9403,7 +9403,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-17","econ-mi-17-02","econ-mi-17-02-01"],
    "number": "20",
    "section": "제1편 미시경제학 · Chapter 09 임금, 이자, 지대",
    "subtopic": "mic-ch09",
@@ -9446,7 +9446,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-17","econ-mi-17-02","econ-mi-17-02-01"],
    "number": "21",
    "section": "제1편 미시경제학 · Chapter 09 임금, 이자, 지대",
    "subtopic": "mic-ch09",
@@ -9495,7 +9495,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-17","econ-mi-17-02","econ-mi-17-02-01"],
    "number": "22",
    "section": "제1편 미시경제학 · Chapter 09 임금, 이자, 지대",
    "subtopic": "mic-ch09",
@@ -9549,7 +9549,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-01","econ-mi-19-01-01"],
    "number": "01",
    "section": "제1편 미시경제학 · Chapter 10 일반균형과 후생경제학",
    "subtopic": "mic-ch10",
@@ -9598,7 +9598,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-01","econ-mi-19-01-01"],
    "number": "02",
    "section": "제1편 미시경제학 · Chapter 10 일반균형과 후생경제학",
    "subtopic": "mic-ch10",
@@ -9647,7 +9647,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-01","econ-mi-19-01-01"],
    "number": "03",
    "section": "제1편 미시경제학 · Chapter 10 일반균형과 후생경제학",
    "subtopic": "mic-ch10",
@@ -9696,7 +9696,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-01","econ-mi-19-01-01"],
    "number": "04",
    "section": "제1편 미시경제학 · Chapter 10 일반균형과 후생경제학",
    "subtopic": "mic-ch10",
@@ -9739,7 +9739,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-03","econ-mi-02-03-01"],
    "number": "05",
    "section": "제1편 미시경제학 · Chapter 10 일반균형과 후생경제학",
    "subtopic": "mic-ch10",
@@ -9788,7 +9788,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-01","econ-mi-19-01-01"],
    "number": "06",
    "section": "제1편 미시경제학 · Chapter 10 일반균형과 후생경제학",
    "subtopic": "mic-ch10",
@@ -9837,7 +9837,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-01","econ-mi-19-01-01"],
    "number": "07",
    "section": "제1편 미시경제학 · Chapter 10 일반균형과 후생경제학",
    "subtopic": "mic-ch10",
@@ -9880,7 +9880,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-02","econ-mi-02-03","econ-mi-02-03-01"],
    "number": "08",
    "section": "제1편 미시경제학 · Chapter 10 일반균형과 후생경제학",
    "subtopic": "mic-ch10",
@@ -9923,7 +9923,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-01","econ-mi-19-01-01"],
    "number": "09",
    "section": "제1편 미시경제학 · Chapter 10 일반균형과 후생경제학",
    "subtopic": "mic-ch10",
@@ -9971,7 +9971,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-01","econ-mi-19-01-01"],
    "number": "10",
    "section": "제1편 미시경제학 · Chapter 10 일반균형과 후생경제학",
    "subtopic": "mic-ch10",
@@ -10024,7 +10024,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-01"],
    "number": "11",
    "section": "제1편 미시경제학 · Chapter 10 일반균형과 후생경제학",
    "subtopic": "mic-ch10",
@@ -10067,7 +10067,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-01","econ-mi-19-01-01"],
    "number": "12",
    "section": "제1편 미시경제학 · Chapter 10 일반균형과 후생경제학",
    "subtopic": "mic-ch10",
@@ -10114,7 +10114,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-01","econ-mi-19-01-01"],
    "number": "13",
    "section": "제1편 미시경제학 · Chapter 10 일반균형과 후생경제학",
    "subtopic": "mic-ch10",
@@ -10163,7 +10163,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-01","econ-mi-19-01-01"],
    "number": "14",
    "section": "제1편 미시경제학 · Chapter 10 일반균형과 후생경제학",
    "subtopic": "mic-ch10",
@@ -10212,7 +10212,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-02","econ-mi-19-02-01"],
    "number": "15",
    "section": "제1편 미시경제학 · Chapter 10 일반균형과 후생경제학",
    "subtopic": "mic-ch10",
@@ -10255,7 +10255,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-01","econ-mi-19-01-01"],
    "number": "16",
    "section": "제1편 미시경제학 · Chapter 10 일반균형과 후생경제학",
    "subtopic": "mic-ch10",
@@ -10304,7 +10304,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-01","econ-mi-19-01-01"],
    "number": "17",
    "section": "제1편 미시경제학 · Chapter 10 일반균형과 후생경제학",
    "subtopic": "mic-ch10",
@@ -10353,7 +10353,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-01","econ-mi-19-01-01"],
    "number": "18",
    "section": "제1편 미시경제학 · Chapter 10 일반균형과 후생경제학",
    "subtopic": "mic-ch10",
@@ -10402,7 +10402,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-01"],
    "number": "19",
    "section": "제1편 미시경제학 · Chapter 10 일반균형과 후생경제학",
    "subtopic": "mic-ch10",
@@ -10439,7 +10439,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-01","econ-mi-19-01-01"],
    "number": "20",
    "section": "제1편 미시경제학 · Chapter 10 일반균형과 후생경제학",
    "subtopic": "mic-ch10",
@@ -10488,7 +10488,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-01","econ-mi-19-01-01"],
    "number": "21",
    "section": "제1편 미시경제학 · Chapter 10 일반균형과 후생경제학",
    "subtopic": "mic-ch10",
@@ -10537,7 +10537,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-01","econ-mi-19-01-01"],
    "number": "22",
    "section": "제1편 미시경제학 · Chapter 10 일반균형과 후생경제학",
    "subtopic": "mic-ch10",
@@ -10586,7 +10586,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-01","econ-mi-19-01-01"],
    "number": "23",
    "section": "제1편 미시경제학 · Chapter 10 일반균형과 후생경제학",
    "subtopic": "mic-ch10",
@@ -10635,7 +10635,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-01","econ-mi-19-01-01"],
    "number": "24",
    "section": "제1편 미시경제학 · Chapter 10 일반균형과 후생경제학",
    "subtopic": "mic-ch10",
@@ -10684,7 +10684,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-01","econ-mi-19-01-01"],
    "number": "25",
    "section": "제1편 미시경제학 · Chapter 10 일반균형과 후생경제학",
    "subtopic": "mic-ch10",
@@ -10733,7 +10733,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-01","econ-mi-19-01-01"],
    "number": "26",
    "section": "제1편 미시경제학 · Chapter 10 일반균형과 후생경제학",
    "subtopic": "mic-ch10",
@@ -10782,7 +10782,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-01","econ-mi-19-01-01"],
    "number": "27",
    "section": "제1편 미시경제학 · Chapter 10 일반균형과 후생경제학",
    "subtopic": "mic-ch10",
@@ -10830,7 +10830,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-01"],
    "number": "28",
    "section": "제1편 미시경제학 · Chapter 10 일반균형과 후생경제학",
    "subtopic": "mic-ch10",
@@ -10873,7 +10873,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-01","econ-mi-19-01-01"],
    "number": "29",
    "section": "제1편 미시경제학 · Chapter 10 일반균형과 후생경제학",
    "subtopic": "mic-ch10",
@@ -10922,7 +10922,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-mi","econ-mi-19","econ-mi-19-01","econ-mi-19-01-01"],
    "number": "30",
    "section": "제1편 미시경제학 · Chapter 10 일반균형과 후생경제학",
    "subtopic": "mic-ch10",
@@ -10971,7 +10971,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-01","econ-ma-01-02","econ-ma-01-02-03"],
    "number": "01",
    "section": "제2편 거시경제학 · Chapter 01 거시경제학과 거시경제지표",
    "subtopic": "mac-ch01",
@@ -11020,7 +11020,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-01","econ-ma-01-02","econ-ma-01-02-03"],
    "number": "02",
    "section": "제2편 거시경제학 · Chapter 01 거시경제학과 거시경제지표",
    "subtopic": "mac-ch01",
@@ -11069,7 +11069,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-01","econ-ma-01-02","econ-ma-01-02-01"],
    "number": "03",
    "section": "제2편 거시경제학 · Chapter 01 거시경제학과 거시경제지표",
    "subtopic": "mac-ch01",
@@ -11122,7 +11122,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-01","econ-ma-01-02","econ-ma-01-02-03"],
    "number": "04",
    "section": "제2편 거시경제학 · Chapter 01 거시경제학과 거시경제지표",
    "subtopic": "mac-ch01",
@@ -11171,7 +11171,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-01","econ-ma-01-02","econ-ma-01-02-01"],
    "number": "05",
    "section": "제2편 거시경제학 · Chapter 01 거시경제학과 거시경제지표",
    "subtopic": "mac-ch01",
@@ -11225,7 +11225,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-01","econ-ma-01-02","econ-ma-01-02-03"],
    "number": "06",
    "section": "제2편 거시경제학 · Chapter 01 거시경제학과 거시경제지표",
    "subtopic": "mac-ch01",
@@ -11268,7 +11268,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-01","econ-ma-01-02","econ-ma-01-02-03"],
    "number": "07",
    "section": "제2편 거시경제학 · Chapter 01 거시경제학과 거시경제지표",
    "subtopic": "mac-ch01",
@@ -11311,7 +11311,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-01","econ-ma-01-02","econ-ma-01-02-01"],
    "number": "08",
    "section": "제2편 거시경제학 · Chapter 01 거시경제학과 거시경제지표",
    "subtopic": "mac-ch01",
@@ -11360,7 +11360,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-01"],
    "number": "09",
    "section": "제2편 거시경제학 · Chapter 01 거시경제학과 거시경제지표",
    "subtopic": "mac-ch01",
@@ -11409,7 +11409,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-01","econ-ma-01-02","econ-ma-01-02-01"],
    "number": "10",
    "section": "제2편 거시경제학 · Chapter 01 거시경제학과 거시경제지표",
    "subtopic": "mac-ch01",
@@ -11458,7 +11458,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-01","econ-ma-01-02","econ-ma-01-02-01"],
    "number": "11",
    "section": "제2편 거시경제학 · Chapter 01 거시경제학과 거시경제지표",
    "subtopic": "mac-ch01",
@@ -11507,7 +11507,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-01","econ-ma-01-02","econ-ma-01-02-01"],
    "number": "12",
    "section": "제2편 거시경제학 · Chapter 01 거시경제학과 거시경제지표",
    "subtopic": "mac-ch01",
@@ -11556,7 +11556,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-01"],
    "number": "13",
    "section": "제2편 거시경제학 · Chapter 01 거시경제학과 거시경제지표",
    "subtopic": "mac-ch01",
@@ -11593,7 +11593,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-02","econ-ma-02-01","econ-ma-02-01-03"],
    "number": "01",
    "section": "제2편 거시경제학 · Chapter 02 균형국민소득의 결정",
    "subtopic": "mac-ch02",
@@ -11642,7 +11642,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-02","econ-ma-02-01","econ-ma-02-01-03"],
    "number": "02",
    "section": "제2편 거시경제학 · Chapter 02 균형국민소득의 결정",
    "subtopic": "mac-ch02",
@@ -11691,7 +11691,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-02","econ-ma-02-01","econ-ma-02-01-03"],
    "number": "03",
    "section": "제2편 거시경제학 · Chapter 02 균형국민소득의 결정",
    "subtopic": "mac-ch02",
@@ -11740,7 +11740,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-02","econ-ma-02-01","econ-ma-02-01-03"],
    "number": "04",
    "section": "제2편 거시경제학 · Chapter 02 균형국민소득의 결정",
    "subtopic": "mac-ch02",
@@ -11789,7 +11789,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-02","econ-ma-02-01","econ-ma-02-01-03"],
    "number": "05",
    "section": "제2편 거시경제학 · Chapter 02 균형국민소득의 결정",
    "subtopic": "mac-ch02",
@@ -11838,7 +11838,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-02","econ-ma-02-01","econ-ma-02-01-03"],
    "number": "06",
    "section": "제2편 거시경제학 · Chapter 02 균형국민소득의 결정",
    "subtopic": "mac-ch02",
@@ -11881,7 +11881,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-02","econ-ma-02-01","econ-ma-02-01-03"],
    "number": "07",
    "section": "제2편 거시경제학 · Chapter 02 균형국민소득의 결정",
    "subtopic": "mac-ch02",
@@ -11930,7 +11930,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-02","econ-ma-02-01","econ-ma-02-01-03"],
    "number": "08",
    "section": "제2편 거시경제학 · Chapter 02 균형국민소득의 결정",
    "subtopic": "mac-ch02",
@@ -11967,7 +11967,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-02","econ-ma-02-01","econ-ma-02-01-03"],
    "number": "09",
    "section": "제2편 거시경제학 · Chapter 02 균형국민소득의 결정",
    "subtopic": "mac-ch02",
@@ -12016,7 +12016,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-02","econ-ma-02-01"],
    "number": "10",
    "section": "제2편 거시경제학 · Chapter 02 균형국민소득의 결정",
    "subtopic": "mac-ch02",
@@ -12065,7 +12065,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-02","econ-ma-02-01","econ-ma-02-01-03"],
    "number": "11",
    "section": "제2편 거시경제학 · Chapter 02 균형국민소득의 결정",
    "subtopic": "mac-ch02",
@@ -12114,7 +12114,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-02","econ-ma-02-01","econ-ma-02-01-03"],
    "number": "12",
    "section": "제2편 거시경제학 · Chapter 02 균형국민소득의 결정",
    "subtopic": "mac-ch02",
@@ -12163,7 +12163,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-04","econ-ma-04-01"],
    "number": "01",
    "section": "제2편 거시경제학 · Chapter 03 소비, 투자",
    "subtopic": "mac-ch03",
@@ -12206,7 +12206,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-04","econ-ma-04-01","econ-ma-04-01-01"],
    "number": "02",
    "section": "제2편 거시경제학 · Chapter 03 소비, 투자",
    "subtopic": "mac-ch03",
@@ -12243,7 +12243,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-04","econ-ma-04-01","econ-ma-04-01-03"],
    "number": "03",
    "section": "제2편 거시경제학 · Chapter 03 소비, 투자",
    "subtopic": "mac-ch03",
@@ -12291,7 +12291,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-04","econ-ma-04-01"],
    "number": "04",
    "section": "제2편 거시경제학 · Chapter 03 소비, 투자",
    "subtopic": "mac-ch03",
@@ -12339,7 +12339,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-04","econ-ma-04-01"],
    "number": "05",
    "section": "제2편 거시경제학 · Chapter 03 소비, 투자",
    "subtopic": "mac-ch03",
@@ -12382,7 +12382,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-04","econ-ma-04-01"],
    "number": "06",
    "section": "제2편 거시경제학 · Chapter 03 소비, 투자",
    "subtopic": "mac-ch03",
@@ -12425,7 +12425,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-04","econ-ma-04-01"],
    "number": "07",
    "section": "제2편 거시경제학 · Chapter 03 소비, 투자",
    "subtopic": "mac-ch03",
@@ -12474,7 +12474,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-04","econ-ma-04-01"],
    "number": "08",
    "section": "제2편 거시경제학 · Chapter 03 소비, 투자",
    "subtopic": "mac-ch03",
@@ -12528,7 +12528,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-04","econ-ma-04-01"],
    "number": "09",
    "section": "제2편 거시경제학 · Chapter 03 소비, 투자",
    "subtopic": "mac-ch03",
@@ -12577,7 +12577,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-04","econ-ma-04-01","econ-ma-04-01-03"],
    "number": "10",
    "section": "제2편 거시경제학 · Chapter 03 소비, 투자",
    "subtopic": "mac-ch03",
@@ -12626,7 +12626,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-04","econ-ma-04-01","econ-ma-04-01-01"],
    "number": "11",
    "section": "제2편 거시경제학 · Chapter 03 소비, 투자",
    "subtopic": "mac-ch03",
@@ -12675,7 +12675,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-04","econ-ma-04-01","econ-ma-04-01-01"],
    "number": "12",
    "section": "제2편 거시경제학 · Chapter 03 소비, 투자",
    "subtopic": "mac-ch03",
@@ -12724,7 +12724,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-04","econ-ma-04-01","econ-ma-04-01-04"],
    "number": "13",
    "section": "제2편 거시경제학 · Chapter 03 소비, 투자",
    "subtopic": "mac-ch03",
@@ -12773,7 +12773,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-04","econ-ma-04-01"],
    "number": "14",
    "section": "제2편 거시경제학 · Chapter 03 소비, 투자",
    "subtopic": "mac-ch03",
@@ -12822,7 +12822,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-04","econ-ma-04-01"],
    "number": "15",
    "section": "제2편 거시경제학 · Chapter 03 소비, 투자",
    "subtopic": "mac-ch03",
@@ -12865,7 +12865,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-04","econ-ma-04-01"],
    "number": "16",
    "section": "제2편 거시경제학 · Chapter 03 소비, 투자",
    "subtopic": "mac-ch03",
@@ -12914,7 +12914,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-04","econ-ma-04-01"],
    "number": "17",
    "section": "제2편 거시경제학 · Chapter 03 소비, 투자",
    "subtopic": "mac-ch03",
@@ -12963,7 +12963,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-04","econ-ma-04-01","econ-ma-04-01-01"],
    "number": "18",
    "section": "제2편 거시경제학 · Chapter 03 소비, 투자",
    "subtopic": "mac-ch03",
@@ -13012,7 +13012,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-04","econ-ma-04-01","econ-ma-04-01-01"],
    "number": "19",
    "section": "제2편 거시경제학 · Chapter 03 소비, 투자",
    "subtopic": "mac-ch03",
@@ -13066,7 +13066,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-04","econ-ma-04-01"],
    "number": "20",
    "section": "제2편 거시경제학 · Chapter 03 소비, 투자",
    "subtopic": "mac-ch03",
@@ -13115,7 +13115,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-01"],
    "number": "01",
    "section": "제2편 거시경제학 · Chapter 04 재정과 재정정책",
    "subtopic": "mac-ch04",
@@ -13164,7 +13164,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-01","econ-ma-09-01-02"],
    "number": "02",
    "section": "제2편 거시경제학 · Chapter 04 재정과 재정정책",
    "subtopic": "mac-ch04",
@@ -13212,7 +13212,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-01"],
    "number": "03",
    "section": "제2편 거시경제학 · Chapter 04 재정과 재정정책",
    "subtopic": "mac-ch04",
@@ -13261,7 +13261,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-01"],
    "number": "04",
    "section": "제2편 거시경제학 · Chapter 04 재정과 재정정책",
    "subtopic": "mac-ch04",
@@ -13310,7 +13310,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-01"],
    "number": "05",
    "section": "제2편 거시경제학 · Chapter 04 재정과 재정정책",
    "subtopic": "mac-ch04",
@@ -13359,7 +13359,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-01","econ-ma-09-01-01"],
    "number": "06",
    "section": "제2편 거시경제학 · Chapter 04 재정과 재정정책",
    "subtopic": "mac-ch04",
@@ -13413,7 +13413,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-01","econ-ma-09-01-01"],
    "number": "07",
    "section": "제2편 거시경제학 · Chapter 04 재정과 재정정책",
    "subtopic": "mac-ch04",
@@ -13467,7 +13467,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-01","econ-ma-09-01-02"],
    "number": "08",
    "section": "제2편 거시경제학 · Chapter 04 재정과 재정정책",
    "subtopic": "mac-ch04",
@@ -13510,7 +13510,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-01","econ-ma-09-01-02"],
    "number": "09",
    "section": "제2편 거시경제학 · Chapter 04 재정과 재정정책",
    "subtopic": "mac-ch04",
@@ -13559,7 +13559,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-01","econ-ma-09-01-01"],
    "number": "10",
    "section": "제2편 거시경제학 · Chapter 04 재정과 재정정책",
    "subtopic": "mac-ch04",
@@ -13602,7 +13602,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-01"],
    "number": "11",
    "section": "제2편 거시경제학 · Chapter 04 재정과 재정정책",
    "subtopic": "mac-ch04",
@@ -13651,7 +13651,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-01","econ-ma-09-01-02"],
    "number": "12",
    "section": "제2편 거시경제학 · Chapter 04 재정과 재정정책",
    "subtopic": "mac-ch04",
@@ -13700,7 +13700,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-01","econ-ma-09-01-02"],
    "number": "13",
    "section": "제2편 거시경제학 · Chapter 04 재정과 재정정책",
    "subtopic": "mac-ch04",
@@ -13747,7 +13747,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-06","econ-ma-06-01","econ-ma-06-01-01"],
    "number": "01",
    "section": "제2편 거시경제학 · Chapter 05 화폐와 금융",
    "subtopic": "mac-ch05",
@@ -13796,7 +13796,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-06","econ-ma-06-01","econ-ma-06-01-01"],
    "number": "02",
    "section": "제2편 거시경제학 · Chapter 05 화폐와 금융",
    "subtopic": "mac-ch05",
@@ -13850,7 +13850,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-06","econ-ma-06-01","econ-ma-06-01-01"],
    "number": "03",
    "section": "제2편 거시경제학 · Chapter 05 화폐와 금융",
    "subtopic": "mac-ch05",
@@ -13899,7 +13899,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-06","econ-ma-06-01","econ-ma-06-01-01"],
    "number": "04",
    "section": "제2편 거시경제학 · Chapter 05 화폐와 금융",
    "subtopic": "mac-ch05",
@@ -13948,7 +13948,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-06","econ-ma-06-01","econ-ma-06-01-01"],
    "number": "05",
    "section": "제2편 거시경제학 · Chapter 05 화폐와 금융",
    "subtopic": "mac-ch05",
@@ -14002,7 +14002,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-06","econ-ma-06-01","econ-ma-06-01-01"],
    "number": "06",
    "section": "제2편 거시경제학 · Chapter 05 화폐와 금융",
    "subtopic": "mac-ch05",
@@ -14051,7 +14051,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-06","econ-ma-06-01","econ-ma-06-01-01"],
    "number": "07",
    "section": "제2편 거시경제학 · Chapter 05 화폐와 금융",
    "subtopic": "mac-ch05",
@@ -14098,7 +14098,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-06","econ-ma-06-01","econ-ma-06-01-01"],
    "number": "08",
    "section": "제2편 거시경제학 · Chapter 05 화폐와 금융",
    "subtopic": "mac-ch05",
@@ -14147,7 +14147,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-06","econ-ma-06-01","econ-ma-06-01-01"],
    "number": "09",
    "section": "제2편 거시경제학 · Chapter 05 화폐와 금융",
    "subtopic": "mac-ch05",
@@ -14194,7 +14194,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-06","econ-ma-06-01","econ-ma-06-01-01"],
    "number": "10",
    "section": "제2편 거시경제학 · Chapter 05 화폐와 금융",
    "subtopic": "mac-ch05",
@@ -14248,7 +14248,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-06","econ-ma-06-01","econ-ma-06-01-01"],
    "number": "11",
    "section": "제2편 거시경제학 · Chapter 05 화폐와 금융",
    "subtopic": "mac-ch05",
@@ -14297,7 +14297,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-06","econ-ma-06-01","econ-ma-06-01-01"],
    "number": "12",
    "section": "제2편 거시경제학 · Chapter 05 화폐와 금융",
    "subtopic": "mac-ch05",
@@ -14346,7 +14346,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-06","econ-ma-06-01","econ-ma-06-01-01"],
    "number": "13",
    "section": "제2편 거시경제학 · Chapter 05 화폐와 금융",
    "subtopic": "mac-ch05",
@@ -14389,7 +14389,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-06","econ-ma-06-01","econ-ma-06-01-01"],
    "number": "14",
    "section": "제2편 거시경제학 · Chapter 05 화폐와 금융",
    "subtopic": "mac-ch05",
@@ -14432,7 +14432,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-06","econ-ma-06-01"],
    "number": "15",
    "section": "제2편 거시경제학 · Chapter 05 화폐와 금융",
    "subtopic": "mac-ch05",
@@ -14481,7 +14481,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-06","econ-ma-06-01"],
    "number": "16",
    "section": "제2편 거시경제학 · Chapter 05 화폐와 금융",
    "subtopic": "mac-ch05",
@@ -14530,7 +14530,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-06","econ-ma-06-01","econ-ma-06-01-01"],
    "number": "17",
    "section": "제2편 거시경제학 · Chapter 05 화폐와 금융",
    "subtopic": "mac-ch05",
@@ -14579,7 +14579,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-06","econ-ma-06-01","econ-ma-06-01-03"],
    "number": "18",
    "section": "제2편 거시경제학 · Chapter 05 화폐와 금융",
    "subtopic": "mac-ch05",
@@ -14628,7 +14628,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-06","econ-ma-06-01","econ-ma-06-01-01"],
    "number": "19",
    "section": "제2편 거시경제학 · Chapter 05 화폐와 금융",
    "subtopic": "mac-ch05",
@@ -14677,7 +14677,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-06","econ-ma-06-01","econ-ma-06-01-01"],
    "number": "20",
    "section": "제2편 거시경제학 · Chapter 05 화폐와 금융",
    "subtopic": "mac-ch05",
@@ -14726,7 +14726,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-06","econ-ma-06-01","econ-ma-06-01-01"],
    "number": "21",
    "section": "제2편 거시경제학 · Chapter 05 화폐와 금융",
    "subtopic": "mac-ch05",
@@ -14775,7 +14775,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-06","econ-ma-06-01","econ-ma-06-01-01"],
    "number": "22",
    "section": "제2편 거시경제학 · Chapter 05 화폐와 금융",
    "subtopic": "mac-ch05",
@@ -14824,7 +14824,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-06","econ-ma-06-01","econ-ma-06-01-01"],
    "number": "23",
    "section": "제2편 거시경제학 · Chapter 05 화폐와 금융",
    "subtopic": "mac-ch05",
@@ -14873,7 +14873,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-06","econ-ma-06-01","econ-ma-06-01-01"],
    "number": "24",
    "section": "제2편 거시경제학 · Chapter 05 화폐와 금융",
    "subtopic": "mac-ch05",
@@ -14922,7 +14922,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-06","econ-ma-06-01","econ-ma-06-01-01"],
    "number": "25",
    "section": "제2편 거시경제학 · Chapter 05 화폐와 금융",
    "subtopic": "mac-ch05",
@@ -14971,7 +14971,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-06","econ-ma-06-01","econ-ma-06-01-01"],
    "number": "26",
    "section": "제2편 거시경제학 · Chapter 05 화폐와 금융",
    "subtopic": "mac-ch05",
@@ -15020,7 +15020,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-06","econ-ma-06-01","econ-ma-06-01-01"],
    "number": "27",
    "section": "제2편 거시경제학 · Chapter 05 화폐와 금융",
    "subtopic": "mac-ch05",
@@ -15069,7 +15069,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-06","econ-ma-06-01","econ-ma-06-01-01"],
    "number": "28",
    "section": "제2편 거시경제학 · Chapter 05 화폐와 금융",
    "subtopic": "mac-ch05",
@@ -15112,7 +15112,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-01"],
    "number": "01",
    "section": "제2편 거시경제학 · Chapter 06 총수요·총공급 이론",
    "subtopic": "mac-ch06",
@@ -15165,7 +15165,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-01"],
    "number": "02",
    "section": "제2편 거시경제학 · Chapter 06 총수요·총공급 이론",
    "subtopic": "mac-ch06",
@@ -15214,7 +15214,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-01"],
    "number": "03",
    "section": "제2편 거시경제학 · Chapter 06 총수요·총공급 이론",
    "subtopic": "mac-ch06",
@@ -15263,7 +15263,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-01"],
    "number": "04",
    "section": "제2편 거시경제학 · Chapter 06 총수요·총공급 이론",
    "subtopic": "mac-ch06",
@@ -15306,7 +15306,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-02","econ-ma-10-02-01"],
    "number": "05",
    "section": "제2편 거시경제학 · Chapter 06 총수요·총공급 이론",
    "subtopic": "mac-ch06",
@@ -15355,7 +15355,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-01","econ-ma-10-01-01"],
    "number": "06",
    "section": "제2편 거시경제학 · Chapter 06 총수요·총공급 이론",
    "subtopic": "mac-ch06",
@@ -15404,7 +15404,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-01"],
    "number": "07",
    "section": "제2편 거시경제학 · Chapter 06 총수요·총공급 이론",
    "subtopic": "mac-ch06",
@@ -15453,7 +15453,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-01","econ-ma-10-01-01"],
    "number": "08",
    "section": "제2편 거시경제학 · Chapter 06 총수요·총공급 이론",
    "subtopic": "mac-ch06",
@@ -15506,7 +15506,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-01"],
    "number": "09",
    "section": "제2편 거시경제학 · Chapter 06 총수요·총공급 이론",
    "subtopic": "mac-ch06",
@@ -15555,7 +15555,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-01"],
    "number": "10",
    "section": "제2편 거시경제학 · Chapter 06 총수요·총공급 이론",
    "subtopic": "mac-ch06",
@@ -15609,7 +15609,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-01","econ-ma-10-01-01"],
    "number": "11",
    "section": "제2편 거시경제학 · Chapter 06 총수요·총공급 이론",
    "subtopic": "mac-ch06",
@@ -15663,7 +15663,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-02","econ-ma-10-02-01"],
    "number": "12",
    "section": "제2편 거시경제학 · Chapter 06 총수요·총공급 이론",
    "subtopic": "mac-ch06",
@@ -15712,7 +15712,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-01","econ-ma-10-01-01"],
    "number": "13",
    "section": "제2편 거시경제학 · Chapter 06 총수요·총공급 이론",
    "subtopic": "mac-ch06",
@@ -15766,7 +15766,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-01"],
    "number": "14",
    "section": "제2편 거시경제학 · Chapter 06 총수요·총공급 이론",
    "subtopic": "mac-ch06",
@@ -15819,7 +15819,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-01"],
    "number": "15",
    "section": "제2편 거시경제학 · Chapter 06 총수요·총공급 이론",
    "subtopic": "mac-ch06",
@@ -15872,7 +15872,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-02","econ-ma-10-02-01"],
    "number": "16",
    "section": "제2편 거시경제학 · Chapter 06 총수요·총공급 이론",
    "subtopic": "mac-ch06",
@@ -15921,7 +15921,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-01","econ-ma-10-01-01"],
    "number": "17",
    "section": "제2편 거시경제학 · Chapter 06 총수요·총공급 이론",
    "subtopic": "mac-ch06",
@@ -15970,7 +15970,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-01"],
    "number": "18",
    "section": "제2편 거시경제학 · Chapter 06 총수요·총공급 이론",
    "subtopic": "mac-ch06",
@@ -16019,7 +16019,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-01"],
    "number": "19",
    "section": "제2편 거시경제학 · Chapter 06 총수요·총공급 이론",
    "subtopic": "mac-ch06",
@@ -16068,7 +16068,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-01"],
    "number": "20",
    "section": "제2편 거시경제학 · Chapter 06 총수요·총공급 이론",
    "subtopic": "mac-ch06",
@@ -16117,7 +16117,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-01"],
    "number": "21",
    "section": "제2편 거시경제학 · Chapter 06 총수요·총공급 이론",
    "subtopic": "mac-ch06",
@@ -16166,7 +16166,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-01"],
    "number": "22",
    "section": "제2편 거시경제학 · Chapter 06 총수요·총공급 이론",
    "subtopic": "mac-ch06",
@@ -16203,7 +16203,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-01"],
    "number": "23",
    "section": "제2편 거시경제학 · Chapter 06 총수요·총공급 이론",
    "subtopic": "mac-ch06",
@@ -16252,7 +16252,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-01","econ-ma-10-01-01"],
    "number": "24",
    "section": "제2편 거시경제학 · Chapter 06 총수요·총공급 이론",
    "subtopic": "mac-ch06",
@@ -16295,7 +16295,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-01"],
    "number": "25",
    "section": "제2편 거시경제학 · Chapter 06 총수요·총공급 이론",
    "subtopic": "mac-ch06",
@@ -16344,7 +16344,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-01"],
    "number": "26",
    "section": "제2편 거시경제학 · Chapter 06 총수요·총공급 이론",
    "subtopic": "mac-ch06",
@@ -16393,7 +16393,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-01"],
    "number": "27",
    "section": "제2편 거시경제학 · Chapter 06 총수요·총공급 이론",
    "subtopic": "mac-ch06",
@@ -16436,7 +16436,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-01"],
    "number": "28",
    "section": "제2편 거시경제학 · Chapter 06 총수요·총공급 이론",
    "subtopic": "mac-ch06",
@@ -16485,7 +16485,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-02","econ-ma-10-02-01"],
    "number": "29",
    "section": "제2편 거시경제학 · Chapter 06 총수요·총공급 이론",
    "subtopic": "mac-ch06",
@@ -16534,7 +16534,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-02","econ-ma-10-02-01"],
    "number": "30",
    "section": "제2편 거시경제학 · Chapter 06 총수요·총공급 이론",
    "subtopic": "mac-ch06",
@@ -16583,7 +16583,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-02","econ-ma-10-02-01"],
    "number": "31",
    "section": "제2편 거시경제학 · Chapter 06 총수요·총공급 이론",
    "subtopic": "mac-ch06",
@@ -16632,7 +16632,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-01"],
    "number": "32",
    "section": "제2편 거시경제학 · Chapter 06 총수요·총공급 이론",
    "subtopic": "mac-ch06",
@@ -16681,7 +16681,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-01"],
    "number": "33",
    "section": "제2편 거시경제학 · Chapter 06 총수요·총공급 이론",
    "subtopic": "mac-ch06",
@@ -16730,7 +16730,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-10","econ-ma-10-02","econ-ma-10-02-01"],
    "number": "34",
    "section": "제2편 거시경제학 · Chapter 06 총수요·총공급 이론",
    "subtopic": "mac-ch06",
@@ -16779,7 +16779,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-01","econ-ma-12-01-01"],
    "number": "01",
    "section": "제2편 거시경제학 · Chapter 07 실업과 인플레이션",
    "subtopic": "mac-ch07",
@@ -16822,7 +16822,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-01","econ-ma-12-01-01"],
    "number": "02",
    "section": "제2편 거시경제학 · Chapter 07 실업과 인플레이션",
    "subtopic": "mac-ch07",
@@ -16871,7 +16871,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-01","econ-ma-12-01-01"],
    "number": "03",
    "section": "제2편 거시경제학 · Chapter 07 실업과 인플레이션",
    "subtopic": "mac-ch07",
@@ -16920,7 +16920,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-01","econ-ma-12-01-02"],
    "number": "04",
    "section": "제2편 거시경제학 · Chapter 07 실업과 인플레이션",
    "subtopic": "mac-ch07",
@@ -16963,7 +16963,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-01","econ-ma-12-01-02"],
    "number": "05",
    "section": "제2편 거시경제학 · Chapter 07 실업과 인플레이션",
    "subtopic": "mac-ch07",
@@ -17006,7 +17006,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-01","econ-ma-12-01-02"],
    "number": "06",
    "section": "제2편 거시경제학 · Chapter 07 실업과 인플레이션",
    "subtopic": "mac-ch07",
@@ -17049,7 +17049,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-02","econ-ma-12-02-01"],
    "number": "07",
    "section": "제2편 거시경제학 · Chapter 07 실업과 인플레이션",
    "subtopic": "mac-ch07",
@@ -17098,7 +17098,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-02","econ-ma-12-02-01"],
    "number": "08",
    "section": "제2편 거시경제학 · Chapter 07 실업과 인플레이션",
    "subtopic": "mac-ch07",
@@ -17147,7 +17147,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12"],
    "number": "09",
    "section": "제2편 거시경제학 · Chapter 07 실업과 인플레이션",
    "subtopic": "mac-ch07",
@@ -17190,7 +17190,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12"],
    "number": "10",
    "section": "제2편 거시경제학 · Chapter 07 실업과 인플레이션",
    "subtopic": "mac-ch07",
@@ -17237,7 +17237,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12"],
    "number": "11",
    "section": "제2편 거시경제학 · Chapter 07 실업과 인플레이션",
    "subtopic": "mac-ch07",
@@ -17280,7 +17280,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12"],
    "number": "12",
    "section": "제2편 거시경제학 · Chapter 07 실업과 인플레이션",
    "subtopic": "mac-ch07",
@@ -17329,7 +17329,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12"],
    "number": "13",
    "section": "제2편 거시경제학 · Chapter 07 실업과 인플레이션",
    "subtopic": "mac-ch07",
@@ -17378,7 +17378,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12"],
    "number": "14",
    "section": "제2편 거시경제학 · Chapter 07 실업과 인플레이션",
    "subtopic": "mac-ch07",
@@ -17427,7 +17427,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12"],
    "number": "15",
    "section": "제2편 거시경제학 · Chapter 07 실업과 인플레이션",
    "subtopic": "mac-ch07",
@@ -17476,7 +17476,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12"],
    "number": "16",
    "section": "제2편 거시경제학 · Chapter 07 실업과 인플레이션",
    "subtopic": "mac-ch07",
@@ -17525,7 +17525,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12"],
    "number": "17",
    "section": "제2편 거시경제학 · Chapter 07 실업과 인플레이션",
    "subtopic": "mac-ch07",
@@ -17572,7 +17572,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-01","econ-ma-12-01-01"],
    "number": "18",
    "section": "제2편 거시경제학 · Chapter 07 실업과 인플레이션",
    "subtopic": "mac-ch07",
@@ -17615,7 +17615,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-02","econ-ma-12-02-01"],
    "number": "19",
    "section": "제2편 거시경제학 · Chapter 07 실업과 인플레이션",
    "subtopic": "mac-ch07",
@@ -17664,7 +17664,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-01","econ-ma-12-01-03"],
    "number": "20",
    "section": "제2편 거시경제학 · Chapter 07 실업과 인플레이션",
    "subtopic": "mac-ch07",
@@ -17713,7 +17713,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-02","econ-ma-12-02-01"],
    "number": "21",
    "section": "제2편 거시경제학 · Chapter 07 실업과 인플레이션",
    "subtopic": "mac-ch07",
@@ -17772,7 +17772,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12"],
    "number": "22",
    "section": "제2편 거시경제학 · Chapter 07 실업과 인플레이션",
    "subtopic": "mac-ch07",
@@ -17821,7 +17821,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12"],
    "number": "23",
    "section": "제2편 거시경제학 · Chapter 07 실업과 인플레이션",
    "subtopic": "mac-ch07",
@@ -17870,7 +17870,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-01","econ-ma-12-01-01"],
    "number": "24",
    "section": "제2편 거시경제학 · Chapter 07 실업과 인플레이션",
    "subtopic": "mac-ch07",
@@ -17923,7 +17923,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-02"],
    "number": "25",
    "section": "제2편 거시경제학 · Chapter 07 실업과 인플레이션",
    "subtopic": "mac-ch07",
@@ -17972,7 +17972,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-02","econ-ma-12-02-01"],
    "number": "26",
    "section": "제2편 거시경제학 · Chapter 07 실업과 인플레이션",
    "subtopic": "mac-ch07",
@@ -18026,7 +18026,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-01","econ-ma-12-01-01"],
    "number": "27",
    "section": "제2편 거시경제학 · Chapter 07 실업과 인플레이션",
    "subtopic": "mac-ch07",
@@ -18079,7 +18079,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-02","econ-ma-12-02-01"],
    "number": "28",
    "section": "제2편 거시경제학 · Chapter 07 실업과 인플레이션",
    "subtopic": "mac-ch07",
@@ -18128,7 +18128,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-01","econ-ma-12-01-03"],
    "number": "29",
    "section": "제2편 거시경제학 · Chapter 07 실업과 인플레이션",
    "subtopic": "mac-ch07",
@@ -18177,7 +18177,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-02","econ-ma-12-02-01"],
    "number": "30",
    "section": "제2편 거시경제학 · Chapter 07 실업과 인플레이션",
    "subtopic": "mac-ch07",
@@ -18226,7 +18226,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-02","econ-ma-12-02-01"],
    "number": "31",
    "section": "제2편 거시경제학 · Chapter 07 실업과 인플레이션",
    "subtopic": "mac-ch07",
@@ -18275,7 +18275,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-01","econ-ma-12-01-02"],
    "number": "32",
    "section": "제2편 거시경제학 · Chapter 07 실업과 인플레이션",
    "subtopic": "mac-ch07",
@@ -18324,7 +18324,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12"],
    "number": "33",
    "section": "제2편 거시경제학 · Chapter 07 실업과 인플레이션",
    "subtopic": "mac-ch07",
@@ -18361,7 +18361,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-02"],
    "number": "34",
    "section": "제2편 거시경제학 · Chapter 07 실업과 인플레이션",
    "subtopic": "mac-ch07",
@@ -18410,7 +18410,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-01","econ-ma-12-01-02"],
    "number": "35",
    "section": "제2편 거시경제학 · Chapter 07 실업과 인플레이션",
    "subtopic": "mac-ch07",
@@ -18459,7 +18459,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-14","econ-ma-14-01","econ-ma-14-01-01"],
    "number": "01",
    "section": "제2편 거시경제학 · Chapter 08 경기변동과 안정화정책",
    "subtopic": "mac-ch08",
@@ -18508,7 +18508,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-14","econ-ma-14-01","econ-ma-14-01-01"],
    "number": "02",
    "section": "제2편 거시경제학 · Chapter 08 경기변동과 안정화정책",
    "subtopic": "mac-ch08",
@@ -18557,7 +18557,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-14","econ-ma-14-01","econ-ma-14-01-01"],
    "number": "03",
    "section": "제2편 거시경제학 · Chapter 08 경기변동과 안정화정책",
    "subtopic": "mac-ch08",
@@ -18611,7 +18611,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-03","econ-ma-09-03-01"],
    "number": "04",
    "section": "제2편 거시경제학 · Chapter 08 경기변동과 안정화정책",
    "subtopic": "mac-ch08",
@@ -18654,7 +18654,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-14","econ-ma-14-01","econ-ma-14-01-01"],
    "number": "05",
    "section": "제2편 거시경제학 · Chapter 08 경기변동과 안정화정책",
    "subtopic": "mac-ch08",
@@ -18697,7 +18697,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-01","econ-ma-09-01-01"],
    "number": "06",
    "section": "제2편 거시경제학 · Chapter 08 경기변동과 안정화정책",
    "subtopic": "mac-ch08",
@@ -18751,7 +18751,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-14","econ-ma-14-01","econ-ma-14-01-01"],
    "number": "07",
    "section": "제2편 거시경제학 · Chapter 08 경기변동과 안정화정책",
    "subtopic": "mac-ch08",
@@ -18800,7 +18800,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-13","econ-ma-13-01","econ-ma-13-01-02"],
    "number": "08",
    "section": "제2편 거시경제학 · Chapter 08 경기변동과 안정화정책",
    "subtopic": "mac-ch08",
@@ -18843,7 +18843,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-14","econ-ma-14-01","econ-ma-14-01-01"],
    "number": "09",
    "section": "제2편 거시경제학 · Chapter 08 경기변동과 안정화정책",
    "subtopic": "mac-ch08",
@@ -18892,7 +18892,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-14","econ-ma-14-01","econ-ma-14-01-01"],
    "number": "10",
    "section": "제2편 거시경제학 · Chapter 08 경기변동과 안정화정책",
    "subtopic": "mac-ch08",
@@ -18941,7 +18941,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-01","econ-ma-09-01-02"],
    "number": "11",
    "section": "제2편 거시경제학 · Chapter 08 경기변동과 안정화정책",
    "subtopic": "mac-ch08",
@@ -18990,7 +18990,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-14","econ-ma-14-01","econ-ma-14-01-01"],
    "number": "12",
    "section": "제2편 거시경제학 · Chapter 08 경기변동과 안정화정책",
    "subtopic": "mac-ch08",
@@ -19033,7 +19033,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-14","econ-ma-14-01","econ-ma-14-01-01"],
    "number": "13",
    "section": "제2편 거시경제학 · Chapter 08 경기변동과 안정화정책",
    "subtopic": "mac-ch08",
@@ -19076,7 +19076,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-09","econ-ma-09-03","econ-ma-09-03-01"],
    "number": "14",
    "section": "제2편 거시경제학 · Chapter 08 경기변동과 안정화정책",
    "subtopic": "mac-ch08",
@@ -19119,7 +19119,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-14","econ-ma-14-01","econ-ma-14-01-01"],
    "number": "15",
    "section": "제2편 거시경제학 · Chapter 08 경기변동과 안정화정책",
    "subtopic": "mac-ch08",
@@ -19168,7 +19168,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-02","econ-ma-12-02-01"],
    "number": "16",
    "section": "제2편 거시경제학 · Chapter 08 경기변동과 안정화정책",
    "subtopic": "mac-ch08",
@@ -19205,7 +19205,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-14","econ-ma-14-01","econ-ma-14-01-01"],
    "number": "17",
    "section": "제2편 거시경제학 · Chapter 08 경기변동과 안정화정책",
    "subtopic": "mac-ch08",
@@ -19254,7 +19254,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-12","econ-ma-12-02","econ-ma-12-02-01"],
    "number": "18",
    "section": "제2편 거시경제학 · Chapter 08 경기변동과 안정화정책",
    "subtopic": "mac-ch08",
@@ -19303,7 +19303,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-14","econ-ma-14-01","econ-ma-14-01-01"],
    "number": "19",
    "section": "제2편 거시경제학 · Chapter 08 경기변동과 안정화정책",
    "subtopic": "mac-ch08",
@@ -19352,7 +19352,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-01","econ-ma-01-02","econ-ma-01-02-03"],
    "number": "20",
    "section": "제2편 거시경제학 · Chapter 08 경기변동과 안정화정책",
    "subtopic": "mac-ch08",
@@ -19389,7 +19389,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-14","econ-ma-14-01","econ-ma-14-01-01"],
    "number": "21",
    "section": "제2편 거시경제학 · Chapter 08 경기변동과 안정화정책",
    "subtopic": "mac-ch08",
@@ -19438,7 +19438,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-15","econ-ma-15-01"],
    "number": "01",
    "section": "제2편 거시경제학 · Chapter 09 경제성장",
    "subtopic": "mac-ch09",
@@ -19487,7 +19487,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-15","econ-ma-15-01","econ-ma-15-01-01"],
    "number": "02",
    "section": "제2편 거시경제학 · Chapter 09 경제성장",
    "subtopic": "mac-ch09",
@@ -19536,7 +19536,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-15","econ-ma-15-01","econ-ma-15-01-01"],
    "number": "03",
    "section": "제2편 거시경제학 · Chapter 09 경제성장",
    "subtopic": "mac-ch09",
@@ -19583,7 +19583,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-15","econ-ma-15-01","econ-ma-15-01-01"],
    "number": "04",
    "section": "제2편 거시경제학 · Chapter 09 경제성장",
    "subtopic": "mac-ch09",
@@ -19632,7 +19632,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-15","econ-ma-15-01","econ-ma-15-01-01"],
    "number": "05",
    "section": "제2편 거시경제학 · Chapter 09 경제성장",
    "subtopic": "mac-ch09",
@@ -19681,7 +19681,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-15","econ-ma-15-01","econ-ma-15-01-01"],
    "number": "06",
    "section": "제2편 거시경제학 · Chapter 09 경제성장",
    "subtopic": "mac-ch09",
@@ -19724,7 +19724,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-15","econ-ma-15-01","econ-ma-15-01-01"],
    "number": "07",
    "section": "제2편 거시경제학 · Chapter 09 경제성장",
    "subtopic": "mac-ch09",
@@ -19767,7 +19767,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-15","econ-ma-15-01","econ-ma-15-01-01"],
    "number": "08",
    "section": "제2편 거시경제학 · Chapter 09 경제성장",
    "subtopic": "mac-ch09",
@@ -19821,7 +19821,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-15","econ-ma-15-01","econ-ma-15-01-01"],
    "number": "09",
    "section": "제2편 거시경제학 · Chapter 09 경제성장",
    "subtopic": "mac-ch09",
@@ -19870,7 +19870,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-15","econ-ma-15-01"],
    "number": "10",
    "section": "제2편 거시경제학 · Chapter 09 경제성장",
    "subtopic": "mac-ch09",
@@ -19923,7 +19923,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-15","econ-ma-15-01","econ-ma-15-01-01"],
    "number": "11",
    "section": "제2편 거시경제학 · Chapter 09 경제성장",
    "subtopic": "mac-ch09",
@@ -19972,7 +19972,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-15","econ-ma-15-01","econ-ma-15-01-01"],
    "number": "12",
    "section": "제2편 거시경제학 · Chapter 09 경제성장",
    "subtopic": "mac-ch09",
@@ -20026,7 +20026,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-15","econ-ma-15-01","econ-ma-15-01-01"],
    "number": "13",
    "section": "제2편 거시경제학 · Chapter 09 경제성장",
    "subtopic": "mac-ch09",
@@ -20075,7 +20075,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-15","econ-ma-15-01","econ-ma-15-01-01"],
    "number": "14",
    "section": "제2편 거시경제학 · Chapter 09 경제성장",
    "subtopic": "mac-ch09",
@@ -20124,7 +20124,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-15","econ-ma-15-01","econ-ma-15-01-01"],
    "number": "15",
    "section": "제2편 거시경제학 · Chapter 09 경제성장",
    "subtopic": "mac-ch09",
@@ -20173,7 +20173,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-15","econ-ma-15-01","econ-ma-15-01-01"],
    "number": "16",
    "section": "제2편 거시경제학 · Chapter 09 경제성장",
    "subtopic": "mac-ch09",
@@ -20222,7 +20222,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-15","econ-ma-15-01","econ-ma-15-01-01"],
    "number": "17",
    "section": "제2편 거시경제학 · Chapter 09 경제성장",
    "subtopic": "mac-ch09",
@@ -20271,7 +20271,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-15","econ-ma-15-01","econ-ma-15-01-01"],
    "number": "18",
    "section": "제2편 거시경제학 · Chapter 09 경제성장",
    "subtopic": "mac-ch09",
@@ -20320,7 +20320,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-15","econ-ma-15-01","econ-ma-15-01-01"],
    "number": "19",
    "section": "제2편 거시경제학 · Chapter 09 경제성장",
    "subtopic": "mac-ch09",
@@ -20369,7 +20369,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-15","econ-ma-15-01","econ-ma-15-01-01"],
    "number": "20",
    "section": "제2편 거시경제학 · Chapter 09 경제성장",
    "subtopic": "mac-ch09",
@@ -20406,7 +20406,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-15","econ-ma-15-01","econ-ma-15-01-01"],
    "number": "21",
    "section": "제2편 거시경제학 · Chapter 09 경제성장",
    "subtopic": "mac-ch09",
@@ -20455,7 +20455,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-15","econ-ma-15-01","econ-ma-15-01-01"],
    "number": "22",
    "section": "제2편 거시경제학 · Chapter 09 경제성장",
    "subtopic": "mac-ch09",
@@ -20504,7 +20504,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-15","econ-ma-15-01","econ-ma-15-01-01"],
    "number": "23",
    "section": "제2편 거시경제학 · Chapter 09 경제성장",
    "subtopic": "mac-ch09",
@@ -20553,7 +20553,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-16","econ-ma-16-01"],
    "number": "01",
    "section": "제3편 국제경제학 · Chapter 01 국제무역",
    "subtopic": "intl-ch01",
@@ -20594,7 +20594,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-16","econ-ma-16-01"],
    "number": "02",
    "section": "제3편 국제경제학 · Chapter 01 국제무역",
    "subtopic": "intl-ch01",
@@ -20637,7 +20637,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-16","econ-ma-16-01","econ-ma-16-01-03"],
    "number": "03",
    "section": "제3편 국제경제학 · Chapter 01 국제무역",
    "subtopic": "intl-ch01",
@@ -20684,7 +20684,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-16","econ-ma-16-01"],
    "number": "04",
    "section": "제3편 국제경제학 · Chapter 01 국제무역",
    "subtopic": "intl-ch01",
@@ -20727,7 +20727,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-16","econ-ma-16-01"],
    "number": "05",
    "section": "제3편 국제경제학 · Chapter 01 국제무역",
    "subtopic": "intl-ch01",
@@ -20776,7 +20776,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-16","econ-ma-16-01"],
    "number": "06",
    "section": "제3편 국제경제학 · Chapter 01 국제무역",
    "subtopic": "intl-ch01",
@@ -20825,7 +20825,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-16","econ-ma-16-01"],
    "number": "07",
    "section": "제3편 국제경제학 · Chapter 01 국제무역",
    "subtopic": "intl-ch01",
@@ -20868,7 +20868,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-16","econ-ma-16-01"],
    "number": "08",
    "section": "제3편 국제경제학 · Chapter 01 국제무역",
    "subtopic": "intl-ch01",
@@ -20905,7 +20905,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-16","econ-ma-16-01"],
    "number": "09",
    "section": "제3편 국제경제학 · Chapter 01 국제무역",
    "subtopic": "intl-ch01",
@@ -20948,7 +20948,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-16","econ-ma-16-01","econ-ma-16-01-03"],
    "number": "10",
    "section": "제3편 국제경제학 · Chapter 01 국제무역",
    "subtopic": "intl-ch01",
@@ -20991,7 +20991,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-16","econ-ma-16-01"],
    "number": "11",
    "section": "제3편 국제경제학 · Chapter 01 국제무역",
    "subtopic": "intl-ch01",
@@ -21028,7 +21028,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-16","econ-ma-16-01"],
    "number": "12",
    "section": "제3편 국제경제학 · Chapter 01 국제무역",
    "subtopic": "intl-ch01",
@@ -21076,7 +21076,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-16","econ-ma-16-01","econ-ma-16-01-03"],
    "number": "13",
    "section": "제3편 국제경제학 · Chapter 01 국제무역",
    "subtopic": "intl-ch01",
@@ -21125,7 +21125,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-18","econ-ma-18-01","econ-ma-18-01-01"],
    "number": "01",
    "section": "제3편 국제경제학 · Chapter 02 국제수지와 환율",
    "subtopic": "intl-ch02",
@@ -21168,7 +21168,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-18","econ-ma-18-01","econ-ma-18-01-02"],
    "number": "02",
    "section": "제3편 국제경제학 · Chapter 02 국제수지와 환율",
    "subtopic": "intl-ch02",
@@ -21217,7 +21217,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-18","econ-ma-18-01","econ-ma-18-01-01"],
    "number": "03",
    "section": "제3편 국제경제학 · Chapter 02 국제수지와 환율",
    "subtopic": "intl-ch02",
@@ -21265,7 +21265,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-18","econ-ma-18-01","econ-ma-18-01-01"],
    "number": "04",
    "section": "제3편 국제경제학 · Chapter 02 국제수지와 환율",
    "subtopic": "intl-ch02",
@@ -21314,7 +21314,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-18","econ-ma-18-01","econ-ma-18-01-01"],
    "number": "05",
    "section": "제3편 국제경제학 · Chapter 02 국제수지와 환율",
    "subtopic": "intl-ch02",
@@ -21363,7 +21363,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-18","econ-ma-18-01","econ-ma-18-01-01"],
    "number": "06",
    "section": "제3편 국제경제학 · Chapter 02 국제수지와 환율",
    "subtopic": "intl-ch02",
@@ -21412,7 +21412,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-18","econ-ma-18-01"],
    "number": "07",
    "section": "제3편 국제경제학 · Chapter 02 국제수지와 환율",
    "subtopic": "intl-ch02",
@@ -21461,7 +21461,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-18","econ-ma-18-02","econ-ma-18-02-01"],
    "number": "08",
    "section": "제3편 국제경제학 · Chapter 02 국제수지와 환율",
    "subtopic": "intl-ch02",
@@ -21510,7 +21510,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-18","econ-ma-18-01","econ-ma-18-01-01"],
    "number": "09",
    "section": "제3편 국제경제학 · Chapter 02 국제수지와 환율",
    "subtopic": "intl-ch02",
@@ -21559,7 +21559,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-18","econ-ma-18-01"],
    "number": "10",
    "section": "제3편 국제경제학 · Chapter 02 국제수지와 환율",
    "subtopic": "intl-ch02",
@@ -21602,7 +21602,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-18","econ-ma-18-01"],
    "number": "11",
    "section": "제3편 국제경제학 · Chapter 02 국제수지와 환율",
    "subtopic": "intl-ch02",
@@ -21645,7 +21645,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-18","econ-ma-18-01"],
    "number": "12",
    "section": "제3편 국제경제학 · Chapter 02 국제수지와 환율",
    "subtopic": "intl-ch02",
@@ -21694,7 +21694,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-18","econ-ma-18-01","econ-ma-18-01-02"],
    "number": "13",
    "section": "제3편 국제경제학 · Chapter 02 국제수지와 환율",
    "subtopic": "intl-ch02",
@@ -21743,7 +21743,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-18","econ-ma-18-01","econ-ma-18-01-01"],
    "number": "14",
    "section": "제3편 국제경제학 · Chapter 02 국제수지와 환율",
    "subtopic": "intl-ch02",
@@ -21792,7 +21792,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-18","econ-ma-18-02","econ-ma-18-02-01"],
    "number": "15",
    "section": "제3편 국제경제학 · Chapter 02 국제수지와 환율",
    "subtopic": "intl-ch02",
@@ -21835,7 +21835,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-18","econ-ma-18-01"],
    "number": "16",
    "section": "제3편 국제경제학 · Chapter 02 국제수지와 환율",
    "subtopic": "intl-ch02",
@@ -21889,7 +21889,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-18","econ-ma-18-01"],
    "number": "17",
    "section": "제3편 국제경제학 · Chapter 02 국제수지와 환율",
    "subtopic": "intl-ch02",
@@ -21938,7 +21938,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-18","econ-ma-18-01"],
    "number": "18",
    "section": "제3편 국제경제학 · Chapter 02 국제수지와 환율",
    "subtopic": "intl-ch02",
@@ -21981,7 +21981,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-18","econ-ma-18-01"],
    "number": "19",
    "section": "제3편 국제경제학 · Chapter 02 국제수지와 환율",
    "subtopic": "intl-ch02",
@@ -22030,7 +22030,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-18","econ-ma-18-01","econ-ma-18-01-02"],
    "number": "20",
    "section": "제3편 국제경제학 · Chapter 02 국제수지와 환율",
    "subtopic": "intl-ch02",
@@ -22073,7 +22073,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-18","econ-ma-18-02","econ-ma-18-02-01"],
    "number": "21",
    "section": "제3편 국제경제학 · Chapter 02 국제수지와 환율",
    "subtopic": "intl-ch02",
@@ -22127,7 +22127,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-18","econ-ma-18-02","econ-ma-18-02-01"],
    "number": "22",
    "section": "제3편 국제경제학 · Chapter 02 국제수지와 환율",
    "subtopic": "intl-ch02",
@@ -22170,7 +22170,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-18","econ-ma-18-01","econ-ma-18-01-02"],
    "number": "23",
    "section": "제3편 국제경제학 · Chapter 02 국제수지와 환율",
    "subtopic": "intl-ch02",
@@ -22219,7 +22219,7 @@
     }
    ]
   },
-  {
+  {"unitPath":["econ-ma","econ-ma-18","econ-ma-18-01","econ-ma-18-01-02"],
    "number": "24",
    "section": "제3편 국제경제학 · Chapter 02 국제수지와 환율",
    "subtopic": "intl-ch02",

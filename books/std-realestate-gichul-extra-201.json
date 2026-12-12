@@ -45,7 +45,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch03-s00-t02",
+     "chapterKey": "re-ch03",
+     "label": "부동산의 특성 분류"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch01-s01-t02",
+     "chapterKey": "re-ch01",
+     "label": "부동산학의 학문적 성격"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch02-s02",
+     "chapterKey": "re-ch02",
+     "label": "토지 분류"
+    }
+   ]
   },
   {
    "number": "2",
@@ -107,7 +127,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch03-s02",
+     "chapterKey": "re-ch03",
+     "label": "용도의 다양성*30회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch03-s01-t02",
+     "chapterKey": "re-ch03",
+     "label": "부증성(비생산성,면적의 유한성, 수량의"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch03-s01-t04",
+     "chapterKey": "re-ch03",
+     "label": "개별성(비동질성·비대체성·이질성)"
+    }
+   ]
   },
   {
    "number": "4",
@@ -138,7 +178,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch02-s01-t02",
+     "chapterKey": "re-ch02",
+     "label": "부동산의 개념"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch13-s02-t02",
+     "chapterKey": "re-ch13",
+     "label": "제2절 가격형성요인과 가치발생요인"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch02-s01-t06",
+     "chapterKey": "re-ch02",
+     "label": "준부동산의 종류*2, 3회 기술*"
+    }
+   ]
   },
   {
    "number": "5",
@@ -174,7 +234,21 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch10-s00",
+     "chapterKey": "re-ch10",
+     "label": "제10장 부동산 이용과 개발 및 관리"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch02-s02-t02",
+     "chapterKey": "re-ch02",
+     "label": "면적단위와면적환산방법"
+    }
+   ]
   },
   {
    "number": "6",
@@ -205,7 +279,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch03-s00-t02",
+     "chapterKey": "re-ch03",
+     "label": "부동산의 특성 분류"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch03-s02",
+     "chapterKey": "re-ch03",
+     "label": "용도의 다양성*30회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch03-s01-t02",
+     "chapterKey": "re-ch03",
+     "label": "부증성(비생산성,면적의 유한성, 수량의"
+    }
+   ]
   },
   {
    "number": "7",
@@ -240,7 +334,21 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch10-s00",
+     "chapterKey": "re-ch10",
+     "label": "제10장 부동산 이용과 개발 및 관리"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch02-s02-t03",
+     "chapterKey": "re-ch02",
+     "label": "나지와 건부지 비교"
+    }
+   ]
   },
   {
    "number": "8",
@@ -271,7 +379,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s04-t07",
+     "chapterKey": "re-ch07",
+     "label": "주택의 선분양제도와 후분양제도"
+    }
+   ]
   },
   {
    "number": "9",
@@ -343,7 +459,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch03-s00-t02",
+     "chapterKey": "re-ch03",
+     "label": "부동산의 특성 분류"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch03-s01-t05",
+     "chapterKey": "re-ch03",
+     "label": "인접성(연결성·연속성)"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch03-s01-t04",
+     "chapterKey": "re-ch03",
+     "label": "개별성(비동질성·비대체성·이질성)"
+    }
+   ]
   },
   {
    "number": "11",
@@ -377,9 +513,22 @@
    "originMissingExplanation": true,
    "theoryRefs": [
     {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s05",
+     "chapterKey": "re-ch07",
+     "label": "제5절 부동산 조세정책"
+    },
+    {
      "bookId": "theory-realestate-basic",
      "blockId": "re-ch01-s00-t05",
-     "label": "5. 부동산업의 분류(한국표준산업분류)"
+     "chapterKey": "re-ch01",
+     "label": "부동산업의 분류(한국표준산업분류)"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s05-t09",
+     "chapterKey": "re-ch14",
+     "label": "동산의 감정평가"
     }
    ],
    "theoryBookId": "theory-realestate-basic"
@@ -452,7 +601,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch02-s01",
+     "chapterKey": "re-ch02",
+     "label": "복합개념의 부동산과 복합부동산"
+    }
+   ]
   },
   {
    "number": "14",
@@ -487,7 +644,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch02-s02",
+     "chapterKey": "re-ch02",
+     "label": "토지 분류"
+    }
+   ]
   },
   {
    "number": "15",
@@ -521,7 +686,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch02-s02",
+     "chapterKey": "re-ch02",
+     "label": "토지 분류"
+    }
+   ]
   },
   {
    "number": "16",
@@ -552,7 +725,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch10-s02-t02",
+     "chapterKey": "re-ch10",
+     "label": "제2절 부동산 개발론"
+    }
+   ]
   },
   {
    "number": "17",
@@ -590,9 +771,16 @@
    "originMissingExplanation": true,
    "theoryRefs": [
     {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch02-s01-t04",
+     "chapterKey": "re-ch02",
+     "label": "정착물의 구분"
+    },
+    {
      "bookId": "theory-realestate-basic",
      "blockId": "re-ch05-s01-t18",
-     "label": "18. 감정평가사 A가 실지조사를 통해 확인한 1개 동의 건축물 현황이 다음과 같다. 건축법령상"
+     "chapterKey": "re-ch05",
+     "label": "제5장 부동산 속성"
     }
    ],
    "theoryBookId": "theory-realestate-basic"
@@ -629,7 +817,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch03-s00-t02",
+     "chapterKey": "re-ch03",
+     "label": "부동산의 특성 분류"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch03-s01-t05",
+     "chapterKey": "re-ch03",
+     "label": "인접성(연결성·연속성)"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch03-s01-t04",
+     "chapterKey": "re-ch03",
+     "label": "개별성(비동질성·비대체성·이질성)"
+    }
+   ]
   },
   {
    "number": "19",
@@ -665,7 +873,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s03-t05",
+     "chapterKey": "re-ch07",
+     "label": "개발제한구역의 지정 및 관리에 관한"
+    }
+   ]
   },
   {
    "number": "20",
@@ -696,7 +912,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s03-t02",
+     "chapterKey": "re-ch06",
+     "label": "할당(배분적)효율적 시장"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch03-s01",
+     "chapterKey": "re-ch03",
+     "label": "부동성(지리적 위치의 고정성"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch03-s01-t04",
+     "chapterKey": "re-ch03",
+     "label": "개별성(비동질성·비대체성·이질성)"
+    }
+   ]
   },
   {
    "number": "21",
@@ -727,7 +963,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch15-s02-t02",
+     "chapterKey": "re-ch15",
+     "label": "공동주택가격의 공시*32회 기출*"
+    }
+   ]
   },
   {
    "number": "22",
@@ -758,7 +1002,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s03-t02",
+     "chapterKey": "re-ch05",
+     "label": "수요의 가격탄력성의 크기에따른 수요곡선의"
+    }
+   ]
   },
   {
    "number": "23",
@@ -789,7 +1041,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s03-t02",
+     "chapterKey": "re-ch05",
+     "label": "수요의 가격탄력성의 크기에따른 수요곡선의"
+    }
+   ]
   },
   {
    "number": "24",
@@ -820,7 +1080,21 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s02",
+     "chapterKey": "re-ch05",
+     "label": "균형가격과 균형량의 결정"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s01-t08",
+     "chapterKey": "re-ch05",
+     "label": "부동산 수요와 공급의 특징"
+    }
+   ]
   },
   {
    "number": "25",
@@ -851,7 +1125,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s01-t06",
+     "chapterKey": "re-ch05",
+     "label": "공급량의 변화와 공급의 변화"
+    }
+   ]
   },
   {
    "number": "26",
@@ -882,7 +1164,21 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s03-t02",
+     "chapterKey": "re-ch05",
+     "label": "수요의 가격탄력성의 크기에따른 수요곡선의"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s01-t03",
+     "chapterKey": "re-ch05",
+     "label": "수요량의 변화와수요의 변화"
+    }
+   ]
   },
   {
    "number": "27",
@@ -913,7 +1209,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s03-t02",
+     "chapterKey": "re-ch05",
+     "label": "수요의 가격탄력성의 크기에따른 수요곡선의"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s01-t06",
+     "chapterKey": "re-ch05",
+     "label": "공급량의 변화와 공급의 변화"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s01-t08",
+     "chapterKey": "re-ch05",
+     "label": "부동산 수요와 공급의 특징"
+    }
+   ]
   },
   {
    "number": "28",
@@ -944,7 +1260,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s01-t08",
+     "chapterKey": "re-ch05",
+     "label": "부동산 수요와 공급의 특징"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s01-t06",
+     "chapterKey": "re-ch05",
+     "label": "공급량의 변화와 공급의 변화"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s02",
+     "chapterKey": "re-ch05",
+     "label": "균형가격과 균형량의 결정"
+    }
+   ]
   },
   {
    "number": "29",
@@ -975,7 +1311,21 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s03-t02",
+     "chapterKey": "re-ch05",
+     "label": "수요의 가격탄력성의 크기에따른 수요곡선의"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s01-t06",
+     "chapterKey": "re-ch05",
+     "label": "공급량의 변화와 공급의 변화"
+    }
+   ]
   },
   {
    "number": "30",
@@ -1008,7 +1358,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s01-t08",
+     "chapterKey": "re-ch05",
+     "label": "부동산 수요와 공급의 특징"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s01-t06",
+     "chapterKey": "re-ch05",
+     "label": "공급량의 변화와 공급의 변화"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s01-t05",
+     "chapterKey": "re-ch05",
+     "label": "부동산 공급"
+    }
+   ]
   },
   {
    "number": "31",
@@ -1046,7 +1416,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s00",
+     "chapterKey": "re-ch07",
+     "label": "제7장 부동산정책론"
+    }
+   ]
   },
   {
    "number": "32",
@@ -1077,7 +1455,21 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s03-t02",
+     "chapterKey": "re-ch05",
+     "label": "수요의 가격탄력성의 크기에따른 수요곡선의"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s01-t08",
+     "chapterKey": "re-ch05",
+     "label": "부동산 수요와 공급의 특징"
+    }
+   ]
   },
   {
    "number": "33",
@@ -1108,7 +1500,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s03-t02",
+     "chapterKey": "re-ch05",
+     "label": "수요의 가격탄력성의 크기에따른 수요곡선의"
+    }
+   ]
   },
   {
    "number": "34",
@@ -1139,7 +1539,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s02",
+     "chapterKey": "re-ch05",
+     "label": "균형가격과 균형량의 결정"
+    }
+   ]
   },
   {
    "number": "35",
@@ -1170,7 +1578,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s01-t06",
+     "chapterKey": "re-ch05",
+     "label": "공급량의 변화와 공급의 변화"
+    }
+   ]
   },
   {
    "number": "36",
@@ -1201,7 +1617,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s01-t02",
+     "chapterKey": "re-ch05",
+     "label": "저량변수와 유량변수*34회 기술*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s01-t06",
+     "chapterKey": "re-ch05",
+     "label": "공급량의 변화와 공급의 변화"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s05-t10",
+     "chapterKey": "re-ch14",
+     "label": "임대료의 감정평가"
+    }
+   ]
   },
   {
    "number": "37",
@@ -1232,7 +1668,21 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s03-t02",
+     "chapterKey": "re-ch05",
+     "label": "수요의 가격탄력성의 크기에따른 수요곡선의"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s01-t06",
+     "chapterKey": "re-ch05",
+     "label": "공급량의 변화와 공급의 변화"
+    }
+   ]
   },
   {
    "number": "38",
@@ -1267,7 +1717,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s05",
+     "chapterKey": "re-ch07",
+     "label": "제5절 부동산 조세정책"
+    }
+   ]
   },
   {
    "number": "39",
@@ -1298,7 +1756,21 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s03-t02",
+     "chapterKey": "re-ch05",
+     "label": "수요의 가격탄력성의 크기에따른 수요곡선의"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s01-t08",
+     "chapterKey": "re-ch05",
+     "label": "부동산 수요와 공급의 특징"
+    }
+   ]
   },
   {
    "number": "40",
@@ -1329,7 +1801,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s03-t02",
+     "chapterKey": "re-ch05",
+     "label": "수요의 가격탄력성의 크기에따른 수요곡선의"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s01-t03",
+     "chapterKey": "re-ch05",
+     "label": "수요량의 변화와수요의 변화"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s01-t06",
+     "chapterKey": "re-ch05",
+     "label": "공급량의 변화와 공급의 변화"
+    }
+   ]
   },
   {
    "number": "41",
@@ -1360,7 +1852,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s03-t02",
+     "chapterKey": "re-ch05",
+     "label": "수요의 가격탄력성의 크기에따른 수요곡선의"
+    }
+   ]
   },
   {
    "number": "42",
@@ -1391,7 +1891,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s03-t02",
+     "chapterKey": "re-ch05",
+     "label": "수요의 가격탄력성의 크기에따른 수요곡선의"
+    }
+   ]
   },
   {
    "number": "43",
@@ -1422,7 +1930,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s01-t06",
+     "chapterKey": "re-ch05",
+     "label": "공급량의 변화와 공급의 변화"
+    }
+   ]
   },
   {
    "number": "44",
@@ -1453,7 +1969,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s03-t02",
+     "chapterKey": "re-ch05",
+     "label": "수요의 가격탄력성의 크기에따른 수요곡선의"
+    }
+   ]
   },
   {
    "number": "45",
@@ -1484,7 +2008,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s03-t02",
+     "chapterKey": "re-ch05",
+     "label": "수요의 가격탄력성의 크기에따른 수요곡선의"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s01-t08",
+     "chapterKey": "re-ch05",
+     "label": "부동산 수요와 공급의 특징"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s02",
+     "chapterKey": "re-ch05",
+     "label": "균형가격과 균형량의 결정"
+    }
+   ]
   },
   {
    "number": "46",
@@ -1515,7 +2059,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s03-t02",
+     "chapterKey": "re-ch05",
+     "label": "수요의 가격탄력성의 크기에따른 수요곡선의"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s01-t03",
+     "chapterKey": "re-ch05",
+     "label": "수요량의 변화와수요의 변화"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s01-t06",
+     "chapterKey": "re-ch05",
+     "label": "공급량의 변화와 공급의 변화"
+    }
+   ]
   },
   {
    "number": "47",
@@ -1546,7 +2110,21 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s03-t10",
+     "chapterKey": "re-ch07",
+     "label": "한국의 현행제도에서 시행하지 않는 제도"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s01-t06",
+     "chapterKey": "re-ch05",
+     "label": "공급량의 변화와 공급의 변화"
+    }
+   ]
   },
   {
    "number": "48",
@@ -1577,7 +2155,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s04-t02",
+     "chapterKey": "re-ch05",
+     "label": "부동산경기변동*27, 28회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s03-t02",
+     "chapterKey": "re-ch05",
+     "label": "수요의 가격탄력성의 크기에따른 수요곡선의"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s01-t03",
+     "chapterKey": "re-ch06",
+     "label": "구체적 시장과 추상적시장"
+    }
+   ]
   },
   {
    "number": "49",
@@ -1614,7 +2212,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s01",
+     "chapterKey": "re-ch06",
+     "label": "시장이론의 기초"
+    }
+   ]
   },
   {
    "number": "50",
@@ -1651,7 +2257,21 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s05",
+     "chapterKey": "re-ch06",
+     "label": "입지와 입지선정의 의의"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s05-t02",
+     "chapterKey": "re-ch06",
+     "label": "공업입지*33회 기출*"
+    }
+   ]
   },
   {
    "number": "51",
@@ -1682,7 +2302,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s03-t02",
+     "chapterKey": "re-ch06",
+     "label": "할당(배분적)효율적 시장"
+    }
+   ]
   },
   {
    "number": "52",
@@ -1749,7 +2377,21 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s04",
+     "chapterKey": "re-ch06",
+     "label": "제4절 지대이론과 도시공간구조이론"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s04-t02",
+     "chapterKey": "re-ch06",
+     "label": "5개의 동심원지대"
+    }
+   ]
   },
   {
    "number": "54",
@@ -1789,7 +2431,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s05",
+     "chapterKey": "re-ch06",
+     "label": "입지와 입지선정의 의의"
+    }
+   ]
   },
   {
    "number": "55",
@@ -1820,7 +2470,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch03-s01-t02",
+     "chapterKey": "re-ch03",
+     "label": "부증성(비생산성,면적의 유한성, 수량의"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s01",
+     "chapterKey": "re-ch06",
+     "label": "시장이론의 기초"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch02-s00",
+     "chapterKey": "re-ch02",
+     "label": "제2장 부동산의 개념과 분류"
+    }
+   ]
   },
   {
    "number": "56",
@@ -1851,7 +2521,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s04",
+     "chapterKey": "re-ch06",
+     "label": "제4절 지대이론과 도시공간구조이론"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch10-s02-t03",
+     "chapterKey": "re-ch10",
+     "label": "부동산개발의 과정과 위험 및 타당성분석"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s04-t02",
+     "chapterKey": "re-ch06",
+     "label": "5개의 동심원지대"
+    }
+   ]
   },
   {
    "number": "57",
@@ -1892,7 +2582,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch10-s02-t13",
+     "chapterKey": "re-ch10",
+     "label": "도시의 경제기반모형"
+    }
+   ]
   },
   {
    "number": "58",
@@ -1935,7 +2633,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s04-t04",
+     "chapterKey": "re-ch05",
+     "label": "제4절 부동산 경기변동론"
+    }
+   ]
   },
   {
    "number": "59",
@@ -1966,7 +2672,21 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s05",
+     "chapterKey": "re-ch06",
+     "label": "입지와 입지선정의 의의"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s05-t02",
+     "chapterKey": "re-ch06",
+     "label": "공업입지*33회 기출*"
+    }
+   ]
   },
   {
    "number": "60",
@@ -1997,7 +2717,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s05-t03",
+     "chapterKey": "re-ch06",
+     "label": "상업입지"
+    }
+   ]
   },
   {
    "number": "61",
@@ -2028,7 +2756,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s04-t02",
+     "chapterKey": "re-ch07",
+     "label": "임대료보조정책"
+    }
+   ]
   },
   {
    "number": "62",
@@ -2059,7 +2795,21 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch11-s03",
+     "chapterKey": "re-ch11",
+     "label": "제3절 부동산 마케팅과 광고"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch10-s02-t03",
+     "chapterKey": "re-ch10",
+     "label": "부동산개발의 과정과 위험 및 타당성분석"
+    }
+   ]
   },
   {
    "number": "63",
@@ -2090,7 +2840,21 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch13-s04-t03",
+     "chapterKey": "re-ch13",
+     "label": "개별분석"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s02-t05",
+     "chapterKey": "re-ch08",
+     "label": "제2절 부동산투자의 위험과 수익률"
+    }
+   ]
   },
   {
    "number": "64",
@@ -2121,7 +2885,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s04-t04",
+     "chapterKey": "re-ch05",
+     "label": "제4절 부동산 경기변동론"
+    }
+   ]
   },
   {
    "number": "65",
@@ -2152,7 +2924,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s05-t03",
+     "chapterKey": "re-ch06",
+     "label": "상업입지"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s04-t04",
+     "chapterKey": "re-ch05",
+     "label": "제4절 부동산 경기변동론"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s04-t02",
+     "chapterKey": "re-ch06",
+     "label": "5개의 동심원지대"
+    }
+   ]
   },
   {
    "number": "66",
@@ -2188,7 +2980,21 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s04",
+     "chapterKey": "re-ch06",
+     "label": "제4절 지대이론과 도시공간구조이론"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s04-t02",
+     "chapterKey": "re-ch06",
+     "label": "5개의 동심원지대"
+    }
+   ]
   },
   {
    "number": "67",
@@ -2219,7 +3025,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s05-t05",
+     "chapterKey": "re-ch07",
+     "label": "제5절 부동산 조세정책"
+    }
+   ]
   },
   {
    "number": "68",
@@ -2250,7 +3064,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s05-t10",
+     "chapterKey": "re-ch14",
+     "label": "임대료의 감정평가"
+    }
+   ]
   },
   {
    "number": "69",
@@ -2281,7 +3103,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch11-s03",
+     "chapterKey": "re-ch11",
+     "label": "제3절 부동산 마케팅과 광고"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s02-t05",
+     "chapterKey": "re-ch08",
+     "label": "제2절 부동산투자의 위험과 수익률"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch10-s02-t03",
+     "chapterKey": "re-ch10",
+     "label": "부동산개발의 과정과 위험 및 타당성분석"
+    }
+   ]
   },
   {
    "number": "70",
@@ -2312,7 +3154,21 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch03-s00-t02",
+     "chapterKey": "re-ch03",
+     "label": "부동산의 특성 분류"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch12-s02",
+     "chapterKey": "re-ch12",
+     "label": "제도적 측면의 분류"
+    }
+   ]
   },
   {
    "number": "71",
@@ -2343,7 +3199,21 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s05",
+     "chapterKey": "re-ch06",
+     "label": "입지와 입지선정의 의의"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s05-t02",
+     "chapterKey": "re-ch06",
+     "label": "공업입지*33회 기출*"
+    }
+   ]
   },
   {
    "number": "72",
@@ -2377,9 +3247,22 @@
    "originMissingExplanation": true,
    "theoryRefs": [
     {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s03-t02",
+     "chapterKey": "re-ch06",
+     "label": "할당(배분적)효율적 시장"
+    },
+    {
      "bookId": "theory-realestate-eduwill-core",
      "blockId": "re-ch05-s02-t02",
-     "label": "효율적 시장이론 · 2. 유형, 초과이윤 발생 여부"
+     "chapterKey": "re-ch05",
+     "label": "제5장 부동산시장론"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s03",
+     "chapterKey": "re-ch06",
+     "label": "효율적 시장과 유형"
     }
    ],
    "theoryBookId": "theory-realestate-eduwill-core"
@@ -2413,7 +3296,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s05-t03",
+     "chapterKey": "re-ch06",
+     "label": "상업입지"
+    }
+   ]
   },
   {
    "number": "74",
@@ -2444,7 +3335,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch13-s04-t03",
+     "chapterKey": "re-ch13",
+     "label": "개별분석"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch13-s04",
+     "chapterKey": "re-ch13",
+     "label": "지역분석"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch13-s04-t02",
+     "chapterKey": "re-ch13",
+     "label": "인근지역의 수명주기(Age-Cycle"
+    }
+   ]
   },
   {
    "number": "75",
@@ -2479,7 +3390,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s05-t05",
+     "chapterKey": "re-ch07",
+     "label": "제5절 부동산 조세정책"
+    }
+   ]
   },
   {
    "number": "76",
@@ -2510,7 +3429,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s05-t03",
+     "chapterKey": "re-ch06",
+     "label": "상업입지"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s05-t15",
+     "chapterKey": "re-ch14",
+     "label": "조언·정보 등의 제공"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s01-t06",
+     "chapterKey": "re-ch05",
+     "label": "공급량의 변화와 공급의 변화"
+    }
+   ]
   },
   {
    "number": "77",
@@ -2544,7 +3483,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s04",
+     "chapterKey": "re-ch06",
+     "label": "제4절 지대이론과 도시공간구조이론"
+    }
+   ]
   },
   {
    "number": "78",
@@ -2575,7 +3522,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s03-t04",
+     "chapterKey": "re-ch05",
+     "label": "공급의 탄력성"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch03-s01",
+     "chapterKey": "re-ch03",
+     "label": "부동성(지리적 위치의 고정성"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch02-s02",
+     "chapterKey": "re-ch02",
+     "label": "토지 분류"
+    }
+   ]
   },
   {
    "number": "79",
@@ -2606,7 +3573,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s01-t02",
+     "chapterKey": "re-ch14",
+     "label": "제1절 감정평가 3방식의 접근의 원리"
+    }
+   ]
   },
   {
    "number": "80",
@@ -2637,7 +3612,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s05",
+     "chapterKey": "re-ch07",
+     "label": "제5절 부동산 조세정책"
+    }
+   ]
   },
   {
    "number": "81",
@@ -2673,7 +3656,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s03-t03",
+     "chapterKey": "re-ch07",
+     "label": "개발이익환수에 관한 법률의 주요내용"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s03-t07",
+     "chapterKey": "re-ch07",
+     "label": "국토의계획 및 이용에 관한 법률제27조도시"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s04-t07",
+     "chapterKey": "re-ch07",
+     "label": "주택의 선분양제도와 후분양제도"
+    }
+   ]
   },
   {
    "number": "82",
@@ -2704,7 +3707,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s02",
+     "chapterKey": "re-ch07",
+     "label": "제2절 정부의 시장개입"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s03-t05",
+     "chapterKey": "re-ch07",
+     "label": "개발제한구역의 지정 및 관리에 관한"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s03-t02",
+     "chapterKey": "re-ch06",
+     "label": "할당(배분적)효율적 시장"
+    }
+   ]
   },
   {
    "number": "83",
@@ -2735,7 +3758,21 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s03-t10",
+     "chapterKey": "re-ch07",
+     "label": "한국의 현행제도에서 시행하지 않는 제도"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s03-t02",
+     "chapterKey": "re-ch07",
+     "label": "개발이익환수제도"
+    }
+   ]
   },
   {
    "number": "84",
@@ -2766,7 +3803,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s05",
+     "chapterKey": "re-ch07",
+     "label": "제5절 부동산 조세정책"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s05-t04",
+     "chapterKey": "re-ch07",
+     "label": "양도세와 보유세에 중과하는 경우"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s05-t02",
+     "chapterKey": "re-ch07",
+     "label": "제5절 부동산 조세정책"
+    }
+   ]
   },
   {
    "number": "85",
@@ -2797,7 +3854,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s03-t05",
+     "chapterKey": "re-ch07",
+     "label": "개발제한구역의 지정 및 관리에 관한"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s06-t05",
+     "chapterKey": "re-ch14",
+     "label": "자료란 감정평가방식의 적용에 필요한 현실의"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s03-t04",
+     "chapterKey": "re-ch05",
+     "label": "공급의 탄력성"
+    }
+   ]
   },
   {
    "number": "86",
@@ -2872,7 +3949,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s05-t02",
+     "chapterKey": "re-ch07",
+     "label": "제5절 부동산 조세정책"
+    }
+   ]
   },
   {
    "number": "88",
@@ -2908,7 +3993,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s05",
+     "chapterKey": "re-ch07",
+     "label": "제5절 부동산 조세정책"
+    }
+   ]
   },
   {
    "number": "89",
@@ -2944,7 +4037,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s03",
+     "chapterKey": "re-ch07",
+     "label": "토지정책의 수단9"
+    }
+   ]
   },
   {
    "number": "90",
@@ -2975,7 +4076,21 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s02",
+     "chapterKey": "re-ch07",
+     "label": "제2절 정부의 시장개입"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s02-t02",
+     "chapterKey": "re-ch07",
+     "label": "시장실패 원인과 정부정책*34회 기출*"
+    }
+   ]
   },
   {
    "number": "91",
@@ -3012,7 +4127,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s04-t07",
+     "chapterKey": "re-ch07",
+     "label": "주택의 선분양제도와 후분양제도"
+    }
+   ]
   },
   {
    "number": "92",
@@ -3043,7 +4166,21 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch10-s02-t11",
+     "chapterKey": "re-ch10",
+     "label": "개발과 보존(상품자원과 현장자원)"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s03-t03",
+     "chapterKey": "re-ch07",
+     "label": "개발이익환수에 관한 법률의 주요내용"
+    }
+   ]
   },
   {
    "number": "93",
@@ -3074,7 +4211,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch10-s02-t07",
+     "chapterKey": "re-ch10",
+     "label": "우리나라 부동산개발의 유형"
+    }
+   ]
   },
   {
    "number": "94",
@@ -3105,7 +4250,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch10-s02-t12",
+     "chapterKey": "re-ch10",
+     "label": "현장자원과 상품자원으로서의 토지"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s06-t02",
+     "chapterKey": "re-ch14",
+     "label": "제2단계: 처리계획의 수립"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s03-t08",
+     "chapterKey": "re-ch07",
+     "label": "토지은행제도(토지비축제도)"
+    }
+   ]
   },
   {
    "number": "95",
@@ -3139,13 +4304,21 @@
    "originMissingExplanation": true,
    "theoryRefs": [
     {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s04-t05",
+     "chapterKey": "re-ch07",
+     "label": "임대주택법과 공공임대주택"
+    },
+    {
      "bookId": "theory-realestate-basic",
      "blockId": "re-ch08-s03-t07",
-     "label": "6. 민간임대주택 및 공공주택에 관한 특별법령상 용어"
+     "chapterKey": "re-ch08",
+     "label": "제3장 부동산 정책론"
     },
     {
      "bookId": "theory-realestate-eduwill-core",
      "blockId": "re-ch06-s02",
+     "chapterKey": "re-ch06",
      "label": "주택정책"
     }
    ],
@@ -3180,7 +4353,21 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s03-t05",
+     "chapterKey": "re-ch07",
+     "label": "개발제한구역의 지정 및 관리에 관한"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s01-t02",
+     "chapterKey": "re-ch14",
+     "label": "제1절 감정평가 3방식의 접근의 원리"
+    }
+   ]
   },
   {
    "number": "97",
@@ -3216,7 +4403,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s05-t02",
+     "chapterKey": "re-ch07",
+     "label": "제5절 부동산 조세정책"
+    }
+   ]
   },
   {
    "number": "98",
@@ -3247,7 +4442,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch15-s02-t02",
+     "chapterKey": "re-ch15",
+     "label": "공동주택가격의 공시*32회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s05-t03",
+     "chapterKey": "re-ch07",
+     "label": "주택에 대한 조세부과의 영향"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch15-s02",
+     "chapterKey": "re-ch15",
+     "label": "단독주택가격의 공시"
+    }
+   ]
   },
   {
    "number": "99",
@@ -3278,7 +4493,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s05",
+     "chapterKey": "re-ch07",
+     "label": "제5절 부동산 조세정책"
+    }
+   ]
   },
   {
    "number": "100",
@@ -3374,9 +4597,22 @@
    "originMissingExplanation": true,
    "theoryRefs": [
     {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s04-t05",
+     "chapterKey": "re-ch07",
+     "label": "임대주택법과 공공임대주택"
+    },
+    {
      "bookId": "theory-realestate-basic",
      "blockId": "re-ch08-s03-t07",
-     "label": "6. 민간임대주택 및 공공주택에 관한 특별법령상 용어"
+     "chapterKey": "re-ch08",
+     "label": "제3장 부동산 정책론"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s04-t07",
+     "chapterKey": "re-ch07",
+     "label": "주택의 선분양제도와 후분양제도"
     }
    ],
    "theoryBookId": "theory-realestate-basic"
@@ -3415,7 +4651,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s03-t05",
+     "chapterKey": "re-ch07",
+     "label": "개발제한구역의 지정 및 관리에 관한"
+    }
+   ]
   },
   {
    "number": "104",
@@ -3446,7 +4690,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s05",
+     "chapterKey": "re-ch07",
+     "label": "제5절 부동산 조세정책"
+    }
+   ]
   },
   {
    "number": "105",
@@ -3477,7 +4729,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s05",
+     "chapterKey": "re-ch07",
+     "label": "제5절 부동산 조세정책"
+    }
+   ]
   },
   {
    "number": "106",
@@ -3513,7 +4773,21 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s04-t05",
+     "chapterKey": "re-ch07",
+     "label": "임대주택법과 공공임대주택"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s04-t07",
+     "chapterKey": "re-ch07",
+     "label": "주택의 선분양제도와 후분양제도"
+    }
+   ]
   },
   {
    "number": "107",
@@ -3544,7 +4818,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s03-t04",
+     "chapterKey": "re-ch08",
+     "label": "자본·자산·가격모형(CAPM:"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s03-t03",
+     "chapterKey": "re-ch08",
+     "label": "상관계수와 위험제거"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s03",
+     "chapterKey": "re-ch08",
+     "label": "대상부동산의 수익과 위험의 측정"
+    }
+   ]
   },
   {
    "number": "108",
@@ -3579,7 +4873,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s05-t05",
+     "chapterKey": "re-ch08",
+     "label": "순현가법과 내부수익률법 비교"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s04",
+     "chapterKey": "re-ch08",
+     "label": "제4절 부동산 투자분석"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s04-t06",
+     "chapterKey": "re-ch14",
+     "label": "제4절 수익환원법(소득접근법)"
+    }
+   ]
   },
   {
    "number": "109",
@@ -3610,7 +4924,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s02-t04",
+     "chapterKey": "re-ch08",
+     "label": "부동산투자의 수익률"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s05-t04",
+     "chapterKey": "re-ch08",
+     "label": "순현가법과 내부수익률 계산"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s02-t03",
+     "chapterKey": "re-ch08",
+     "label": "민감도분석(감응도분석)"
+    }
+   ]
   },
   {
    "number": "110",
@@ -3672,7 +5006,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s05-t02",
+     "chapterKey": "re-ch08",
+     "label": "투자안을 채택하는 경우"
+    }
+   ]
   },
   {
    "number": "112",
@@ -3708,7 +5050,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s02",
+     "chapterKey": "re-ch08",
+     "label": "부동산투자의 위험*34회 기출*"
+    }
+   ]
   },
   {
    "number": "113",
@@ -3739,7 +5089,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s02-t04",
+     "chapterKey": "re-ch08",
+     "label": "부동산투자의 수익률"
+    }
+   ]
   },
   {
    "number": "114",
@@ -3770,7 +5128,21 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s02-t04",
+     "chapterKey": "re-ch08",
+     "label": "부동산투자의 수익률"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s03",
+     "chapterKey": "re-ch08",
+     "label": "대상부동산의 수익과 위험의 측정"
+    }
+   ]
   },
   {
    "number": "115",
@@ -3832,7 +5204,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s05-t05",
+     "chapterKey": "re-ch08",
+     "label": "순현가법과 내부수익률법 비교"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s05-t04",
+     "chapterKey": "re-ch08",
+     "label": "순현가법과 내부수익률 계산"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch13-s02-t02",
+     "chapterKey": "re-ch13",
+     "label": "제2절 가격형성요인과 가치발생요인"
+    }
+   ]
   },
   {
    "number": "117",
@@ -3863,7 +5255,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s02-t02",
+     "chapterKey": "re-ch05",
+     "label": "시장균형의 변동*29, 30회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch09-s04-t02",
+     "chapterKey": "re-ch09",
+     "label": "제4절 저당유동화제도와 부동산 증권"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch09-s04-t03",
+     "chapterKey": "re-ch09",
+     "label": "그외 증권들"
+    }
+   ]
   },
   {
    "number": "118",
@@ -3925,7 +5337,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch10-s02-t12",
+     "chapterKey": "re-ch10",
+     "label": "현장자원과 상품자원으로서의 토지"
+    }
+   ]
   },
   {
    "number": "120",
@@ -3956,7 +5376,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s05-t04",
+     "chapterKey": "re-ch08",
+     "label": "순현가법과 내부수익률 계산"
+    }
+   ]
   },
   {
    "number": "121",
@@ -3995,7 +5423,21 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s02-t05",
+     "chapterKey": "re-ch08",
+     "label": "제2절 부동산투자의 위험과 수익률"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s03-t04",
+     "chapterKey": "re-ch08",
+     "label": "자본·자산·가격모형(CAPM:"
+    }
+   ]
   },
   {
    "number": "122",
@@ -4026,7 +5468,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s05-t05",
+     "chapterKey": "re-ch08",
+     "label": "순현가법과 내부수익률법 비교"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s04",
+     "chapterKey": "re-ch08",
+     "label": "제4절 부동산 투자분석"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s05-t02",
+     "chapterKey": "re-ch08",
+     "label": "투자안을 채택하는 경우"
+    }
+   ]
   },
   {
    "number": "123",
@@ -4057,7 +5519,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s03-t04",
+     "chapterKey": "re-ch08",
+     "label": "자본·자산·가격모형(CAPM:"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s02-t02",
+     "chapterKey": "re-ch08",
+     "label": "투자위험의 관리방법"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s03",
+     "chapterKey": "re-ch06",
+     "label": "효율적 시장과 유형"
+    }
+   ]
   },
   {
    "number": "124",
@@ -4093,7 +5575,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s04-t07",
+     "chapterKey": "re-ch07",
+     "label": "주택의 선분양제도와 후분양제도"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch11-s01-t08",
+     "chapterKey": "re-ch11",
+     "label": "부동산 등기 사항*34회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s04-t02",
+     "chapterKey": "re-ch08",
+     "label": "연금의 현재가치 응용 3희 기술"
+    }
+   ]
   },
   {
    "number": "125",
@@ -4128,7 +5630,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s01-t03",
+     "chapterKey": "re-ch08",
+     "label": "부동산투자의 재무적 의사결정"
+    }
+   ]
   },
   {
    "number": "126",
@@ -4159,7 +5669,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s02-t04",
+     "chapterKey": "re-ch08",
+     "label": "부동산투자의 수익률"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s02-t03",
+     "chapterKey": "re-ch08",
+     "label": "민감도분석(감응도분석)"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s02",
+     "chapterKey": "re-ch08",
+     "label": "부동산투자의 위험*34회 기출*"
+    }
+   ]
   },
   {
    "number": "127",
@@ -4190,7 +5720,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s02-t04",
+     "chapterKey": "re-ch08",
+     "label": "부동산투자의 수익률"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s03",
+     "chapterKey": "re-ch08",
+     "label": "대상부동산의 수익과 위험의 측정"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s03-t03",
+     "chapterKey": "re-ch08",
+     "label": "상관계수와 위험제거"
+    }
+   ]
   },
   {
    "number": "128",
@@ -4221,7 +5771,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s02-t04",
+     "chapterKey": "re-ch08",
+     "label": "부동산투자의 수익률"
+    }
+   ]
   },
   {
    "number": "129",
@@ -4252,7 +5810,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s04-t03",
+     "chapterKey": "re-ch08",
+     "label": "화폐의 시간가치계수의역수관계"
+    }
+   ]
   },
   {
    "number": "130",
@@ -4283,7 +5849,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s04-t04",
+     "chapterKey": "re-ch14",
+     "label": "안정화된 영업경비 추계"
+    }
+   ]
   },
   {
    "number": "131",
@@ -4314,7 +5888,21 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s03-t04",
+     "chapterKey": "re-ch08",
+     "label": "자본·자산·가격모형(CAPM:"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s03-t03",
+     "chapterKey": "re-ch08",
+     "label": "상관계수와 위험제거"
+    }
+   ]
   },
   {
    "number": "132",
@@ -4345,7 +5933,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s04-t06",
+     "chapterKey": "re-ch14",
+     "label": "제4절 수익환원법(소득접근법)"
+    }
+   ]
   },
   {
    "number": "133",
@@ -4376,7 +5972,21 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s05",
+     "chapterKey": "re-ch07",
+     "label": "제5절 부동산 조세정책"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch15-s02",
+     "chapterKey": "re-ch15",
+     "label": "단독주택가격의 공시"
+    }
+   ]
   },
   {
    "number": "134",
@@ -4407,7 +6017,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s05-t02",
+     "chapterKey": "re-ch08",
+     "label": "투자안을 채택하는 경우"
+    }
+   ]
   },
   {
    "number": "135",
@@ -4438,7 +6056,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s04-t02",
+     "chapterKey": "re-ch08",
+     "label": "연금의 현재가치 응용 3희 기술"
+    }
+   ]
   },
   {
    "number": "136",
@@ -4469,7 +6095,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s05-t02",
+     "chapterKey": "re-ch08",
+     "label": "투자안을 채택하는 경우"
+    }
+   ]
   },
   {
    "number": "137",
@@ -4500,7 +6134,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s04-t02",
+     "chapterKey": "re-ch08",
+     "label": "연금의 현재가치 응용 3희 기술"
+    }
+   ]
   },
   {
    "number": "138",
@@ -4531,7 +6173,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s03",
+     "chapterKey": "re-ch08",
+     "label": "대상부동산의 수익과 위험의 측정"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s02-t05",
+     "chapterKey": "re-ch08",
+     "label": "제2절 부동산투자의 위험과 수익률"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s03-t02",
+     "chapterKey": "re-ch08",
+     "label": "최적의 투자대안 선택"
+    }
+   ]
   },
   {
    "number": "139",
@@ -4562,7 +6224,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s04",
+     "chapterKey": "re-ch08",
+     "label": "제4절 부동산 투자분석"
+    }
+   ]
   },
   {
    "number": "140",
@@ -4593,7 +6263,21 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s04-t07",
+     "chapterKey": "re-ch07",
+     "label": "주택의 선분양제도와 후분양제도"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch09-s01-t04",
+     "chapterKey": "re-ch09",
+     "label": "주택도시기금법의 주요내용"
+    }
+   ]
   },
   {
    "number": "141",
@@ -4624,7 +6308,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch09-s03-t03",
+     "chapterKey": "re-ch09",
+     "label": "제3절 부동산금융의 동원방법"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s03-t04",
+     "chapterKey": "re-ch08",
+     "label": "자본·자산·가격모형(CAPM:"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch10-s02-t09",
+     "chapterKey": "re-ch10",
+     "label": "등가교환방식"
+    }
+   ]
   },
   {
    "number": "142",
@@ -4658,7 +6362,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch10-s00",
+     "chapterKey": "re-ch10",
+     "label": "제10장 부동산 이용과 개발 및 관리"
+    }
+   ]
   },
   {
    "number": "143",
@@ -4689,7 +6401,21 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch09-s02-t03",
+     "chapterKey": "re-ch09",
+     "label": "융자비율과 총부채상환비율"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s04-t03",
+     "chapterKey": "re-ch14",
+     "label": "순수익 등의 산정"
+    }
+   ]
   },
   {
    "number": "144",
@@ -4720,7 +6446,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s03-t04",
+     "chapterKey": "re-ch08",
+     "label": "자본·자산·가격모형(CAPM:"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch09-s04-t02",
+     "chapterKey": "re-ch09",
+     "label": "제4절 저당유동화제도와 부동산 증권"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch09-s04-t03",
+     "chapterKey": "re-ch09",
+     "label": "그외 증권들"
+    }
+   ]
   },
   {
    "number": "145",
@@ -4751,7 +6497,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch13-s01-t03",
+     "chapterKey": "re-ch13",
+     "label": "시장가치"
+    }
+   ]
   },
   {
    "number": "146",
@@ -4782,7 +6536,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch09-s04-t03",
+     "chapterKey": "re-ch09",
+     "label": "그외 증권들"
+    }
+   ]
   },
   {
    "number": "147",
@@ -4816,9 +6578,22 @@
    "originMissingExplanation": true,
    "theoryRefs": [
     {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch09-s03-t04",
+     "chapterKey": "re-ch09",
+     "label": "제3절 부동산금융의 동원방법"
+    },
+    {
      "bookId": "theory-realestate-eduwill-core",
      "blockId": "re-ch08-s04",
+     "chapterKey": "re-ch08",
      "label": "부동산투자회사"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s03-t09",
+     "chapterKey": "re-ch07",
+     "label": "공공토지의 비축에 관한 법률의 주요 내용"
     }
    ],
    "theoryBookId": "theory-realestate-eduwill-core"
@@ -4852,7 +6627,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch09-s02-t03",
+     "chapterKey": "re-ch09",
+     "label": "융자비율과 총부채상환비율"
+    }
+   ]
   },
   {
    "number": "149",
@@ -4923,8 +6706,15 @@
    "originMissingExplanation": true,
    "theoryRefs": [
     {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s01-t03",
+     "chapterKey": "re-ch08",
+     "label": "부동산투자의 재무적 의사결정"
+    },
+    {
      "bookId": "theory-realestate-eduwill-core",
      "blockId": "re-ch08-s04",
+     "chapterKey": "re-ch08",
      "label": "부동산투자회사"
     }
    ],
@@ -4959,7 +6749,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s04-t07",
+     "chapterKey": "re-ch07",
+     "label": "주택의 선분양제도와 후분양제도"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch09-s04-t03",
+     "chapterKey": "re-ch09",
+     "label": "그외 증권들"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s03-t10",
+     "chapterKey": "re-ch07",
+     "label": "한국의 현행제도에서 시행하지 않는 제도"
+    }
+   ]
   },
   {
    "number": "152",
@@ -4990,7 +6800,21 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch09-s02-t03",
+     "chapterKey": "re-ch09",
+     "label": "융자비율과 총부채상환비율"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s02-t02",
+     "chapterKey": "re-ch05",
+     "label": "시장균형의 변동*29, 30회 기출*"
+    }
+   ]
   },
   {
    "number": "153",
@@ -5021,7 +6845,21 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch09-s03-t03",
+     "chapterKey": "re-ch09",
+     "label": "제3절 부동산금융의 동원방법"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch09-s02",
+     "chapterKey": "re-ch09",
+     "label": "금융의 기초와 저당위험 *28회 기출*"
+    }
+   ]
   },
   {
    "number": "154",
@@ -5052,7 +6890,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s04-t07",
+     "chapterKey": "re-ch07",
+     "label": "주택의 선분양제도와 후분양제도"
+    }
+   ]
   },
   {
    "number": "155",
@@ -5083,7 +6929,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch09-s02-t06",
+     "chapterKey": "re-ch09",
+     "label": "원리금균등상환방식"
+    }
+   ]
   },
   {
    "number": "156",
@@ -5117,9 +6971,22 @@
    "originMissingExplanation": true,
    "theoryRefs": [
     {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch09-s03-t04",
+     "chapterKey": "re-ch09",
+     "label": "제3절 부동산금융의 동원방법"
+    },
+    {
      "bookId": "theory-realestate-eduwill-core",
      "blockId": "re-ch08-s04",
+     "chapterKey": "re-ch08",
      "label": "부동산투자회사"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s03-t04",
+     "chapterKey": "re-ch08",
+     "label": "자본·자산·가격모형(CAPM:"
     }
    ],
    "theoryBookId": "theory-realestate-eduwill-core"
@@ -5153,7 +7020,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch09-s02-t07",
+     "chapterKey": "re-ch09",
+     "label": "제2절 부동산금융의 기본용어*33회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch09-s02-t05",
+     "chapterKey": "re-ch09",
+     "label": "원금균등상환의 상환조견표"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch13-s03-t03",
+     "chapterKey": "re-ch13",
+     "label": "시간에 관한 원칙"
+    }
+   ]
   },
   {
    "number": "158",
@@ -5215,7 +7102,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch09-s02-t06",
+     "chapterKey": "re-ch09",
+     "label": "원리금균등상환방식"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch09-s02-t03",
+     "chapterKey": "re-ch09",
+     "label": "융자비율과 총부채상환비율"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch09-s02-t07",
+     "chapterKey": "re-ch09",
+     "label": "제2절 부동산금융의 기본용어*33회 기출*"
+    }
+   ]
   },
   {
    "number": "160",
@@ -5246,7 +7153,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s05-t04",
+     "chapterKey": "re-ch08",
+     "label": "순현가법과 내부수익률 계산"
+    }
+   ]
   },
   {
    "number": "161",
@@ -5314,7 +7229,21 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s04-t07",
+     "chapterKey": "re-ch07",
+     "label": "주택의 선분양제도와 후분양제도"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s05-t10",
+     "chapterKey": "re-ch14",
+     "label": "임대료의 감정평가"
+    }
+   ]
   },
   {
    "number": "163",
@@ -5349,7 +7278,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch09-s01-t02",
+     "chapterKey": "re-ch09",
+     "label": "제1절 부동산금융의 개념*34회 기출*"
+    }
+   ]
   },
   {
    "number": "164",
@@ -5387,7 +7324,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s03-t05",
+     "chapterKey": "re-ch07",
+     "label": "개발제한구역의 지정 및 관리에 관한"
+    }
+   ]
   },
   {
    "number": "165",
@@ -5418,7 +7363,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch10-s02-t10",
+     "chapterKey": "re-ch10",
+     "label": "차지권()설정방식"
+    }
+   ]
   },
   {
    "number": "166",
@@ -5452,9 +7405,22 @@
    "originMissingExplanation": true,
    "theoryRefs": [
     {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch10-s02-t03",
+     "chapterKey": "re-ch10",
+     "label": "부동산개발의 과정과 위험 및 타당성분석"
+    },
+    {
      "bookId": "theory-realestate-simhwa-26",
      "blockId": "re-sim26-s009",
+     "chapterKey": "re-sim26-ch02",
      "label": "부동산개발의 개념"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch10-s02-t07",
+     "chapterKey": "re-ch10",
+     "label": "우리나라 부동산개발의 유형"
     }
    ],
    "theoryBookId": "theory-realestate-simhwa-26"
@@ -5498,8 +7464,15 @@
    "originMissingExplanation": true,
    "theoryRefs": [
     {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch11-s03",
+     "chapterKey": "re-ch11",
+     "label": "제3절 부동산 마케팅과 광고"
+    },
+    {
      "bookId": "theory-realestate-simhwa-26",
      "blockId": "re-sim26-s043",
+     "chapterKey": "re-sim26-ch05",
      "label": "부동산 마케팅"
     }
    ],
@@ -5534,7 +7507,21 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s04-t07",
+     "chapterKey": "re-ch07",
+     "label": "주택의 선분양제도와 후분양제도"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s03-t07",
+     "chapterKey": "re-ch07",
+     "label": "국토의계획 및 이용에 관한 법률제27조도시"
+    }
+   ]
   },
   {
    "number": "169",
@@ -5570,7 +7557,21 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch10-s03",
+     "chapterKey": "re-ch10",
+     "label": "부동산관리의 개념과 분류"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s03-t05",
+     "chapterKey": "re-ch07",
+     "label": "개발제한구역의 지정 및 관리에 관한"
+    }
+   ]
   },
   {
    "number": "170",
@@ -5601,7 +7602,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch10-s02-t03",
+     "chapterKey": "re-ch10",
+     "label": "부동산개발의 과정과 위험 및 타당성분석"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s01-t08",
+     "chapterKey": "re-ch05",
+     "label": "부동산 수요와 공급의 특징"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s06-t06",
+     "chapterKey": "re-ch14",
+     "label": "제5단계: 자료검토및 가치형성요인의 분석"
+    }
+   ]
   },
   {
    "number": "171",
@@ -5635,7 +7656,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch10-s03",
+     "chapterKey": "re-ch10",
+     "label": "부동산관리의 개념과 분류"
+    }
+   ]
   },
   {
    "number": "172",
@@ -5666,7 +7695,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s03-t03",
+     "chapterKey": "re-ch07",
+     "label": "개발이익환수에 관한 법률의 주요내용"
+    }
+   ]
   },
   {
    "number": "173",
@@ -5697,7 +7734,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch03-s01-t02",
+     "chapterKey": "re-ch03",
+     "label": "부증성(비생산성,면적의 유한성, 수량의"
+    }
+   ]
   },
   {
    "number": "174",
@@ -5728,7 +7773,21 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s03-t02",
+     "chapterKey": "re-ch14",
+     "label": "거래사례의 수집 및 선택"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s05",
+     "chapterKey": "re-ch14",
+     "label": "토지의 감정평가"
+    }
+   ]
   },
   {
    "number": "175",
@@ -5759,7 +7818,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s04-t11",
+     "chapterKey": "re-ch14",
+     "label": "환원이율의 크기와 수익가액의 크기순"
+    }
+   ]
   },
   {
    "number": "176",
@@ -5790,7 +7857,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch15-s02-t02",
+     "chapterKey": "re-ch15",
+     "label": "공동주택가격의 공시*32회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch07-s04-t07",
+     "chapterKey": "re-ch07",
+     "label": "주택의 선분양제도와 후분양제도"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s04-t06",
+     "chapterKey": "re-ch14",
+     "label": "제4절 수익환원법(소득접근법)"
+    }
+   ]
   },
   {
    "number": "177",
@@ -5824,14 +7911,22 @@
    "originMissingExplanation": true,
    "theoryRefs": [
     {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch12-s02-t03",
+     "chapterKey": "re-ch12",
+     "label": "감정평가에 관한 규칙"
+    },
+    {
      "bookId": "theory-realestate-basic",
      "blockId": "re-ch12-s00-t04",
-     "label": "4. 시장가치"
+     "chapterKey": "re-ch12",
+     "label": "시장가치"
     },
     {
      "bookId": "theory-realestate-basic",
      "blockId": "re-ch14-s00-t02",
-     "label": "2. 감정평가에 관한 규칙상 원칙"
+     "chapterKey": "re-ch14",
+     "label": "감정평가에 관한 규칙상 원칙"
     }
    ],
    "theoryBookId": "theory-realestate-basic"
@@ -5865,7 +7960,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch15-s02-t02",
+     "chapterKey": "re-ch15",
+     "label": "공동주택가격의 공시*32회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch15-s01-t03",
+     "chapterKey": "re-ch15",
+     "label": "토지가격비준표"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s04-t06",
+     "chapterKey": "re-ch14",
+     "label": "제4절 수익환원법(소득접근법)"
+    }
+   ]
   },
   {
    "number": "179",
@@ -5896,7 +8011,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s03-t02",
+     "chapterKey": "re-ch14",
+     "label": "거래사례의 수집 및 선택"
+    }
+   ]
   },
   {
    "number": "180",
@@ -5930,9 +8053,22 @@
    "originMissingExplanation": true,
    "theoryRefs": [
     {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s03-t13",
+     "chapterKey": "re-ch14",
+     "label": "감정평가에 관한 규칙"
+    },
+    {
      "bookId": "theory-realestate-eduwill-core",
      "blockId": "re-ch11-s00-t05",
+     "chapterKey": "re-ch11",
      "label": "감정평가 방식 · 5. 임대료 평가"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s01-t02",
+     "chapterKey": "re-ch14",
+     "label": "제1절 감정평가 3방식의 접근의 원리"
     }
    ],
    "theoryBookId": "theory-realestate-eduwill-core"
@@ -5970,7 +8106,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s03-t06",
+     "chapterKey": "re-ch14",
+     "label": "부동산이 대상부동산과인근지역내의 것일"
+    }
+   ]
   },
   {
    "number": "182",
@@ -6037,7 +8181,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s05-t14",
+     "chapterKey": "re-ch14",
+     "label": "소음 등으로 인한 대상물건의 가치하락분에"
+    }
+   ]
   },
   {
    "number": "184",
@@ -6071,14 +8223,22 @@
    "originMissingExplanation": true,
    "theoryRefs": [
     {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch12-s02-t03",
+     "chapterKey": "re-ch12",
+     "label": "감정평가에 관한 규칙"
+    },
+    {
      "bookId": "theory-realestate-basic",
      "blockId": "re-ch14-s00-t02",
-     "label": "2. 감정평가에 관한 규칙상 원칙"
+     "chapterKey": "re-ch14",
+     "label": "감정평가에 관한 규칙상 원칙"
     },
     {
      "bookId": "theory-realestate-eduwill-core",
      "blockId": "re-ch10-s00-t03",
-     "label": "감정평가 기초이론 · 3. 감정평가 규칙상 현황기준 원칙"
+     "chapterKey": "re-ch10",
+     "label": "제10장 감정평가의 기초이론"
     }
    ],
    "theoryBookId": "theory-realestate-basic"
@@ -6112,7 +8272,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch15-s02-t02",
+     "chapterKey": "re-ch15",
+     "label": "공동주택가격의 공시*32회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s05",
+     "chapterKey": "re-ch14",
+     "label": "토지의 감정평가"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s06-t07",
+     "chapterKey": "re-ch14",
+     "label": "제6단계: 감정평가방법의 선정 및 적용"
+    }
+   ]
   },
   {
    "number": "186",
@@ -6146,9 +8326,22 @@
    "originMissingExplanation": true,
    "theoryRefs": [
     {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch12-s02-t03",
+     "chapterKey": "re-ch12",
+     "label": "감정평가에 관한 규칙"
+    },
+    {
      "bookId": "theory-realestate-basic",
      "blockId": "re-ch14-s00-t02",
-     "label": "2. 감정평가에 관한 규칙상 원칙"
+     "chapterKey": "re-ch14",
+     "label": "감정평가에 관한 규칙상 원칙"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s05-t14",
+     "chapterKey": "re-ch14",
+     "label": "소음 등으로 인한 대상물건의 가치하락분에"
     }
    ],
    "theoryBookId": "theory-realestate-basic"
@@ -6182,7 +8375,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s03",
+     "chapterKey": "re-ch08",
+     "label": "대상부동산의 수익과 위험의 측정"
+    }
+   ]
   },
   {
    "number": "188",
@@ -6213,7 +8414,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s03-t02",
+     "chapterKey": "re-ch14",
+     "label": "거래사례의 수집 및 선택"
+    }
+   ]
   },
   {
    "number": "189",
@@ -6244,7 +8453,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s02-t02",
+     "chapterKey": "re-ch14",
+     "label": "직접비용 및 간접비용그리고 수급인의 적정이윤"
+    }
+   ]
   },
   {
    "number": "190",
@@ -6282,7 +8499,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s01-t02",
+     "chapterKey": "re-ch14",
+     "label": "제1절 감정평가 3방식의 접근의 원리"
+    }
+   ]
   },
   {
    "number": "191",
@@ -6316,13 +8541,21 @@
    "originMissingExplanation": true,
    "theoryRefs": [
     {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch12-s02-t03",
+     "chapterKey": "re-ch12",
+     "label": "감정평가에 관한 규칙"
+    },
+    {
      "bookId": "theory-realestate-eduwill-core",
      "blockId": "re-ch11-s00-t05",
+     "chapterKey": "re-ch11",
      "label": "감정평가 방식 · 5. 임대료 평가"
     },
     {
      "bookId": "theory-realestate-eduwill-core",
      "blockId": "re-ch11-s00",
+     "chapterKey": "re-ch11",
      "label": "감정평가 방식 · 1. 감정평가 3방식"
     }
    ],
@@ -6357,7 +8590,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s03-t12",
+     "chapterKey": "re-ch14",
+     "label": "공시지가기준법*34회 기출*"
+    }
+   ]
   },
   {
    "number": "193",
@@ -6388,7 +8629,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch15-s02-t02",
+     "chapterKey": "re-ch15",
+     "label": "공동주택가격의 공시*32회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch15-s01",
+     "chapterKey": "re-ch15",
+     "label": "표준지공시지가"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch15-s02",
+     "chapterKey": "re-ch15",
+     "label": "단독주택가격의 공시"
+    }
+   ]
   },
   {
    "number": "194",
@@ -6458,7 +8719,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s01-t02",
+     "chapterKey": "re-ch14",
+     "label": "제1절 감정평가 3방식의 접근의 원리"
+    }
+   ]
   },
   {
    "number": "196",
@@ -6494,7 +8763,21 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s03-t12",
+     "chapterKey": "re-ch14",
+     "label": "공시지가기준법*34회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch15-s01",
+     "chapterKey": "re-ch15",
+     "label": "표준지공시지가"
+    }
+   ]
   },
   {
    "number": "197",
@@ -6527,7 +8810,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s01-t02",
+     "chapterKey": "re-ch14",
+     "label": "제1절 감정평가 3방식의 접근의 원리"
+    }
+   ]
   },
   {
    "number": "198",
@@ -6561,14 +8852,22 @@
    "originMissingExplanation": true,
    "theoryRefs": [
     {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s03-t13",
+     "chapterKey": "re-ch14",
+     "label": "감정평가에 관한 규칙"
+    },
+    {
      "bookId": "theory-realestate-basic",
      "blockId": "re-ch14-s00",
-     "label": "1. 용어의 정의"
+     "chapterKey": "re-ch14",
+     "label": "용어의 정의"
     },
     {
      "bookId": "theory-realestate-eduwill-core",
      "blockId": "re-ch10-s00-t05",
-     "label": "감정평가 기초이론 · 5. 지역분석, 개별분석"
+     "chapterKey": "re-ch10",
+     "label": "제10장 감정평가의 기초이론"
     }
    ],
    "theoryBookId": "theory-realestate-basic"
@@ -6602,7 +8901,27 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s02-t05",
+     "chapterKey": "re-ch14",
+     "label": "적산법"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s04-t14",
+     "chapterKey": "re-ch14",
+     "label": "순수익과 필요제경비"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch02-s00",
+     "chapterKey": "re-ch02",
+     "label": "제2장 부동산의 개념과 분류"
+    }
+   ]
   },
   {
    "number": "200",
@@ -6633,7 +8952,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s04-t03",
+     "chapterKey": "re-ch14",
+     "label": "순수익 등의 산정"
+    }
+   ]
   },
   {
    "number": "201",
@@ -6668,7 +8995,15 @@
    "source": "부동산학원론 기출 단원별 통합본 · Q-Net 확정정답",
    "answerOrigin": "inline",
    "originMissingAnswer": false,
-   "originMissingExplanation": true
+   "originMissingExplanation": true,
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s03-t02",
+     "chapterKey": "re-ch14",
+     "label": "거래사례의 수집 및 선택"
+    }
+   ]
   }
  ],
  "theoryBlocks": [],

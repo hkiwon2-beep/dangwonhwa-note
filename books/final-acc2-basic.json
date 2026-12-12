@@ -64,7 +64,27 @@
    "pageEnd": 4,
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch01-s04",
+     "chapterKey": "accf-ch01",
+     "label": "02 국제회계기준의 특징"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch01-s05",
+     "chapterKey": "accf-ch01",
+     "label": "03 국제회계기준의 도입 및 적용"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch02-s02-t14",
+     "chapterKey": "fin-ch02",
+     "label": "차입원가"
+    }
+   ]
   },
   {
    "number": "01",
@@ -89,7 +109,27 @@
    "pageEnd": 5,
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s05",
+     "chapterKey": "accf-ch02",
+     "label": "01 일반목적재무보고의 목적"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s06",
+     "chapterKey": "accf-ch02",
+     "label": "02 주요 정보이용자"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s08",
+     "chapterKey": "accf-ch02",
+     "label": "04 일반목적재무보고서가 제공하는 정보"
+    }
+   ]
   },
   {
    "number": "02",
@@ -116,7 +156,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "감정평가사",
-   "source": "감정평가사"
+   "source": "감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s09",
+     "chapterKey": "accf-ch02",
+     "label": "유용한 재무정보의 질적특성"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s02",
+     "chapterKey": "fin-ch13",
+     "label": "근본적 질적특성"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s03-t01",
+     "chapterKey": "fin-ch13",
+     "label": "보고기간"
+    }
+   ]
   },
   {
    "number": "03",
@@ -143,7 +203,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "감정평가사",
-   "source": "감정평가사"
+   "source": "감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s01",
+     "chapterKey": "fin-ch13",
+     "label": "재무보고를 위한 개념체계의 목적"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s09",
+     "chapterKey": "accf-ch02",
+     "label": "유용한 재무정보의 질적특성"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s02",
+     "chapterKey": "fin-ch13",
+     "label": "근본적 질적특성"
+    }
+   ]
   },
   {
    "number": "04",
@@ -168,7 +248,27 @@
    "pageEnd": 6,
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s01",
+     "chapterKey": "fin-ch13",
+     "label": "재무보고를 위한 개념체계의 목적"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch01-s03",
+     "chapterKey": "accf-ch01",
+     "label": "01 국제회계기준 적용의 유용성"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s01",
+     "chapterKey": "accf-ch02",
+     "label": "01 개념체계의 목적"
+    }
+   ]
   },
   {
    "number": "05",
@@ -199,15 +299,21 @@
    "theoryRefs": [
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch13-s01",
+     "blockId": "fin-ch13-s02",
      "chapterKey": "fin-ch13",
-     "label": "1. 재무보고를 위한 개념체계의 목적"
+     "label": "근본적 질적특성"
     },
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch13-s02",
+     "blockId": "fin-ch13-s02-t01",
      "chapterKey": "fin-ch13",
-     "label": "1. 근본적 질적특성"
+     "label": "보강적 질적특성"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s10",
+     "chapterKey": "accf-ch02",
+     "label": "01 근본적 질적특성"
     }
    ]
   },
@@ -236,7 +342,21 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "관세사",
-   "source": "관세사"
+   "source": "관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s09",
+     "chapterKey": "accf-ch02",
+     "label": "유용한 재무정보의 질적특성"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s02-t01",
+     "chapterKey": "fin-ch13",
+     "label": "보강적 질적특성"
+    }
+   ]
   },
   {
    "number": "07",
@@ -263,7 +383,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "감정평가사 수정",
-   "source": "감정평가사 수정"
+   "source": "감정평가사 수정",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s09",
+     "chapterKey": "accf-ch02",
+     "label": "유용한 재무정보의 질적특성"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s02-t01",
+     "chapterKey": "fin-ch13",
+     "label": "보강적 질적특성"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s03-t04",
+     "chapterKey": "fin-ch13",
+     "label": "보고기업"
+    }
+   ]
   },
   {
    "number": "08",
@@ -290,7 +430,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "감정평가사 수정",
-   "source": "감정평가사 수정"
+   "source": "감정평가사 수정",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s09",
+     "chapterKey": "accf-ch02",
+     "label": "유용한 재무정보의 질적특성"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s02-t01",
+     "chapterKey": "fin-ch13",
+     "label": "보강적 질적특성"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s03-t04",
+     "chapterKey": "fin-ch13",
+     "label": "보고기업"
+    }
+   ]
   },
   {
    "number": "09",
@@ -340,7 +500,27 @@
    "pageEnd": 9,
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s26",
+     "chapterKey": "accf-ch02",
+     "label": "02 재무제표 요소의 측정기준"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch07-s03-t02",
+     "chapterKey": "fin-ch07",
+     "label": "거래원가"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s06-t01",
+     "chapterKey": "fin-ch13",
+     "label": "공정가치"
+    }
+   ]
   },
   {
    "number": "11",
@@ -367,7 +547,21 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "관세사",
-   "source": "관세사"
+   "source": "관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s14",
+     "chapterKey": "accf-ch02",
+     "label": "재무제표의 요소"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s04-t03",
+     "chapterKey": "fin-ch13",
+     "label": "수익과 비용의 정의"
+    }
+   ]
   },
   {
    "number": "12",
@@ -394,7 +588,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "관세사",
-   "source": "관세사"
+   "source": "관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s26",
+     "chapterKey": "accf-ch02",
+     "label": "02 재무제표 요소의 측정기준"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s06-t02",
+     "chapterKey": "fin-ch13",
+     "label": "사용가치와 이행가치"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch07-s03-t02",
+     "chapterKey": "fin-ch07",
+     "label": "거래원가"
+    }
+   ]
   },
   {
    "number": "13",
@@ -425,15 +639,21 @@
    "theoryRefs": [
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch13-s01",
+     "blockId": "fin-ch13-s07-t05",
      "chapterKey": "fin-ch13",
-     "label": "1. 재무보고를 위한 개념체계의 목적"
+     "label": "실물자본유지"
     },
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch13-s07-t05",
-     "chapterKey": "fin-ch13",
-     "label": "6. 실물자본유지"
+     "blockId": "fin-ch14-s03-t01",
+     "chapterKey": "fin-ch14",
+     "label": "손익계산서에 표시되는 정보"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s03",
+     "chapterKey": "accf-ch02",
+     "label": "03 개념체계의 개정"
     }
    ]
   },
@@ -460,7 +680,27 @@
    "pageEnd": 11,
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s33",
+     "chapterKey": "accf-ch02",
+     "label": "01 공정가치의 정의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s06-t01",
+     "chapterKey": "fin-ch13",
+     "label": "공정가치"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s34",
+     "chapterKey": "accf-ch02",
+     "label": "02 공정가치의 측정"
+    }
+   ]
   },
   {
    "number": "15",
@@ -487,7 +727,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "감정평가사",
-   "source": "감정평가사"
+   "source": "감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s34",
+     "chapterKey": "accf-ch02",
+     "label": "02 공정가치의 측정"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s06-t01",
+     "chapterKey": "fin-ch13",
+     "label": "공정가치"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s33",
+     "chapterKey": "accf-ch02",
+     "label": "01 공정가치의 정의"
+    }
+   ]
   },
   {
    "number": "01",
@@ -514,7 +774,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "감정평가사",
-   "source": "감정평가사"
+   "source": "감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch03-s02",
+     "chapterKey": "accf-ch03",
+     "label": "02 재무제표"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s03-t01",
+     "chapterKey": "fin-ch13",
+     "label": "보고기간"
+    },
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch01-h05",
+     "chapterKey": "acc-hg-ch01",
+     "label": "재무제표"
+    }
+   ]
   },
   {
    "number": "02",
@@ -541,7 +821,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "관세사",
-   "source": "관세사"
+   "source": "관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch17-s06",
+     "chapterKey": "accf-ch17",
+     "label": "재무제표의 표시"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch14-s02-t02",
+     "chapterKey": "fin-ch14",
+     "label": "유동자산"
+    },
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch01-h05",
+     "chapterKey": "acc-hg-ch01",
+     "label": "재무제표"
+    }
+   ]
   },
   {
    "number": "03",
@@ -568,7 +868,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "관세사",
-   "source": "관세사"
+   "source": "관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch17-s06",
+     "chapterKey": "accf-ch17",
+     "label": "재무제표의 표시"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s03-t01",
+     "chapterKey": "fin-ch13",
+     "label": "보고기간"
+    },
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch01-h05",
+     "chapterKey": "acc-hg-ch01",
+     "label": "재무제표"
+    }
+   ]
   },
   {
    "number": "04",
@@ -595,7 +915,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "세무사",
-   "source": "세무사"
+   "source": "세무사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch14-s03",
+     "chapterKey": "fin-ch14",
+     "label": "포괄손익계산서"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch15-s03",
+     "chapterKey": "fin-ch15",
+     "label": "관계기업"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch19-s09",
+     "chapterKey": "accf-ch19",
+     "label": "08 법인세비용"
+    }
+   ]
   },
   {
    "number": "05",
@@ -622,7 +962,21 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "감정평가사",
-   "source": "감정평가사"
+   "source": "감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch14-s03",
+     "chapterKey": "fin-ch14",
+     "label": "포괄손익계산서"
+    },
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch03-h05",
+     "chapterKey": "acc-hg-ch03",
+     "label": "포괄손익"
+    }
+   ]
   },
   {
    "number": "06",
@@ -649,7 +1003,15 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "관세사",
-   "source": "관세사"
+   "source": "관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch14-s03",
+     "chapterKey": "fin-ch14",
+     "label": "포괄손익계산서"
+    }
+   ]
   },
   {
    "number": "07",
@@ -676,7 +1038,21 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "관세사",
-   "source": "관세사"
+   "source": "관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch14-s03",
+     "chapterKey": "fin-ch14",
+     "label": "포괄손익계산서"
+    },
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch03-h05",
+     "chapterKey": "acc-hg-ch03",
+     "label": "포괄손익"
+    }
+   ]
   },
   {
    "number": "08",
@@ -703,7 +1079,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "관세사",
-   "source": "관세사"
+   "source": "관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch03-s10",
+     "chapterKey": "accf-ch03",
+     "label": "02 포괄손익계산서 작성"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch14-s03",
+     "chapterKey": "fin-ch14",
+     "label": "포괄손익계산서"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch01-s03",
+     "chapterKey": "accf-ch01",
+     "label": "01 국제회계기준 적용의 유용성"
+    }
+   ]
   },
   {
    "number": "09",
@@ -730,7 +1126,21 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "관세사 수정",
-   "source": "관세사 수정"
+   "source": "관세사 수정",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch14-s11",
+     "chapterKey": "accf-ch14",
+     "label": "02 기타포괄손익-공정가치 측정 금융자산"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch07-s03-t04",
+     "chapterKey": "fin-ch07",
+     "label": "금융자산의 처분"
+    }
+   ]
   },
   {
    "number": "10",
@@ -784,7 +1194,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "감정평가사",
-   "source": "감정평가사"
+   "source": "감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch03-s03",
+     "chapterKey": "accf-ch03",
+     "label": "03 일반사항"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch14-s01-t01",
+     "chapterKey": "fin-ch14",
+     "label": "전체 재무제표"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch17-s06",
+     "chapterKey": "accf-ch17",
+     "label": "재무제표의 표시"
+    }
+   ]
   },
   {
    "number": "12",
@@ -811,7 +1241,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "감정평가사",
-   "source": "감정평가사"
+   "source": "감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch17-s06",
+     "chapterKey": "accf-ch17",
+     "label": "재무제표의 표시"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch14-s02-t02",
+     "chapterKey": "fin-ch14",
+     "label": "유동자산"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch14-s03",
+     "chapterKey": "fin-ch14",
+     "label": "포괄손익계산서"
+    }
+   ]
   },
   {
    "number": "01",
@@ -836,7 +1286,27 @@
    "pageEnd": 19,
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch11-s02",
+     "chapterKey": "fin-ch11",
+     "label": "계약수익과 계약원가"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch11-s01-t01",
+     "chapterKey": "fin-ch11",
+     "label": "수익인식 5단계"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch07-s05",
+     "chapterKey": "accf-ch07",
+     "label": "02 계약이행원가"
+    }
+   ]
   },
   {
    "number": "02",
@@ -861,7 +1331,27 @@
    "pageEnd": 20,
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch11-s02",
+     "chapterKey": "fin-ch11",
+     "label": "계약수익과 계약원가"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s03",
+     "chapterKey": "fin-ch03",
+     "label": "측정방법"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch11-s02-t01",
+     "chapterKey": "fin-ch11",
+     "label": "수익인식"
+    }
+   ]
   },
   {
    "number": "03",
@@ -889,16 +1379,22 @@
    "answerOrigin": "inline",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch11-s02-t01",
-     "chapterKey": "fin-ch11",
-     "label": "2. 수익인식"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch06-s10",
+     "chapterKey": "accf-ch06",
+     "label": "01 재화의 판매"
     },
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch13-s05-t01",
-     "chapterKey": "fin-ch13",
-     "label": "2. 인식기준"
+     "blockId": "fin-ch11-s01-t04",
+     "chapterKey": "fin-ch11",
+     "label": "위탁판매"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch11-s01-t08",
+     "chapterKey": "fin-ch11",
+     "label": "재매입약정"
     }
    ]
   },
@@ -927,7 +1423,21 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "감정평가사 수정",
-   "source": "감정평가사 수정"
+   "source": "감정평가사 수정",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch11-s02-t01",
+     "chapterKey": "fin-ch11",
+     "label": "수익인식"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch11-s01-t11",
+     "chapterKey": "fin-ch11",
+     "label": "광고수수료"
+    }
+   ]
   },
   {
    "number": "05",
@@ -954,7 +1464,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "감정평가사 수정",
-   "source": "감정평가사 수정"
+   "source": "감정평가사 수정",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch11-s01-t10",
+     "chapterKey": "fin-ch11",
+     "label": "설치수수료(용역)"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch11-s02-t01",
+     "chapterKey": "fin-ch11",
+     "label": "수익인식"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch06-s03",
+     "chapterKey": "accf-ch06",
+     "label": "01 수익인식의 5단계"
+    }
+   ]
   },
   {
    "number": "06",
@@ -979,7 +1509,27 @@
    "pageEnd": 21,
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch11-s02-t01",
+     "chapterKey": "fin-ch11",
+     "label": "수익인식"
+    },
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch04-h03",
+     "chapterKey": "acc-hg-ch04",
+     "label": "원가"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch06-s03",
+     "chapterKey": "accf-ch06",
+     "label": "01 수익인식의 5단계"
+    }
+   ]
   },
   {
    "number": "07",
@@ -1031,7 +1581,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "감정평가사",
-   "source": "감정평가사"
+   "source": "감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch11-s01-t07",
+     "chapterKey": "fin-ch11",
+     "label": "상품권 발행"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch11-s02-t01",
+     "chapterKey": "fin-ch11",
+     "label": "수익인식"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch06-s03",
+     "chapterKey": "accf-ch06",
+     "label": "01 수익인식의 5단계"
+    }
+   ]
   },
   {
    "number": "09",
@@ -1056,7 +1626,21 @@
    "pageEnd": 23,
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch06-s13",
+     "chapterKey": "accf-ch06",
+     "label": "02 고객충성제도의 회계처리"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch20-s16",
+     "chapterKey": "accf-ch20",
+     "label": "01 매출"
+    }
+   ]
   },
   {
    "number": "01",
@@ -1081,7 +1665,27 @@
    "pageEnd": 24,
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch11-s02-t01",
+     "chapterKey": "fin-ch11",
+     "label": "수익인식"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch11-s02",
+     "chapterKey": "fin-ch11",
+     "label": "계약수익과 계약원가"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch07-s04",
+     "chapterKey": "accf-ch07",
+     "label": "01 계약체결 증분원가"
+    }
+   ]
   },
   {
    "number": "02",
@@ -1138,7 +1742,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "관세사",
-   "source": "관세사"
+   "source": "관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch06-s11",
+     "chapterKey": "accf-ch06",
+     "label": "02 용역의 제공"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch07-s10",
+     "chapterKey": "accf-ch07",
+     "label": "03 진행기준 적용의 회계처리"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch07-s09",
+     "chapterKey": "accf-ch07",
+     "label": "02 진행률의 산정"
+    }
+   ]
   },
   {
    "number": "04",
@@ -1172,7 +1796,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "감정평가사",
-   "source": "감정평가사"
+   "source": "감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch07-s10",
+     "chapterKey": "accf-ch07",
+     "label": "03 진행기준 적용의 회계처리"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch11-s02-t01",
+     "chapterKey": "fin-ch11",
+     "label": "수익인식"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch11-s02",
+     "chapterKey": "fin-ch11",
+     "label": "계약수익과 계약원가"
+    }
+   ]
   },
   {
    "number": "05",
@@ -1206,7 +1850,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "관세사",
-   "source": "관세사"
+   "source": "관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch07-s10",
+     "chapterKey": "accf-ch07",
+     "label": "03 진행기준 적용의 회계처리"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch11-s02",
+     "chapterKey": "fin-ch11",
+     "label": "계약수익과 계약원가"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch07-s02",
+     "chapterKey": "accf-ch07",
+     "label": "01 계약수익의 구성"
+    }
+   ]
   },
   {
    "number": "06",
@@ -1240,7 +1904,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "세무사 수정",
-   "source": "세무사 수정"
+   "source": "세무사 수정",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch11-s02",
+     "chapterKey": "fin-ch11",
+     "label": "계약수익과 계약원가"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch07-s02",
+     "chapterKey": "accf-ch07",
+     "label": "01 계약수익의 구성"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch07-s10",
+     "chapterKey": "accf-ch07",
+     "label": "03 진행기준 적용의 회계처리"
+    }
+   ]
   },
   {
    "number": "07",
@@ -1276,7 +1960,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "관세사 수정",
-   "source": "관세사 수정"
+   "source": "관세사 수정",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch11-s01-t03",
+     "chapterKey": "fin-ch11",
+     "label": "계약자산과 계약부채"
+    },
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch04-h04",
+     "chapterKey": "acc-hg-ch04",
+     "label": "계약자산과 계약부채"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch07-s09",
+     "chapterKey": "accf-ch07",
+     "label": "02 진행률의 산정"
+    }
+   ]
   },
   {
    "number": "08",
@@ -1310,7 +2014,21 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "감정평가사 수정",
-   "source": "감정평가사 수정"
+   "source": "감정평가사 수정",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch14-s03",
+     "chapterKey": "fin-ch14",
+     "label": "포괄손익계산서"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch11-s02",
+     "chapterKey": "fin-ch11",
+     "label": "계약수익과 계약원가"
+    }
+   ]
   },
   {
    "number": "01",
@@ -1335,7 +2053,21 @@
    "pageEnd": 32,
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch12-s01",
+     "chapterKey": "accf-ch12",
+     "label": "종업원급여의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch16-s01",
+     "chapterKey": "fin-ch16",
+     "label": "단기종업원급여"
+    }
+   ]
   },
   {
    "number": "02",
@@ -1360,7 +2092,21 @@
    "pageEnd": 32,
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch16-s01-t01",
+     "chapterKey": "fin-ch16",
+     "label": "퇴직급여"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch12-s04",
+     "chapterKey": "accf-ch12",
+     "label": "01 퇴직급여의 의의와 퇴직급여제도의 종류"
+    }
+   ]
   },
   {
    "number": "03",
@@ -1385,7 +2131,27 @@
    "pageEnd": 33,
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch12-s06",
+     "chapterKey": "accf-ch12",
+     "label": "03 확정급여제도"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch16-s01-t01",
+     "chapterKey": "fin-ch16",
+     "label": "퇴직급여"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch12-s05",
+     "chapterKey": "accf-ch12",
+     "label": "02 확정기여제도"
+    }
+   ]
   },
   {
    "number": "04",
@@ -1412,7 +2178,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "관세사",
-   "source": "관세사"
+   "source": "관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch16-s01-t01",
+     "chapterKey": "fin-ch16",
+     "label": "퇴직급여"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch12-s04",
+     "chapterKey": "accf-ch12",
+     "label": "01 퇴직급여의 의의와 퇴직급여제도의 종류"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s03-t01",
+     "chapterKey": "fin-ch13",
+     "label": "보고기간"
+    }
+   ]
   },
   {
    "number": "05",
@@ -1448,7 +2234,15 @@
    "pageEnd": 34,
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch12-s06",
+     "chapterKey": "accf-ch12",
+     "label": "03 확정급여제도"
+    }
+   ]
   },
   {
    "number": "06",
@@ -1486,16 +2280,22 @@
    "source": "회계사",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch16-s01-t01",
-     "chapterKey": "fin-ch16",
-     "label": "2. 퇴직급여"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch12-s04",
+     "chapterKey": "accf-ch12",
+     "label": "01 퇴직급여의 의의와 퇴직급여제도의 종류"
     },
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch13-s06-t04",
-     "chapterKey": "fin-ch13",
-     "label": "5. 현재가치"
+     "blockId": "fin-ch16-s01-t01",
+     "chapterKey": "fin-ch16",
+     "label": "퇴직급여"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch12-s06",
+     "chapterKey": "accf-ch12",
+     "label": "03 확정급여제도"
     }
    ]
   },
@@ -1528,13 +2328,19 @@
      "bookId": "theory-acc-basic-sd",
      "blockId": "fin-ch10-s06",
      "chapterKey": "fin-ch10",
-     "label": "1. 전환사채"
+     "label": "전환사채"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch13-s06-t04",
-     "chapterKey": "fin-ch13",
-     "label": "5. 현재가치"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s08",
+     "chapterKey": "accf-ch13",
+     "label": "01 사채의 액면발행"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch16-s02",
+     "chapterKey": "accf-ch16",
+     "label": "02 복합금융상품의 종류"
     }
    ]
   },
@@ -1575,13 +2381,19 @@
      "bookId": "theory-acc-basic-sd",
      "blockId": "fin-ch10-s06",
      "chapterKey": "fin-ch10",
-     "label": "1. 전환사채"
+     "label": "전환사채"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch13-s06-t04",
-     "chapterKey": "fin-ch13",
-     "label": "5. 현재가치"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch16-s02",
+     "chapterKey": "accf-ch16",
+     "label": "02 복합금융상품의 종류"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch16-s03",
+     "chapterKey": "accf-ch16",
+     "label": "03 복합금융상품의 회계처리"
     }
    ]
   },
@@ -1623,13 +2435,19 @@
      "bookId": "theory-acc-basic-sd",
      "blockId": "fin-ch10-s06",
      "chapterKey": "fin-ch10",
-     "label": "1. 전환사채"
+     "label": "전환사채"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch13-s06-t04",
-     "chapterKey": "fin-ch13",
-     "label": "5. 현재가치"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch16-s02",
+     "chapterKey": "accf-ch16",
+     "label": "02 복합금융상품의 종류"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch16-s03",
+     "chapterKey": "accf-ch16",
+     "label": "03 복합금융상품의 회계처리"
     }
    ]
   },
@@ -1673,13 +2491,19 @@
      "bookId": "theory-acc-basic-sd",
      "blockId": "fin-ch10-s06",
      "chapterKey": "fin-ch10",
-     "label": "1. 전환사채"
+     "label": "전환사채"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch13-s06-t04",
-     "chapterKey": "fin-ch13",
-     "label": "5. 현재가치"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s08",
+     "chapterKey": "accf-ch13",
+     "label": "01 사채의 액면발행"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch16-s02",
+     "chapterKey": "accf-ch16",
+     "label": "02 복합금융상품의 종류"
     }
    ]
   },
@@ -1713,7 +2537,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "세무사",
-   "source": "세무사"
+   "source": "세무사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s06",
+     "chapterKey": "fin-ch10",
+     "label": "전환사채"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch16-s02",
+     "chapterKey": "accf-ch16",
+     "label": "02 복합금융상품의 종류"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch16-s03",
+     "chapterKey": "accf-ch16",
+     "label": "03 복합금융상품의 회계처리"
+    }
+   ]
   },
   {
    "number": "06",
@@ -1740,7 +2584,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "감정평가사",
-   "source": "감정평가사"
+   "source": "감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s06",
+     "chapterKey": "fin-ch10",
+     "label": "전환사채"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s08",
+     "chapterKey": "accf-ch13",
+     "label": "01 사채의 액면발행"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch16-s02",
+     "chapterKey": "accf-ch16",
+     "label": "02 복합금융상품의 종류"
+    }
+   ]
   },
   {
    "number": "07",
@@ -1776,15 +2640,21 @@
    "theoryRefs": [
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch10-s06",
+     "blockId": "fin-ch10-s06-t01",
      "chapterKey": "fin-ch10",
-     "label": "1. 전환사채"
+     "label": "신주인수권부 사채"
     },
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch10-s06-t01",
-     "chapterKey": "fin-ch10",
-     "label": "2. 신주인수권부 사채"
+     "blockId": "fin-ch08-s02-t04",
+     "chapterKey": "fin-ch08",
+     "label": "사채의 상환"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch16-s02",
+     "chapterKey": "accf-ch16",
+     "label": "02 복합금융상품의 종류"
     }
    ]
   },
@@ -1813,7 +2683,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "관세사",
-   "source": "관세사"
+   "source": "관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch16-s03-t02",
+     "chapterKey": "fin-ch16",
+     "label": "기본주당이익"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch09-s01-t06",
+     "chapterKey": "fin-ch09",
+     "label": "조정"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s02-t01",
+     "chapterKey": "fin-ch10",
+     "label": "주식의 종류"
+    }
+   ]
   },
   {
    "number": "02",
@@ -1899,7 +2789,27 @@
    "pageEnd": 42,
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch17-s02",
+     "chapterKey": "accf-ch17",
+     "label": "02 주당이익의 유용성과 한계"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch16-s03",
+     "chapterKey": "fin-ch16",
+     "label": "주당이익의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch16-s03-t01",
+     "chapterKey": "fin-ch16",
+     "label": "주당이익의 구분"
+    }
+   ]
   },
   {
    "number": "05",
@@ -2016,7 +2926,27 @@
    "pageEnd": 45,
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch17-s02",
+     "chapterKey": "accf-ch17",
+     "label": "02 주당이익의 유용성과 한계"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch16-s03",
+     "chapterKey": "fin-ch16",
+     "label": "주당이익의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch16-s03-t01",
+     "chapterKey": "fin-ch16",
+     "label": "주당이익의 구분"
+    }
+   ]
   },
   {
    "number": "09",
@@ -2137,7 +3067,21 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "감정평가사",
-   "source": "감정평가사"
+   "source": "감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch14-s03",
+     "chapterKey": "fin-ch14",
+     "label": "포괄손익계산서"
+    },
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch03-h05",
+     "chapterKey": "acc-hg-ch03",
+     "label": "포괄손익"
+    }
+   ]
   },
   {
    "number": "03",
@@ -2176,7 +3120,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "관세사",
-   "source": "관세사"
+   "source": "관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch18-s05",
+     "chapterKey": "accf-ch18",
+     "label": "01 보상원가의 측정"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch18-s08",
+     "chapterKey": "accf-ch18",
+     "label": "01 보상원가의 측정"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s34",
+     "chapterKey": "accf-ch02",
+     "label": "02 공정가치의 측정"
+    }
+   ]
   },
   {
    "number": "04",
@@ -2201,7 +3165,21 @@
    "pageEnd": 51,
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch06-s11",
+     "chapterKey": "accf-ch06",
+     "label": "02 용역의 제공"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s03-t01",
+     "chapterKey": "fin-ch13",
+     "label": "보고기간"
+    }
+   ]
   },
   {
    "number": "05",
@@ -2259,7 +3237,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "회계사",
-   "source": "회계사"
+   "source": "회계사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch18-s02",
+     "chapterKey": "accf-ch18",
+     "label": "02 주식기준보상의 유형"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch18-s01",
+     "chapterKey": "accf-ch18",
+     "label": "01 주식기준보상의 개념"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch14-s03",
+     "chapterKey": "fin-ch14",
+     "label": "포괄손익계산서"
+    }
+   ]
   },
   {
    "number": "01",
@@ -2286,7 +3284,21 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "관세사",
-   "source": "관세사"
+   "source": "관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch22-s02",
+     "chapterKey": "accf-ch22",
+     "label": "02 회계정책의 변경"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch15-s02-t01",
+     "chapterKey": "fin-ch15",
+     "label": "전기오류의 수정"
+    }
+   ]
   },
   {
    "number": "02",
@@ -2313,7 +3325,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "감정평가사",
-   "source": "감정평가사"
+   "source": "감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch22-s01",
+     "chapterKey": "accf-ch22",
+     "label": "01 회계변경의 의의"
+    },
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch01-h05",
+     "chapterKey": "acc-hg-ch01",
+     "label": "재무제표"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch22-s02",
+     "chapterKey": "accf-ch22",
+     "label": "02 회계정책의 변경"
+    }
+   ]
   },
   {
    "number": "03",
@@ -2340,7 +3372,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "감정평가사",
-   "source": "감정평가사"
+   "source": "감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch15-s02",
+     "chapterKey": "fin-ch15",
+     "label": "오류수정"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch15-s02-t01",
+     "chapterKey": "fin-ch15",
+     "label": "전기오류의 수정"
+    },
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch01-h05",
+     "chapterKey": "acc-hg-ch01",
+     "label": "재무제표"
+    }
+   ]
   },
   {
    "number": "04",
@@ -2367,7 +3419,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "감정평가사",
-   "source": "감정평가사"
+   "source": "감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch14-s03",
+     "chapterKey": "fin-ch14",
+     "label": "포괄손익계산서"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s13",
+     "chapterKey": "accf-ch09",
+     "label": "01 감가상각의 의의"
+    },
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch02-h15",
+     "chapterKey": "acc-hg-ch02",
+     "label": "감가상각 *34회 기 출 *"
+    }
+   ]
   },
   {
    "number": "05",
@@ -2394,7 +3466,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "관세사",
-   "source": "관세사"
+   "source": "관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s01-t05",
+     "chapterKey": "fin-ch03",
+     "label": "감가상각방법"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s12",
+     "chapterKey": "accf-ch09",
+     "label": "08 기타의 취득"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s13",
+     "chapterKey": "accf-ch09",
+     "label": "01 감가상각의 의의"
+    }
+   ]
   },
   {
    "number": "06",
@@ -2426,7 +3518,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "세무사",
-   "source": "세무사"
+   "source": "세무사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s02",
+     "chapterKey": "accf-ch08",
+     "label": "02 재고자산의 흐름"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch14-s03",
+     "chapterKey": "fin-ch14",
+     "label": "포괄손익계산서"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s17",
+     "chapterKey": "accf-ch08",
+     "label": "02 선입선출법"
+    }
+   ]
   },
   {
    "number": "07",
@@ -2453,7 +3565,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "감정평가사",
-   "source": "감정평가사"
+   "source": "감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch15-s02",
+     "chapterKey": "fin-ch15",
+     "label": "오류수정"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch22-s04",
+     "chapterKey": "accf-ch22",
+     "label": "01 오류수정의 의의"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch22-s06",
+     "chapterKey": "accf-ch22",
+     "label": "03 오류수정의 회계처리"
+    }
+   ]
   },
   {
    "number": "08",
@@ -2478,7 +3610,27 @@
    "pageEnd": 58,
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch15-s02",
+     "chapterKey": "fin-ch15",
+     "label": "오류수정"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch22-s04",
+     "chapterKey": "accf-ch22",
+     "label": "01 오류수정의 의의"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch22-s06",
+     "chapterKey": "accf-ch22",
+     "label": "03 오류수정의 회계처리"
+    }
+   ]
   },
   {
    "number": "09",
@@ -2510,7 +3662,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "관세사",
-   "source": "관세사"
+   "source": "관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch15-s02",
+     "chapterKey": "fin-ch15",
+     "label": "오류수정"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch22-s04",
+     "chapterKey": "accf-ch22",
+     "label": "01 오류수정의 의의"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch22-s06",
+     "chapterKey": "accf-ch22",
+     "label": "03 오류수정의 회계처리"
+    }
+   ]
   },
   {
    "number": "10",
@@ -2537,7 +3709,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "관세사",
-   "source": "관세사"
+   "source": "관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch15-s02-t02",
+     "chapterKey": "fin-ch15",
+     "label": "회계오류의 유형"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch22-s05",
+     "chapterKey": "accf-ch22",
+     "label": "02 오류의 유형"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T3-010",
+     "chapterKey": "acc1obj-ch08",
+     "label": "재고자산"
+    }
+   ]
   },
   {
    "number": "11",
@@ -2571,7 +3763,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "감정평가사",
-   "source": "감정평가사"
+   "source": "감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch22-s05",
+     "chapterKey": "accf-ch22",
+     "label": "02 오류의 유형"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch15-s02-t02",
+     "chapterKey": "fin-ch15",
+     "label": "회계오류의 유형"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch22-s04",
+     "chapterKey": "accf-ch22",
+     "label": "01 오류수정의 의의"
+    }
+   ]
   },
   {
    "number": "01",
@@ -2636,7 +3848,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "관세사",
-   "source": "관세사"
+   "source": "관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch03-s04",
+     "chapterKey": "accf-ch03",
+     "label": "재무상태표"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch05-s01",
+     "chapterKey": "accf-ch05",
+     "label": "수취채권의 종류"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T3-010",
+     "chapterKey": "acc1obj-ch08",
+     "label": "재고자산"
+    }
+   ]
   },
   {
    "number": "03",
@@ -2663,7 +3895,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "관세사",
-   "source": "관세사"
+   "source": "관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T3-010",
+     "chapterKey": "acc1obj-ch08",
+     "label": "재고자산"
+    },
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch02-h09",
+     "chapterKey": "acc-hg-ch02",
+     "label": "재고자산의 의의와 종류"
+    },
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch02-h10",
+     "chapterKey": "acc-hg-ch02",
+     "label": "재고 자산의 취득"
+    }
+   ]
   },
   {
    "number": "04",
@@ -2690,7 +3942,21 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "관세사",
-   "source": "관세사"
+   "source": "관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch24-s06",
+     "chapterKey": "accf-ch24",
+     "label": "농림어업"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch02-s02-t09",
+     "chapterKey": "fin-ch02",
+     "label": "정부보조금"
+    }
+   ]
   },
   {
    "number": "05",
@@ -2717,7 +3983,21 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "세무사",
-   "source": "세무사"
+   "source": "세무사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch24-s06",
+     "chapterKey": "accf-ch24",
+     "label": "농림어업"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s01-t02",
+     "chapterKey": "fin-ch03",
+     "label": "감가상각액의 인식"
+    }
+   ]
   },
   {
    "number": "06",
@@ -2744,7 +4024,21 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "감정평가사",
-   "source": "감정평가사"
+   "source": "감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch24-s06",
+     "chapterKey": "accf-ch24",
+     "label": "농림어업"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s03-t01",
+     "chapterKey": "fin-ch13",
+     "label": "보고기간"
+    }
+   ]
   },
   {
    "number": "07",
@@ -2769,7 +4063,27 @@
    "pageEnd": 64,
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch24-s11",
+     "chapterKey": "accf-ch24",
+     "label": "02 수정을 요하는 보고기간 후 사건"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s03-t01",
+     "chapterKey": "fin-ch13",
+     "label": "보고기간"
+    },
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch01-h05",
+     "chapterKey": "acc-hg-ch01",
+     "label": "재무제표"
+    }
+   ]
   },
   {
    "number": "08",
@@ -2796,7 +4110,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "감정평가사",
-   "source": "감정평가사"
+   "source": "감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch04-h14",
+     "chapterKey": "acc-hg-ch04",
+     "label": "기타 보고기간후사건 관련 사항"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch01-s01-t01",
+     "chapterKey": "fin-ch01",
+     "label": "취득원가"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s03-t01",
+     "chapterKey": "fin-ch13",
+     "label": "보고기간"
+    }
+   ]
   }
  ],
  "theoryBlocks": [],

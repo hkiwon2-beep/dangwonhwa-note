@@ -42,7 +42,27 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2016년 제27회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c04-s01",
+     "chapterKey": "ec-yoon-p1c04",
+     "label": "논점 4-1 소비자잉여와 생산자잉여"
+    },
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mic-ch02-s14",
+     "chapterKey": "mic-ch02",
+     "label": "2. 조세부담의 귀착"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s02",
+     "chapterKey": "ec-yoon-p1c02",
+     "label": "논점 2-2 공급함수"
+    }
+   ]
   },
   {
    "number": "02",
@@ -70,7 +90,27 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2016년 제27회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s01",
+     "chapterKey": "ec-yoon-p1c03",
+     "label": "논점 3-1 수요의 가격탄력성"
+    },
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mic-ch02-s05",
+     "chapterKey": "mic-ch02",
+     "label": "4. 수요의 가격탄력성(elasticity)"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "chapterKey": "ec-yoon-p1c02",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "03",
@@ -98,7 +138,27 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2016년 제27회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s01",
+     "chapterKey": "ec-yoon-p1c03",
+     "label": "논점 3-1 수요의 가격탄력성"
+    },
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mic-ch02-s05",
+     "chapterKey": "mic-ch02",
+     "label": "4. 수요의 가격탄력성(elasticity)"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "chapterKey": "ec-yoon-p1c02",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "04",
@@ -126,7 +186,27 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2016년 제27회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c09-s01",
+     "chapterKey": "ec-yoon-p1c09",
+     "label": "논점 9-1 피셔의 2기간 모형"
+    },
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mac-ch02-s06",
+     "chapterKey": "mac-ch02",
+     "label": "1. 소비와 저축"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c06-s01",
+     "chapterKey": "ec-yoon-p1c06",
+     "label": "논점 6-1 무차별곡선의 개념"
+    }
+   ]
   },
   {
    "number": "05",
@@ -154,7 +234,27 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2016년 제27회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c06-s01",
+     "chapterKey": "ec-yoon-p1c06",
+     "label": "논점 6-1 무차별곡선의 개념"
+    },
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mic-ch03-s08",
+     "chapterKey": "mic-ch03",
+     "label": "2. 무차별곡선의 개념과 특성 기술 34회"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c06-s02",
+     "chapterKey": "ec-yoon-p1c06",
+     "label": "논점 6-2 여러가지 효용함수"
+    }
+   ]
   },
   {
    "number": "06",
@@ -182,7 +282,27 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2016년 제27회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c21-s01",
+     "chapterKey": "ec-yoon-p1c21",
+     "label": "논점 21-1 외부성과 자원배분"
+    },
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mic-ch10-s12",
+     "chapterKey": "mic-ch10",
+     "label": "2. 시장의 실패 원인"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c11-s01",
+     "chapterKey": "ec-yoon-p1c11",
+     "label": "논점 11-1 단기비용"
+    }
+   ]
   },
   {
    "number": "07",
@@ -210,7 +330,27 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2016년 제27회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c06-s02",
+     "chapterKey": "ec-yoon-p1c06",
+     "label": "논점 6-2 여러가지 효용함수"
+    },
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mic-ch03-s08",
+     "chapterKey": "mic-ch03",
+     "label": "2. 무차별곡선의 개념과 특성 기술 34회"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c06-s01",
+     "chapterKey": "ec-yoon-p1c06",
+     "label": "논점 6-1 무차별곡선의 개념"
+    }
+   ]
   },
   {
    "number": "08",
@@ -238,7 +378,21 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2016년 제27회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c11-s01",
+     "chapterKey": "ec-yoon-p1c11",
+     "label": "논점 11-1 단기비용"
+    },
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mic-ch04-s20",
+     "chapterKey": "mic-ch04",
+     "label": "2. 단기 비용함수가 31회 - 30회 29"
+    }
+   ]
   },
   {
    "number": "09",
@@ -271,7 +425,21 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2016년 제27회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c14-s01",
+     "chapterKey": "ec-yoon-p1c14",
+     "label": "논점 14-1 독점적 경쟁시장"
+    },
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mic-ch07-s02",
+     "chapterKey": "mic-ch07",
+     "label": "1. 독점적 경쟁시장의 특징"
+    }
+   ]
   },
   {
    "number": "10",
@@ -299,7 +467,27 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2016년 제27회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c13-s01",
+     "chapterKey": "ec-yoon-p1c13",
+     "label": "논점 13-1 독점시장의 기초"
+    },
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mic-ch06-s02",
+     "chapterKey": "mic-ch06",
+     "label": "1. 독점의 의미와 유형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "chapterKey": "ec-yoon-p1c02",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "11",
@@ -331,7 +519,21 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2016년 제27회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c06-s06",
+     "chapterKey": "ec-yoon-p1c06",
+     "label": "논점 6-6 가격효과"
+    },
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mic-ch01-s05",
+     "chapterKey": "mic-ch01",
+     "label": "2. 경제정책"
+    }
+   ]
   },
   {
    "number": "12",
@@ -359,7 +561,27 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2016년 제27회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c13-s01",
+     "chapterKey": "ec-yoon-p1c13",
+     "label": "논점 13-1 독점시장의 기초"
+    },
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mic-ch06-s02",
+     "chapterKey": "mic-ch06",
+     "label": "1. 독점의 의미와 유형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "chapterKey": "ec-yoon-p1c02",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "13",
@@ -387,7 +609,27 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2016년 제27회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c12-s01",
+     "chapterKey": "ec-yoon-p1c12",
+     "label": "논점 12-1 완전경쟁시장의 기초"
+    },
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mic-ch05-s02",
+     "chapterKey": "mic-ch05",
+     "label": "1. 완전경쟁 시장의 조건"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c11-s02",
+     "chapterKey": "ec-yoon-p1c11",
+     "label": "논점 11-2 장기비용"
+    }
+   ]
   },
   {
    "number": "14",
@@ -415,7 +657,27 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2016년 제27회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c13-s01",
+     "chapterKey": "ec-yoon-p1c13",
+     "label": "논점 13-1 독점시장의 기초"
+    },
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mic-ch06-s02",
+     "chapterKey": "mic-ch06",
+     "label": "1. 독점의 의미와 유형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c12-s01",
+     "chapterKey": "ec-yoon-p1c12",
+     "label": "논점 12-1 완전경쟁시장의 기초"
+    }
+   ]
   },
   {
    "number": "15",
@@ -443,7 +705,27 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2016년 제27회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c10-s03",
+     "chapterKey": "ec-yoon-p1c10",
+     "label": "논점 10-3 여러 가지 생산함수"
+    },
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mic-ch04-s07",
+     "chapterKey": "mic-ch04",
+     "label": "4. 콥-더글러스(Cobb-Douglas)"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c12-s01",
+     "chapterKey": "ec-yoon-p1c12",
+     "label": "논점 12-1 완전경쟁시장의 기초"
+    }
+   ]
   },
   {
    "number": "16",
@@ -476,7 +758,21 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2016년 제27회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c16-s01",
+     "chapterKey": "ec-yoon-p1c16",
+     "label": "논점 16-1 게임의 균형"
+    },
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mic-ch07-s10",
+     "chapterKey": "mic-ch07",
+     "label": "6. 게임(game)이론"
+    }
+   ]
   },
   {
    "number": "17",
@@ -504,7 +800,27 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2016년 제27회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c03-s01",
+     "chapterKey": "ec-yoon-p1c03",
+     "label": "논점 3-1 수요의 가격탄력성"
+    },
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mic-ch02-s05",
+     "chapterKey": "mic-ch02",
+     "label": "4. 수요의 가격탄력성(elasticity)"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s02",
+     "chapterKey": "ec-yoon-p1c02",
+     "label": "논점 2-2 공급함수"
+    }
+   ]
   },
   {
    "number": "18",
@@ -532,7 +848,21 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2016년 제27회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "chapterKey": "ec-yoon-p1c02",
+     "label": "논점 2-1 수요함수"
+    },
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mic-ch02-s03",
+     "chapterKey": "mic-ch02",
+     "label": "2. 수요함수와 수요곡선"
+    }
+   ]
   },
   {
    "number": "19",
@@ -564,7 +894,21 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2016년 제27회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c18-s02",
+     "chapterKey": "ec-yoon-p1c18",
+     "label": "논점 18-2 계층별 소득분배이론"
+    },
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mic-ch08-s03",
+     "chapterKey": "mic-ch08",
+     "label": "2. 인적 소득분배의 측정수단 기술 34회"
+    }
+   ]
   },
   {
    "number": "20",
@@ -592,7 +936,27 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2016년 제27회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c13-s01",
+     "chapterKey": "ec-yoon-p1c13",
+     "label": "논점 13-1 독점시장의 기초"
+    },
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mic-ch06-s02",
+     "chapterKey": "mic-ch06",
+     "label": "1. 독점의 의미와 유형"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c02-s01",
+     "chapterKey": "ec-yoon-p1c02",
+     "label": "논점 2-1 수요함수"
+    }
+   ]
   },
   {
    "number": "21",
@@ -648,7 +1012,21 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2016년 제27회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c18-s01",
+     "chapterKey": "ec-yoon-p2c18",
+     "label": "논점 18-1 국제수지표"
+    },
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "intl-ch02-s03",
+     "chapterKey": "intl-ch02",
+     "label": "2. 국제수지표가 29회 .26회"
+    }
+   ]
   },
   {
    "number": "23",
@@ -676,7 +1054,27 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2016년 제27회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s01",
+     "chapterKey": "ec-yoon-p2c11",
+     "label": "논점 11-1 물가지수"
+    },
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mac-ch07-s08",
+     "chapterKey": "mac-ch07",
+     "label": "1. 물가지수의 의의"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c01-s01",
+     "chapterKey": "ec-yoon-p2c01",
+     "label": "논점 1-1 국내총생산 (GDP)"
+    }
+   ]
   },
   {
    "number": "24",
@@ -704,7 +1102,21 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2016년 제27회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c10-s03",
+     "chapterKey": "ec-yoon-p1c10",
+     "label": "논점 10-3 여러 가지 생산함수"
+    },
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mic-ch04-s07",
+     "chapterKey": "mic-ch04",
+     "label": "4. 콥-더글러스(Cobb-Douglas)"
+    }
+   ]
   },
   {
    "number": "25",
@@ -738,7 +1150,21 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2016년 제27회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s01",
+     "chapterKey": "ec-yoon-p2c10",
+     "label": "논점 10-1 총수요곡선"
+    },
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mac-ch06-s16",
+     "chapterKey": "mac-ch06",
+     "label": "1. 총수요곡선의 의의"
+    }
+   ]
   },
   {
    "number": "26",
@@ -766,7 +1192,27 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2016년 제27회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c12-s01",
+     "chapterKey": "ec-yoon-p2c12",
+     "label": "논점 12-1 실업의 개념과 유형"
+    },
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mac-ch07-s02",
+     "chapterKey": "mac-ch07",
+     "label": "1. 실업의 의의"
+    },
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mic-ch01-s03",
+     "chapterKey": "mic-ch01",
+     "label": "3. 재화의 종류"
+    }
+   ]
   },
   {
    "number": "27",
@@ -794,7 +1240,27 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2016년 제27회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c01-s01",
+     "chapterKey": "ec-yoon-p2c01",
+     "label": "논점 1-1 국내총생산 (GDP)"
+    },
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mac-ch01-s08",
+     "chapterKey": "mac-ch01",
+     "label": "1. 국내총생산의 정의가 34회. 30회 2"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c09-s01",
+     "chapterKey": "ec-yoon-p2c09",
+     "label": "논점 9-1 재정정책"
+    }
+   ]
   },
   {
    "number": "28",
@@ -827,7 +1293,21 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2016년 제27회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c10-s03",
+     "chapterKey": "ec-yoon-p1c10",
+     "label": "논점 10-3 여러 가지 생산함수"
+    },
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mic-ch04-s07",
+     "chapterKey": "mic-ch04",
+     "label": "4. 콥-더글러스(Cobb-Douglas)"
+    }
+   ]
   },
   {
    "number": "29",
@@ -859,7 +1339,27 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2016년 제27회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c01-s01",
+     "chapterKey": "ec-yoon-p2c01",
+     "label": "논점 1-1 국내총생산 (GDP)"
+    },
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mac-ch01-s08",
+     "chapterKey": "mac-ch01",
+     "label": "1. 국내총생산의 정의가 34회. 30회 2"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p1c10-s03",
+     "chapterKey": "ec-yoon-p1c10",
+     "label": "논점 10-3 여러 가지 생산함수"
+    }
+   ]
   },
   {
    "number": "30",
@@ -887,7 +1387,21 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2016년 제27회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c01-s01",
+     "chapterKey": "ec-yoon-p2c01",
+     "label": "논점 1-1 국내총생산 (GDP)"
+    },
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mac-ch01-s08",
+     "chapterKey": "mac-ch01",
+     "label": "1. 국내총생산의 정의가 34회. 30회 2"
+    }
+   ]
   },
   {
    "number": "31",
@@ -920,7 +1434,21 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2016년 제27회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c14-s01",
+     "chapterKey": "ec-yoon-p2c14",
+     "label": "논점 14-1 경기변동"
+    },
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mac-ch08-s02",
+     "chapterKey": "mac-ch08",
+     "label": "1. 경기변동의 의의"
+    }
+   ]
   },
   {
    "number": "32",
@@ -952,7 +1480,27 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2016년 제27회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s01",
+     "chapterKey": "ec-yoon-p2c10",
+     "label": "논점 10-1 총수요곡선"
+    },
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mac-ch06-s16",
+     "chapterKey": "mac-ch06",
+     "label": "1. 총수요곡선의 의의"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s02",
+     "chapterKey": "ec-yoon-p2c10",
+     "label": "논점 10-2 총공급곡선"
+    }
+   ]
   },
   {
    "number": "33",
@@ -985,7 +1533,21 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2016년 제27회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c10-s01",
+     "chapterKey": "ec-yoon-p2c10",
+     "label": "논점 10-1 총수요곡선"
+    },
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mac-ch06-s16",
+     "chapterKey": "mac-ch06",
+     "label": "1. 총수요곡선의 의의"
+    }
+   ]
   },
   {
    "number": "34",
@@ -1013,7 +1575,21 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2016년 제27회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c12-s01",
+     "chapterKey": "ec-yoon-p2c12",
+     "label": "논점 12-1 실업의 개념과 유형"
+    },
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mac-ch07-s02",
+     "chapterKey": "mac-ch07",
+     "label": "1. 실업의 의의"
+    }
+   ]
   },
   {
    "number": "35",
@@ -1046,7 +1622,27 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2016년 제27회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s01",
+     "chapterKey": "ec-yoon-p2c11",
+     "label": "논점 11-1 물가지수"
+    },
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mac-ch07-s08",
+     "chapterKey": "mac-ch07",
+     "label": "1. 물가지수의 의의"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c11-s02",
+     "chapterKey": "ec-yoon-p2c11",
+     "label": "논점 11-2 인플레이션"
+    }
+   ]
   },
   {
    "number": "36",
@@ -1074,7 +1670,21 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2016년 제27회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c06-s01",
+     "chapterKey": "ec-yoon-p2c06",
+     "label": "논점 6-1 통화량과 통화지표"
+    },
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mac-ch05-s05",
+     "chapterKey": "mac-ch05",
+     "label": "4. 통화량의 결정"
+    }
+   ]
   },
   {
    "number": "37",
@@ -1109,7 +1719,21 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2016년 제27회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c01-s01",
+     "chapterKey": "ec-yoon-p2c01",
+     "label": "논점 1-1 국내총생산 (GDP)"
+    },
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mac-ch01-s08",
+     "chapterKey": "mac-ch01",
+     "label": "1. 국내총생산의 정의가 34회. 30회 2"
+    }
+   ]
   },
   {
    "number": "38",
@@ -1141,7 +1765,27 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2016년 제27회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c08-s01",
+     "chapterKey": "ec-yoon-p2c08",
+     "label": "논점 8-1 생산물시장과 IS곡선"
+    },
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mac-ch06-s03",
+     "chapterKey": "mac-ch06",
+     "label": "2. IS곡선의 도출"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c08-s02",
+     "chapterKey": "ec-yoon-p2c08",
+     "label": "논점 8-2 화폐시장과 LM곡선"
+    }
+   ]
   },
   {
    "number": "39",
@@ -1169,7 +1813,27 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2016년 제27회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c12-s01",
+     "chapterKey": "ec-yoon-p2c12",
+     "label": "논점 12-1 실업의 개념과 유형"
+    },
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mac-ch07-s02",
+     "chapterKey": "mac-ch07",
+     "label": "1. 실업의 의의"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c12-s03",
+     "chapterKey": "ec-yoon-p2c12",
+     "label": "논점 12-3 필립스곡선"
+    }
+   ]
   },
   {
    "number": "40",
@@ -1197,7 +1861,27 @@
    "source": "경제학원론 기출문제집+최종모의고사(SD에듀, 2016년 제27회)",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "answer-key"
+   "answerOrigin": "answer-key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c15-s03",
+     "chapterKey": "ec-yoon-p2c15",
+     "label": "논점 15-3 솔로우 모형"
+    },
+    {
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mac-ch09-s06",
+     "chapterKey": "mac-ch09",
+     "label": "3. 신고전파의 성장이론: 솔로우 모형 가"
+    },
+    {
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c15-s01",
+     "chapterKey": "ec-yoon-p2c15",
+     "label": "논점 15-1 경제성장의 개념"
+    }
+   ]
   },
   {
    "number": "01",

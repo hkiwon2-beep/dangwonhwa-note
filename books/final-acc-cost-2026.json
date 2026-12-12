@@ -90,7 +90,27 @@
    "bookNumber": "1",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch05-h06",
+     "chapterKey": "acc-hg-ch05",
+     "label": "원가의 흐름"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s04",
+     "chapterKey": "accc-ch01",
+     "label": "01 원가의 개념"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s06",
+     "chapterKey": "accc-ch01",
+     "label": "03 원가의 분류"
+    }
+   ]
   },
   {
    "number": "02",
@@ -128,7 +148,21 @@
    "bookNumber": "2",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s09",
+     "chapterKey": "accc-ch01",
+     "label": "02 제조원가의 3요소"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch01-s02-t02",
+     "chapterKey": "cost-ch01",
+     "label": "제조원가의 계산"
+    }
+   ]
   },
   {
    "number": "03",
@@ -187,7 +221,27 @@
    "bookNumber": "3",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch05-h06",
+     "chapterKey": "acc-hg-ch05",
+     "label": "원가의 흐름"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s04",
+     "chapterKey": "accc-ch01",
+     "label": "01 원가의 개념"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s06",
+     "chapterKey": "accc-ch01",
+     "label": "03 원가의 분류"
+    }
+   ]
   },
   {
    "number": "04",
@@ -258,7 +312,27 @@
    "bookNumber": "4",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch05-h06",
+     "chapterKey": "acc-hg-ch05",
+     "label": "원가의 흐름"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s04",
+     "chapterKey": "accc-ch01",
+     "label": "01 원가의 개념"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s06",
+     "chapterKey": "accc-ch01",
+     "label": "03 원가의 분류"
+    }
+   ]
   },
   {
    "number": "05",
@@ -342,7 +416,27 @@
    "bookNumber": "5",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch05-h06",
+     "chapterKey": "acc-hg-ch05",
+     "label": "원가의 흐름"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s04",
+     "chapterKey": "accc-ch01",
+     "label": "01 원가의 개념"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s06",
+     "chapterKey": "accc-ch01",
+     "label": "03 원가의 분류"
+    }
+   ]
   },
   {
    "number": "06",
@@ -421,7 +515,21 @@
    "bookNumber": "6",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch05-h06",
+     "chapterKey": "acc-hg-ch05",
+     "label": "원가의 흐름"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch01-s02-t02",
+     "chapterKey": "cost-ch01",
+     "label": "제조원가의 계산"
+    }
+   ]
   },
   {
    "number": "07",
@@ -531,7 +639,27 @@
    "bookNumber": "8",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch05-h06",
+     "chapterKey": "acc-hg-ch05",
+     "label": "원가의 흐름"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s04",
+     "chapterKey": "accc-ch01",
+     "label": "01 원가의 개념"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s06",
+     "chapterKey": "accc-ch01",
+     "label": "03 원가의 분류"
+    }
+   ]
   },
   {
    "number": "09",
@@ -662,7 +790,27 @@
    "bookNumber": "10",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch05-h06",
+     "chapterKey": "acc-hg-ch05",
+     "label": "원가의 흐름"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s04",
+     "chapterKey": "accc-ch01",
+     "label": "01 원가의 개념"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s06",
+     "chapterKey": "accc-ch01",
+     "label": "03 원가의 분류"
+    }
+   ]
   },
   {
    "number": "11",
@@ -698,7 +846,27 @@
    "bookNumber": "11",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch05-h06",
+     "chapterKey": "acc-hg-ch05",
+     "label": "원가의 흐름"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s04",
+     "chapterKey": "accc-ch01",
+     "label": "01 원가의 개념"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s06",
+     "chapterKey": "accc-ch01",
+     "label": "03 원가의 분류"
+    }
+   ]
   },
   {
    "number": "12",
@@ -788,7 +956,27 @@
    "bookNumber": "12",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch05-h06",
+     "chapterKey": "acc-hg-ch05",
+     "label": "원가의 흐름"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s04",
+     "chapterKey": "accc-ch01",
+     "label": "01 원가의 개념"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s06",
+     "chapterKey": "accc-ch01",
+     "label": "03 원가의 분류"
+    }
+   ]
   },
   {
    "number": "13",
@@ -869,7 +1057,27 @@
    "bookNumber": "13",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch05-h06",
+     "chapterKey": "acc-hg-ch05",
+     "label": "원가의 흐름"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s04",
+     "chapterKey": "accc-ch01",
+     "label": "01 원가의 개념"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s06",
+     "chapterKey": "accc-ch01",
+     "label": "03 원가의 분류"
+    }
+   ]
   },
   {
    "number": "14",
@@ -1156,7 +1364,27 @@
    "bookNumber": "02",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch05-h06",
+     "chapterKey": "acc-hg-ch05",
+     "label": "원가의 흐름"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s04",
+     "chapterKey": "accc-ch01",
+     "label": "01 원가의 개념"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s06",
+     "chapterKey": "accc-ch01",
+     "label": "03 원가의 분류"
+    }
+   ]
   },
   {
    "number": "17",
@@ -1220,7 +1448,27 @@
    "bookNumber": "03",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch05-h06",
+     "chapterKey": "acc-hg-ch05",
+     "label": "원가의 흐름"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s04",
+     "chapterKey": "accc-ch01",
+     "label": "01 원가의 개념"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s06",
+     "chapterKey": "accc-ch01",
+     "label": "03 원가의 분류"
+    }
+   ]
   },
   {
    "number": "18",
@@ -1304,7 +1552,27 @@
    "bookNumber": "04",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch05-h06",
+     "chapterKey": "acc-hg-ch05",
+     "label": "원가의 흐름"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s04",
+     "chapterKey": "accc-ch01",
+     "label": "01 원가의 개념"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s06",
+     "chapterKey": "accc-ch01",
+     "label": "03 원가의 분류"
+    }
+   ]
   },
   {
    "number": "19",
@@ -1571,7 +1839,27 @@
    "bookNumber": "09",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch05-h06",
+     "chapterKey": "acc-hg-ch05",
+     "label": "원가의 흐름"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s04",
+     "chapterKey": "accc-ch01",
+     "label": "01 원가의 개념"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s06",
+     "chapterKey": "accc-ch01",
+     "label": "03 원가의 분류"
+    }
+   ]
   },
   {
    "number": "24",
@@ -1635,7 +1923,27 @@
    "bookNumber": "10",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch05-h06",
+     "chapterKey": "acc-hg-ch05",
+     "label": "원가의 흐름"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s04",
+     "chapterKey": "accc-ch01",
+     "label": "01 원가의 개념"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s06",
+     "chapterKey": "accc-ch01",
+     "label": "03 원가의 분류"
+    }
+   ]
   },
   {
    "number": "25",
@@ -1710,7 +2018,27 @@
    "bookNumber": "11",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch05-h06",
+     "chapterKey": "acc-hg-ch05",
+     "label": "원가의 흐름"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s04",
+     "chapterKey": "accc-ch01",
+     "label": "01 원가의 개념"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s06",
+     "chapterKey": "accc-ch01",
+     "label": "03 원가의 분류"
+    }
+   ]
   },
   {
    "number": "26",
@@ -1773,7 +2101,27 @@
    "bookNumber": "12",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch05-h06",
+     "chapterKey": "acc-hg-ch05",
+     "label": "원가의 흐름"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s04",
+     "chapterKey": "accc-ch01",
+     "label": "01 원가의 개념"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s06",
+     "chapterKey": "accc-ch01",
+     "label": "03 원가의 분류"
+    }
+   ]
   },
   {
    "number": "27",
@@ -1839,7 +2187,27 @@
    "bookNumber": "13",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch05-h06",
+     "chapterKey": "acc-hg-ch05",
+     "label": "원가의 흐름"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s04",
+     "chapterKey": "accc-ch01",
+     "label": "01 원가의 개념"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s06",
+     "chapterKey": "accc-ch01",
+     "label": "03 원가의 분류"
+    }
+   ]
   },
   {
    "number": "01",
@@ -1868,7 +2236,21 @@
    "bookNumber": "1",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch02-s01",
+     "chapterKey": "cost-ch02",
+     "label": "원가배분 — 1. 원가배분"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch02-s02",
+     "chapterKey": "cost-ch02",
+     "label": "보조부문 원가배분 — 1. 보조부문 원가배분"
+    }
+   ]
   },
   {
    "number": "02",
@@ -1925,7 +2307,27 @@
    "bookNumber": "2",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s05",
+     "chapterKey": "accc-ch02",
+     "label": "01 보조부문 원가배분의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch02-s02",
+     "chapterKey": "cost-ch02",
+     "label": "보조부문 원가배분 — 1. 보조부문 원가배분"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s06",
+     "chapterKey": "accc-ch02",
+     "label": "02 보조부문원가의 배분방법"
+    }
+   ]
   },
   {
    "number": "03",
@@ -1966,7 +2368,27 @@
    "bookNumber": "3",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s05",
+     "chapterKey": "accc-ch02",
+     "label": "01 보조부문 원가배분의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch02-s02",
+     "chapterKey": "cost-ch02",
+     "label": "보조부문 원가배분 — 1. 보조부문 원가배분"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s06",
+     "chapterKey": "accc-ch02",
+     "label": "02 보조부문원가의 배분방법"
+    }
+   ]
   },
   {
    "number": "04",
@@ -2008,7 +2430,27 @@
    "bookNumber": "4",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s05",
+     "chapterKey": "accc-ch02",
+     "label": "01 보조부문 원가배분의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch02-s02",
+     "chapterKey": "cost-ch02",
+     "label": "보조부문 원가배분 — 1. 보조부문 원가배분"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s06",
+     "chapterKey": "accc-ch02",
+     "label": "02 보조부문원가의 배분방법"
+    }
+   ]
   },
   {
    "number": "05",
@@ -2090,7 +2532,27 @@
    "bookNumber": "5",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s05",
+     "chapterKey": "accc-ch02",
+     "label": "01 보조부문 원가배분의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch02-s02",
+     "chapterKey": "cost-ch02",
+     "label": "보조부문 원가배분 — 1. 보조부문 원가배분"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch02-s01",
+     "chapterKey": "cost-ch02",
+     "label": "원가배분 — 1. 원가배분"
+    }
+   ]
   },
   {
    "number": "06",
@@ -2131,7 +2593,27 @@
    "bookNumber": "6",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s05",
+     "chapterKey": "accc-ch02",
+     "label": "01 보조부문 원가배분의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch02-s02",
+     "chapterKey": "cost-ch02",
+     "label": "보조부문 원가배분 — 1. 보조부문 원가배분"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch02-s01",
+     "chapterKey": "cost-ch02",
+     "label": "원가배분 — 1. 원가배분"
+    }
+   ]
   },
   {
    "number": "07",
@@ -2201,7 +2683,27 @@
    "bookNumber": "7",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s05",
+     "chapterKey": "accc-ch02",
+     "label": "01 보조부문 원가배분의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch02-s02",
+     "chapterKey": "cost-ch02",
+     "label": "보조부문 원가배분 — 1. 보조부문 원가배분"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch02-s01",
+     "chapterKey": "cost-ch02",
+     "label": "원가배분 — 1. 원가배분"
+    }
+   ]
   },
   {
    "number": "08",
@@ -2254,7 +2756,27 @@
    "bookNumber": "8",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s05",
+     "chapterKey": "accc-ch02",
+     "label": "01 보조부문 원가배분의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch02-s02",
+     "chapterKey": "cost-ch02",
+     "label": "보조부문 원가배분 — 1. 보조부문 원가배분"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch02-s01",
+     "chapterKey": "cost-ch02",
+     "label": "원가배분 — 1. 원가배분"
+    }
+   ]
   },
   {
    "number": "09",
@@ -2323,7 +2845,27 @@
    "bookNumber": "9",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s05",
+     "chapterKey": "accc-ch02",
+     "label": "01 보조부문 원가배분의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch02-s02",
+     "chapterKey": "cost-ch02",
+     "label": "보조부문 원가배분 — 1. 보조부문 원가배분"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch02-s01",
+     "chapterKey": "cost-ch02",
+     "label": "원가배분 — 1. 원가배분"
+    }
+   ]
   },
   {
    "number": "10",
@@ -2385,7 +2927,27 @@
    "bookNumber": "10",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s05",
+     "chapterKey": "accc-ch02",
+     "label": "01 보조부문 원가배분의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch02-s02",
+     "chapterKey": "cost-ch02",
+     "label": "보조부문 원가배분 — 1. 보조부문 원가배분"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch02-s01",
+     "chapterKey": "cost-ch02",
+     "label": "원가배분 — 1. 원가배분"
+    }
+   ]
   },
   {
    "number": "11",
@@ -2497,7 +3059,27 @@
    "bookNumber": "11",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s05",
+     "chapterKey": "accc-ch02",
+     "label": "01 보조부문 원가배분의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch02-s02",
+     "chapterKey": "cost-ch02",
+     "label": "보조부문 원가배분 — 1. 보조부문 원가배분"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch02-s01",
+     "chapterKey": "cost-ch02",
+     "label": "원가배분 — 1. 원가배분"
+    }
+   ]
   },
   {
    "number": "12",
@@ -2653,7 +3235,27 @@
    "bookNumber": "2",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s07",
+     "chapterKey": "accc-ch02",
+     "label": "01 활동기준원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch08-s01",
+     "chapterKey": "cost-ch08",
+     "label": "활동기준원가계산(activity-based"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s09",
+     "chapterKey": "accc-ch02",
+     "label": "03 활동기준원가계산의 절차"
+    }
+   ]
   },
   {
    "number": "14",
@@ -2778,7 +3380,27 @@
    "bookNumber": "5",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s07",
+     "chapterKey": "accc-ch02",
+     "label": "01 활동기준원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s09",
+     "chapterKey": "accc-ch02",
+     "label": "03 활동기준원가계산의 절차"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s08",
+     "chapterKey": "accc-ch02",
+     "label": "02 활동기준원가계산의 도입배경"
+    }
+   ]
   },
   {
    "number": "17",
@@ -3094,7 +3716,27 @@
    "bookNumber": "10",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s07",
+     "chapterKey": "accc-ch02",
+     "label": "01 활동기준원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s09",
+     "chapterKey": "accc-ch02",
+     "label": "03 활동기준원가계산의 절차"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s08",
+     "chapterKey": "accc-ch02",
+     "label": "02 활동기준원가계산의 도입배경"
+    }
+   ]
   },
   {
    "number": "22",
@@ -3203,7 +3845,27 @@
    "bookNumber": "11",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s07",
+     "chapterKey": "accc-ch02",
+     "label": "01 활동기준원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s09",
+     "chapterKey": "accc-ch02",
+     "label": "03 활동기준원가계산의 절차"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s08",
+     "chapterKey": "accc-ch02",
+     "label": "02 활동기준원가계산의 도입배경"
+    }
+   ]
   },
   {
    "number": "23",
@@ -3354,16 +4016,22 @@
    "answerOrigin": "inline",
    "theoryRefs": [
     {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch02-s01",
+     "chapterKey": "cost-ch02",
+     "label": "원가배분 — 1. 원가배분"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s07",
+     "chapterKey": "accc-ch02",
+     "label": "01 활동기준원가계산의 의의"
+    },
+    {
      "bookId": "theory-acc-cost-sf",
      "blockId": "accc-ch02-s09",
      "chapterKey": "accc-ch02",
      "label": "03 활동기준원가계산의 절차"
-    },
-    {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "cost-ch08-s01",
-     "chapterKey": "cost-ch08",
-     "label": "활동기준원가계산(activity-based…"
     }
    ]
   },
@@ -3439,7 +4107,27 @@
    "bookNumber": "01",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s05",
+     "chapterKey": "accc-ch02",
+     "label": "01 보조부문 원가배분의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch02-s02",
+     "chapterKey": "cost-ch02",
+     "label": "보조부문 원가배분 — 1. 보조부문 원가배분"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch02-s01",
+     "chapterKey": "cost-ch02",
+     "label": "원가배분 — 1. 원가배분"
+    }
+   ]
   },
   {
    "number": "25",
@@ -3547,7 +4235,27 @@
    "bookNumber": "03",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s05",
+     "chapterKey": "accc-ch02",
+     "label": "01 보조부문 원가배분의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch02-s02",
+     "chapterKey": "cost-ch02",
+     "label": "보조부문 원가배분 — 1. 보조부문 원가배분"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s06",
+     "chapterKey": "accc-ch02",
+     "label": "02 보조부문원가의 배분방법"
+    }
+   ]
   },
   {
    "number": "27",
@@ -3613,7 +4321,27 @@
    "bookNumber": "04",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s05",
+     "chapterKey": "accc-ch02",
+     "label": "01 보조부문 원가배분의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch02-s02",
+     "chapterKey": "cost-ch02",
+     "label": "보조부문 원가배분 — 1. 보조부문 원가배분"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s06",
+     "chapterKey": "accc-ch02",
+     "label": "02 보조부문원가의 배분방법"
+    }
+   ]
   },
   {
    "number": "28",
@@ -3708,7 +4436,27 @@
    "bookNumber": "05",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s05",
+     "chapterKey": "accc-ch02",
+     "label": "01 보조부문 원가배분의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch02-s02",
+     "chapterKey": "cost-ch02",
+     "label": "보조부문 원가배분 — 1. 보조부문 원가배분"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s06",
+     "chapterKey": "accc-ch02",
+     "label": "02 보조부문원가의 배분방법"
+    }
+   ]
   },
   {
    "number": "29",
@@ -3781,7 +4529,27 @@
    "bookNumber": "06",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s05",
+     "chapterKey": "accc-ch02",
+     "label": "01 보조부문 원가배분의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch02-s02",
+     "chapterKey": "cost-ch02",
+     "label": "보조부문 원가배분 — 1. 보조부문 원가배분"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s06",
+     "chapterKey": "accc-ch02",
+     "label": "02 보조부문원가의 배분방법"
+    }
+   ]
   },
   {
    "number": "30",
@@ -3860,7 +4628,27 @@
    "bookNumber": "07",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s05",
+     "chapterKey": "accc-ch02",
+     "label": "01 보조부문 원가배분의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch02-s02",
+     "chapterKey": "cost-ch02",
+     "label": "보조부문 원가배분 — 1. 보조부문 원가배분"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s06",
+     "chapterKey": "accc-ch02",
+     "label": "02 보조부문원가의 배분방법"
+    }
+   ]
   },
   {
    "number": "31",
@@ -3929,7 +4717,27 @@
    "bookNumber": "08",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s05",
+     "chapterKey": "accc-ch02",
+     "label": "01 보조부문 원가배분의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch02-s02",
+     "chapterKey": "cost-ch02",
+     "label": "보조부문 원가배분 — 1. 보조부문 원가배분"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s07",
+     "chapterKey": "accc-ch02",
+     "label": "01 활동기준원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "32",
@@ -4140,7 +4948,27 @@
    "bookNumber": "11",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s07",
+     "chapterKey": "accc-ch02",
+     "label": "01 활동기준원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s09",
+     "chapterKey": "accc-ch02",
+     "label": "03 활동기준원가계산의 절차"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s08",
+     "chapterKey": "accc-ch02",
+     "label": "02 활동기준원가계산의 도입배경"
+    }
+   ]
   },
   {
    "number": "35",
@@ -4217,7 +5045,27 @@
    "bookNumber": "12",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s07",
+     "chapterKey": "accc-ch02",
+     "label": "01 활동기준원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s09",
+     "chapterKey": "accc-ch02",
+     "label": "03 활동기준원가계산의 절차"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s08",
+     "chapterKey": "accc-ch02",
+     "label": "02 활동기준원가계산의 도입배경"
+    }
+   ]
   },
   {
    "number": "36",
@@ -4250,7 +5098,21 @@
    "bookNumber": "13",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s07",
+     "chapterKey": "accc-ch02",
+     "label": "01 활동기준원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch02-s01",
+     "chapterKey": "cost-ch02",
+     "label": "원가배분 — 1. 원가배분"
+    }
+   ]
   },
   {
    "number": "37",
@@ -4305,7 +5167,27 @@
    "bookNumber": "14",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s07",
+     "chapterKey": "accc-ch02",
+     "label": "01 활동기준원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s09",
+     "chapterKey": "accc-ch02",
+     "label": "03 활동기준원가계산의 절차"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s08",
+     "chapterKey": "accc-ch02",
+     "label": "02 활동기준원가계산의 도입배경"
+    }
+   ]
   },
   {
    "number": "38",
@@ -4394,7 +5276,27 @@
    "bookNumber": "16",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s07",
+     "chapterKey": "accc-ch02",
+     "label": "01 활동기준원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s09",
+     "chapterKey": "accc-ch02",
+     "label": "03 활동기준원가계산의 절차"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s08",
+     "chapterKey": "accc-ch02",
+     "label": "02 활동기준원가계산의 도입배경"
+    }
+   ]
   },
   {
    "number": "40",
@@ -4470,7 +5372,27 @@
    "bookNumber": "17",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s07",
+     "chapterKey": "accc-ch02",
+     "label": "01 활동기준원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s09",
+     "chapterKey": "accc-ch02",
+     "label": "03 활동기준원가계산의 절차"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s08",
+     "chapterKey": "accc-ch02",
+     "label": "02 활동기준원가계산의 도입배경"
+    }
+   ]
   },
   {
    "number": "41",
@@ -4550,7 +5472,27 @@
    "bookNumber": "18",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s07",
+     "chapterKey": "accc-ch02",
+     "label": "01 활동기준원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s09",
+     "chapterKey": "accc-ch02",
+     "label": "03 활동기준원가계산의 절차"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s08",
+     "chapterKey": "accc-ch02",
+     "label": "02 활동기준원가계산의 도입배경"
+    }
+   ]
   },
   {
    "number": "42",
@@ -4630,7 +5572,27 @@
    "bookNumber": "19",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s07",
+     "chapterKey": "accc-ch02",
+     "label": "01 활동기준원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s09",
+     "chapterKey": "accc-ch02",
+     "label": "03 활동기준원가계산의 절차"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s08",
+     "chapterKey": "accc-ch02",
+     "label": "02 활동기준원가계산의 도입배경"
+    }
+   ]
   },
   {
    "number": "01",
@@ -4697,7 +5659,27 @@
    "bookNumber": "1",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s02",
+     "chapterKey": "accc-ch03",
+     "label": "02 개별원가계산의 개요"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s03",
+     "chapterKey": "accc-ch03",
+     "label": "01 개별원가계산의 절차"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "02",
@@ -4741,7 +5723,27 @@
    "bookNumber": "1",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s02",
+     "chapterKey": "accc-ch03",
+     "label": "02 개별원가계산의 개요"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s03",
+     "chapterKey": "accc-ch03",
+     "label": "01 개별원가계산의 절차"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "03",
@@ -4782,7 +5784,21 @@
    "bookNumber": "2",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s07",
+     "chapterKey": "accc-ch03",
+     "label": "03 제조간접원가 배부차이"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s05",
+     "chapterKey": "accc-ch03",
+     "label": "01 정상원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "04",
@@ -4820,7 +5836,27 @@
    "bookNumber": "3",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s02",
+     "chapterKey": "accc-ch03",
+     "label": "02 개별원가계산의 개요"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s03",
+     "chapterKey": "accc-ch03",
+     "label": "01 개별원가계산의 절차"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "05",
@@ -4873,7 +5909,21 @@
    "bookNumber": "4",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s05",
+     "chapterKey": "accc-ch03",
+     "label": "01 정상원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s07",
+     "chapterKey": "accc-ch03",
+     "label": "03 제조간접원가 배부차이"
+    }
+   ]
   },
   {
    "number": "06",
@@ -4944,7 +5994,27 @@
    "bookNumber": "5",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s07",
+     "chapterKey": "accc-ch03",
+     "label": "03 제조간접원가 배부차이"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s02",
+     "chapterKey": "accc-ch03",
+     "label": "02 개별원가계산의 개요"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s03",
+     "chapterKey": "accc-ch03",
+     "label": "01 개별원가계산의 절차"
+    }
+   ]
   },
   {
    "number": "07",
@@ -5001,7 +6071,27 @@
    "bookNumber": "6",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s07",
+     "chapterKey": "accc-ch03",
+     "label": "03 제조간접원가 배부차이"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s02",
+     "chapterKey": "accc-ch03",
+     "label": "02 개별원가계산의 개요"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s03",
+     "chapterKey": "accc-ch03",
+     "label": "01 개별원가계산의 절차"
+    }
+   ]
   },
   {
    "number": "08",
@@ -5057,7 +6147,21 @@
    "bookNumber": "7",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s07",
+     "chapterKey": "accc-ch03",
+     "label": "03 제조간접원가 배부차이"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s05",
+     "chapterKey": "accc-ch03",
+     "label": "01 정상원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "09",
@@ -5159,7 +6263,27 @@
    "bookNumber": "8",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s07",
+     "chapterKey": "accc-ch03",
+     "label": "03 제조간접원가 배부차이"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s02",
+     "chapterKey": "accc-ch03",
+     "label": "02 개별원가계산의 개요"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s03",
+     "chapterKey": "accc-ch03",
+     "label": "01 개별원가계산의 절차"
+    }
+   ]
   },
   {
    "number": "10",
@@ -5249,7 +6373,21 @@
    "bookNumber": "9",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s05",
+     "chapterKey": "accc-ch03",
+     "label": "01 정상원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s07",
+     "chapterKey": "accc-ch03",
+     "label": "03 제조간접원가 배부차이"
+    }
+   ]
   },
   {
    "number": "11",
@@ -5295,7 +6433,27 @@
    "bookNumber": "10",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s07",
+     "chapterKey": "accc-ch03",
+     "label": "03 제조간접원가 배부차이"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s02",
+     "chapterKey": "accc-ch03",
+     "label": "02 개별원가계산의 개요"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s03",
+     "chapterKey": "accc-ch03",
+     "label": "01 개별원가계산의 절차"
+    }
+   ]
   },
   {
    "number": "12",
@@ -5388,7 +6546,21 @@
    "bookNumber": "11",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s05",
+     "chapterKey": "accc-ch03",
+     "label": "01 정상원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02-t04",
+     "chapterKey": "cost-ch03",
+     "label": "공손"
+    }
+   ]
   },
   {
    "number": "13",
@@ -5442,7 +6614,21 @@
    "bookNumber": "12",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s07",
+     "chapterKey": "accc-ch03",
+     "label": "03 제조간접원가 배부차이"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s05",
+     "chapterKey": "accc-ch03",
+     "label": "01 정상원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "14",
@@ -5521,7 +6707,21 @@
    "bookNumber": "13",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s05",
+     "chapterKey": "accc-ch03",
+     "label": "01 정상원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s07",
+     "chapterKey": "accc-ch03",
+     "label": "03 제조간접원가 배부차이"
+    }
+   ]
   },
   {
    "number": "15",
@@ -5716,7 +6916,21 @@
    "bookNumber": "16",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s07",
+     "chapterKey": "accc-ch03",
+     "label": "03 제조간접원가 배부차이"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s05",
+     "chapterKey": "accc-ch03",
+     "label": "01 정상원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "18",
@@ -5824,7 +7038,21 @@
    "bookNumber": "17",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s07",
+     "chapterKey": "accc-ch03",
+     "label": "03 제조간접원가 배부차이"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s05",
+     "chapterKey": "accc-ch03",
+     "label": "01 정상원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "19",
@@ -6076,10 +7304,10 @@
      "label": "03 제조간접원가 배부차이"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "cost-ch03-s01",
-     "chapterKey": "cost-ch03",
-     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s05",
+     "chapterKey": "accc-ch03",
+     "label": "01 정상원가계산의 의의"
     }
    ]
   },
@@ -6188,7 +7416,27 @@
    "bookNumber": "02",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s02",
+     "chapterKey": "accc-ch03",
+     "label": "02 개별원가계산의 개요"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s03",
+     "chapterKey": "accc-ch03",
+     "label": "01 개별원가계산의 절차"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "23",
@@ -6280,7 +7528,21 @@
    "bookNumber": "05",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s07",
+     "chapterKey": "accc-ch03",
+     "label": "03 제조간접원가 배부차이"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s05",
+     "chapterKey": "accc-ch03",
+     "label": "01 정상원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "26",
@@ -6460,7 +7722,21 @@
    "bookNumber": "08",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s07",
+     "chapterKey": "accc-ch03",
+     "label": "03 제조간접원가 배부차이"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s05",
+     "chapterKey": "accc-ch03",
+     "label": "01 정상원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "29",
@@ -6532,7 +7808,27 @@
    "bookNumber": "09",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s07",
+     "chapterKey": "accc-ch03",
+     "label": "03 제조간접원가 배부차이"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s02",
+     "chapterKey": "accc-ch03",
+     "label": "02 개별원가계산의 개요"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s03",
+     "chapterKey": "accc-ch03",
+     "label": "01 개별원가계산의 절차"
+    }
+   ]
   },
   {
    "number": "30",
@@ -6607,7 +7903,27 @@
    "bookNumber": "10",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s05",
+     "chapterKey": "accc-ch03",
+     "label": "01 정상원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s02",
+     "chapterKey": "accc-ch03",
+     "label": "02 개별원가계산의 개요"
+    }
+   ]
   },
   {
    "number": "31",
@@ -6738,7 +8054,21 @@
    "bookNumber": "12",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s07",
+     "chapterKey": "accc-ch03",
+     "label": "03 제조간접원가 배부차이"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s05",
+     "chapterKey": "accc-ch03",
+     "label": "01 정상원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "33",
@@ -6914,16 +8244,22 @@
    "answerOrigin": "inline",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-cost-sf",
-     "blockId": "accc-ch04-s07",
-     "chapterKey": "accc-ch04",
-     "label": "02 완성품환산량 계산"
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02-t03",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산의 방법 — (1) 평균법"
     },
     {
      "bookId": "theory-acc-basic-sd",
      "blockId": "cost-ch03-s02",
      "chapterKey": "cost-ch03",
      "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s20",
+     "chapterKey": "accc-ch04",
+     "label": "03 제2공정의 원가계산"
     }
    ]
   },
@@ -6966,7 +8302,27 @@
    "bookNumber": "2",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s15",
+     "chapterKey": "accc-ch04",
+     "label": "01 공손의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02-t04",
+     "chapterKey": "cost-ch03",
+     "label": "공손"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "03",
@@ -7025,16 +8381,22 @@
    "answerOrigin": "inline",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-cost-sf",
-     "blockId": "accc-ch04-s07",
-     "chapterKey": "accc-ch04",
-     "label": "02 완성품환산량 계산"
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02-t03",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산의 방법 — (1) 평균법"
     },
     {
      "bookId": "theory-acc-basic-sd",
      "blockId": "cost-ch03-s02",
      "chapterKey": "cost-ch03",
      "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s20",
+     "chapterKey": "accc-ch04",
+     "label": "03 제2공정의 원가계산"
     }
    ]
   },
@@ -7104,16 +8466,22 @@
    "answerOrigin": "inline",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-cost-sf",
-     "blockId": "accc-ch04-s07",
-     "chapterKey": "accc-ch04",
-     "label": "02 완성품환산량 계산"
-    },
-    {
      "bookId": "theory-acc-basic-sd",
      "blockId": "cost-ch03-s02",
      "chapterKey": "cost-ch03",
      "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s20",
+     "chapterKey": "accc-ch04",
+     "label": "03 제2공정의 원가계산"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s05",
+     "chapterKey": "accc-ch04",
+     "label": "종합원가계산의 절차"
     }
    ]
   },
@@ -7162,16 +8530,22 @@
    "answerOrigin": "inline",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-cost-sf",
-     "blockId": "accc-ch04-s07",
-     "chapterKey": "accc-ch04",
-     "label": "02 완성품환산량 계산"
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02-t03",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산의 방법 — (1) 평균법"
     },
     {
      "bookId": "theory-acc-basic-sd",
      "blockId": "cost-ch03-s02",
      "chapterKey": "cost-ch03",
      "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s20",
+     "chapterKey": "accc-ch04",
+     "label": "03 제2공정의 원가계산"
     }
    ]
   },
@@ -7357,16 +8731,22 @@
    "answerOrigin": "inline",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-cost-sf",
-     "blockId": "accc-ch04-s07",
-     "chapterKey": "accc-ch04",
-     "label": "02 완성품환산량 계산"
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02-t03",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산의 방법 — (1) 평균법"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "cost-ch03-s02",
-     "chapterKey": "cost-ch03",
-     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s20",
+     "chapterKey": "accc-ch04",
+     "label": "03 제2공정의 원가계산"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s12",
+     "chapterKey": "accc-ch04",
+     "label": "01 평균법"
     }
    ]
   },
@@ -7471,16 +8851,22 @@
    "answerOrigin": "inline",
    "theoryRefs": [
     {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02-t03",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산의 방법 — (1) 평균법"
+    },
+    {
      "bookId": "theory-acc-cost-sf",
      "blockId": "accc-ch04-s20",
      "chapterKey": "accc-ch04",
      "label": "03 제2공정의 원가계산"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "cost-ch03-s02",
-     "chapterKey": "cost-ch03",
-     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s12",
+     "chapterKey": "accc-ch04",
+     "label": "01 평균법"
     }
    ]
   },
@@ -7565,16 +8951,22 @@
    "answerOrigin": "inline",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-cost-sf",
-     "blockId": "accc-ch04-s13",
-     "chapterKey": "accc-ch04",
-     "label": "02 선입선출법"
-    },
-    {
      "bookId": "theory-acc-basic-sd",
      "blockId": "cost-ch03-s02",
      "chapterKey": "cost-ch03",
      "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s20",
+     "chapterKey": "accc-ch04",
+     "label": "03 제2공정의 원가계산"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s05",
+     "chapterKey": "accc-ch04",
+     "label": "종합원가계산의 절차"
     }
    ]
   },
@@ -7622,15 +9014,21 @@
    "theoryRefs": [
     {
      "bookId": "theory-acc-cost-sf",
-     "blockId": "accc-ch04-s16",
+     "blockId": "accc-ch04-s11",
      "chapterKey": "accc-ch04",
-     "label": "02 공손수량의 파악"
+     "label": "종합원가계산의 방법"
     },
     {
      "bookId": "theory-acc-basic-sd",
      "blockId": "cost-ch03-s02",
      "chapterKey": "cost-ch03",
      "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s20",
+     "chapterKey": "accc-ch04",
+     "label": "03 제2공정의 원가계산"
     }
    ]
   },
@@ -7684,16 +9082,22 @@
    "answerOrigin": "inline",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-cost-sf",
-     "blockId": "accc-ch04-s13",
-     "chapterKey": "accc-ch04",
-     "label": "02 선입선출법"
-    },
-    {
      "bookId": "theory-acc-basic-sd",
      "blockId": "cost-ch03-s02",
      "chapterKey": "cost-ch03",
      "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s20",
+     "chapterKey": "accc-ch04",
+     "label": "03 제2공정의 원가계산"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s05",
+     "chapterKey": "accc-ch04",
+     "label": "종합원가계산의 절차"
     }
    ]
   },
@@ -7749,16 +9153,22 @@
    "answerOrigin": "inline",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-cost-sf",
-     "blockId": "accc-ch04-s07",
-     "chapterKey": "accc-ch04",
-     "label": "02 완성품환산량 계산"
-    },
-    {
      "bookId": "theory-acc-basic-sd",
      "blockId": "cost-ch03-s02",
      "chapterKey": "cost-ch03",
      "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s20",
+     "chapterKey": "accc-ch04",
+     "label": "03 제2공정의 원가계산"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s05",
+     "chapterKey": "accc-ch04",
+     "label": "종합원가계산의 절차"
     }
    ]
   },
@@ -7856,16 +9266,22 @@
    "answerOrigin": "inline",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-cost-sf",
-     "blockId": "accc-ch04-s10",
-     "chapterKey": "accc-ch04",
-     "label": "05 완성품원가와 기말재공품원가 계산"
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02-t03",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산의 방법 — (1) 평균법"
     },
     {
      "bookId": "theory-acc-basic-sd",
      "blockId": "cost-ch03-s02",
      "chapterKey": "cost-ch03",
      "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s20",
+     "chapterKey": "accc-ch04",
+     "label": "03 제2공정의 원가계산"
     }
    ]
   },
@@ -7936,16 +9352,22 @@
    "answerOrigin": "inline",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-cost-sf",
-     "blockId": "accc-ch04-s07",
-     "chapterKey": "accc-ch04",
-     "label": "02 완성품환산량 계산"
-    },
-    {
      "bookId": "theory-acc-basic-sd",
      "blockId": "cost-ch03-s02",
      "chapterKey": "cost-ch03",
      "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s20",
+     "chapterKey": "accc-ch04",
+     "label": "03 제2공정의 원가계산"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s05",
+     "chapterKey": "accc-ch04",
+     "label": "종합원가계산의 절차"
     }
    ]
   },
@@ -8010,16 +9432,22 @@
    "answerOrigin": "inline",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-cost-sf",
-     "blockId": "accc-ch04-s13",
-     "chapterKey": "accc-ch04",
-     "label": "02 선입선출법"
-    },
-    {
      "bookId": "theory-acc-basic-sd",
      "blockId": "cost-ch03-s02",
      "chapterKey": "cost-ch03",
      "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s20",
+     "chapterKey": "accc-ch04",
+     "label": "03 제2공정의 원가계산"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s05",
+     "chapterKey": "accc-ch04",
+     "label": "종합원가계산의 절차"
     }
    ]
   },
@@ -8106,16 +9534,22 @@
    "answerOrigin": "inline",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-cost-sf",
-     "blockId": "accc-ch04-s13",
-     "chapterKey": "accc-ch04",
-     "label": "02 선입선출법"
-    },
-    {
      "bookId": "theory-acc-basic-sd",
      "blockId": "cost-ch03-s02",
      "chapterKey": "cost-ch03",
      "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s20",
+     "chapterKey": "accc-ch04",
+     "label": "03 제2공정의 원가계산"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s05",
+     "chapterKey": "accc-ch04",
+     "label": "종합원가계산의 절차"
     }
    ]
   },
@@ -8224,16 +9658,22 @@
    "answerOrigin": "inline",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-cost-sf",
-     "blockId": "accc-ch04-s07",
-     "chapterKey": "accc-ch04",
-     "label": "02 완성품환산량 계산"
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02-t03",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산의 방법 — (1) 평균법"
     },
     {
      "bookId": "theory-acc-basic-sd",
      "blockId": "cost-ch03-s02",
      "chapterKey": "cost-ch03",
      "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s20",
+     "chapterKey": "accc-ch04",
+     "label": "03 제2공정의 원가계산"
     }
    ]
   },
@@ -8309,9 +9749,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-acc-cost-sf",
-     "blockId": "accc-ch04-s10",
+     "blockId": "accc-ch04-s20",
      "chapterKey": "accc-ch04",
-     "label": "05 완성품원가와 기말재공품원가 계산"
+     "label": "03 제2공정의 원가계산"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02-t03",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산의 방법 — (1) 평균법"
     },
     {
      "bookId": "theory-acc-basic-sd",
@@ -8380,16 +9826,22 @@
    "answerOrigin": "inline",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-cost-sf",
-     "blockId": "accc-ch04-s10",
-     "chapterKey": "accc-ch04",
-     "label": "05 완성품원가와 기말재공품원가 계산"
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02-t03",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산의 방법 — (1) 평균법"
     },
     {
      "bookId": "theory-acc-basic-sd",
      "blockId": "cost-ch03-s02",
      "chapterKey": "cost-ch03",
      "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s20",
+     "chapterKey": "accc-ch04",
+     "label": "03 제2공정의 원가계산"
     }
    ]
   },
@@ -8529,16 +9981,22 @@
    "answerOrigin": "inline",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-cost-sf",
-     "blockId": "accc-ch04-s13",
-     "chapterKey": "accc-ch04",
-     "label": "02 선입선출법"
-    },
-    {
      "bookId": "theory-acc-basic-sd",
      "blockId": "cost-ch03-s02",
      "chapterKey": "cost-ch03",
      "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s20",
+     "chapterKey": "accc-ch04",
+     "label": "03 제2공정의 원가계산"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s17",
+     "chapterKey": "accc-ch04",
+     "label": "03 정상공손품원가의 배분"
     }
    ]
   },
@@ -8627,16 +10085,22 @@
    "answerOrigin": "inline",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-cost-sf",
-     "blockId": "accc-ch04-s13",
-     "chapterKey": "accc-ch04",
-     "label": "02 선입선출법"
-    },
-    {
      "bookId": "theory-acc-basic-sd",
      "blockId": "cost-ch03-s02",
      "chapterKey": "cost-ch03",
      "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s20",
+     "chapterKey": "accc-ch04",
+     "label": "03 제2공정의 원가계산"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s05",
+     "chapterKey": "accc-ch04",
+     "label": "종합원가계산의 절차"
     }
    ]
   },
@@ -8764,16 +10228,22 @@
    "answerOrigin": "inline",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-cost-sf",
-     "blockId": "accc-ch04-s07",
-     "chapterKey": "accc-ch04",
-     "label": "02 완성품환산량 계산"
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02-t03",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산의 방법 — (1) 평균법"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "cost-ch03-s02",
-     "chapterKey": "cost-ch03",
-     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s20",
+     "chapterKey": "accc-ch04",
+     "label": "03 제2공정의 원가계산"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s12",
+     "chapterKey": "accc-ch04",
+     "label": "01 평균법"
     }
    ]
   },
@@ -8898,16 +10368,22 @@
    "answerOrigin": "inline",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-cost-sf",
-     "blockId": "accc-ch04-s13",
-     "chapterKey": "accc-ch04",
-     "label": "02 선입선출법"
-    },
-    {
      "bookId": "theory-acc-basic-sd",
      "blockId": "cost-ch03-s02",
      "chapterKey": "cost-ch03",
      "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s20",
+     "chapterKey": "accc-ch04",
+     "label": "03 제2공정의 원가계산"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s05",
+     "chapterKey": "accc-ch04",
+     "label": "종합원가계산의 절차"
     }
    ]
   },
@@ -9006,16 +10482,22 @@
    "answerOrigin": "inline",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-cost-sf",
-     "blockId": "accc-ch04-s12",
-     "chapterKey": "accc-ch04",
-     "label": "01 평균법"
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02-t03",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산의 방법 — (1) 평균법"
     },
     {
      "bookId": "theory-acc-basic-sd",
      "blockId": "cost-ch03-s02",
      "chapterKey": "cost-ch03",
      "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s05",
+     "chapterKey": "accc-ch04",
+     "label": "종합원가계산의 절차"
     }
    ]
   },
@@ -9105,16 +10587,22 @@
    "answerOrigin": "inline",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-cost-sf",
-     "blockId": "accc-ch04-s13",
-     "chapterKey": "accc-ch04",
-     "label": "02 선입선출법"
-    },
-    {
      "bookId": "theory-acc-basic-sd",
      "blockId": "cost-ch03-s02",
      "chapterKey": "cost-ch03",
      "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s20",
+     "chapterKey": "accc-ch04",
+     "label": "03 제2공정의 원가계산"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s05",
+     "chapterKey": "accc-ch04",
+     "label": "종합원가계산의 절차"
     }
    ]
   },
@@ -9174,16 +10662,22 @@
    "answerOrigin": "inline",
    "theoryRefs": [
     {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    },
+    {
      "bookId": "theory-acc-cost-sf",
      "blockId": "accc-ch04-s20",
      "chapterKey": "accc-ch04",
      "label": "03 제2공정의 원가계산"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "cost-ch03-s02",
-     "chapterKey": "cost-ch03",
-     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s05",
+     "chapterKey": "accc-ch04",
+     "label": "종합원가계산의 절차"
     }
    ]
   },
@@ -9247,16 +10741,16 @@
    "answerOrigin": "inline",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-cost-sf",
-     "blockId": "accc-ch04-s07",
-     "chapterKey": "accc-ch04",
-     "label": "02 완성품환산량 계산"
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02-t03",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산의 방법 — (1) 평균법"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "cost-ch03-s02",
-     "chapterKey": "cost-ch03",
-     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s12",
+     "chapterKey": "accc-ch04",
+     "label": "01 평균법"
     }
    ]
   },
@@ -9327,7 +10821,27 @@
    "bookNumber": "05",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s20",
+     "chapterKey": "accc-ch04",
+     "label": "03 제2공정의 원가계산"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s19",
+     "chapterKey": "accc-ch04",
+     "label": "02 제2공정의 원가흐름"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s16",
+     "chapterKey": "accc-ch04",
+     "label": "02 공손수량의 파악"
+    }
+   ]
   },
   {
    "number": "29",
@@ -9376,9 +10890,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-acc-cost-sf",
-     "blockId": "accc-ch04-s07",
+     "blockId": "accc-ch04-s11",
      "chapterKey": "accc-ch04",
-     "label": "02 완성품환산량 계산"
+     "label": "종합원가계산의 방법"
     },
     {
      "bookId": "theory-acc-basic-sd",
@@ -9442,16 +10956,22 @@
    "answerOrigin": "inline",
    "theoryRefs": [
     {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02-t03",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산의 방법 — (1) 평균법"
+    },
+    {
      "bookId": "theory-acc-cost-sf",
      "blockId": "accc-ch04-s20",
      "chapterKey": "accc-ch04",
      "label": "03 제2공정의 원가계산"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "cost-ch03-s02",
-     "chapterKey": "cost-ch03",
-     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s12",
+     "chapterKey": "accc-ch04",
+     "label": "01 평균법"
     }
    ]
   },
@@ -9589,6 +11109,12 @@
    "answerOrigin": "inline",
    "theoryRefs": [
     {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02-t03",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산의 방법 — (1) 평균법"
+    },
+    {
      "bookId": "theory-acc-cost-sf",
      "blockId": "accc-ch04-s12",
      "chapterKey": "accc-ch04",
@@ -9696,16 +11222,22 @@
    "answerOrigin": "inline",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-cost-sf",
-     "blockId": "accc-ch04-s13",
-     "chapterKey": "accc-ch04",
-     "label": "02 선입선출법"
-    },
-    {
      "bookId": "theory-acc-basic-sd",
      "blockId": "cost-ch03-s02",
      "chapterKey": "cost-ch03",
      "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s05",
+     "chapterKey": "accc-ch04",
+     "label": "종합원가계산의 절차"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s11",
+     "chapterKey": "accc-ch04",
+     "label": "종합원가계산의 방법"
     }
    ]
   },
@@ -9761,16 +11293,22 @@
    "answerOrigin": "inline",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-cost-sf",
-     "blockId": "accc-ch04-s07",
-     "chapterKey": "accc-ch04",
-     "label": "02 완성품환산량 계산"
-    },
-    {
      "bookId": "theory-acc-basic-sd",
      "blockId": "cost-ch03-s02",
      "chapterKey": "cost-ch03",
      "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s20",
+     "chapterKey": "accc-ch04",
+     "label": "03 제2공정의 원가계산"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s05",
+     "chapterKey": "accc-ch04",
+     "label": "종합원가계산의 절차"
     }
    ]
   },
@@ -9838,16 +11376,22 @@
    "answerOrigin": "inline",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-cost-sf",
-     "blockId": "accc-ch04-s07",
-     "chapterKey": "accc-ch04",
-     "label": "02 완성품환산량 계산"
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02-t03",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산의 방법 — (1) 평균법"
     },
     {
      "bookId": "theory-acc-basic-sd",
      "blockId": "cost-ch03-s02",
      "chapterKey": "cost-ch03",
      "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s20",
+     "chapterKey": "accc-ch04",
+     "label": "03 제2공정의 원가계산"
     }
    ]
   },
@@ -9964,16 +11508,22 @@
    "answerOrigin": "inline",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-cost-sf",
-     "blockId": "accc-ch04-s10",
-     "chapterKey": "accc-ch04",
-     "label": "05 완성품원가와 기말재공품원가 계산"
-    },
-    {
      "bookId": "theory-acc-basic-sd",
      "blockId": "cost-ch03-s02",
      "chapterKey": "cost-ch03",
      "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s20",
+     "chapterKey": "accc-ch04",
+     "label": "03 제2공정의 원가계산"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s05",
+     "chapterKey": "accc-ch04",
+     "label": "종합원가계산의 절차"
     }
    ]
   },
@@ -10114,16 +11664,22 @@
    "answerOrigin": "inline",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-cost-sf",
-     "blockId": "accc-ch04-s13",
-     "chapterKey": "accc-ch04",
-     "label": "02 선입선출법"
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02-t03",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산의 방법 — (1) 평균법"
     },
     {
      "bookId": "theory-acc-basic-sd",
      "blockId": "cost-ch03-s02",
      "chapterKey": "cost-ch03",
      "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s20",
+     "chapterKey": "accc-ch04",
+     "label": "03 제2공정의 원가계산"
     }
    ]
   },
@@ -10231,16 +11787,22 @@
    "answerOrigin": "inline",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-cost-sf",
-     "blockId": "accc-ch04-s10",
-     "chapterKey": "accc-ch04",
-     "label": "05 완성품원가와 기말재공품원가 계산"
-    },
-    {
      "bookId": "theory-acc-basic-sd",
      "blockId": "cost-ch03-s02",
      "chapterKey": "cost-ch03",
      "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s20",
+     "chapterKey": "accc-ch04",
+     "label": "03 제2공정의 원가계산"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s05",
+     "chapterKey": "accc-ch04",
+     "label": "종합원가계산의 절차"
     }
    ]
   },
@@ -10286,7 +11848,27 @@
    "bookNumber": "1",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch04-s01",
+     "chapterKey": "cost-ch04",
+     "label": "결합원가 — 1. 결합원가(연산품원가계산)"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s03",
+     "chapterKey": "accc-ch05",
+     "label": "01 결합원가 배분"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s04",
+     "chapterKey": "accc-ch05",
+     "label": "02 결합원가 배분방법"
+    }
+   ]
   },
   {
    "number": "02",
@@ -10363,7 +11945,27 @@
    "bookNumber": "2",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch04-s01",
+     "chapterKey": "cost-ch04",
+     "label": "결합원가 — 1. 결합원가(연산품원가계산)"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s03",
+     "chapterKey": "accc-ch05",
+     "label": "01 결합원가 배분"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s04",
+     "chapterKey": "accc-ch05",
+     "label": "02 결합원가 배분방법"
+    }
+   ]
   },
   {
    "number": "03",
@@ -10407,7 +12009,27 @@
    "bookNumber": "3",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s06",
+     "chapterKey": "accc-ch05",
+     "label": "부산물의 회계처리"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s07",
+     "chapterKey": "accc-ch05",
+     "label": "01 생산기준법 : 결합원가를 부산물에 배분"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch04-s01",
+     "chapterKey": "cost-ch04",
+     "label": "결합원가 — 1. 결합원가(연산품원가계산)"
+    }
+   ]
   },
   {
    "number": "04",
@@ -10475,7 +12097,27 @@
    "bookNumber": "4",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s03",
+     "chapterKey": "accc-ch05",
+     "label": "01 결합원가 배분"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch04-s01",
+     "chapterKey": "cost-ch04",
+     "label": "결합원가 — 1. 결합원가(연산품원가계산)"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s04",
+     "chapterKey": "accc-ch05",
+     "label": "02 결합원가 배분방법"
+    }
+   ]
   },
   {
    "number": "05",
@@ -10556,7 +12198,27 @@
    "bookNumber": "5",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch04-s01",
+     "chapterKey": "cost-ch04",
+     "label": "결합원가 — 1. 결합원가(연산품원가계산)"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s03",
+     "chapterKey": "accc-ch05",
+     "label": "01 결합원가 배분"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s04",
+     "chapterKey": "accc-ch05",
+     "label": "02 결합원가 배분방법"
+    }
+   ]
   },
   {
    "number": "06",
@@ -10693,7 +12355,27 @@
    "bookNumber": "7",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s03",
+     "chapterKey": "accc-ch05",
+     "label": "01 결합원가 배분"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch04-s01",
+     "chapterKey": "cost-ch04",
+     "label": "결합원가 — 1. 결합원가(연산품원가계산)"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s04",
+     "chapterKey": "accc-ch05",
+     "label": "02 결합원가 배분방법"
+    }
+   ]
   },
   {
    "number": "08",
@@ -10762,7 +12444,27 @@
    "bookNumber": "8",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s03",
+     "chapterKey": "accc-ch05",
+     "label": "01 결합원가 배분"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch04-s01",
+     "chapterKey": "cost-ch04",
+     "label": "결합원가 — 1. 결합원가(연산품원가계산)"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s04",
+     "chapterKey": "accc-ch05",
+     "label": "02 결합원가 배분방법"
+    }
+   ]
   },
   {
    "number": "09",
@@ -10850,7 +12552,27 @@
    "bookNumber": "9",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s03",
+     "chapterKey": "accc-ch05",
+     "label": "01 결합원가 배분"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch04-s01",
+     "chapterKey": "cost-ch04",
+     "label": "결합원가 — 1. 결합원가(연산품원가계산)"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s04",
+     "chapterKey": "accc-ch05",
+     "label": "02 결합원가 배분방법"
+    }
+   ]
   },
   {
    "number": "10",
@@ -10917,7 +12639,27 @@
    "bookNumber": "10",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s03",
+     "chapterKey": "accc-ch05",
+     "label": "01 결합원가 배분"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch04-s01",
+     "chapterKey": "cost-ch04",
+     "label": "결합원가 — 1. 결합원가(연산품원가계산)"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s07",
+     "chapterKey": "accc-ch05",
+     "label": "01 생산기준법 : 결합원가를 부산물에 배분"
+    }
+   ]
   },
   {
    "number": "11",
@@ -10965,7 +12707,27 @@
    "bookNumber": "11",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s03",
+     "chapterKey": "accc-ch05",
+     "label": "01 결합원가 배분"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch04-s01",
+     "chapterKey": "cost-ch04",
+     "label": "결합원가 — 1. 결합원가(연산품원가계산)"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s07",
+     "chapterKey": "accc-ch05",
+     "label": "01 생산기준법 : 결합원가를 부산물에 배분"
+    }
+   ]
   },
   {
    "number": "12",
@@ -11014,16 +12776,22 @@
    "answerOrigin": "inline",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-cost-sf",
-     "blockId": "accc-ch05-s05",
-     "chapterKey": "accc-ch05",
-     "label": "03 추가가공과 관련된 의사결정"
-    },
-    {
      "bookId": "theory-acc-basic-sd",
      "blockId": "cost-ch04-s01",
      "chapterKey": "cost-ch04",
      "label": "결합원가 — 1. 결합원가(연산품원가계산)"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s03",
+     "chapterKey": "accc-ch05",
+     "label": "01 결합원가 배분"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s04",
+     "chapterKey": "accc-ch05",
+     "label": "02 결합원가 배분방법"
     }
    ]
   },
@@ -11097,15 +12865,21 @@
    "theoryRefs": [
     {
      "bookId": "theory-acc-cost-sf",
-     "blockId": "accc-ch05-s05",
+     "blockId": "accc-ch05-s03",
      "chapterKey": "accc-ch05",
-     "label": "03 추가가공과 관련된 의사결정"
+     "label": "01 결합원가 배분"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "cost-ch04-s01",
-     "chapterKey": "cost-ch04",
-     "label": "결합원가 — 1. 결합원가(연산품원가계산)"
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s07",
+     "chapterKey": "accc-ch05",
+     "label": "01 생산기준법 : 결합원가를 부산물에 배분"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s08",
+     "chapterKey": "accc-ch05",
+     "label": "02 판매기준법 : 결합원가를 부산물에 배분"
     }
    ]
   },
@@ -11231,7 +13005,27 @@
    "bookNumber": "14",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch04-s01",
+     "chapterKey": "cost-ch04",
+     "label": "결합원가 — 1. 결합원가(연산품원가계산)"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s03",
+     "chapterKey": "accc-ch05",
+     "label": "01 결합원가 배분"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s04",
+     "chapterKey": "accc-ch05",
+     "label": "02 결합원가 배분방법"
+    }
+   ]
   },
   {
    "number": "15",
@@ -11338,7 +13132,27 @@
    "bookNumber": "15",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s03",
+     "chapterKey": "accc-ch05",
+     "label": "01 결합원가 배분"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s07",
+     "chapterKey": "accc-ch05",
+     "label": "01 생산기준법 : 결합원가를 부산물에 배분"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s08",
+     "chapterKey": "accc-ch05",
+     "label": "02 판매기준법 : 결합원가를 부산물에 배분"
+    }
+   ]
   },
   {
    "number": "16",
@@ -11475,16 +13289,16 @@
    "answerOrigin": "inline",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-cost-sf",
-     "blockId": "accc-ch05-s07",
-     "chapterKey": "accc-ch05",
-     "label": "01 생산기준법 : 결합원가를 부산물에 배…"
-    },
-    {
      "bookId": "theory-acc-basic-sd",
      "blockId": "cost-ch04-s01",
      "chapterKey": "cost-ch04",
      "label": "결합원가 — 1. 결합원가(연산품원가계산)"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s03",
+     "chapterKey": "accc-ch05",
+     "label": "01 결합원가 배분"
     }
    ]
   },
@@ -11607,7 +13421,27 @@
    "bookNumber": "02",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s06",
+     "chapterKey": "accc-ch05",
+     "label": "부산물의 회계처리"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch04-s01",
+     "chapterKey": "cost-ch04",
+     "label": "결합원가 — 1. 결합원가(연산품원가계산)"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s03",
+     "chapterKey": "accc-ch05",
+     "label": "01 결합원가 배분"
+    }
+   ]
   },
   {
    "number": "19",
@@ -11648,7 +13482,27 @@
    "bookNumber": "03",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s03",
+     "chapterKey": "accc-ch05",
+     "label": "01 결합원가 배분"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch04-s01",
+     "chapterKey": "cost-ch04",
+     "label": "결합원가 — 1. 결합원가(연산품원가계산)"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s04",
+     "chapterKey": "accc-ch05",
+     "label": "02 결합원가 배분방법"
+    }
+   ]
   },
   {
    "number": "20",
@@ -11681,7 +13535,27 @@
    "bookNumber": "04",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s06",
+     "chapterKey": "accc-ch05",
+     "label": "부산물의 회계처리"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch04-s01",
+     "chapterKey": "cost-ch04",
+     "label": "결합원가 — 1. 결합원가(연산품원가계산)"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s03",
+     "chapterKey": "accc-ch05",
+     "label": "01 결합원가 배분"
+    }
+   ]
   },
   {
    "number": "21",
@@ -11784,7 +13658,27 @@
    "bookNumber": "06",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch04-s01",
+     "chapterKey": "cost-ch04",
+     "label": "결합원가 — 1. 결합원가(연산품원가계산)"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s03",
+     "chapterKey": "accc-ch05",
+     "label": "01 결합원가 배분"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s04",
+     "chapterKey": "accc-ch05",
+     "label": "02 결합원가 배분방법"
+    }
+   ]
   },
   {
    "number": "23",
@@ -11851,7 +13745,27 @@
    "bookNumber": "07",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch04-s01",
+     "chapterKey": "cost-ch04",
+     "label": "결합원가 — 1. 결합원가(연산품원가계산)"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s02",
+     "chapterKey": "accc-ch05",
+     "label": "02 결합원가계산 용어"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s03",
+     "chapterKey": "accc-ch05",
+     "label": "01 결합원가 배분"
+    }
+   ]
   },
   {
    "number": "24",
@@ -11924,7 +13838,27 @@
    "bookNumber": "08",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch04-s01",
+     "chapterKey": "cost-ch04",
+     "label": "결합원가 — 1. 결합원가(연산품원가계산)"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s03",
+     "chapterKey": "accc-ch05",
+     "label": "01 결합원가 배분"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s04",
+     "chapterKey": "accc-ch05",
+     "label": "02 결합원가 배분방법"
+    }
+   ]
   },
   {
    "number": "25",
@@ -12005,15 +13939,21 @@
    "theoryRefs": [
     {
      "bookId": "theory-acc-cost-sf",
-     "blockId": "accc-ch05-s05",
+     "blockId": "accc-ch05-s03",
      "chapterKey": "accc-ch05",
-     "label": "03 추가가공과 관련된 의사결정"
+     "label": "01 결합원가 배분"
     },
     {
      "bookId": "theory-acc-basic-sd",
      "blockId": "cost-ch04-s01",
      "chapterKey": "cost-ch04",
      "label": "결합원가 — 1. 결합원가(연산품원가계산)"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s04",
+     "chapterKey": "accc-ch05",
+     "label": "02 결합원가 배분방법"
     }
    ]
   },
@@ -12078,7 +14018,27 @@
    "bookNumber": "10",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch04-s01",
+     "chapterKey": "cost-ch04",
+     "label": "결합원가 — 1. 결합원가(연산품원가계산)"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s03",
+     "chapterKey": "accc-ch05",
+     "label": "01 결합원가 배분"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s04",
+     "chapterKey": "accc-ch05",
+     "label": "02 결합원가 배분방법"
+    }
+   ]
   },
   {
    "number": "27",
@@ -12158,7 +14118,27 @@
    "bookNumber": "11",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s06",
+     "chapterKey": "accc-ch05",
+     "label": "부산물의 회계처리"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch04-s01",
+     "chapterKey": "cost-ch04",
+     "label": "결합원가 — 1. 결합원가(연산품원가계산)"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s03",
+     "chapterKey": "accc-ch05",
+     "label": "01 결합원가 배분"
+    }
+   ]
   },
   {
    "number": "28",
@@ -12224,7 +14204,21 @@
    "bookNumber": "12",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s06",
+     "chapterKey": "accc-ch05",
+     "label": "부산물의 회계처리"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s05",
+     "chapterKey": "accc-ch05",
+     "label": "03 추가가공과 관련된 의사결정"
+    }
+   ]
   },
   {
    "number": "01",
@@ -12340,7 +14334,27 @@
    "bookNumber": "2",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s02",
+     "chapterKey": "accc-ch06",
+     "label": "02 표준원가계산의 유용성"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s06",
+     "chapterKey": "accc-ch06",
+     "label": "01 직접재료원가 차이"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s07",
+     "chapterKey": "accc-ch06",
+     "label": "02 직접노무원가 차이"
+    }
+   ]
   },
   {
    "number": "03",
@@ -12405,7 +14419,27 @@
    "bookNumber": "3",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s06",
+     "chapterKey": "accc-ch06",
+     "label": "01 직접재료원가 차이"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s02",
+     "chapterKey": "accc-ch06",
+     "label": "02 표준원가계산의 유용성"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch05-s01",
+     "chapterKey": "cost-ch05",
+     "label": "표준원가계산 — 1. 표준원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "04",
@@ -12449,7 +14483,27 @@
    "bookNumber": "4",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s09",
+     "chapterKey": "accc-ch06",
+     "label": "04 고정제조간접원가 차이"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s02",
+     "chapterKey": "accc-ch06",
+     "label": "02 표준원가계산의 유용성"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch05-s01",
+     "chapterKey": "cost-ch05",
+     "label": "표준원가계산 — 1. 표준원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "05",
@@ -12500,7 +14554,27 @@
    "bookNumber": "5",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s09",
+     "chapterKey": "accc-ch06",
+     "label": "04 고정제조간접원가 차이"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s02",
+     "chapterKey": "accc-ch06",
+     "label": "02 표준원가계산의 유용성"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch05-s01",
+     "chapterKey": "cost-ch05",
+     "label": "표준원가계산 — 1. 표준원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "06",
@@ -12580,7 +14654,21 @@
    "bookNumber": "6",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s02",
+     "chapterKey": "accc-ch06",
+     "label": "02 표준원가계산의 유용성"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch05-s01",
+     "chapterKey": "cost-ch05",
+     "label": "표준원가계산 — 1. 표준원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "07",
@@ -12633,7 +14721,21 @@
    "bookNumber": "7",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s02",
+     "chapterKey": "accc-ch06",
+     "label": "02 표준원가계산의 유용성"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch05-s01",
+     "chapterKey": "cost-ch05",
+     "label": "표준원가계산 — 1. 표준원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "08",
@@ -12686,7 +14788,21 @@
    "bookNumber": "8",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s02",
+     "chapterKey": "accc-ch06",
+     "label": "02 표준원가계산의 유용성"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch05-s01",
+     "chapterKey": "cost-ch05",
+     "label": "표준원가계산 — 1. 표준원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "09",
@@ -12737,10 +14853,16 @@
      "label": "01 직접재료원가 차이"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "cost-ch05-s01",
-     "chapterKey": "cost-ch05",
-     "label": "표준원가계산 — 1. 표준원가계산의 의의"
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s05",
+     "chapterKey": "accc-ch06",
+     "label": "02 가격차이와 능률차이"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s02",
+     "chapterKey": "accc-ch06",
+     "label": "02 표준원가계산의 유용성"
     }
    ]
   },
@@ -12803,7 +14925,27 @@
    "bookNumber": "10",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s06",
+     "chapterKey": "accc-ch06",
+     "label": "01 직접재료원가 차이"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s02",
+     "chapterKey": "accc-ch06",
+     "label": "02 표준원가계산의 유용성"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch05-s01",
+     "chapterKey": "cost-ch05",
+     "label": "표준원가계산 — 1. 표준원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "11",
@@ -12893,7 +15035,27 @@
    "bookNumber": "11",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s07",
+     "chapterKey": "accc-ch06",
+     "label": "02 직접노무원가 차이"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s08",
+     "chapterKey": "accc-ch06",
+     "label": "03 변동제조간접원가 차이"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s09",
+     "chapterKey": "accc-ch06",
+     "label": "04 고정제조간접원가 차이"
+    }
+   ]
   },
   {
    "number": "12",
@@ -13040,9 +15202,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-acc-cost-sf",
-     "blockId": "accc-ch06-s06",
+     "blockId": "accc-ch06-s02",
      "chapterKey": "accc-ch06",
-     "label": "01 직접재료원가 차이"
+     "label": "02 표준원가계산의 유용성"
     },
     {
      "bookId": "theory-acc-basic-sd",
@@ -13095,7 +15257,27 @@
    "bookNumber": "13",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s09",
+     "chapterKey": "accc-ch06",
+     "label": "04 고정제조간접원가 차이"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s02",
+     "chapterKey": "accc-ch06",
+     "label": "02 표준원가계산의 유용성"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch05-s01",
+     "chapterKey": "cost-ch05",
+     "label": "표준원가계산 — 1. 표준원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "14",
@@ -13177,15 +15359,21 @@
    "theoryRefs": [
     {
      "bookId": "theory-acc-cost-sf",
-     "blockId": "accc-ch06-s06",
+     "blockId": "accc-ch06-s03",
      "chapterKey": "accc-ch06",
-     "label": "01 직접재료원가 차이"
+     "label": "원가차이분석의 기초"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "cost-ch05-s01",
-     "chapterKey": "cost-ch05",
-     "label": "표준원가계산 — 1. 표준원가계산의 의의"
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s14",
+     "chapterKey": "accc-ch06",
+     "label": "01 배합차이"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s15",
+     "chapterKey": "accc-ch06",
+     "label": "02 수율차이"
     }
    ]
   },
@@ -13242,7 +15430,27 @@
    "bookNumber": "15",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s08",
+     "chapterKey": "accc-ch06",
+     "label": "03 변동제조간접원가 차이"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s09",
+     "chapterKey": "accc-ch06",
+     "label": "04 고정제조간접원가 차이"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s07",
+     "chapterKey": "accc-ch06",
+     "label": "02 직접노무원가 차이"
+    }
+   ]
   },
   {
    "number": "16",
@@ -13297,7 +15505,27 @@
    "bookNumber": "16",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s07",
+     "chapterKey": "accc-ch06",
+     "label": "02 직접노무원가 차이"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s08",
+     "chapterKey": "accc-ch06",
+     "label": "03 변동제조간접원가 차이"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s09",
+     "chapterKey": "accc-ch06",
+     "label": "04 고정제조간접원가 차이"
+    }
+   ]
   },
   {
    "number": "17",
@@ -13357,7 +15585,27 @@
    "bookNumber": "17",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s02",
+     "chapterKey": "accc-ch06",
+     "label": "02 표준원가계산의 유용성"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch05-s01",
+     "chapterKey": "cost-ch05",
+     "label": "표준원가계산 — 1. 표준원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s06",
+     "chapterKey": "accc-ch06",
+     "label": "01 직접재료원가 차이"
+    }
+   ]
   },
   {
    "number": "18",
@@ -13464,7 +15712,27 @@
    "bookNumber": "18",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s06",
+     "chapterKey": "accc-ch06",
+     "label": "01 직접재료원가 차이"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s02",
+     "chapterKey": "accc-ch06",
+     "label": "02 표준원가계산의 유용성"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch05-s01",
+     "chapterKey": "cost-ch05",
+     "label": "표준원가계산 — 1. 표준원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "19",
@@ -13603,9 +15871,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-acc-cost-sf",
-     "blockId": "accc-ch06-s09",
+     "blockId": "accc-ch06-s02",
      "chapterKey": "accc-ch06",
-     "label": "04 고정제조간접원가 차이"
+     "label": "02 표준원가계산의 유용성"
     },
     {
      "bookId": "theory-acc-basic-sd",
@@ -13712,7 +15980,21 @@
    "bookNumber": "02",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s02",
+     "chapterKey": "accc-ch06",
+     "label": "02 표준원가계산의 유용성"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch05-s01",
+     "chapterKey": "cost-ch05",
+     "label": "표준원가계산 — 1. 표준원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "22",
@@ -13871,7 +16153,27 @@
    "bookNumber": "05",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s06",
+     "chapterKey": "accc-ch06",
+     "label": "01 직접재료원가 차이"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s05",
+     "chapterKey": "accc-ch06",
+     "label": "02 가격차이와 능률차이"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s02",
+     "chapterKey": "accc-ch06",
+     "label": "02 표준원가계산의 유용성"
+    }
+   ]
   },
   {
    "number": "25",
@@ -13984,10 +16286,16 @@
      "label": "03 변동제조간접원가 차이"
     },
     {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s03",
+     "chapterKey": "accc-ch06",
+     "label": "원가차이분석의 기초"
+    },
+    {
      "bookId": "theory-acc-basic-sd",
      "blockId": "cost-ch05-s01-t04",
      "chapterKey": "cost-ch05",
-     "label": "4. 차이분석"
+     "label": "차이분석"
     }
    ]
   },
@@ -14073,7 +16381,27 @@
    "bookNumber": "09",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s07",
+     "chapterKey": "accc-ch06",
+     "label": "02 직접노무원가 차이"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s02",
+     "chapterKey": "accc-ch06",
+     "label": "02 표준원가계산의 유용성"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch05-s01",
+     "chapterKey": "cost-ch05",
+     "label": "표준원가계산 — 1. 표준원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "29",
@@ -14121,7 +16449,27 @@
    "bookNumber": "10",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s09",
+     "chapterKey": "accc-ch06",
+     "label": "04 고정제조간접원가 차이"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s08",
+     "chapterKey": "accc-ch06",
+     "label": "03 변동제조간접원가 차이"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s02",
+     "chapterKey": "accc-ch06",
+     "label": "02 표준원가계산의 유용성"
+    }
+   ]
   },
   {
    "number": "30",
@@ -14198,7 +16546,27 @@
    "bookNumber": "11",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s06",
+     "chapterKey": "accc-ch06",
+     "label": "01 직접재료원가 차이"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s02",
+     "chapterKey": "accc-ch06",
+     "label": "02 표준원가계산의 유용성"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch05-s01",
+     "chapterKey": "cost-ch05",
+     "label": "표준원가계산 — 1. 표준원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "31",
@@ -14246,7 +16614,21 @@
    "bookNumber": "12",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s02",
+     "chapterKey": "accc-ch06",
+     "label": "02 표준원가계산의 유용성"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch05-s01",
+     "chapterKey": "cost-ch05",
+     "label": "표준원가계산 — 1. 표준원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "32",
@@ -14291,7 +16673,27 @@
    "bookNumber": "13",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s06",
+     "chapterKey": "accc-ch06",
+     "label": "01 직접재료원가 차이"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s05",
+     "chapterKey": "accc-ch06",
+     "label": "02 가격차이와 능률차이"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch05-s01",
+     "chapterKey": "cost-ch05",
+     "label": "표준원가계산 — 1. 표준원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "33",
@@ -14344,7 +16746,27 @@
    "bookNumber": "14",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s08",
+     "chapterKey": "accc-ch06",
+     "label": "03 변동제조간접원가 차이"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s09",
+     "chapterKey": "accc-ch06",
+     "label": "04 고정제조간접원가 차이"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s02",
+     "chapterKey": "accc-ch06",
+     "label": "02 표준원가계산의 유용성"
+    }
+   ]
   },
   {
    "number": "34",
@@ -14477,7 +16899,21 @@
    "bookNumber": "17",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s02",
+     "chapterKey": "accc-ch06",
+     "label": "02 표준원가계산의 유용성"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch05-s01",
+     "chapterKey": "cost-ch05",
+     "label": "표준원가계산 — 1. 표준원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "01",
@@ -14534,7 +16970,21 @@
    "bookNumber": "1",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch06-s01",
+     "chapterKey": "cost-ch06",
+     "label": "전부원가계산과 변동원가계산 — 1. 전부원가"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch07-s02",
+     "chapterKey": "accc-ch07",
+     "label": "02 전부원가계산"
+    }
+   ]
   },
   {
    "number": "02",
@@ -14580,7 +17030,21 @@
    "bookNumber": "2",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch06-s01",
+     "chapterKey": "cost-ch06",
+     "label": "전부원가계산과 변동원가계산 — 1. 전부원가"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch07-s02",
+     "chapterKey": "accc-ch07",
+     "label": "02 전부원가계산"
+    }
+   ]
   },
   {
    "number": "03",
@@ -14621,7 +17085,21 @@
    "bookNumber": "3",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch07-s03",
+     "chapterKey": "accc-ch07",
+     "label": "03 초변동원가계산"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch06-s01",
+     "chapterKey": "cost-ch06",
+     "label": "전부원가계산과 변동원가계산 — 1. 전부원가"
+    }
+   ]
   },
   {
    "number": "04",
@@ -14679,7 +17157,21 @@
    "bookNumber": "4",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch06-s01",
+     "chapterKey": "cost-ch06",
+     "label": "전부원가계산과 변동원가계산 — 1. 전부원가"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch07-s02",
+     "chapterKey": "accc-ch07",
+     "label": "02 전부원가계산"
+    }
+   ]
   },
   {
    "number": "05",
@@ -14726,7 +17218,21 @@
    "bookNumber": "5",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch06-s01",
+     "chapterKey": "cost-ch06",
+     "label": "전부원가계산과 변동원가계산 — 1. 전부원가"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch07-s02",
+     "chapterKey": "accc-ch07",
+     "label": "02 전부원가계산"
+    }
+   ]
   },
   {
    "number": "06",
@@ -14833,7 +17339,21 @@
    "bookNumber": "6",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch07-s02",
+     "chapterKey": "accc-ch07",
+     "label": "02 전부원가계산"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch07-s07",
+     "chapterKey": "accc-ch07",
+     "label": "전부원가계산과 변동원가계산의 영업이익 비교"
+    }
+   ]
   },
   {
    "number": "07",
@@ -14887,7 +17407,21 @@
    "bookNumber": "7",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch06-s01",
+     "chapterKey": "cost-ch06",
+     "label": "전부원가계산과 변동원가계산 — 1. 전부원가"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch07-s02",
+     "chapterKey": "accc-ch07",
+     "label": "02 전부원가계산"
+    }
+   ]
   },
   {
    "number": "08",
@@ -14980,7 +17514,21 @@
    "bookNumber": "9",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch07-s03",
+     "chapterKey": "accc-ch07",
+     "label": "03 초변동원가계산"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch06-s01",
+     "chapterKey": "cost-ch06",
+     "label": "전부원가계산과 변동원가계산 — 1. 전부원가"
+    }
+   ]
   },
   {
    "number": "10",
@@ -15030,7 +17578,27 @@
    "bookNumber": "10",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch07-s05",
+     "chapterKey": "accc-ch07",
+     "label": "01 변동원가계산의 장점"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch07-s06",
+     "chapterKey": "accc-ch07",
+     "label": "02 변동원가계산의 단점"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch07-s01",
+     "chapterKey": "accc-ch07",
+     "label": "01 변동원가계산"
+    }
+   ]
   },
   {
    "number": "11",
@@ -15082,7 +17650,21 @@
    "bookNumber": "11",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch06-s01",
+     "chapterKey": "cost-ch06",
+     "label": "전부원가계산과 변동원가계산 — 1. 전부원가"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch07-s02",
+     "chapterKey": "accc-ch07",
+     "label": "02 전부원가계산"
+    }
+   ]
   },
   {
    "number": "12",
@@ -15307,7 +17889,21 @@
    "bookNumber": "13",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch06-s01",
+     "chapterKey": "cost-ch06",
+     "label": "전부원가계산과 변동원가계산 — 1. 전부원가"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch07-s02",
+     "chapterKey": "accc-ch07",
+     "label": "02 전부원가계산"
+    }
+   ]
   },
   {
    "number": "14",
@@ -15441,7 +18037,21 @@
    "bookNumber": "03",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch07-s02",
+     "chapterKey": "accc-ch07",
+     "label": "02 전부원가계산"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch07-s07",
+     "chapterKey": "accc-ch07",
+     "label": "전부원가계산과 변동원가계산의 영업이익 비교"
+    }
+   ]
   },
   {
    "number": "17",
@@ -15469,7 +18079,27 @@
    "bookNumber": "04",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch07-s05",
+     "chapterKey": "accc-ch07",
+     "label": "01 변동원가계산의 장점"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch07-s06",
+     "chapterKey": "accc-ch07",
+     "label": "02 변동원가계산의 단점"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch07-s01",
+     "chapterKey": "accc-ch07",
+     "label": "01 변동원가계산"
+    }
+   ]
   },
   {
    "number": "18",
@@ -15565,7 +18195,27 @@
    "bookNumber": "05",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch06-s01",
+     "chapterKey": "cost-ch06",
+     "label": "전부원가계산과 변동원가계산 — 1. 전부원가"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch07-s02",
+     "chapterKey": "accc-ch07",
+     "label": "02 전부원가계산"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch07-s03",
+     "chapterKey": "accc-ch07",
+     "label": "03 초변동원가계산"
+    }
+   ]
   },
   {
    "number": "19",
@@ -15603,7 +18253,21 @@
    "bookNumber": "06",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch06-s01",
+     "chapterKey": "cost-ch06",
+     "label": "전부원가계산과 변동원가계산 — 1. 전부원가"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch07-s02",
+     "chapterKey": "accc-ch07",
+     "label": "02 전부원가계산"
+    }
+   ]
   },
   {
    "number": "20",
@@ -15639,7 +18303,21 @@
    "bookNumber": "07",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch06-s01",
+     "chapterKey": "cost-ch06",
+     "label": "전부원가계산과 변동원가계산 — 1. 전부원가"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch07-s02",
+     "chapterKey": "accc-ch07",
+     "label": "02 전부원가계산"
+    }
+   ]
   },
   {
    "number": "21",
@@ -15690,7 +18368,21 @@
    "bookNumber": "08",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch06-s01",
+     "chapterKey": "cost-ch06",
+     "label": "전부원가계산과 변동원가계산 — 1. 전부원가"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch07-s02",
+     "chapterKey": "accc-ch07",
+     "label": "02 전부원가계산"
+    }
+   ]
   },
   {
    "number": "22",
@@ -15749,16 +18441,16 @@
    "answerOrigin": "inline",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-cost-sf",
-     "blockId": "accc-ch07-s08",
-     "chapterKey": "accc-ch07",
-     "label": "01 생산량 ＝ 판매량인 경우"
-    },
-    {
      "bookId": "theory-acc-basic-sd",
      "blockId": "cost-ch06-s01",
      "chapterKey": "cost-ch06",
-     "label": "전부원가계산과 변동원가계산 — 1. 전부원…"
+     "label": "전부원가계산과 변동원가계산 — 1. 전부원가"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch07-s02",
+     "chapterKey": "accc-ch07",
+     "label": "02 전부원가계산"
     }
    ]
   },
@@ -15894,7 +18586,21 @@
    "bookNumber": "11",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch06-s01",
+     "chapterKey": "cost-ch06",
+     "label": "전부원가계산과 변동원가계산 — 1. 전부원가"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch07-s02",
+     "chapterKey": "accc-ch07",
+     "label": "02 전부원가계산"
+    }
+   ]
   },
   {
    "number": "25",
@@ -15952,7 +18658,21 @@
    "bookNumber": "12",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch06-s01",
+     "chapterKey": "cost-ch06",
+     "label": "전부원가계산과 변동원가계산 — 1. 전부원가"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch07-s02",
+     "chapterKey": "accc-ch07",
+     "label": "02 전부원가계산"
+    }
+   ]
   },
   {
    "number": "26",
@@ -16052,7 +18772,27 @@
    "bookNumber": "14",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch06-s01",
+     "chapterKey": "cost-ch06",
+     "label": "전부원가계산과 변동원가계산 — 1. 전부원가"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch07-s02",
+     "chapterKey": "accc-ch07",
+     "label": "02 전부원가계산"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch07-s07",
+     "chapterKey": "accc-ch07",
+     "label": "전부원가계산과 변동원가계산의 영업이익 비교"
+    }
+   ]
   },
   {
    "number": "28",
@@ -16095,7 +18835,21 @@
    "bookNumber": "15",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch06-s01",
+     "chapterKey": "cost-ch06",
+     "label": "전부원가계산과 변동원가계산 — 1. 전부원가"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch07-s07",
+     "chapterKey": "accc-ch07",
+     "label": "전부원가계산과 변동원가계산의 영업이익 비교"
+    }
+   ]
   },
   {
    "number": "29",
@@ -16159,16 +18913,16 @@
    "answerOrigin": "inline",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-cost-sf",
-     "blockId": "accc-ch07-s11",
-     "chapterKey": "accc-ch07",
-     "label": "변동원가계산과 전부원가계산의 이익차이 조정"
-    },
-    {
      "bookId": "theory-acc-basic-sd",
      "blockId": "cost-ch06-s01",
      "chapterKey": "cost-ch06",
-     "label": "전부원가계산과 변동원가계산 — 1. 전부원…"
+     "label": "전부원가계산과 변동원가계산 — 1. 전부원가"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch07-s02",
+     "chapterKey": "accc-ch07",
+     "label": "02 전부원가계산"
     }
    ]
   },
@@ -17187,7 +19941,27 @@
    "bookNumber": "1",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s06",
+     "chapterKey": "accc-ch09",
+     "label": "01 손익분기점(break－even poin"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s08",
+     "chapterKey": "accc-ch09",
+     "label": "03 법인세를 고려한 CVP 분석"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch07-s02",
+     "chapterKey": "cost-ch07",
+     "label": "원가·조업도·이익(CVP) 분석 — 1. 개"
+    }
+   ]
   },
   {
    "number": "02",
@@ -17222,7 +19996,21 @@
    "bookNumber": "2",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s07",
+     "chapterKey": "accc-ch09",
+     "label": "02 목표이익(target net incom"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch07-s02",
+     "chapterKey": "cost-ch07",
+     "label": "원가·조업도·이익(CVP) 분석 — 1. 개"
+    }
+   ]
   },
   {
    "number": "03",
@@ -17272,7 +20060,27 @@
    "bookNumber": "3",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s06",
+     "chapterKey": "accc-ch09",
+     "label": "01 손익분기점(break－even poin"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s02",
+     "chapterKey": "accc-ch09",
+     "label": "CVP 분석의 가정"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s03",
+     "chapterKey": "accc-ch09",
+     "label": "01 공헌이익"
+    }
+   ]
   },
   {
    "number": "04",
@@ -17369,7 +20177,27 @@
    "bookNumber": "5",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s03",
+     "chapterKey": "accc-ch09",
+     "label": "01 공헌이익"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s04",
+     "chapterKey": "accc-ch09",
+     "label": "02 공헌이익률"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s06",
+     "chapterKey": "accc-ch09",
+     "label": "01 손익분기점(break－even poin"
+    }
+   ]
   },
   {
    "number": "06",
@@ -17429,7 +20257,27 @@
    "bookNumber": "6",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s05",
+     "chapterKey": "accc-ch09",
+     "label": "03 변동비율"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s09",
+     "chapterKey": "accc-ch09",
+     "label": "04 안전한계"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s08",
+     "chapterKey": "accc-ch09",
+     "label": "03 법인세를 고려한 CVP 분석"
+    }
+   ]
   },
   {
    "number": "07",
@@ -17513,7 +20361,21 @@
    "bookNumber": "7",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s06",
+     "chapterKey": "accc-ch09",
+     "label": "01 손익분기점(break－even poin"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s07",
+     "chapterKey": "accc-ch09",
+     "label": "02 목표이익(target net incom"
+    }
+   ]
   },
   {
    "number": "08",
@@ -17567,7 +20429,27 @@
    "bookNumber": "8",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s13",
+     "chapterKey": "accc-ch09",
+     "label": "03 현금흐름분기점"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s02",
+     "chapterKey": "accc-ch09",
+     "label": "CVP 분석의 가정"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s08",
+     "chapterKey": "accc-ch09",
+     "label": "03 법인세를 고려한 CVP 분석"
+    }
+   ]
   },
   {
    "number": "09",
@@ -17658,7 +20540,27 @@
    "bookNumber": "9",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch07-s02",
+     "chapterKey": "cost-ch07",
+     "label": "원가·조업도·이익(CVP) 분석 — 1. 개"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s09",
+     "chapterKey": "accc-ch09",
+     "label": "04 안전한계"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s06",
+     "chapterKey": "accc-ch09",
+     "label": "01 손익분기점(break－even poin"
+    }
+   ]
   },
   {
    "number": "10",
@@ -17761,7 +20663,21 @@
    "bookNumber": "11",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s13",
+     "chapterKey": "accc-ch09",
+     "label": "03 현금흐름분기점"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s08",
+     "chapterKey": "accc-ch09",
+     "label": "03 법인세를 고려한 CVP 분석"
+    }
+   ]
   },
   {
    "number": "12",
@@ -17824,7 +20740,27 @@
    "bookNumber": "12",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s07",
+     "chapterKey": "accc-ch09",
+     "label": "02 목표이익(target net incom"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s06",
+     "chapterKey": "accc-ch09",
+     "label": "01 손익분기점(break－even poin"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s02",
+     "chapterKey": "accc-ch09",
+     "label": "CVP 분석의 가정"
+    }
+   ]
   },
   {
    "number": "13",
@@ -17873,7 +20809,21 @@
    "bookNumber": "13",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s06",
+     "chapterKey": "accc-ch09",
+     "label": "01 손익분기점(break－even poin"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch07-s02",
+     "chapterKey": "cost-ch07",
+     "label": "원가·조업도·이익(CVP) 분석 — 1. 개"
+    }
+   ]
   },
   {
    "number": "14",
@@ -17912,7 +20862,27 @@
    "bookNumber": "14",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch07-s02",
+     "chapterKey": "cost-ch07",
+     "label": "원가·조업도·이익(CVP) 분석 — 1. 개"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s08",
+     "chapterKey": "accc-ch09",
+     "label": "03 법인세를 고려한 CVP 분석"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s07",
+     "chapterKey": "accc-ch09",
+     "label": "02 목표이익(target net incom"
+    }
+   ]
   },
   {
    "number": "15",
@@ -17978,7 +20948,27 @@
    "bookNumber": "15",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch07-s02",
+     "chapterKey": "cost-ch07",
+     "label": "원가·조업도·이익(CVP) 분석 — 1. 개"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s03",
+     "chapterKey": "accc-ch09",
+     "label": "01 공헌이익"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s09",
+     "chapterKey": "accc-ch09",
+     "label": "04 안전한계"
+    }
+   ]
   },
   {
    "number": "16",
@@ -18032,7 +21022,21 @@
    "bookNumber": "16",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s06",
+     "chapterKey": "accc-ch09",
+     "label": "01 손익분기점(break－even poin"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch07-s02",
+     "chapterKey": "cost-ch07",
+     "label": "원가·조업도·이익(CVP) 분석 — 1. 개"
+    }
+   ]
   },
   {
    "number": "17",
@@ -18092,7 +21096,21 @@
    "bookNumber": "17",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s06",
+     "chapterKey": "accc-ch09",
+     "label": "01 손익분기점(break－even poin"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s02",
+     "chapterKey": "accc-ch09",
+     "label": "CVP 분석의 가정"
+    }
+   ]
   },
   {
    "number": "18",
@@ -18193,7 +21211,21 @@
    "bookNumber": "18",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s09",
+     "chapterKey": "accc-ch09",
+     "label": "04 안전한계"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s06",
+     "chapterKey": "accc-ch09",
+     "label": "01 손익분기점(break－even poin"
+    }
+   ]
   },
   {
    "number": "19",
@@ -18246,7 +21278,27 @@
    "bookNumber": "19",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s06",
+     "chapterKey": "accc-ch09",
+     "label": "01 손익분기점(break－even poin"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s02",
+     "chapterKey": "accc-ch09",
+     "label": "CVP 분석의 가정"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch07-s02",
+     "chapterKey": "cost-ch07",
+     "label": "원가·조업도·이익(CVP) 분석 — 1. 개"
+    }
+   ]
   },
   {
    "number": "20",
@@ -18286,7 +21338,21 @@
    "bookNumber": "20",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s06",
+     "chapterKey": "accc-ch09",
+     "label": "01 손익분기점(break－even poin"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch07-s02",
+     "chapterKey": "cost-ch07",
+     "label": "원가·조업도·이익(CVP) 분석 — 1. 개"
+    }
+   ]
   },
   {
    "number": "21",
@@ -18484,7 +21550,27 @@
    "bookNumber": "23",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s03",
+     "chapterKey": "accc-ch09",
+     "label": "01 공헌이익"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s04",
+     "chapterKey": "accc-ch09",
+     "label": "02 공헌이익률"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s06",
+     "chapterKey": "accc-ch09",
+     "label": "01 손익분기점(break－even poin"
+    }
+   ]
   },
   {
    "number": "24",
@@ -18565,7 +21651,21 @@
    "bookNumber": "24",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s06",
+     "chapterKey": "accc-ch09",
+     "label": "01 손익분기점(break－even poin"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch07-s02",
+     "chapterKey": "cost-ch07",
+     "label": "원가·조업도·이익(CVP) 분석 — 1. 개"
+    }
+   ]
   },
   {
    "number": "25",
@@ -18657,7 +21757,21 @@
    "bookNumber": "25",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s06",
+     "chapterKey": "accc-ch09",
+     "label": "01 손익분기점(break－even poin"
+    },
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch06-h03",
+     "chapterKey": "acc-hg-ch06",
+     "label": "변동원가계산"
+    }
+   ]
   },
   {
    "number": "26",
@@ -18747,7 +21861,21 @@
    "bookNumber": "26",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s06",
+     "chapterKey": "accc-ch09",
+     "label": "01 손익분기점(break－even poin"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch07-s02",
+     "chapterKey": "cost-ch07",
+     "label": "원가·조업도·이익(CVP) 분석 — 1. 개"
+    }
+   ]
   },
   {
    "number": "27",
@@ -18819,7 +21947,21 @@
    "bookNumber": "27",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s06",
+     "chapterKey": "accc-ch09",
+     "label": "01 손익분기점(break－even poin"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s13",
+     "chapterKey": "accc-ch09",
+     "label": "03 현금흐름분기점"
+    }
+   ]
   },
   {
    "number": "28",
@@ -18951,10 +22093,16 @@
      "label": "02 공헌이익률"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "cost-ch07-s02",
-     "chapterKey": "cost-ch07",
-     "label": "원가·조업도·이익(CVP) 분석 — 1. …"
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s07",
+     "chapterKey": "accc-ch09",
+     "label": "02 목표이익(target net incom"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s03",
+     "chapterKey": "accc-ch09",
+     "label": "01 공헌이익"
     }
    ]
   },
@@ -18990,7 +22138,27 @@
    "bookNumber": "01",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s05",
+     "chapterKey": "accc-ch09",
+     "label": "03 변동비율"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s03",
+     "chapterKey": "accc-ch09",
+     "label": "01 공헌이익"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s09",
+     "chapterKey": "accc-ch09",
+     "label": "04 안전한계"
+    }
+   ]
   },
   {
    "number": "30",
@@ -19021,7 +22189,21 @@
    "bookNumber": "02",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s05",
+     "chapterKey": "accc-ch09",
+     "label": "03 변동비율"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch07-s02",
+     "chapterKey": "cost-ch07",
+     "label": "원가·조업도·이익(CVP) 분석 — 1. 개"
+    }
+   ]
   },
   {
    "number": "31",
@@ -19127,7 +22309,21 @@
    "bookNumber": "04",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s06",
+     "chapterKey": "accc-ch09",
+     "label": "01 손익분기점(break－even poin"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch07-s02",
+     "chapterKey": "cost-ch07",
+     "label": "원가·조업도·이익(CVP) 분석 — 1. 개"
+    }
+   ]
   },
   {
    "number": "33",
@@ -19178,7 +22374,21 @@
    "bookNumber": "05",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s13",
+     "chapterKey": "accc-ch09",
+     "label": "03 현금흐름분기점"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s02",
+     "chapterKey": "accc-ch09",
+     "label": "CVP 분석의 가정"
+    }
+   ]
   },
   {
    "number": "34",
@@ -19229,7 +22439,21 @@
    "bookNumber": "06",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s06",
+     "chapterKey": "accc-ch09",
+     "label": "01 손익분기점(break－even poin"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s02",
+     "chapterKey": "accc-ch09",
+     "label": "CVP 분석의 가정"
+    }
+   ]
   },
   {
    "number": "35",
@@ -19277,7 +22501,27 @@
    "bookNumber": "07",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s06",
+     "chapterKey": "accc-ch09",
+     "label": "01 손익분기점(break－even poin"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s04",
+     "chapterKey": "accc-ch09",
+     "label": "02 공헌이익률"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s03",
+     "chapterKey": "accc-ch09",
+     "label": "01 공헌이익"
+    }
+   ]
   },
   {
    "number": "36",
@@ -19334,7 +22578,27 @@
    "bookNumber": "08",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s04",
+     "chapterKey": "accc-ch09",
+     "label": "02 공헌이익률"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s07",
+     "chapterKey": "accc-ch09",
+     "label": "02 목표이익(target net incom"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s03",
+     "chapterKey": "accc-ch09",
+     "label": "01 공헌이익"
+    }
+   ]
   },
   {
    "number": "37",
@@ -19374,7 +22638,27 @@
    "bookNumber": "09",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch07-s02",
+     "chapterKey": "cost-ch07",
+     "label": "원가·조업도·이익(CVP) 분석 — 1. 개"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s08",
+     "chapterKey": "accc-ch09",
+     "label": "03 법인세를 고려한 CVP 분석"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s07",
+     "chapterKey": "accc-ch09",
+     "label": "02 목표이익(target net incom"
+    }
+   ]
   },
   {
    "number": "38",
@@ -19427,7 +22711,27 @@
    "bookNumber": "10",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s04",
+     "chapterKey": "accc-ch09",
+     "label": "02 공헌이익률"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s03",
+     "chapterKey": "accc-ch09",
+     "label": "01 공헌이익"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s08",
+     "chapterKey": "accc-ch09",
+     "label": "03 법인세를 고려한 CVP 분석"
+    }
+   ]
   },
   {
    "number": "39",
@@ -19460,7 +22764,27 @@
    "bookNumber": "11",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s04",
+     "chapterKey": "accc-ch09",
+     "label": "02 공헌이익률"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s03",
+     "chapterKey": "accc-ch09",
+     "label": "01 공헌이익"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch07-s02",
+     "chapterKey": "cost-ch07",
+     "label": "원가·조업도·이익(CVP) 분석 — 1. 개"
+    }
+   ]
   },
   {
    "number": "40",
@@ -19622,7 +22946,21 @@
    "bookNumber": "14",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s07",
+     "chapterKey": "accc-ch09",
+     "label": "02 목표이익(target net incom"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s02",
+     "chapterKey": "accc-ch09",
+     "label": "CVP 분석의 가정"
+    }
+   ]
   },
   {
    "number": "43",
@@ -19673,7 +23011,27 @@
    "bookNumber": "15",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s06",
+     "chapterKey": "accc-ch09",
+     "label": "01 손익분기점(break－even poin"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s02",
+     "chapterKey": "accc-ch09",
+     "label": "CVP 분석의 가정"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch07-s02",
+     "chapterKey": "cost-ch07",
+     "label": "원가·조업도·이익(CVP) 분석 — 1. 개"
+    }
+   ]
   },
   {
    "number": "44",
@@ -19733,7 +23091,27 @@
    "bookNumber": "16",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s10",
+     "chapterKey": "accc-ch09",
+     "label": "05 원가구조와 영업레버리지"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s03",
+     "chapterKey": "accc-ch09",
+     "label": "01 공헌이익"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s04",
+     "chapterKey": "accc-ch09",
+     "label": "02 공헌이익률"
+    }
+   ]
   },
   {
    "number": "45",
@@ -19781,7 +23159,27 @@
    "bookNumber": "17",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch07-s02",
+     "chapterKey": "cost-ch07",
+     "label": "원가·조업도·이익(CVP) 분석 — 1. 개"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s03",
+     "chapterKey": "accc-ch09",
+     "label": "01 공헌이익"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s04",
+     "chapterKey": "accc-ch09",
+     "label": "02 공헌이익률"
+    }
+   ]
   },
   {
    "number": "46",
@@ -19830,7 +23228,21 @@
    "bookNumber": "18",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s06",
+     "chapterKey": "accc-ch09",
+     "label": "01 손익분기점(break－even poin"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s02",
+     "chapterKey": "accc-ch09",
+     "label": "CVP 분석의 가정"
+    }
+   ]
   },
   {
    "number": "47",
@@ -19890,7 +23302,27 @@
    "bookNumber": "19",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s06",
+     "chapterKey": "accc-ch09",
+     "label": "01 손익분기점(break－even poin"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch07-s02",
+     "chapterKey": "cost-ch07",
+     "label": "원가·조업도·이익(CVP) 분석 — 1. 개"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s02",
+     "chapterKey": "accc-ch09",
+     "label": "CVP 분석의 가정"
+    }
+   ]
   },
   {
    "number": "48",
@@ -19948,7 +23380,21 @@
    "bookNumber": "20",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s06",
+     "chapterKey": "accc-ch09",
+     "label": "01 손익분기점(break－even poin"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s02",
+     "chapterKey": "accc-ch09",
+     "label": "CVP 분석의 가정"
+    }
+   ]
   },
   {
    "number": "49",
@@ -20009,7 +23455,27 @@
    "bookNumber": "21",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s09",
+     "chapterKey": "accc-ch09",
+     "label": "04 안전한계"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s06",
+     "chapterKey": "accc-ch09",
+     "label": "01 손익분기점(break－even poin"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s02",
+     "chapterKey": "accc-ch09",
+     "label": "CVP 분석의 가정"
+    }
+   ]
   },
   {
    "number": "50",
@@ -20052,7 +23518,27 @@
    "bookNumber": "22",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s07",
+     "chapterKey": "accc-ch09",
+     "label": "02 목표이익(target net incom"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s08",
+     "chapterKey": "accc-ch09",
+     "label": "03 법인세를 고려한 CVP 분석"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch07-s02",
+     "chapterKey": "cost-ch07",
+     "label": "원가·조업도·이익(CVP) 분석 — 1. 개"
+    }
+   ]
   },
   {
    "number": "51",
@@ -20592,7 +24078,21 @@
    "bookNumber": "6",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch10-s07",
+     "chapterKey": "accc-ch10",
+     "label": "01 특별주문의 수락 또는 거절"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch10-s08",
+     "chapterKey": "accc-ch10",
+     "label": "02 부품의 자가제조 또는 외부구입"
+    }
+   ]
   },
   {
    "number": "07",
@@ -20845,7 +24345,21 @@
    "bookNumber": "4",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch10-s09",
+     "chapterKey": "accc-ch10",
+     "label": "03 제약자원하의 의사결정"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch10-s08",
+     "chapterKey": "accc-ch10",
+     "label": "02 부품의 자가제조 또는 외부구입"
+    }
+   ]
   },
   {
    "number": "11",
@@ -21553,7 +25067,21 @@
    "bookNumber": "02",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch06-h05",
+     "chapterKey": "acc-hg-ch06",
+     "label": "원가 추정"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch10-s07",
+     "chapterKey": "accc-ch10",
+     "label": "01 특별주문의 수락 또는 거절"
+    }
+   ]
   },
   {
    "number": "22",
@@ -22150,7 +25678,21 @@
    "bookNumber": "13",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch10-s08",
+     "chapterKey": "accc-ch10",
+     "label": "02 부품의 자가제조 또는 외부구입"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch10-s09",
+     "chapterKey": "accc-ch10",
+     "label": "03 제약자원하의 의사결정"
+    }
+   ]
   },
   {
    "number": "33",
@@ -23059,7 +26601,27 @@
    "bookNumber": "9",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch06-h09",
+     "chapterKey": "acc-hg-ch06",
+     "label": "종합 예산 *33회 기 출 *"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch08-s05",
+     "chapterKey": "cost-ch08",
+     "label": "종합예산"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch11-s02",
+     "chapterKey": "accc-ch11",
+     "label": "01 판매예산"
+    }
+   ]
   },
   {
    "number": "10",
@@ -23107,7 +26669,27 @@
    "bookNumber": "10",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch11-s02",
+     "chapterKey": "accc-ch11",
+     "label": "01 판매예산"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch11-s05",
+     "chapterKey": "accc-ch11",
+     "label": "04 현금예산"
+    },
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch06-h09",
+     "chapterKey": "acc-hg-ch06",
+     "label": "종합 예산 *33회 기 출 *"
+    }
+   ]
   },
   {
    "number": "11",
@@ -23610,7 +27192,27 @@
    "bookNumber": "02",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch11-s05",
+     "chapterKey": "accc-ch11",
+     "label": "04 현금예산"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch11-s02",
+     "chapterKey": "accc-ch11",
+     "label": "01 판매예산"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch11-s01",
+     "chapterKey": "accc-ch11",
+     "label": "종합예산의 편성"
+    }
+   ]
   },
   {
    "number": "17",
@@ -23818,7 +27420,21 @@
    "bookNumber": "06",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch11-s02",
+     "chapterKey": "accc-ch11",
+     "label": "01 판매예산"
+    },
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch06-h09",
+     "chapterKey": "acc-hg-ch06",
+     "label": "종합 예산 *33회 기 출 *"
+    }
+   ]
   },
   {
    "number": "21",
@@ -23955,7 +27571,21 @@
    "bookNumber": "08",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch11-s05",
+     "chapterKey": "accc-ch11",
+     "label": "04 현금예산"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch11-s02",
+     "chapterKey": "accc-ch11",
+     "label": "01 판매예산"
+    }
+   ]
   },
   {
    "number": "23",
@@ -24028,7 +27658,21 @@
    "bookNumber": "09",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch11-s05",
+     "chapterKey": "accc-ch11",
+     "label": "04 현금예산"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch11-s02",
+     "chapterKey": "accc-ch11",
+     "label": "01 판매예산"
+    }
+   ]
   },
   {
    "number": "24",
@@ -24167,7 +27811,27 @@
    "bookNumber": "1",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch12-s03",
+     "chapterKey": "accc-ch12",
+     "label": "01 대체가격의 결정방법"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch12-s04",
+     "chapterKey": "accc-ch12",
+     "label": "02 대체가격의 계산"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch12-s01",
+     "chapterKey": "accc-ch12",
+     "label": "01 대체가격의 의의"
+    }
+   ]
   },
   {
    "number": "02",
@@ -24208,7 +27872,27 @@
    "bookNumber": "2",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch12-s03",
+     "chapterKey": "accc-ch12",
+     "label": "01 대체가격의 결정방법"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch12-s04",
+     "chapterKey": "accc-ch12",
+     "label": "02 대체가격의 계산"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch12-s01",
+     "chapterKey": "accc-ch12",
+     "label": "01 대체가격의 의의"
+    }
+   ]
   },
   {
    "number": "03",
@@ -24261,7 +27945,21 @@
    "bookNumber": "3",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch12-s03",
+     "chapterKey": "accc-ch12",
+     "label": "01 대체가격의 결정방법"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch12-s04",
+     "chapterKey": "accc-ch12",
+     "label": "02 대체가격의 계산"
+    }
+   ]
   },
   {
    "number": "04",
@@ -24323,7 +28021,21 @@
    "bookNumber": "4",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch12-s03",
+     "chapterKey": "accc-ch12",
+     "label": "01 대체가격의 결정방법"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch12-s04",
+     "chapterKey": "accc-ch12",
+     "label": "02 대체가격의 계산"
+    }
+   ]
   },
   {
    "number": "05",
@@ -24380,7 +28092,21 @@
    "bookNumber": "5",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch12-s03",
+     "chapterKey": "accc-ch12",
+     "label": "01 대체가격의 결정방법"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch12-s04",
+     "chapterKey": "accc-ch12",
+     "label": "02 대체가격의 계산"
+    }
+   ]
   },
   {
    "number": "06",
@@ -24423,7 +28149,21 @@
    "bookNumber": "6",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch12-s03",
+     "chapterKey": "accc-ch12",
+     "label": "01 대체가격의 결정방법"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch12-s04",
+     "chapterKey": "accc-ch12",
+     "label": "02 대체가격의 계산"
+    }
+   ]
   },
   {
    "number": "07",
@@ -24576,7 +28316,27 @@
    "bookNumber": "01",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch12-s03",
+     "chapterKey": "accc-ch12",
+     "label": "01 대체가격의 결정방법"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch12-s04",
+     "chapterKey": "accc-ch12",
+     "label": "02 대체가격의 계산"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch12-s01",
+     "chapterKey": "accc-ch12",
+     "label": "01 대체가격의 의의"
+    }
+   ]
   },
   {
    "number": "09",
@@ -24610,7 +28370,27 @@
    "bookNumber": "02",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch12-s03",
+     "chapterKey": "accc-ch12",
+     "label": "01 대체가격의 결정방법"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch12-s04",
+     "chapterKey": "accc-ch12",
+     "label": "02 대체가격의 계산"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch12-s01",
+     "chapterKey": "accc-ch12",
+     "label": "01 대체가격의 의의"
+    }
+   ]
   },
   {
    "number": "10",
@@ -24700,7 +28480,21 @@
    "bookNumber": "04",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch12-s03",
+     "chapterKey": "accc-ch12",
+     "label": "01 대체가격의 결정방법"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch12-s04",
+     "chapterKey": "accc-ch12",
+     "label": "02 대체가격의 계산"
+    }
+   ]
   },
   {
    "number": "12",
@@ -24740,7 +28534,21 @@
    "bookNumber": "05",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch12-s03",
+     "chapterKey": "accc-ch12",
+     "label": "01 대체가격의 결정방법"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch12-s04",
+     "chapterKey": "accc-ch12",
+     "label": "02 대체가격의 계산"
+    }
+   ]
   },
   {
    "number": "13",
@@ -24776,7 +28584,21 @@
    "bookNumber": "06",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch12-s03",
+     "chapterKey": "accc-ch12",
+     "label": "01 대체가격의 결정방법"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch12-s04",
+     "chapterKey": "accc-ch12",
+     "label": "02 대체가격의 계산"
+    }
+   ]
   },
   {
    "number": "01",
@@ -24836,7 +28658,21 @@
    "bookNumber": "1",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch13-s09",
+     "chapterKey": "accc-ch13",
+     "label": "02 투자수익률"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch13-s10",
+     "chapterKey": "accc-ch13",
+     "label": "03 잔여이익"
+    }
+   ]
   },
   {
    "number": "02",
@@ -24893,7 +28729,27 @@
    "bookNumber": "2",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch13-s08",
+     "chapterKey": "accc-ch13",
+     "label": "01 투자중심점 성과평가의 개요"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch13-s09",
+     "chapterKey": "accc-ch13",
+     "label": "02 투자수익률"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch13-s10",
+     "chapterKey": "accc-ch13",
+     "label": "03 잔여이익"
+    }
+   ]
   },
   {
    "number": "03",
@@ -24929,7 +28785,21 @@
    "bookNumber": "4",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch13-s09",
+     "chapterKey": "accc-ch13",
+     "label": "02 투자수익률"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch13-s10",
+     "chapterKey": "accc-ch13",
+     "label": "03 잔여이익"
+    }
+   ]
   },
   {
    "number": "04",
@@ -24972,7 +28842,27 @@
    "bookNumber": "5",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch13-s08",
+     "chapterKey": "accc-ch13",
+     "label": "01 투자중심점 성과평가의 개요"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch13-s11",
+     "chapterKey": "accc-ch13",
+     "label": "04 경제적 부가가치"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch13-s07",
+     "chapterKey": "accc-ch13",
+     "label": "04 투자중심점"
+    }
+   ]
   },
   {
    "number": "05",
@@ -25026,7 +28916,21 @@
    "bookNumber": "6",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch13-s09",
+     "chapterKey": "accc-ch13",
+     "label": "02 투자수익률"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch13-s10",
+     "chapterKey": "accc-ch13",
+     "label": "03 잔여이익"
+    }
+   ]
   },
   {
    "number": "06",
@@ -25077,7 +28981,27 @@
    "bookNumber": "7",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch13-s08",
+     "chapterKey": "accc-ch13",
+     "label": "01 투자중심점 성과평가의 개요"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch13-s11",
+     "chapterKey": "accc-ch13",
+     "label": "04 경제적 부가가치"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch13-s07",
+     "chapterKey": "accc-ch13",
+     "label": "04 투자중심점"
+    }
+   ]
   },
   {
    "number": "07",
@@ -25152,7 +29076,27 @@
    "bookNumber": "8",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch13-s11",
+     "chapterKey": "accc-ch13",
+     "label": "04 경제적 부가가치"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch13-s09",
+     "chapterKey": "accc-ch13",
+     "label": "02 투자수익률"
+    },
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch06-h10",
+     "chapterKey": "acc-hg-ch06",
+     "label": "성과 평가 *32회 기 출 *"
+    }
+   ]
   },
   {
    "number": "08",
@@ -25264,7 +29208,27 @@
    "bookNumber": "9",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch13-s08",
+     "chapterKey": "accc-ch13",
+     "label": "01 투자중심점 성과평가의 개요"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch13-s11",
+     "chapterKey": "accc-ch13",
+     "label": "04 경제적 부가가치"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch13-s07",
+     "chapterKey": "accc-ch13",
+     "label": "04 투자중심점"
+    }
+   ]
   },
   {
    "number": "09",
@@ -25306,7 +29270,27 @@
    "bookNumber": "01",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch13-s09",
+     "chapterKey": "accc-ch13",
+     "label": "02 투자수익률"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch13-s10",
+     "chapterKey": "accc-ch13",
+     "label": "03 잔여이익"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch13-s02",
+     "chapterKey": "accc-ch13",
+     "label": "원가의 통제가능성"
+    }
+   ]
   },
   {
    "number": "10",
@@ -25391,7 +29375,27 @@
    "bookNumber": "02",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch13-s07",
+     "chapterKey": "accc-ch13",
+     "label": "04 투자중심점"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch13-s09",
+     "chapterKey": "accc-ch13",
+     "label": "02 투자수익률"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch13-s10",
+     "chapterKey": "accc-ch13",
+     "label": "03 잔여이익"
+    }
+   ]
   },
   {
    "number": "11",
@@ -25435,7 +29439,21 @@
    "bookNumber": "03",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch13-s09",
+     "chapterKey": "accc-ch13",
+     "label": "02 투자수익률"
+    },
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch06-h10",
+     "chapterKey": "acc-hg-ch06",
+     "label": "성과 평가 *32회 기 출 *"
+    }
+   ]
   },
   {
    "number": "12",
@@ -25492,7 +29510,27 @@
    "bookNumber": "04",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch13-s09",
+     "chapterKey": "accc-ch13",
+     "label": "02 투자수익률"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch13-s10",
+     "chapterKey": "accc-ch13",
+     "label": "03 잔여이익"
+    },
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch06-h10",
+     "chapterKey": "acc-hg-ch06",
+     "label": "성과 평가 *32회 기 출 *"
+    }
+   ]
   },
   {
    "number": "01",
@@ -26082,7 +30120,21 @@
    "bookNumber": "1",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch15-s03",
+     "chapterKey": "accc-ch15",
+     "label": "카이젠원가"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch15-s07",
+     "chapterKey": "accc-ch15",
+     "label": "제약이론"
+    }
+   ]
   },
   {
    "number": "02",
@@ -26272,7 +30324,21 @@
    "bookNumber": "6",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch15-s02",
+     "chapterKey": "accc-ch15",
+     "label": "목표원가"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch15-s05",
+     "chapterKey": "accc-ch15",
+     "label": "제품수명주기원가"
+    }
+   ]
   },
   {
    "number": "07",
@@ -26349,7 +30415,21 @@
    "bookNumber": "8",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch15-s02",
+     "chapterKey": "accc-ch15",
+     "label": "목표원가"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch15-s04",
+     "chapterKey": "accc-ch15",
+     "label": "품질원가"
+    }
+   ]
   },
   {
    "number": "09",
@@ -26486,7 +30566,21 @@
    "bookNumber": "02",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch15-s02",
+     "chapterKey": "accc-ch15",
+     "label": "목표원가"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch15-s05",
+     "chapterKey": "accc-ch15",
+     "label": "제품수명주기원가"
+    }
+   ]
   },
   {
    "number": "13",
@@ -26516,7 +30610,21 @@
    "bookNumber": "03",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch15-s04",
+     "chapterKey": "accc-ch15",
+     "label": "품질원가"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch15-s05",
+     "chapterKey": "accc-ch15",
+     "label": "제품수명주기원가"
+    }
+   ]
   },
   {
    "number": "14",
@@ -26719,7 +30827,21 @@
    "bookNumber": "08",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch15-s04",
+     "chapterKey": "accc-ch15",
+     "label": "품질원가"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch15-s05",
+     "chapterKey": "accc-ch15",
+     "label": "제품수명주기원가"
+    }
+   ]
   },
   {
    "number": "19",

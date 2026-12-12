@@ -44,7 +44,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2018년 제29회 01번",
    "pageEnd": 3,
    "pageTop": 50.0,
-   "pageBottom": 384.7
+   "pageBottom": 384.7,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s09",
+     "chapterKey": "accf-ch02",
+     "label": "유용한 재무정보의 질적특성"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s21",
+     "chapterKey": "accf-ch08",
+     "label": "02 재고자산의 평가손실"
+    }
+   ]
   },
   {
    "number": "02",
@@ -79,7 +93,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2018년 제29회 02번",
    "pageEnd": 4,
    "pageTop": 408.7,
-   "pageBottom": 182.4
+   "pageBottom": 182.4,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch03-s04",
+     "chapterKey": "accf-ch03",
+     "label": "재무상태표"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s13",
+     "chapterKey": "accf-ch08",
+     "label": "02 실지재고조사법"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T3-010",
+     "chapterKey": "acc1obj-ch08",
+     "label": "재고자산"
+    }
+   ]
   },
   {
    "number": "03",
@@ -119,15 +153,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s03-t01",
-     "chapterKey": "fin-ch03",
-     "label": "2. 재평가모형"
+     "blockId": "fin-ch14-s03",
+     "chapterKey": "fin-ch14",
+     "label": "포괄손익계산서"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch10-s05",
-     "chapterKey": "fin-ch10",
-     "label": "1. 이익잉여금"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s21",
+     "chapterKey": "accf-ch09",
+     "label": "01 재평가모형의 의의"
     }
    ]
   },
@@ -168,7 +202,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2018년 제29회 04번",
    "pageEnd": 5,
    "pageTop": 50.0,
-   "pageBottom": 545.6
+   "pageBottom": 545.6,
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T3-010",
+     "chapterKey": "acc1obj-ch08",
+     "label": "재고자산"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s12",
+     "chapterKey": "accf-ch08",
+     "label": "01 계속기록법"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s13",
+     "chapterKey": "accf-ch08",
+     "label": "02 실지재고조사법"
+    }
+   ]
   },
   {
    "number": "05",
@@ -202,15 +256,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s03-t01",
-     "chapterKey": "fin-ch03",
-     "label": "2. 재평가모형"
-    },
-    {
-     "bookId": "theory-acc-basic-sd",
      "blockId": "fin-ch10-s05",
      "chapterKey": "fin-ch10",
-     "label": "1. 이익잉여금"
+     "label": "이익잉여금"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s21",
+     "chapterKey": "accf-ch09",
+     "label": "01 재평가모형의 의의"
     }
    ]
   },
@@ -242,7 +296,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2018년 제29회 06번",
    "pageEnd": 6,
    "pageTop": 456.2,
-   "pageBottom": 687.5
+   "pageBottom": 687.5,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s14",
+     "chapterKey": "accf-ch02",
+     "label": "재무제표의 요소"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch11-s13",
+     "chapterKey": "accf-ch11",
+     "label": "01 제품보증"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s01",
+     "chapterKey": "fin-ch13",
+     "label": "재무보고를 위한 개념체계의 목적"
+    }
+   ]
   },
   {
    "number": "07",
@@ -278,7 +352,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2018년 제29회 07번",
    "pageEnd": 7,
    "pageTop": 50.0,
-   "pageBottom": 401.0
+   "pageBottom": 401.0,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s26",
+     "chapterKey": "accf-ch09",
+     "label": "01 차입원가 자본화의 의의"
+    },
+    {
+     "bookId": "theory-acc-fin1-pilgi-sf",
+     "blockId": "accp-ch09-s07",
+     "chapterKey": "accp-ch09",
+     "label": "07 차입원가 자본화"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s27",
+     "chapterKey": "accf-ch09",
+     "label": "02 적격자산"
+    }
+   ]
   },
   {
    "number": "08",
@@ -308,7 +402,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2018년 제29회 08번",
    "pageEnd": 7,
    "pageTop": 425.0,
-   "pageBottom": 683.1
+   "pageBottom": 683.1,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s10",
+     "chapterKey": "accf-ch09",
+     "label": "06 교환에 의한 취득"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch02-s02-t03",
+     "chapterKey": "fin-ch02",
+     "label": "교환에 의한 취득"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch04-s02-t03",
+     "chapterKey": "fin-ch04",
+     "label": "교환에 의한 취득"
+    }
+   ]
   },
   {
    "number": "09",
@@ -347,7 +461,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2018년 제29회 09번",
    "pageEnd": 8,
    "pageTop": 50.0,
-   "pageBottom": 465.5
+   "pageBottom": 465.5,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s08",
+     "chapterKey": "accf-ch09",
+     "label": "04 토지와 건물의 취득"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s12",
+     "chapterKey": "accf-ch09",
+     "label": "08 기타의 취득"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch01-s01-t01",
+     "chapterKey": "fin-ch01",
+     "label": "취득원가"
+    }
+   ]
   },
   {
    "number": "10",
@@ -377,7 +511,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2018년 제29회 10번",
    "pageEnd": 8,
    "pageTop": 489.5,
-   "pageBottom": 780.7
+   "pageBottom": 780.7,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin1-pilgi-sf",
+     "blockId": "accp-ch09-s05",
+     "chapterKey": "accp-ch09",
+     "label": "05 유형자산의 손상"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s17",
+     "chapterKey": "accf-ch09",
+     "label": "01 자산손상의 식별"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s24",
+     "chapterKey": "accf-ch09",
+     "label": "04 상각자산의 재평가"
+    }
+   ]
   },
   {
    "number": "11",
@@ -407,7 +561,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2018년 제29회 11번",
    "pageEnd": 9,
    "pageTop": 50.0,
-   "pageBottom": 319.6
+   "pageBottom": 319.6,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s08",
+     "chapterKey": "accf-ch13",
+     "label": "01 사채의 액면발행"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch07-s03-t04",
+     "chapterKey": "fin-ch07",
+     "label": "금융자산의 처분"
+    }
+   ]
   },
   {
    "number": "12",
@@ -492,7 +660,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2018년 제29회 13번",
    "pageEnd": 11,
    "pageTop": 375.7,
-   "pageBottom": 203.9
+   "pageBottom": 203.9,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch16-s05",
+     "chapterKey": "accf-ch16",
+     "label": "02 전환사채의 회계처리"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s06",
+     "chapterKey": "fin-ch10",
+     "label": "전환사채"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s08",
+     "chapterKey": "accf-ch13",
+     "label": "01 사채의 액면발행"
+    }
+   ]
   },
   {
    "number": "14",
@@ -536,7 +724,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2018년 제29회 14번",
    "pageEnd": 11,
    "pageTop": 227.9,
-   "pageBottom": 769.6
+   "pageBottom": 769.6,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch03-s13",
+     "chapterKey": "accf-ch03",
+     "label": "현금흐름표"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch23-s06",
+     "chapterKey": "accf-ch23",
+     "label": "01 영업활동 현금흐름"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch23-s11",
+     "chapterKey": "accf-ch23",
+     "label": "01 영업활동 현금흐름"
+    }
+   ]
   },
   {
    "number": "15",
@@ -573,7 +781,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2018년 제29회 15번",
    "pageEnd": 12,
    "pageTop": 50.0,
-   "pageBottom": 470.4
+   "pageBottom": 470.4,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch17-s04",
+     "chapterKey": "accf-ch17",
+     "label": "01 희석주당이익의 의의"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch17-s02",
+     "chapterKey": "accf-ch17",
+     "label": "02 주당이익의 유용성과 한계"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch16-s03",
+     "chapterKey": "fin-ch16",
+     "label": "주당이익의 의의"
+    }
+   ]
   },
   {
    "number": "16",
@@ -603,7 +831,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2018년 제29회 16번",
    "pageEnd": 12,
    "pageTop": 494.4,
-   "pageBottom": 716.1
+   "pageBottom": 716.1,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch11-s02",
+     "chapterKey": "accf-ch11",
+     "label": "02 우발부채"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s33",
+     "chapterKey": "accf-ch02",
+     "label": "01 공정가치의 정의"
+    }
+   ]
   },
   {
    "number": "17",
@@ -638,7 +880,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2018년 제29회 17번",
    "pageEnd": 13,
    "pageTop": 50.0,
-   "pageBottom": 517.1
+   "pageBottom": 517.1,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch06-s11",
+     "chapterKey": "accf-ch06",
+     "label": "02 용역의 제공"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s33",
+     "chapterKey": "accf-ch02",
+     "label": "01 공정가치의 정의"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s34",
+     "chapterKey": "accf-ch02",
+     "label": "02 공정가치의 측정"
+    }
+   ]
   },
   {
    "number": "18",
@@ -668,7 +930,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2018년 제29회 18번",
    "pageEnd": 14,
    "pageTop": 50.0,
-   "pageBottom": 329.8
+   "pageBottom": 329.8,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch09-s01-t09",
+     "chapterKey": "fin-ch09",
+     "label": "우발자산"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch09-s01",
+     "chapterKey": "fin-ch09",
+     "label": "충당부채(부채O)"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch07-s05",
+     "chapterKey": "accf-ch07",
+     "label": "02 계약이행원가"
+    }
+   ]
   },
   {
    "number": "19",
@@ -698,7 +980,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2018년 제29회 19번",
    "pageEnd": 14,
    "pageTop": 353.8,
-   "pageBottom": 556.7
+   "pageBottom": 556.7,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s01-t05",
+     "chapterKey": "fin-ch03",
+     "label": "감가상각방법"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch14-s03",
+     "chapterKey": "fin-ch14",
+     "label": "포괄손익계산서"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s15",
+     "chapterKey": "accf-ch09",
+     "label": "03 감가상각비 계산방법"
+    }
+   ]
   },
   {
    "number": "20",
@@ -737,7 +1039,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2018년 제29회 20번",
    "pageEnd": 15,
    "pageTop": 50.0,
-   "pageBottom": 402.7
+   "pageBottom": 402.7,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch19-s09",
+     "chapterKey": "accf-ch19",
+     "label": "08 법인세비용"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch19-s03",
+     "chapterKey": "accf-ch19",
+     "label": "02 과세소득"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch19-s11",
+     "chapterKey": "accf-ch19",
+     "label": "01 법인세비용의 계산절차"
+    }
+   ]
   },
   {
    "number": "21",
@@ -767,7 +1089,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2018년 제29회 21번",
    "pageEnd": 15,
    "pageTop": 426.7,
-   "pageBottom": 742.0
+   "pageBottom": 742.0,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch16-s03-t02",
+     "chapterKey": "fin-ch16",
+     "label": "기본주당이익"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s03-t01",
+     "chapterKey": "fin-ch10",
+     "label": "주식발행(유상증자)"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s33",
+     "chapterKey": "accf-ch02",
+     "label": "01 공정가치의 정의"
+    }
+   ]
   },
   {
    "number": "22",
@@ -797,7 +1139,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2018년 제29회 22번",
    "pageEnd": 16,
    "pageTop": 50.0,
-   "pageBottom": 224.4
+   "pageBottom": 224.4,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s08",
+     "chapterKey": "accf-ch13",
+     "label": "01 사채의 액면발행"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch08-s02-t02",
+     "chapterKey": "fin-ch08",
+     "label": "사채발행 시 회계처리"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s06",
+     "chapterKey": "accf-ch13",
+     "label": "01 사채의 의의"
+    }
+   ]
   },
   {
    "number": "23",
@@ -831,7 +1193,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2018년 제29회 23번",
    "pageEnd": 16,
    "pageTop": 248.4,
-   "pageBottom": 445.4
+   "pageBottom": 445.4,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s33",
+     "chapterKey": "accf-ch02",
+     "label": "01 공정가치의 정의"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s34",
+     "chapterKey": "accf-ch02",
+     "label": "02 공정가치의 측정"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s13",
+     "chapterKey": "accf-ch09",
+     "label": "01 감가상각의 의의"
+    }
+   ]
   },
   {
    "number": "24",
@@ -861,7 +1243,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2018년 제29회 24번",
    "pageEnd": 16,
    "pageTop": 469.4,
-   "pageBottom": 690.9
+   "pageBottom": 690.9,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s05",
+     "chapterKey": "fin-ch10",
+     "label": "이익잉여금"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s33",
+     "chapterKey": "accf-ch02",
+     "label": "01 공정가치의 정의"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s34",
+     "chapterKey": "accf-ch02",
+     "label": "02 공정가치의 측정"
+    }
+   ]
   },
   {
    "number": "25",
@@ -930,7 +1332,15 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2018년 제29회 26번",
    "pageEnd": 18,
    "pageTop": 338.8,
-   "pageBottom": 288.6
+   "pageBottom": 288.6,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s17",
+     "chapterKey": "accf-ch08",
+     "label": "02 선입선출법"
+    }
+   ]
   },
   {
    "number": "27",
@@ -960,7 +1370,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2018년 제29회 27번",
    "pageEnd": 18,
    "pageTop": 312.6,
-   "pageBottom": 586.5
+   "pageBottom": 586.5,
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T3-010",
+     "chapterKey": "acc1obj-ch08",
+     "label": "재고자산"
+    },
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch02-h10",
+     "chapterKey": "acc-hg-ch02",
+     "label": "재고 자산의 취득"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch01-s01-t01",
+     "chapterKey": "fin-ch01",
+     "label": "취득원가"
+    }
+   ]
   },
   {
    "number": "28",
@@ -996,7 +1426,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2018년 제29회 28번",
    "pageEnd": 19,
    "pageTop": 50.0,
-   "pageBottom": 449.0
+   "pageBottom": 449.0,
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T3-010",
+     "chapterKey": "acc1obj-ch08",
+     "label": "재고자산"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s17",
+     "chapterKey": "accf-ch08",
+     "label": "02 선입선출법"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s18",
+     "chapterKey": "accf-ch08",
+     "label": "03 가중평균법"
+    }
+   ]
   },
   {
    "number": "29",
@@ -1026,7 +1476,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2018년 제29회 29번",
    "pageEnd": 20,
    "pageTop": 473.0,
-   "pageBottom": 196.4
+   "pageBottom": 196.4,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s18",
+     "chapterKey": "accf-ch09",
+     "label": "02 회수가능액의 측정"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s02-t04",
+     "chapterKey": "fin-ch03",
+     "label": "손상차손환입"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s01",
+     "chapterKey": "fin-ch03",
+     "label": "감가상각의 의의"
+    }
+   ]
   },
   {
    "number": "30",
@@ -1061,7 +1531,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2018년 제29회 30번",
    "pageEnd": 20,
    "pageTop": 220.4,
-   "pageBottom": 542.0
+   "pageBottom": 542.0,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s13",
+     "chapterKey": "accf-ch09",
+     "label": "01 감가상각의 의의"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s14",
+     "chapterKey": "accf-ch09",
+     "label": "02 감가상각의 기본요소"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s01-t01",
+     "chapterKey": "fin-ch03",
+     "label": "감가상각의 결정요소"
+    }
+   ]
   },
   {
    "number": "31",
@@ -1132,7 +1622,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2018년 제29회 32번",
    "pageEnd": 21,
    "pageTop": 50.0,
-   "pageBottom": 530.1
+   "pageBottom": 530.1,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s07",
+     "chapterKey": "accc-ch01",
+     "label": "제조원가의 흐름"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s09",
+     "chapterKey": "accc-ch01",
+     "label": "02 제조원가의 3요소"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s10",
+     "chapterKey": "accc-ch01",
+     "label": "03 제조원가의 계산"
+    }
+   ]
   },
   {
    "number": "33",
@@ -1166,7 +1676,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2018년 제29회 33번",
    "pageEnd": 22,
    "pageTop": 50.0,
-   "pageBottom": 321.1
+   "pageBottom": 321.1,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch01-s02-t02",
+     "chapterKey": "cost-ch01",
+     "label": "제조원가의 계산"
+    }
+   ]
   },
   {
    "number": "34",
@@ -1202,7 +1726,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2018년 제29회 34번",
    "pageEnd": 23,
    "pageTop": 345.1,
-   "pageBottom": 359.6
+   "pageBottom": 359.6,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch06-s11",
+     "chapterKey": "accf-ch06",
+     "label": "02 용역의 제공"
+    },
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch04-h03",
+     "chapterKey": "acc-hg-ch04",
+     "label": "원가"
+    }
+   ]
   },
   {
    "number": "35",
@@ -1270,7 +1808,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2018년 제29회 36번",
    "pageEnd": 24,
    "pageTop": 265.3,
-   "pageBottom": 617.9
+   "pageBottom": 617.9,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s05",
+     "chapterKey": "accc-ch03",
+     "label": "01 정상원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s08",
+     "chapterKey": "accc-ch06",
+     "label": "03 변동제조간접원가 차이"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s09",
+     "chapterKey": "accc-ch06",
+     "label": "04 고정제조간접원가 차이"
+    }
+   ]
   },
   {
    "number": "37",
@@ -1308,7 +1866,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2018년 제29회 37번",
    "pageEnd": 25,
    "pageTop": 50.0,
-   "pageBottom": 526.1
+   "pageBottom": 526.1,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s07",
+     "chapterKey": "accc-ch02",
+     "label": "01 활동기준원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch02-s09",
+     "chapterKey": "accc-ch02",
+     "label": "03 활동기준원가계산의 절차"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch08-s01",
+     "chapterKey": "cost-ch08",
+     "label": "활동기준원가계산(activity-based"
+    }
+   ]
   },
   {
    "number": "38",
@@ -1375,7 +1953,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2018년 제29회 39번",
    "pageEnd": 27,
    "pageTop": 585.5,
-   "pageBottom": 315.4
+   "pageBottom": 315.4,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02-t03",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산의 방법 — (1) 평균법"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s20",
+     "chapterKey": "accc-ch04",
+     "label": "03 제2공정의 원가계산"
+    }
+   ]
   },
   {
    "number": "40",
@@ -1440,7 +2038,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2019년 제30회 01번",
    "pageEnd": 29,
    "pageTop": 50.0,
-   "pageBottom": 305.9
+   "pageBottom": 305.9,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch21-s02",
+     "chapterKey": "accf-ch21",
+     "label": "02 투자부동산의 분류"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch07-s03-t02",
+     "chapterKey": "fin-ch07",
+     "label": "거래원가"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s06-t01",
+     "chapterKey": "fin-ch13",
+     "label": "공정가치"
+    }
+   ]
   },
   {
    "number": "02",
@@ -1477,7 +2095,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2019년 제30회 02번",
    "pageEnd": 30,
    "pageTop": 329.9,
-   "pageBottom": 240.4
+   "pageBottom": 240.4,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin1-pilgi-sf",
+     "blockId": "accp-ch09-s03",
+     "chapterKey": "accp-ch09",
+     "label": "03 유형자산의 취득원가"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s10",
+     "chapterKey": "accf-ch09",
+     "label": "06 교환에 의한 취득"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch02-s02-t03",
+     "chapterKey": "fin-ch02",
+     "label": "교환에 의한 취득"
+    }
+   ]
   },
   {
    "number": "03",
@@ -1507,7 +2145,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2019년 제30회 03번",
    "pageEnd": 30,
    "pageTop": 264.4,
-   "pageBottom": 420.1
+   "pageBottom": 420.1,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s01-t02",
+     "chapterKey": "fin-ch03",
+     "label": "감가상각액의 인식"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s21",
+     "chapterKey": "accf-ch09",
+     "label": "01 재평가모형의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s03-t01",
+     "chapterKey": "fin-ch03",
+     "label": "재평가모형"
+    }
+   ]
   },
   {
    "number": "04",
@@ -1541,21 +2199,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch07-s04-t03",
-     "chapterKey": "fin-ch07",
-     "label": "4. 손상징후"
+     "blockId": "fin-ch03-s02-t02",
+     "chapterKey": "fin-ch03",
+     "label": "손상차손의 인식"
     },
     {
      "bookId": "theory-acc-basic-sd",
      "blockId": "fin-ch03-s02-t04",
      "chapterKey": "fin-ch03",
-     "label": "5) 손상차손환입"
-    },
-    {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch04-s04-t01",
-     "chapterKey": "fin-ch04",
-     "label": "2. 원가모형"
+     "label": "손상차손환입"
     }
    ]
   },
@@ -1587,7 +2239,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2019년 제30회 05번",
    "pageEnd": 31,
    "pageTop": 50.0,
-   "pageBottom": 424.3
+   "pageBottom": 424.3,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch10-s06",
+     "chapterKey": "accf-ch10",
+     "label": "01 무형자산의 상각"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch10-s07",
+     "chapterKey": "accf-ch10",
+     "label": "02 무형자산의 손상"
+    }
+   ]
   },
   {
    "number": "06",
@@ -1647,7 +2313,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2019년 제30회 07번",
    "pageEnd": 32,
    "pageTop": 50.0,
-   "pageBottom": 253.9
+   "pageBottom": 253.9,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin1-pilgi-sf",
+     "blockId": "accp-ch09-s03",
+     "chapterKey": "accp-ch09",
+     "label": "03 유형자산의 취득원가"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch02-s01-t01",
+     "chapterKey": "fin-ch02",
+     "label": "유형자산의 원가"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s02",
+     "chapterKey": "accf-ch09",
+     "label": "02 유형자산의 종류"
+    }
+   ]
   },
   {
    "number": "08",
@@ -1680,16 +2366,22 @@
    "pageBottom": 482.7,
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch07-s04-t03",
-     "chapterKey": "fin-ch07",
-     "label": "4. 손상징후"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s12",
+     "chapterKey": "accf-ch09",
+     "label": "08 기타의 취득"
     },
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch04-s04-t01",
-     "chapterKey": "fin-ch04",
-     "label": "2. 원가모형"
+     "blockId": "fin-ch01-s01-t01",
+     "chapterKey": "fin-ch01",
+     "label": "취득원가"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch02-s01-t02",
+     "chapterKey": "fin-ch02",
+     "label": "취득원가"
     }
    ]
   },
@@ -1721,7 +2413,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2019년 제30회 09번",
    "pageEnd": 32,
    "pageTop": 506.7,
-   "pageBottom": 664.6
+   "pageBottom": 664.6,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s08",
+     "chapterKey": "accf-ch09",
+     "label": "04 토지와 건물의 취득"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s33",
+     "chapterKey": "accf-ch02",
+     "label": "01 공정가치의 정의"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s12",
+     "chapterKey": "accf-ch09",
+     "label": "08 기타의 취득"
+    }
+   ]
   },
   {
    "number": "10",
@@ -1753,7 +2465,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2019년 제30회 10번",
    "pageEnd": 33,
    "pageTop": 50.0,
-   "pageBottom": 320.2
+   "pageBottom": 320.2,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch11-s01-t04",
+     "chapterKey": "fin-ch11",
+     "label": "위탁판매"
+    },
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch04-h03",
+     "chapterKey": "acc-hg-ch04",
+     "label": "원가"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch11-s02-t01",
+     "chapterKey": "fin-ch11",
+     "label": "수익인식"
+    }
+   ]
   },
   {
    "number": "11",
@@ -1819,7 +2551,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2019년 제30회 12번",
    "pageEnd": 34,
    "pageTop": 50.0,
-   "pageBottom": 362.3
+   "pageBottom": 362.3,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch17-s01-t01",
+     "chapterKey": "fin-ch17",
+     "label": "세무조정"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch19-s09",
+     "chapterKey": "accf-ch19",
+     "label": "08 법인세비용"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch19-s10",
+     "chapterKey": "accf-ch19",
+     "label": "09 세무조정 용어"
+    }
+   ]
   },
   {
    "number": "13",
@@ -1856,7 +2608,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2019년 제30회 13번",
    "pageEnd": 34,
    "pageTop": 386.3,
-   "pageBottom": 722.2
+   "pageBottom": 722.2,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch20-s09",
+     "chapterKey": "accf-ch20",
+     "label": "03 리스이용자의 회계처리"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch20-s13",
+     "chapterKey": "accf-ch20",
+     "label": "02 리스이용자의 회계처리"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch20-s07",
+     "chapterKey": "accf-ch20",
+     "label": "01 리스료의 산정"
+    }
+   ]
   },
   {
    "number": "14",
@@ -1891,7 +2663,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2019년 제30회 14번",
    "pageEnd": 35,
    "pageTop": 50.0,
-   "pageBottom": 367.0
+   "pageBottom": 367.0,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch15-s02",
+     "chapterKey": "fin-ch15",
+     "label": "오류수정"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch22-s04",
+     "chapterKey": "accf-ch22",
+     "label": "01 오류수정의 의의"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch22-s06",
+     "chapterKey": "accf-ch22",
+     "label": "03 오류수정의 회계처리"
+    }
+   ]
   },
   {
    "number": "15",
@@ -1921,7 +2713,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2019년 제30회 15번",
    "pageEnd": 35,
    "pageTop": 391.0,
-   "pageBottom": 747.1
+   "pageBottom": 747.1,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch03-s02",
+     "chapterKey": "accf-ch03",
+     "label": "02 재무제표"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s14",
+     "chapterKey": "accf-ch02",
+     "label": "재무제표의 요소"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch03-s01",
+     "chapterKey": "accf-ch03",
+     "label": "01 재무제표의 목적"
+    }
+   ]
   },
   {
    "number": "16",
@@ -1951,7 +2763,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2019년 제30회 16번",
    "pageEnd": 36,
    "pageTop": 50.0,
-   "pageBottom": 288.2
+   "pageBottom": 288.2,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch24-s11",
+     "chapterKey": "accf-ch24",
+     "label": "02 수정을 요하는 보고기간 후 사건"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch14-s05",
+     "chapterKey": "fin-ch14",
+     "label": "수정을 요하는 사건"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s03-t01",
+     "chapterKey": "fin-ch13",
+     "label": "보고기간"
+    }
+   ]
   },
   {
    "number": "17",
@@ -1981,7 +2813,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2019년 제30회 17번",
    "pageEnd": 36,
    "pageTop": 312.2,
-   "pageBottom": 563.7
+   "pageBottom": 563.7,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch03-s04",
+     "chapterKey": "accf-ch03",
+     "label": "재무상태표"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s33",
+     "chapterKey": "accf-ch02",
+     "label": "01 공정가치의 정의"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch10-s12",
+     "chapterKey": "accf-ch10",
+     "label": "01 영업권의 의의"
+    }
+   ]
   },
   {
    "number": "18",
@@ -2011,7 +2863,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2019년 제30회 18번",
    "pageEnd": 37,
    "pageTop": 50.0,
-   "pageBottom": 263.8
+   "pageBottom": 263.8,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s14",
+     "chapterKey": "accf-ch02",
+     "label": "재무제표의 요소"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s26",
+     "chapterKey": "accf-ch02",
+     "label": "02 재무제표 요소의 측정기준"
+    }
+   ]
   },
   {
    "number": "19",
@@ -2041,7 +2907,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2019년 제30회 19번",
    "pageEnd": 37,
    "pageTop": 287.8,
-   "pageBottom": 537.1
+   "pageBottom": 537.1,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s01",
+     "chapterKey": "fin-ch13",
+     "label": "재무보고를 위한 개념체계의 목적"
+    },
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch01-h05",
+     "chapterKey": "acc-hg-ch01",
+     "label": "재무제표"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s01",
+     "chapterKey": "fin-ch03",
+     "label": "감가상각의 의의"
+    }
+   ]
   },
   {
    "number": "20",
@@ -2078,7 +2964,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2019년 제30회 20번",
    "pageEnd": 38,
    "pageTop": 50.0,
-   "pageBottom": 435.9
+   "pageBottom": 435.9,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch08-s02-t04",
+     "chapterKey": "fin-ch08",
+     "label": "사채의 상환"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s13",
+     "chapterKey": "accf-ch13",
+     "label": "02 사채의 상환"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s08",
+     "chapterKey": "accf-ch13",
+     "label": "01 사채의 액면발행"
+    }
+   ]
   },
   {
    "number": "21",
@@ -2117,7 +3023,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2019년 제30회 21번",
    "pageEnd": 39,
    "pageTop": 50.0,
-   "pageBottom": 593.2
+   "pageBottom": 593.2,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch16-s05",
+     "chapterKey": "accf-ch16",
+     "label": "02 전환사채의 회계처리"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s06",
+     "chapterKey": "fin-ch10",
+     "label": "전환사채"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s08",
+     "chapterKey": "accf-ch13",
+     "label": "01 사채의 액면발행"
+    }
+   ]
   },
   {
    "number": "22",
@@ -2147,7 +3073,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2019년 제30회 22번",
    "pageEnd": 40,
    "pageTop": 50.0,
-   "pageBottom": 473.8
+   "pageBottom": 473.8,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch14-s01",
+     "chapterKey": "accf-ch14",
+     "label": "01 금융상품의 정의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch07-s05-t01",
+     "chapterKey": "fin-ch07",
+     "label": "당기손익-공정가치측정의 재분류"
+    }
+   ]
   },
   {
    "number": "23",
@@ -2186,7 +3126,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2019년 제30회 23번",
    "pageEnd": 41,
    "pageTop": 497.8,
-   "pageBottom": 274.9
+   "pageBottom": 274.9,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch01-s03-t01",
+     "chapterKey": "fin-ch01",
+     "label": "소매재고법"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T3-010",
+     "chapterKey": "acc1obj-ch08",
+     "label": "재고자산"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s01",
+     "chapterKey": "accf-ch08",
+     "label": "01 재고자산의 정의 및 종류"
+    }
+   ]
   },
   {
    "number": "24",
@@ -2216,7 +3176,15 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2019년 제30회 24번",
    "pageEnd": 41,
    "pageTop": 298.9,
-   "pageBottom": 449.8
+   "pageBottom": 449.8,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch02-h09",
+     "chapterKey": "acc-hg-ch02",
+     "label": "재고자산의 의의와 종류"
+    }
+   ]
   },
   {
    "number": "25",
@@ -2252,7 +3220,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2019년 제30회 25번",
    "pageEnd": 42,
    "pageTop": 50.0,
-   "pageBottom": 555.5
+   "pageBottom": 555.5,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch03-s04",
+     "chapterKey": "accf-ch03",
+     "label": "재무상태표"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch03-s07",
+     "chapterKey": "accf-ch03",
+     "label": "03 재무상태표의 배열방법"
+    }
+   ]
   },
   {
    "number": "26",
@@ -2326,7 +3308,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2019년 제30회 27번",
    "pageEnd": 44,
    "pageTop": 50.0,
-   "pageBottom": 438.7
+   "pageBottom": 438.7,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s03-t01",
+     "chapterKey": "fin-ch10",
+     "label": "주식발행(유상증자)"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s33",
+     "chapterKey": "accf-ch02",
+     "label": "01 공정가치의 정의"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch17-s02",
+     "chapterKey": "accf-ch17",
+     "label": "02 주당이익의 유용성과 한계"
+    }
+   ]
   },
   {
    "number": "28",
@@ -2365,7 +3367,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2019년 제30회 28번",
    "pageEnd": 45,
    "pageTop": 462.7,
-   "pageBottom": 190.2
+   "pageBottom": 190.2,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch12-s02",
+     "chapterKey": "fin-ch12",
+     "label": "영업활동 현금흐름"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch23-s06",
+     "chapterKey": "accf-ch23",
+     "label": "01 영업활동 현금흐름"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch23-s11",
+     "chapterKey": "accf-ch23",
+     "label": "01 영업활동 현금흐름"
+    }
+   ]
   },
   {
    "number": "29",
@@ -2395,7 +3417,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2019년 제30회 29번",
    "pageEnd": 45,
    "pageTop": 214.2,
-   "pageBottom": 439.1
+   "pageBottom": 439.1,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s09",
+     "chapterKey": "accf-ch13",
+     "label": "02 사채의 할인발행"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s06",
+     "chapterKey": "accf-ch13",
+     "label": "01 사채의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch04-s05-t01",
+     "chapterKey": "fin-ch04",
+     "label": "상각(X)"
+    }
+   ]
   },
   {
    "number": "30",
@@ -2430,7 +3472,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2019년 제30회 30번",
    "pageEnd": 46,
    "pageTop": 463.1,
-   "pageBottom": 303.7
+   "pageBottom": 303.7,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s02",
+     "chapterKey": "fin-ch10",
+     "label": "자본금"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s05-t07",
+     "chapterKey": "fin-ch10",
+     "label": "완전참가적 우선주"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch03-s12",
+     "chapterKey": "accf-ch03",
+     "label": "01 자본변동표의 의의"
+    }
+   ]
   },
   {
    "number": "31",
@@ -2502,7 +3564,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2019년 제30회 32번",
    "pageEnd": 47,
    "pageTop": 329.1,
-   "pageBottom": 570.7
+   "pageBottom": 570.7,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s07",
+     "chapterKey": "accc-ch03",
+     "label": "03 제조간접원가 배부차이"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s05",
+     "chapterKey": "accc-ch03",
+     "label": "01 정상원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s07",
+     "chapterKey": "accc-ch06",
+     "label": "02 직접노무원가 차이"
+    }
+   ]
   },
   {
    "number": "33",
@@ -2540,7 +3622,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2019년 제30회 33번",
    "pageEnd": 48,
    "pageTop": 50.0,
-   "pageBottom": 659.3
+   "pageBottom": 659.3,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s01",
+     "chapterKey": "accc-ch05",
+     "label": "01 결합제품의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s15",
+     "chapterKey": "accc-ch04",
+     "label": "01 공손의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s05",
+     "chapterKey": "accc-ch05",
+     "label": "03 추가가공과 관련된 의사결정"
+    }
+   ]
   },
   {
    "number": "34",
@@ -2582,7 +3684,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2019년 제30회 34번",
    "pageEnd": 49,
    "pageTop": 50.0,
-   "pageBottom": 605.7
+   "pageBottom": 605.7,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch08-s01",
+     "chapterKey": "cost-ch08",
+     "label": "활동기준원가계산(activity-based"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s10",
+     "chapterKey": "accc-ch01",
+     "label": "03 제조원가의 계산"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch01-s02-t02",
+     "chapterKey": "cost-ch01",
+     "label": "제조원가의 계산"
+    }
+   ]
   },
   {
    "number": "35",
@@ -2623,7 +3745,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2019년 제30회 35번",
    "pageEnd": 50,
    "pageTop": 50.0,
-   "pageBottom": 561.4
+   "pageBottom": 561.4,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch07-s02",
+     "chapterKey": "accc-ch07",
+     "label": "02 전부원가계산"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch06-s01",
+     "chapterKey": "cost-ch06",
+     "label": "전부원가계산과 변동원가계산 — 1. 전부원가"
+    }
+   ]
   },
   {
    "number": "36",
@@ -2656,16 +3792,22 @@
    "pageBottom": 280.6,
    "theoryRefs": [
     {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s02",
+     "chapterKey": "accc-ch06",
+     "label": "02 표준원가계산의 유용성"
+    },
+    {
      "bookId": "theory-acc-basic-sd",
      "blockId": "cost-ch05-s01",
      "chapterKey": "cost-ch05",
      "label": "표준원가계산 — 1. 표준원가계산의 의의"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "cost-ch03-s02",
-     "chapterKey": "cost-ch03",
-     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s01",
+     "chapterKey": "accc-ch06",
+     "label": "01 표준원가계산의 의의"
     }
    ]
   },
@@ -2727,7 +3869,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2019년 제30회 38번",
    "pageEnd": 52,
    "pageTop": 582.9,
-   "pageBottom": 239.3
+   "pageBottom": 239.3,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s09",
+     "chapterKey": "accc-ch09",
+     "label": "04 안전한계"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s06",
+     "chapterKey": "accc-ch09",
+     "label": "01 손익분기점(break－even poin"
+    }
+   ]
   },
   {
    "number": "39",
@@ -2796,7 +3952,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2019년 제30회 40번",
    "pageEnd": 53,
    "pageTop": 50.0,
-   "pageBottom": 575.4
+   "pageBottom": 575.4,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch13-s02",
+     "chapterKey": "accc-ch13",
+     "label": "원가의 통제가능성"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch07-s02",
+     "chapterKey": "cost-ch07",
+     "label": "원가·조업도·이익(CVP) 분석 — 1. 개"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch01-s01-t02",
+     "chapterKey": "cost-ch01",
+     "label": "원가"
+    }
+   ]
   },
   {
    "number": "01",
@@ -2826,7 +4002,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2020년 제31회 01번",
    "pageEnd": 55,
    "pageTop": 50.0,
-   "pageBottom": 293.7
+   "pageBottom": 293.7,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s01",
+     "chapterKey": "fin-ch13",
+     "label": "재무보고를 위한 개념체계의 목적"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s09",
+     "chapterKey": "accf-ch02",
+     "label": "유용한 재무정보의 질적특성"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s02",
+     "chapterKey": "fin-ch13",
+     "label": "근본적 질적특성"
+    }
+   ]
   },
   {
    "number": "02",
@@ -2856,7 +4052,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2020년 제31회 02번",
    "pageEnd": 55,
    "pageTop": 317.7,
-   "pageBottom": 637.2
+   "pageBottom": 637.2,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch17-s06",
+     "chapterKey": "accf-ch17",
+     "label": "재무제표의 표시"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch14-s02-t02",
+     "chapterKey": "fin-ch14",
+     "label": "유동자산"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch14-s03",
+     "chapterKey": "fin-ch14",
+     "label": "포괄손익계산서"
+    }
+   ]
   },
   {
    "number": "03",
@@ -2886,7 +4102,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2020년 제31회 03번",
    "pageEnd": 56,
    "pageTop": 50.0,
-   "pageBottom": 306.9
+   "pageBottom": 306.9,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch03-s04",
+     "chapterKey": "accf-ch03",
+     "label": "재무상태표"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s21",
+     "chapterKey": "accf-ch09",
+     "label": "01 재평가모형의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s03-t01",
+     "chapterKey": "fin-ch03",
+     "label": "재평가모형"
+    }
+   ]
   },
   {
    "number": "04",
@@ -2918,7 +4154,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2020년 제31회 04번",
    "pageEnd": 56,
    "pageTop": 330.9,
-   "pageBottom": 769.1
+   "pageBottom": 769.1,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch05-s08",
+     "chapterKey": "accf-ch05",
+     "label": "어음할인"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch05-s10",
+     "chapterKey": "accf-ch05",
+     "label": "02 어음할인"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch14-s01",
+     "chapterKey": "accf-ch14",
+     "label": "01 금융상품의 정의"
+    }
+   ]
   },
   {
    "number": "05",
@@ -2948,7 +4204,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2020년 제31회 05번",
    "pageEnd": 57,
    "pageTop": 50.0,
-   "pageBottom": 289.9
+   "pageBottom": 289.9,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch21-s02",
+     "chapterKey": "accf-ch21",
+     "label": "02 투자부동산의 분류"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T10-057",
+     "chapterKey": "acc1obj-ch21",
+     "label": "투자부동산"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch21-s07",
+     "chapterKey": "accf-ch21",
+     "label": "02 공정가치모형"
+    }
+   ]
   },
   {
    "number": "06",
@@ -2990,15 +4266,21 @@
    "theoryRefs": [
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch04-s04-t01",
-     "chapterKey": "fin-ch04",
-     "label": "2. 원가모형"
+     "blockId": "fin-ch02-s01-t01",
+     "chapterKey": "fin-ch02",
+     "label": "유형자산의 원가"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch07-s04-t03",
-     "chapterKey": "fin-ch07",
-     "label": "4. 손상징후"
+     "bookId": "theory-acc-fin1-pilgi-sf",
+     "blockId": "accp-ch09-s03",
+     "chapterKey": "accp-ch09",
+     "label": "03 유형자산의 취득원가"
+    },
+    {
+     "bookId": "theory-acc-fin1-pilgi-sf",
+     "blockId": "accp-ch09-s05",
+     "chapterKey": "accp-ch09",
+     "label": "05 유형자산의 손상"
     }
    ]
   },
@@ -3039,22 +4321,22 @@
    "pageBottom": 650.8,
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch09-s01-t03",
-     "chapterKey": "fin-ch09",
-     "label": "4. 충당부채의 인식"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s09",
+     "chapterKey": "accf-ch09",
+     "label": "05 복구비용(원가)"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch13-s06-t04",
-     "chapterKey": "fin-ch13",
-     "label": "5. 현재가치"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch11-s09",
+     "chapterKey": "accf-ch11",
+     "label": "06 충당부채의 변동과 사용"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch04-s04-t01",
-     "chapterKey": "fin-ch04",
-     "label": "2. 원가모형"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch11-s17",
+     "chapterKey": "accf-ch11",
+     "label": "05 충당부채를 인식하지 않는 예"
     }
    ]
   },
@@ -3086,7 +4368,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2020년 제31회 08번",
    "pageEnd": 59,
    "pageTop": 50.0,
-   "pageBottom": 314.5
+   "pageBottom": 314.5,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s08",
+     "chapterKey": "accf-ch09",
+     "label": "04 토지와 건물의 취득"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s12",
+     "chapterKey": "accf-ch09",
+     "label": "08 기타의 취득"
+    }
+   ]
   },
   {
    "number": "09",
@@ -3116,7 +4412,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2020년 제31회 09번",
    "pageEnd": 59,
    "pageTop": 338.5,
-   "pageBottom": 564.1
+   "pageBottom": 564.1,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch01-s04",
+     "chapterKey": "fin-ch01",
+     "label": "재고자산감모손실과 재고자산평가손실"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s20",
+     "chapterKey": "accf-ch08",
+     "label": "01 재고자산의 감모손실"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s21",
+     "chapterKey": "accf-ch08",
+     "label": "02 재고자산의 평가손실"
+    }
+   ]
   },
   {
    "number": "10",
@@ -3149,16 +4465,22 @@
    "pageBottom": 278.4,
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch13-s05-t01",
-     "chapterKey": "fin-ch13",
-     "label": "2. 인식기준"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch10-s06",
+     "chapterKey": "accf-ch10",
+     "label": "01 무형자산의 상각"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch10-s04",
+     "chapterKey": "accf-ch10",
+     "label": "01 무형자산의 인식"
     },
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch04-s04-t01",
+     "blockId": "fin-ch04-s01-t02",
      "chapterKey": "fin-ch04",
-     "label": "2. 원가모형"
+     "label": "무형자산의 인식"
     }
    ]
   },
@@ -3198,16 +4520,16 @@
    "pageBottom": 601.7,
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch08-s01-t01",
-     "chapterKey": "fin-ch08",
-     "label": "2. 금융부채"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s08",
+     "chapterKey": "accf-ch13",
+     "label": "01 사채의 액면발행"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch07-s03-t02",
-     "chapterKey": "fin-ch07",
-     "label": "3. 거래원가"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s11",
+     "chapterKey": "accf-ch13",
+     "label": "04 사채발행비 : 금융부채의 거래원가"
     }
    ]
   },
@@ -3245,7 +4567,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2020년 제31회 12번",
    "pageEnd": 61,
    "pageTop": 50.0,
-   "pageBottom": 651.3
+   "pageBottom": 651.3,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch03-s04",
+     "chapterKey": "accf-ch03",
+     "label": "재무상태표"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch12-s04",
+     "chapterKey": "accf-ch12",
+     "label": "01 퇴직급여의 의의와 퇴직급여제도의 종류"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch16-s01-t01",
+     "chapterKey": "fin-ch16",
+     "label": "퇴직급여"
+    }
+   ]
   },
   {
    "number": "13",
@@ -3275,7 +4617,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2020년 제31회 13번",
    "pageEnd": 62,
    "pageTop": 50.0,
-   "pageBottom": 330.8
+   "pageBottom": 330.8,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch06-s11",
+     "chapterKey": "accf-ch06",
+     "label": "02 용역의 제공"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s33",
+     "chapterKey": "accf-ch02",
+     "label": "01 공정가치의 정의"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s34",
+     "chapterKey": "accf-ch02",
+     "label": "02 공정가치의 측정"
+    }
+   ]
   },
   {
    "number": "14",
@@ -3307,7 +4669,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2020년 제31회 14번",
    "pageEnd": 62,
    "pageTop": 354.8,
-   "pageBottom": 679.7
+   "pageBottom": 679.7,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch14-s03",
+     "chapterKey": "fin-ch14",
+     "label": "포괄손익계산서"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch03-s04",
+     "chapterKey": "accf-ch03",
+     "label": "재무상태표"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch11-s01-t03",
+     "chapterKey": "fin-ch11",
+     "label": "계약자산과 계약부채"
+    }
+   ]
   },
   {
    "number": "15",
@@ -3341,7 +4723,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2020년 제31회 15번",
    "pageEnd": 63,
    "pageTop": 50.0,
-   "pageBottom": 447.5
+   "pageBottom": 447.5,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s03-t01",
+     "chapterKey": "fin-ch03",
+     "label": "재평가모형"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s22",
+     "chapterKey": "accf-ch09",
+     "label": "02 재평가 회계처리"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s03-t02",
+     "chapterKey": "fin-ch10",
+     "label": "기타 증자"
+    }
+   ]
   },
   {
    "number": "16",
@@ -3408,7 +4810,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2020년 제31회 17번",
    "pageEnd": 64,
    "pageTop": 244.8,
-   "pageBottom": 555.7
+   "pageBottom": 555.7,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s11",
+     "chapterKey": "accf-ch09",
+     "label": "07 정부보조금에 의한 취득"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch02-s02-t09",
+     "chapterKey": "fin-ch02",
+     "label": "정부보조금"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch04-s02-t02",
+     "chapterKey": "fin-ch04",
+     "label": "정부보조에 의한 취득"
+    }
+   ]
   },
   {
    "number": "18",
@@ -3441,22 +4863,22 @@
    "pageBottom": 148.8,
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch04-s04-t01",
-     "chapterKey": "fin-ch04",
-     "label": "2. 원가모형"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s12",
+     "chapterKey": "accf-ch09",
+     "label": "08 기타의 취득"
     },
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch13-s05-t01",
-     "chapterKey": "fin-ch13",
-     "label": "2. 인식기준"
+     "blockId": "fin-ch01-s01-t01",
+     "chapterKey": "fin-ch01",
+     "label": "취득원가"
     },
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s01-t05",
-     "chapterKey": "fin-ch03",
-     "label": "6. 감가상각방법"
+     "blockId": "fin-ch02-s01-t02",
+     "chapterKey": "fin-ch02",
+     "label": "취득원가"
     }
    ]
   },
@@ -3494,7 +4916,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2020년 제31회 19번",
    "pageEnd": 65,
    "pageTop": 172.8,
-   "pageBottom": 497.8
+   "pageBottom": 497.8,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch20-s05",
+     "chapterKey": "accf-ch20",
+     "label": "05 리스의 분류"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch17-s02",
+     "chapterKey": "fin-ch17",
+     "label": "리스"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch20-s02",
+     "chapterKey": "accf-ch20",
+     "label": "02 리스의 식별"
+    }
+   ]
   },
   {
    "number": "20",
@@ -3531,7 +4973,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2020년 제31회 20번",
    "pageEnd": 66,
    "pageTop": 50.0,
-   "pageBottom": 717.3
+   "pageBottom": 717.3,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch11-s01-t14",
+     "chapterKey": "fin-ch11",
+     "label": "이자수익"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch11-s02-t01",
+     "chapterKey": "fin-ch11",
+     "label": "수익인식"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch06-s03",
+     "chapterKey": "accf-ch06",
+     "label": "01 수익인식의 5단계"
+    }
+   ]
   },
   {
    "number": "21",
@@ -3569,7 +5031,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2020년 제31회 21번",
    "pageEnd": 67,
    "pageTop": 50.0,
-   "pageBottom": 588.3
+   "pageBottom": 588.3,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch03-s13",
+     "chapterKey": "accf-ch03",
+     "label": "현금흐름표"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch19-s09",
+     "chapterKey": "accf-ch19",
+     "label": "08 법인세비용"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch23-s06",
+     "chapterKey": "accf-ch23",
+     "label": "01 영업활동 현금흐름"
+    }
+   ]
   },
   {
    "number": "22",
@@ -3608,7 +5090,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2020년 제31회 22번",
    "pageEnd": 68,
    "pageTop": 50.0,
-   "pageBottom": 402.3
+   "pageBottom": 402.3,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch19-s09",
+     "chapterKey": "accf-ch19",
+     "label": "08 법인세비용"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch19-s11",
+     "chapterKey": "accf-ch19",
+     "label": "01 법인세비용의 계산절차"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch17-s01-t06",
+     "chapterKey": "fin-ch17",
+     "label": "법인세비용의 계산절차"
+    }
+   ]
   },
   {
    "number": "23",
@@ -3645,7 +5147,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2020년 제31회 23번",
    "pageEnd": 69,
    "pageTop": 426.3,
-   "pageBottom": 249.0
+   "pageBottom": 249.0,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s33",
+     "chapterKey": "accf-ch02",
+     "label": "01 공정가치의 정의"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s34",
+     "chapterKey": "accf-ch02",
+     "label": "02 공정가치의 측정"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch17-s02",
+     "chapterKey": "accf-ch17",
+     "label": "02 주당이익의 유용성과 한계"
+    }
+   ]
   },
   {
    "number": "24",
@@ -3681,7 +5203,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2020년 제31회 24번",
    "pageEnd": 69,
    "pageTop": 273.0,
-   "pageBottom": 631.1
+   "pageBottom": 631.1,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s10",
+     "chapterKey": "accf-ch09",
+     "label": "06 교환에 의한 취득"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch02-s02-t03",
+     "chapterKey": "fin-ch02",
+     "label": "교환에 의한 취득"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch04-s02-t03",
+     "chapterKey": "fin-ch04",
+     "label": "교환에 의한 취득"
+    }
+   ]
   },
   {
    "number": "25",
@@ -3717,7 +5259,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2020년 제31회 25번",
    "pageEnd": 70,
    "pageTop": 50.0,
-   "pageBottom": 465.2
+   "pageBottom": 465.2,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s06",
+     "chapterKey": "fin-ch10",
+     "label": "전환사채"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch16-s05",
+     "chapterKey": "accf-ch16",
+     "label": "02 전환사채의 회계처리"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s08",
+     "chapterKey": "accf-ch13",
+     "label": "01 사채의 액면발행"
+    }
+   ]
   },
   {
    "number": "26",
@@ -3755,7 +5317,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2020년 제31회 26번",
    "pageEnd": 71,
    "pageTop": 50.0,
-   "pageBottom": 429.9
+   "pageBottom": 429.9,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s20",
+     "chapterKey": "accf-ch08",
+     "label": "01 재고자산의 감모손실"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s21",
+     "chapterKey": "accf-ch08",
+     "label": "02 재고자산의 평가손실"
+    },
+    {
+     "bookId": "theory-acc-fin1-pilgi-sf",
+     "blockId": "accp-ch08-s06",
+     "chapterKey": "accp-ch08",
+     "label": "재고자산의 감모손실과 평가손실"
+    }
+   ]
   },
   {
    "number": "27",
@@ -3791,7 +5373,27 @@
    "answerNote": "전원정답",
    "pageEnd": 72,
    "pageTop": 453.9,
-   "pageBottom": 255.5
+   "pageBottom": 255.5,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s21",
+     "chapterKey": "accf-ch09",
+     "label": "01 재평가모형의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s03-t01",
+     "chapterKey": "fin-ch03",
+     "label": "재평가모형"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s19",
+     "chapterKey": "accf-ch09",
+     "label": "03 손상차손의 인식"
+    }
+   ]
   },
   {
    "number": "28",
@@ -3830,7 +5432,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2020년 제31회 28번",
    "pageEnd": 72,
    "pageTop": 279.5,
-   "pageBottom": 729.8
+   "pageBottom": 729.8,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch14-s13",
+     "chapterKey": "accf-ch14",
+     "label": "01 상각후원가 측정 금융자산"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch07-s02",
+     "chapterKey": "fin-ch07",
+     "label": "금융자산의 분류"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch14-s04",
+     "chapterKey": "accf-ch14",
+     "label": "04 금융자산의 분류"
+    }
+   ]
   },
   {
    "number": "29",
@@ -3868,16 +5490,22 @@
    "pageBottom": 695.5,
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s03-t01",
-     "chapterKey": "fin-ch03",
-     "label": "2. 재평가모형"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s24",
+     "chapterKey": "accf-ch09",
+     "label": "04 상각자산의 재평가"
     },
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch10-s05",
-     "chapterKey": "fin-ch10",
-     "label": "1. 이익잉여금"
+     "blockId": "fin-ch02-s01-t01",
+     "chapterKey": "fin-ch02",
+     "label": "유형자산의 원가"
+    },
+    {
+     "bookId": "theory-acc-fin1-pilgi-sf",
+     "blockId": "accp-ch09-s03",
+     "chapterKey": "accp-ch09",
+     "label": "03 유형자산의 취득원가"
     }
    ]
   },
@@ -3909,7 +5537,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2020년 제31회 30번",
    "pageEnd": 74,
    "pageTop": 50.0,
-   "pageBottom": 458.3
+   "pageBottom": 458.3,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch08-s02-t02",
+     "chapterKey": "fin-ch08",
+     "label": "사채발행 시 회계처리"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch14-s13",
+     "chapterKey": "accf-ch14",
+     "label": "01 상각후원가 측정 금융자산"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s06-t01",
+     "chapterKey": "fin-ch13",
+     "label": "공정가치"
+    }
+   ]
   },
   {
    "number": "31",
@@ -3944,7 +5592,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2020년 제31회 31번",
    "pageEnd": 75,
    "pageTop": 482.3,
-   "pageBottom": 281.5
+   "pageBottom": 281.5,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s07",
+     "chapterKey": "accc-ch01",
+     "label": "제조원가의 흐름"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s09",
+     "chapterKey": "accc-ch01",
+     "label": "02 제조원가의 3요소"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s10",
+     "chapterKey": "accc-ch01",
+     "label": "03 제조원가의 계산"
+    }
+   ]
   },
   {
    "number": "32",
@@ -3981,7 +5649,15 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2020년 제31회 32번",
    "pageEnd": 76,
    "pageTop": 305.5,
-   "pageBottom": 325.3
+   "pageBottom": 325.3,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch04-h03",
+     "chapterKey": "acc-hg-ch04",
+     "label": "원가"
+    }
+   ]
   },
   {
    "number": "33",
@@ -4011,7 +5687,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2020년 제31회 33번",
    "pageEnd": 77,
    "pageTop": 349.3,
-   "pageBottom": 544.2
+   "pageBottom": 544.2,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s20",
+     "chapterKey": "accc-ch04",
+     "label": "03 제2공정의 원가계산"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s07",
+     "chapterKey": "accc-ch04",
+     "label": "02 완성품환산량 계산"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch13-s02",
+     "chapterKey": "accc-ch13",
+     "label": "원가의 통제가능성"
+    }
+   ]
   },
   {
    "number": "34",
@@ -4049,7 +5745,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2020년 제31회 34번",
    "pageEnd": 78,
    "pageTop": 50.0,
-   "pageBottom": 646.2
+   "pageBottom": 646.2,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s01",
+     "chapterKey": "accc-ch05",
+     "label": "01 결합제품의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s04",
+     "chapterKey": "accc-ch01",
+     "label": "01 원가의 개념"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s06",
+     "chapterKey": "accc-ch01",
+     "label": "03 원가의 분류"
+    }
+   ]
   },
   {
    "number": "35",
@@ -4087,7 +5803,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2020년 제31회 35번",
    "pageEnd": 79,
    "pageTop": 50.0,
-   "pageBottom": 341.8
+   "pageBottom": 341.8,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s02",
+     "chapterKey": "accc-ch06",
+     "label": "02 표준원가계산의 유용성"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch05-s01",
+     "chapterKey": "cost-ch05",
+     "label": "표준원가계산 — 1. 표준원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "36",
@@ -4117,7 +5847,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2020년 제31회 36번",
    "pageEnd": 79,
    "pageTop": 365.8,
-   "pageBottom": 647.9
+   "pageBottom": 647.9,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch07-s02",
+     "chapterKey": "accc-ch07",
+     "label": "02 전부원가계산"
+    },
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch05-h06",
+     "chapterKey": "acc-hg-ch05",
+     "label": "원가의 흐름"
+    }
+   ]
   },
   {
    "number": "37",
@@ -4184,7 +5928,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2020년 제31회 38번",
    "pageEnd": 81,
    "pageTop": 412.3,
-   "pageBottom": 225.9
+   "pageBottom": 225.9,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s13",
+     "chapterKey": "accf-ch09",
+     "label": "01 감가상각의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s01-t04",
+     "chapterKey": "fin-ch03",
+     "label": "감가상각비의 회계처리"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s14",
+     "chapterKey": "accf-ch09",
+     "label": "02 감가상각의 기본요소"
+    }
+   ]
   },
   {
    "number": "39",
@@ -4214,7 +5978,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2020년 제31회 39번",
    "pageEnd": 81,
    "pageTop": 249.9,
-   "pageBottom": 500.4
+   "pageBottom": 500.4,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch08-s03",
+     "chapterKey": "accc-ch08",
+     "label": "학습곡선"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s04",
+     "chapterKey": "accc-ch01",
+     "label": "01 원가의 개념"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s06",
+     "chapterKey": "accc-ch01",
+     "label": "03 원가의 분류"
+    }
+   ]
   },
   {
    "number": "40",
@@ -4282,7 +6066,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2021년 제32회 01번",
    "pageEnd": 84,
    "pageTop": 50.0,
-   "pageBottom": 314.9
+   "pageBottom": 314.9,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s09",
+     "chapterKey": "accf-ch02",
+     "label": "유용한 재무정보의 질적특성"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s02",
+     "chapterKey": "fin-ch13",
+     "label": "근본적 질적특성"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s03-t01",
+     "chapterKey": "fin-ch13",
+     "label": "보고기간"
+    }
+   ]
   },
   {
    "number": "02",
@@ -4312,7 +6116,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2021년 제32회 02번",
    "pageEnd": 85,
    "pageTop": 338.9,
-   "pageBottom": 362.1
+   "pageBottom": 362.1,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch14-s09",
+     "chapterKey": "accf-ch14",
+     "label": "지분상품"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch06-s01-t02",
+     "chapterKey": "fin-ch06",
+     "label": "요구불예금"
+    }
+   ]
   },
   {
    "number": "03",
@@ -4342,7 +6160,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2021년 제32회 03번",
    "pageEnd": 85,
    "pageTop": 386.1,
-   "pageBottom": 651.8
+   "pageBottom": 651.8,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s34",
+     "chapterKey": "accf-ch02",
+     "label": "02 공정가치의 측정"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s06-t01",
+     "chapterKey": "fin-ch13",
+     "label": "공정가치"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s33",
+     "chapterKey": "accf-ch02",
+     "label": "01 공정가치의 정의"
+    }
+   ]
   },
   {
    "number": "04",
@@ -4372,7 +6210,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2021년 제32회 04번",
    "pageEnd": 86,
    "pageTop": 50.0,
-   "pageBottom": 379.6
+   "pageBottom": 379.6,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s34",
+     "chapterKey": "accf-ch02",
+     "label": "02 공정가치의 측정"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s02",
+     "chapterKey": "accf-ch13",
+     "label": "02 금융부채의 분류"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch08-s01-t01",
+     "chapterKey": "fin-ch08",
+     "label": "금융부채"
+    }
+   ]
   },
   {
    "number": "05",
@@ -4437,7 +6295,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2021년 제32회 06번",
    "pageEnd": 87,
    "pageTop": 50.0,
-   "pageBottom": 374.4
+   "pageBottom": 374.4,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s24",
+     "chapterKey": "accf-ch09",
+     "label": "04 상각자산의 재평가"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s21",
+     "chapterKey": "accf-ch09",
+     "label": "01 재평가모형의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s03-t01",
+     "chapterKey": "fin-ch03",
+     "label": "재평가모형"
+    }
+   ]
   },
   {
    "number": "07",
@@ -4502,7 +6380,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2021년 제32회 08번",
    "pageEnd": 88,
    "pageTop": 50.0,
-   "pageBottom": 379.9
+   "pageBottom": 379.9,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch03-s04",
+     "chapterKey": "accf-ch03",
+     "label": "재무상태표"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch03-s07",
+     "chapterKey": "accf-ch03",
+     "label": "03 재무상태표의 배열방법"
+    }
+   ]
   },
   {
    "number": "09",
@@ -4536,15 +6428,21 @@
    "theoryRefs": [
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch08-s01-t01",
-     "chapterKey": "fin-ch08",
-     "label": "2. 금융부채"
+     "blockId": "fin-ch10-s06-t04",
+     "chapterKey": "fin-ch10",
+     "label": "부채요소와 자본요소 분류"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch13-s06-t04",
-     "chapterKey": "fin-ch13",
-     "label": "5. 현재가치"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch15-s09",
+     "chapterKey": "accf-ch15",
+     "label": "06 (심화) 상환우선주"
+    },
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch03-h06",
+     "chapterKey": "acc-hg-ch03",
+     "label": "금융부채 *32회 기 출 *"
     }
    ]
   },
@@ -4576,7 +6474,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2021년 제32회 10번",
    "pageEnd": 89,
    "pageTop": 50.0,
-   "pageBottom": 291.2
+   "pageBottom": 291.2,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s04",
+     "chapterKey": "accf-ch08",
+     "label": "기말재고자산의 포함 여부"
+    },
+    {
+     "bookId": "theory-acc-fin1-pilgi-sf",
+     "blockId": "accp-ch08-s03",
+     "chapterKey": "accp-ch08",
+     "label": "03 기말재고자산의 포함 여부"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T3-010",
+     "chapterKey": "acc1obj-ch08",
+     "label": "재고자산"
+    }
+   ]
   },
   {
    "number": "11",
@@ -4606,7 +6524,15 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2021년 제32회 11번",
    "pageEnd": 89,
    "pageTop": 315.2,
-   "pageBottom": 592.1
+   "pageBottom": 592.1,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch11-s02",
+     "chapterKey": "fin-ch11",
+     "label": "계약수익과 계약원가"
+    }
+   ]
   },
   {
    "number": "12",
@@ -4636,7 +6562,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2021년 제32회 12번",
    "pageEnd": 90,
    "pageTop": 50.0,
-   "pageBottom": 260.2
+   "pageBottom": 260.2,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch21-s02",
+     "chapterKey": "accf-ch21",
+     "label": "02 투자부동산의 분류"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch21-s04",
+     "chapterKey": "accf-ch21",
+     "label": "투자부동산의 최초 인식 및 측정"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch02-s02",
+     "chapterKey": "fin-ch02",
+     "label": "현금가격상당액"
+    }
+   ]
   },
   {
    "number": "13",
@@ -4666,7 +6612,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2021년 제32회 13번",
    "pageEnd": 90,
    "pageTop": 284.2,
-   "pageBottom": 530.5
+   "pageBottom": 530.5,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch17-s06",
+     "chapterKey": "accf-ch17",
+     "label": "재무제표의 표시"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch14-s03",
+     "chapterKey": "fin-ch14",
+     "label": "포괄손익계산서"
+    }
+   ]
   },
   {
    "number": "14",
@@ -4696,7 +6656,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2021년 제32회 14번",
    "pageEnd": 90,
    "pageTop": 554.5,
-   "pageBottom": 773.6
+   "pageBottom": 773.6,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s13",
+     "chapterKey": "accf-ch09",
+     "label": "01 감가상각의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s01-t04",
+     "chapterKey": "fin-ch03",
+     "label": "감가상각비의 회계처리"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s14",
+     "chapterKey": "accf-ch09",
+     "label": "02 감가상각의 기본요소"
+    }
+   ]
   },
   {
    "number": "15",
@@ -4769,16 +6749,22 @@
    "pageBottom": 632.7,
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch04-s04-t01",
-     "chapterKey": "fin-ch04",
-     "label": "2. 원가모형"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s26",
+     "chapterKey": "accf-ch09",
+     "label": "01 차입원가 자본화의 의의"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch02-s02-t14",
-     "chapterKey": "fin-ch02",
-     "label": "11. 차입원가"
+     "bookId": "theory-acc-fin1-pilgi-sf",
+     "blockId": "accp-ch09-s07",
+     "chapterKey": "accp-ch09",
+     "label": "07 차입원가 자본화"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s28",
+     "chapterKey": "accf-ch09",
+     "label": "03 자본화대상 차입원가"
     }
    ]
   },
@@ -4848,16 +6834,22 @@
    "pageBottom": 712.9,
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch09-s01",
-     "chapterKey": "fin-ch09",
-     "label": "1. 충당부채(부채O)"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch11-s10",
+     "chapterKey": "accf-ch11",
+     "label": "01 미래의 예상 영업손실"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch13-s06-t04",
-     "chapterKey": "fin-ch13",
-     "label": "5. 현재가치"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch03-s04",
+     "chapterKey": "accf-ch03",
+     "label": "재무상태표"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch11-s08",
+     "chapterKey": "accf-ch11",
+     "label": "05 충당부채의 변제"
     }
    ]
   },
@@ -4897,7 +6889,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2021년 제32회 19번",
    "pageEnd": 93,
    "pageTop": 50.0,
-   "pageBottom": 410.6
+   "pageBottom": 410.6,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch19-s09",
+     "chapterKey": "accf-ch19",
+     "label": "08 법인세비용"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch19-s11",
+     "chapterKey": "accf-ch19",
+     "label": "01 법인세비용의 계산절차"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch17-s01-t06",
+     "chapterKey": "fin-ch17",
+     "label": "법인세비용의 계산절차"
+    }
+   ]
   },
   {
    "number": "20",
@@ -4936,16 +6948,22 @@
    "pageBottom": 757.7,
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch04-s04-t01",
-     "chapterKey": "fin-ch04",
-     "label": "2. 원가모형"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch10-s06",
+     "chapterKey": "accf-ch10",
+     "label": "01 무형자산의 상각"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch07-s04-t03",
-     "chapterKey": "fin-ch07",
-     "label": "4. 손상징후"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch10-s07",
+     "chapterKey": "accf-ch10",
+     "label": "02 무형자산의 손상"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch10-s04",
+     "chapterKey": "accf-ch10",
+     "label": "01 무형자산의 인식"
     }
    ]
   },
@@ -5037,7 +7055,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2021년 제32회 23번",
    "pageEnd": 94,
    "pageTop": 544.7,
-   "pageBottom": 702.3
+   "pageBottom": 702.3,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch11-s01-t04",
+     "chapterKey": "fin-ch11",
+     "label": "위탁판매"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch20-s16",
+     "chapterKey": "accf-ch20",
+     "label": "01 매출"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch20-s17",
+     "chapterKey": "accf-ch20",
+     "label": "02 매출원가"
+    }
+   ]
   },
   {
    "number": "24",
@@ -5067,7 +7105,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2021년 제32회 24번",
    "pageEnd": 95,
    "pageTop": 50.0,
-   "pageBottom": 686.0
+   "pageBottom": 686.0,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch06-s11",
+     "chapterKey": "accf-ch06",
+     "label": "02 용역의 제공"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s33",
+     "chapterKey": "accf-ch02",
+     "label": "01 공정가치의 정의"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s34",
+     "chapterKey": "accf-ch02",
+     "label": "02 공정가치의 측정"
+    }
+   ]
   },
   {
    "number": "25",
@@ -5097,7 +7155,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2021년 제32회 25번",
    "pageEnd": 96,
    "pageTop": 50.0,
-   "pageBottom": 223.4
+   "pageBottom": 223.4,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch14-s11",
+     "chapterKey": "accf-ch14",
+     "label": "02 기타포괄손익-공정가치 측정 금융자산"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch07-s02",
+     "chapterKey": "fin-ch07",
+     "label": "금융자산의 분류"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch14-s14",
+     "chapterKey": "accf-ch14",
+     "label": "02 기타포괄손익-공정가치 측정 금융자산"
+    }
+   ]
   },
   {
    "number": "26",
@@ -5134,7 +7212,15 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2021년 제32회 26번",
    "pageEnd": 96,
    "pageTop": 247.4,
-   "pageBottom": 618.7
+   "pageBottom": 618.7,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch04-h11",
+     "chapterKey": "acc-hg-ch04",
+     "label": "현금 흐름의 공시"
+    }
+   ]
   },
   {
    "number": "27",
@@ -5169,7 +7255,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2021년 제32회 27번",
    "pageEnd": 97,
    "pageTop": 50.0,
-   "pageBottom": 395.1
+   "pageBottom": 395.1,
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T3-010",
+     "chapterKey": "acc1obj-ch08",
+     "label": "재고자산"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s17",
+     "chapterKey": "accf-ch08",
+     "label": "02 선입선출법"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s03",
+     "chapterKey": "accf-ch08",
+     "label": "재고자산의 취득원가 결정"
+    }
+   ]
   },
   {
    "number": "28",
@@ -5199,7 +7305,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2021년 제32회 28번",
    "pageEnd": 98,
    "pageTop": 419.1,
-   "pageBottom": 273.0
+   "pageBottom": 273.0,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s13",
+     "chapterKey": "accf-ch09",
+     "label": "01 감가상각의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s01-t04",
+     "chapterKey": "fin-ch03",
+     "label": "감가상각비의 회계처리"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s14",
+     "chapterKey": "accf-ch09",
+     "label": "02 감가상각의 기본요소"
+    }
+   ]
   },
   {
    "number": "29",
@@ -5229,7 +7355,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2021년 제32회 29번",
    "pageEnd": 98,
    "pageTop": 297.0,
-   "pageBottom": 470.4
+   "pageBottom": 470.4,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s12",
+     "chapterKey": "accf-ch09",
+     "label": "08 기타의 취득"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch01-s01-t01",
+     "chapterKey": "fin-ch01",
+     "label": "취득원가"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch02-s01-t02",
+     "chapterKey": "fin-ch02",
+     "label": "취득원가"
+    }
+   ]
   },
   {
    "number": "30",
@@ -5267,16 +7413,16 @@
    "pageBottom": 362.9,
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch09-s01",
-     "chapterKey": "fin-ch09",
-     "label": "1. 충당부채(부채O)"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch11-s13",
+     "chapterKey": "accf-ch11",
+     "label": "01 제품보증"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch13-s06-t04",
-     "chapterKey": "fin-ch13",
-     "label": "5. 현재가치"
+     "bookId": "theory-acc-fin1-pilgi-sf",
+     "blockId": "accp-ch11-s02",
+     "chapterKey": "accp-ch11",
+     "label": "02 충당부채의 측정"
     }
    ]
   },
@@ -5344,7 +7490,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2021년 제32회 32번",
    "pageEnd": 101,
    "pageTop": 50.0,
-   "pageBottom": 527.2
+   "pageBottom": 527.2,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02-t03",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산의 방법 — (1) 평균법"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s20",
+     "chapterKey": "accc-ch04",
+     "label": "03 제2공정의 원가계산"
+    }
+   ]
   },
   {
    "number": "33",
@@ -5388,7 +7554,15 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2021년 제32회 33번",
    "pageEnd": 102,
    "pageTop": 50.0,
-   "pageBottom": 631.4
+   "pageBottom": 631.4,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s03",
+     "chapterKey": "accf-ch08",
+     "label": "재고자산의 취득원가 결정"
+    }
+   ]
   },
   {
    "number": "34",
@@ -5536,7 +7710,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2021년 제32회 37번",
    "pageEnd": 105,
    "pageTop": 508.7,
-   "pageBottom": 187.9
+   "pageBottom": 187.9,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch07-s02",
+     "chapterKey": "accc-ch07",
+     "label": "02 전부원가계산"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch06-s01",
+     "chapterKey": "cost-ch06",
+     "label": "전부원가계산과 변동원가계산 — 1. 전부원가"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch08-s04",
+     "chapterKey": "cost-ch08",
+     "label": "기타의 원가계산"
+    }
+   ]
   },
   {
    "number": "38",
@@ -5603,7 +7797,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2021년 제32회 39번",
    "pageEnd": 106,
    "pageTop": 589.6,
-   "pageBottom": 178.3
+   "pageBottom": 178.3,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch09-s04",
+     "chapterKey": "accc-ch09",
+     "label": "02 공헌이익률"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s04",
+     "chapterKey": "accc-ch01",
+     "label": "01 원가의 개념"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s06",
+     "chapterKey": "accc-ch01",
+     "label": "03 원가의 분류"
+    }
+   ]
   },
   {
    "number": "40",
@@ -5633,7 +7847,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2021년 제32회 40번",
    "pageEnd": 106,
    "pageTop": 202.3,
-   "pageBottom": 385.8
+   "pageBottom": 385.8,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch13-s09",
+     "chapterKey": "accc-ch13",
+     "label": "02 투자수익률"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch13-s10",
+     "chapterKey": "accc-ch13",
+     "label": "03 잔여이익"
+    }
+   ]
   },
   {
    "number": "01",
@@ -5663,7 +7891,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2022년 제33회 01번",
    "pageEnd": 108,
    "pageTop": 50.0,
-   "pageBottom": 364.2
+   "pageBottom": 364.2,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch20-s16",
+     "chapterKey": "accf-ch20",
+     "label": "01 매출"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch06-s02-t01",
+     "chapterKey": "fin-ch06",
+     "label": "불일치 조정"
+    }
+   ]
   },
   {
    "number": "02",
@@ -5693,7 +7935,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2022년 제33회 02번",
    "pageEnd": 108,
    "pageTop": 388.2,
-   "pageBottom": 610.9
+   "pageBottom": 610.9,
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T3-010",
+     "chapterKey": "acc1obj-ch08",
+     "label": "재고자산"
+    },
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch02-h09",
+     "chapterKey": "acc-hg-ch02",
+     "label": "재고자산의 의의와 종류"
+    },
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch02-h10",
+     "chapterKey": "acc-hg-ch02",
+     "label": "재고 자산의 취득"
+    }
+   ]
   },
   {
    "number": "03",
@@ -5755,7 +8017,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2022년 제33회 04번",
    "pageEnd": 110,
    "pageTop": 50.0,
-   "pageBottom": 377.4
+   "pageBottom": 377.4,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch21-s02",
+     "chapterKey": "accf-ch21",
+     "label": "02 투자부동산의 분류"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch21-s07",
+     "chapterKey": "accf-ch21",
+     "label": "02 공정가치모형"
+    }
+   ]
   },
   {
    "number": "05",
@@ -5785,7 +8061,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2022년 제33회 05번",
    "pageEnd": 110,
    "pageTop": 401.4,
-   "pageBottom": 739.0
+   "pageBottom": 739.0,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s26",
+     "chapterKey": "accf-ch02",
+     "label": "02 재무제표 요소의 측정기준"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch07-s03-t02",
+     "chapterKey": "fin-ch07",
+     "label": "거래원가"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s06-t04",
+     "chapterKey": "fin-ch13",
+     "label": "현재가치"
+    }
+   ]
   },
   {
    "number": "06",
@@ -5822,7 +8118,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2022년 제33회 06번",
    "pageEnd": 111,
    "pageTop": 50.0,
-   "pageBottom": 456.1
+   "pageBottom": 456.1,
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T3-010",
+     "chapterKey": "acc1obj-ch08",
+     "label": "재고자산"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s21",
+     "chapterKey": "accf-ch08",
+     "label": "02 재고자산의 평가손실"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s01",
+     "chapterKey": "accf-ch08",
+     "label": "01 재고자산의 정의 및 종류"
+    }
+   ]
   },
   {
    "number": "07",
@@ -5852,7 +8168,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2022년 제33회 07번",
    "pageEnd": 111,
    "pageTop": 480.1,
-   "pageBottom": 689.5
+   "pageBottom": 689.5,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s14",
+     "chapterKey": "accf-ch02",
+     "label": "재무제표의 요소"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch14-s09",
+     "chapterKey": "accf-ch14",
+     "label": "지분상품"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch11-s02-t01",
+     "chapterKey": "fin-ch11",
+     "label": "수익인식"
+    }
+   ]
   },
   {
    "number": "08",
@@ -5890,7 +8226,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2022년 제33회 08번",
    "pageEnd": 112,
    "pageTop": 50.0,
-   "pageBottom": 568.0
+   "pageBottom": 568.0,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s20",
+     "chapterKey": "accf-ch08",
+     "label": "01 재고자산의 감모손실"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s21",
+     "chapterKey": "accf-ch08",
+     "label": "02 재고자산의 평가손실"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch01-s04",
+     "chapterKey": "fin-ch01",
+     "label": "재고자산감모손실과 재고자산평가손실"
+    }
+   ]
   },
   {
    "number": "09",
@@ -5920,7 +8276,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2022년 제33회 09번",
    "pageEnd": 113,
    "pageTop": 50.0,
-   "pageBottom": 324.7
+   "pageBottom": 324.7,
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T3-010",
+     "chapterKey": "acc1obj-ch08",
+     "label": "재고자산"
+    },
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch02-h10",
+     "chapterKey": "acc-hg-ch02",
+     "label": "재고 자산의 취득"
+    }
+   ]
   },
   {
    "number": "10",
@@ -5954,7 +8324,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2022년 제33회 10번",
    "pageEnd": 113,
    "pageTop": 348.7,
-   "pageBottom": 717.3
+   "pageBottom": 717.3,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s20",
+     "chapterKey": "accf-ch08",
+     "label": "01 재고자산의 감모손실"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T3-010",
+     "chapterKey": "acc1obj-ch08",
+     "label": "재고자산"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s21",
+     "chapterKey": "accf-ch08",
+     "label": "02 재고자산의 평가손실"
+    }
+   ]
   },
   {
    "number": "11",
@@ -5993,7 +8383,15 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2022년 제33회 11번",
    "pageEnd": 114,
    "pageTop": 50.0,
-   "pageBottom": 633.9
+   "pageBottom": 633.9,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch03-s02",
+     "chapterKey": "accf-ch03",
+     "label": "02 재무제표"
+    }
+   ]
   },
   {
    "number": "12",
@@ -6033,7 +8431,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2022년 제33회 12번",
    "pageEnd": 115,
    "pageTop": 50.0,
-   "pageBottom": 456.4
+   "pageBottom": 456.4,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch16-s05",
+     "chapterKey": "accf-ch16",
+     "label": "02 전환사채의 회계처리"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s08",
+     "chapterKey": "accf-ch13",
+     "label": "01 사채의 액면발행"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s13",
+     "chapterKey": "accf-ch13",
+     "label": "02 사채의 상환"
+    }
+   ]
   },
   {
    "number": "13",
@@ -6074,7 +8492,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2022년 제33회 13번",
    "pageEnd": 116,
    "pageTop": 50.0,
-   "pageBottom": 616.2
+   "pageBottom": 616.2,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch20-s09",
+     "chapterKey": "accf-ch20",
+     "label": "03 리스이용자의 회계처리"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch20-s13",
+     "chapterKey": "accf-ch20",
+     "label": "02 리스이용자의 회계처리"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch20-s08",
+     "chapterKey": "accf-ch20",
+     "label": "02 리스제공자의 회계처리"
+    }
+   ]
   },
   {
    "number": "14",
@@ -6104,7 +8542,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2022년 제33회 14번",
    "pageEnd": 117,
    "pageTop": 50.0,
-   "pageBottom": 277.8
+   "pageBottom": 277.8,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch09-s01-t09",
+     "chapterKey": "fin-ch09",
+     "label": "우발자산"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch09-s01",
+     "chapterKey": "fin-ch09",
+     "label": "충당부채(부채O)"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch11-s03",
+     "chapterKey": "accf-ch11",
+     "label": "03 우발자산"
+    }
+   ]
   },
   {
    "number": "15",
@@ -6140,7 +8598,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2022년 제33회 15번",
    "pageEnd": 118,
    "pageTop": 301.8,
-   "pageBottom": 489.8
+   "pageBottom": 489.8,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch11-s02",
+     "chapterKey": "fin-ch11",
+     "label": "계약수익과 계약원가"
+    },
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch04-h03",
+     "chapterKey": "acc-hg-ch04",
+     "label": "원가"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch11-s01-t14",
+     "chapterKey": "fin-ch11",
+     "label": "이자수익"
+    }
+   ]
   },
   {
    "number": "16",
@@ -6175,7 +8653,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2022년 제33회 16번",
    "pageEnd": 119,
    "pageTop": 513.8,
-   "pageBottom": 101.0
+   "pageBottom": 101.0,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch14-s03",
+     "chapterKey": "fin-ch14",
+     "label": "포괄손익계산서"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s02",
+     "chapterKey": "accf-ch09",
+     "label": "02 유형자산의 종류"
+    }
+   ]
   },
   {
    "number": "17",
@@ -6205,7 +8697,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2022년 제33회 17번",
    "pageEnd": 119,
    "pageTop": 125.0,
-   "pageBottom": 371.2
+   "pageBottom": 371.2,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch14-s01",
+     "chapterKey": "accf-ch14",
+     "label": "01 금융상품의 정의"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch14-s08",
+     "chapterKey": "accf-ch14",
+     "label": "08 (심화) 금융자산의 제거"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch07-s03",
+     "chapterKey": "fin-ch07",
+     "label": "금융자산의 최초인식"
+    }
+   ]
   },
   {
    "number": "18",
@@ -6235,7 +8747,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2022년 제33회 18번",
    "pageEnd": 119,
    "pageTop": 395.2,
-   "pageBottom": 690.6
+   "pageBottom": 690.6,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch11-s02",
+     "chapterKey": "fin-ch11",
+     "label": "계약수익과 계약원가"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch06-s11",
+     "chapterKey": "accf-ch06",
+     "label": "02 용역의 제공"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch07-s04",
+     "chapterKey": "accf-ch07",
+     "label": "01 계약체결 증분원가"
+    }
+   ]
   },
   {
    "number": "19",
@@ -6265,7 +8797,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2022년 제33회 19번",
    "pageEnd": 120,
    "pageTop": 50.0,
-   "pageBottom": 537.0
+   "pageBottom": 537.0,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch03-s02",
+     "chapterKey": "accf-ch03",
+     "label": "02 재무제표"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch19-s04",
+     "chapterKey": "accf-ch19",
+     "label": "03 당기법인세"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch19-s07",
+     "chapterKey": "accf-ch19",
+     "label": "06 이연법인세자산"
+    }
+   ]
   },
   {
    "number": "20",
@@ -6295,7 +8847,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2022년 제33회 20번",
    "pageEnd": 121,
    "pageTop": 561.0,
-   "pageBottom": 133.8
+   "pageBottom": 133.8,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch14-s10",
+     "chapterKey": "accf-ch14",
+     "label": "01 당기손익-공정가치 측정 금융자산"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch07-s02",
+     "chapterKey": "fin-ch07",
+     "label": "금융자산의 분류"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch14-s15",
+     "chapterKey": "accf-ch14",
+     "label": "03 당기손익-공정가치 측정 금융자산"
+    }
+   ]
   },
   {
    "number": "21",
@@ -6340,7 +8912,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2022년 제33회 21번",
    "pageEnd": 121,
    "pageTop": 157.8,
-   "pageBottom": 728.7
+   "pageBottom": 728.7,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s26",
+     "chapterKey": "accf-ch09",
+     "label": "01 차입원가 자본화의 의의"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s28",
+     "chapterKey": "accf-ch09",
+     "label": "03 자본화대상 차입원가"
+    },
+    {
+     "bookId": "theory-acc-fin1-pilgi-sf",
+     "blockId": "accp-ch09-s07",
+     "chapterKey": "accp-ch09",
+     "label": "07 차입원가 자본화"
+    }
+   ]
   },
   {
    "number": "22",
@@ -6370,7 +8962,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2022년 제33회 22번",
    "pageEnd": 122,
    "pageTop": 50.0,
-   "pageBottom": 316.2
+   "pageBottom": 316.2,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch16-s03-t02",
+     "chapterKey": "fin-ch16",
+     "label": "기본주당이익"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s03-t01",
+     "chapterKey": "fin-ch10",
+     "label": "주식발행(유상증자)"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s33",
+     "chapterKey": "accf-ch02",
+     "label": "01 공정가치의 정의"
+    }
+   ]
   },
   {
    "number": "23",
@@ -6404,7 +9016,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2022년 제33회 23번",
    "pageEnd": 122,
    "pageTop": 340.2,
-   "pageBottom": 735.6
+   "pageBottom": 735.6,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch06-s11",
+     "chapterKey": "accf-ch06",
+     "label": "02 용역의 제공"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s33",
+     "chapterKey": "accf-ch02",
+     "label": "01 공정가치의 정의"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch15-s03",
+     "chapterKey": "accf-ch15",
+     "label": "03 주식의 종류"
+    }
+   ]
   },
   {
    "number": "24",
@@ -6434,7 +9066,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2022년 제33회 24번",
    "pageEnd": 123,
    "pageTop": 50.0,
-   "pageBottom": 400.4
+   "pageBottom": 400.4,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch12-s04",
+     "chapterKey": "accf-ch12",
+     "label": "01 퇴직급여의 의의와 퇴직급여제도의 종류"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s06-t04",
+     "chapterKey": "fin-ch13",
+     "label": "현재가치"
+    }
+   ]
   },
   {
    "number": "25",
@@ -6468,15 +9114,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s03-t01",
-     "chapterKey": "fin-ch03",
-     "label": "2. 재평가모형"
-    },
-    {
-     "bookId": "theory-acc-basic-sd",
      "blockId": "fin-ch10-s05",
      "chapterKey": "fin-ch10",
-     "label": "1. 이익잉여금"
+     "label": "이익잉여금"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s21",
+     "chapterKey": "accf-ch09",
+     "label": "01 재평가모형의 의의"
     }
    ]
   },
@@ -6508,7 +9154,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2022년 제33회 26번",
    "pageEnd": 124,
    "pageTop": 50.0,
-   "pageBottom": 314.8
+   "pageBottom": 314.8,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch10-s02",
+     "chapterKey": "accf-ch10",
+     "label": "02 무형자산의 정의"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch10-s06",
+     "chapterKey": "accf-ch10",
+     "label": "01 무형자산의 상각"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch04-s01-t02",
+     "chapterKey": "fin-ch04",
+     "label": "무형자산의 인식"
+    }
+   ]
   },
   {
    "number": "27",
@@ -6542,7 +9208,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2022년 제33회 27번",
    "pageEnd": 125,
    "pageTop": 338.8,
-   "pageBottom": 335.1
+   "pageBottom": 335.1,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch02-s01-t01",
+     "chapterKey": "fin-ch02",
+     "label": "유형자산의 원가"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s02",
+     "chapterKey": "accf-ch09",
+     "label": "02 유형자산의 종류"
+    },
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch02-h13",
+     "chapterKey": "acc-hg-ch02",
+     "label": "유형자산의 원가"
+    }
+   ]
   },
   {
    "number": "28",
@@ -6582,15 +9268,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s03-t01",
+     "blockId": "fin-ch03-s02-t04",
      "chapterKey": "fin-ch03",
-     "label": "2. 재평가모형"
+     "label": "손상차손환입"
     },
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch10-s05",
-     "chapterKey": "fin-ch10",
-     "label": "1. 이익잉여금"
+     "blockId": "fin-ch04-s05-t02",
+     "chapterKey": "fin-ch04",
+     "label": "손상(O)"
     }
    ]
   },
@@ -6632,7 +9318,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2022년 제33회 29번",
    "pageEnd": 127,
    "pageTop": 50.0,
-   "pageBottom": 517.6
+   "pageBottom": 517.6,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch12-s06",
+     "chapterKey": "accf-ch12",
+     "label": "03 확정급여제도"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch16-s02-t04",
+     "chapterKey": "fin-ch16",
+     "label": "재측정"
+    },
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch03-h05",
+     "chapterKey": "acc-hg-ch03",
+     "label": "포괄손익"
+    }
+   ]
   },
   {
    "number": "30",
@@ -6692,7 +9398,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2022년 제33회 31번",
    "pageEnd": 128,
    "pageTop": 220.8,
-   "pageBottom": 589.0
+   "pageBottom": 589.0,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch02-s01",
+     "chapterKey": "cost-ch02",
+     "label": "원가배분 — 1. 원가배분"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s03",
+     "chapterKey": "accc-ch05",
+     "label": "01 결합원가 배분"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch04-s01",
+     "chapterKey": "cost-ch04",
+     "label": "결합원가 — 1. 결합원가(연산품원가계산)"
+    }
+   ]
   },
   {
    "number": "32",
@@ -6789,7 +9515,15 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2022년 제33회 34번",
    "pageEnd": 130,
    "pageTop": 50.0,
-   "pageBottom": 616.9
+   "pageBottom": 616.9,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch04-h03",
+     "chapterKey": "acc-hg-ch04",
+     "label": "원가"
+    }
+   ]
   },
   {
    "number": "35",
@@ -6826,7 +9560,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2022년 제33회 35번",
    "pageEnd": 131,
    "pageTop": 50.0,
-   "pageBottom": 402.5
+   "pageBottom": 402.5,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch05-h06",
+     "chapterKey": "acc-hg-ch05",
+     "label": "원가의 흐름"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch08-s04",
+     "chapterKey": "cost-ch08",
+     "label": "기타의 원가계산"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch07-s01",
+     "chapterKey": "accc-ch07",
+     "label": "01 변동원가계산"
+    }
+   ]
   },
   {
    "number": "36",
@@ -6863,7 +9617,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2022년 제33회 36번",
    "pageEnd": 132,
    "pageTop": 426.5,
-   "pageBottom": 259.9
+   "pageBottom": 259.9,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch01-s02-t02",
+     "chapterKey": "cost-ch01",
+     "label": "제조원가의 계산"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch01-s01-t02",
+     "chapterKey": "cost-ch01",
+     "label": "원가"
+    }
+   ]
   },
   {
    "number": "37",
@@ -6897,7 +9665,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2022년 제33회 37번",
    "pageEnd": 133,
    "pageTop": 283.9,
-   "pageBottom": 408.3
+   "pageBottom": 408.3,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch06-h09",
+     "chapterKey": "acc-hg-ch06",
+     "label": "종합 예산 *33회 기 출 *"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch08-s05",
+     "chapterKey": "cost-ch08",
+     "label": "종합예산"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch11-s01",
+     "chapterKey": "accc-ch11",
+     "label": "종합예산의 편성"
+    }
+   ]
   },
   {
    "number": "38",
@@ -6935,7 +9723,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2022년 제33회 38번",
    "pageEnd": 134,
    "pageTop": 432.3,
-   "pageBottom": 496.7
+   "pageBottom": 496.7,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch07-s02",
+     "chapterKey": "accc-ch07",
+     "label": "02 전부원가계산"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch08-s04",
+     "chapterKey": "cost-ch08",
+     "label": "기타의 원가계산"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch07-s07",
+     "chapterKey": "accc-ch07",
+     "label": "전부원가계산과 변동원가계산의 영업이익 비교"
+    }
+   ]
   },
   {
    "number": "39",
@@ -6971,7 +9779,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2022년 제33회 39번",
    "pageEnd": 135,
    "pageTop": 520.7,
-   "pageBottom": 523.8
+   "pageBottom": 523.8,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02-t03",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산의 방법 — (1) 평균법"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s20",
+     "chapterKey": "accc-ch04",
+     "label": "03 제2공정의 원가계산"
+    }
+   ]
   },
   {
    "number": "40",
@@ -7009,7 +9837,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2022년 제33회 40번",
    "pageEnd": 136,
    "pageTop": 50.0,
-   "pageBottom": 378.5
+   "pageBottom": 378.5,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s02",
+     "chapterKey": "accc-ch06",
+     "label": "02 표준원가계산의 유용성"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch05-s01",
+     "chapterKey": "cost-ch05",
+     "label": "표준원가계산 — 1. 표준원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "01",
@@ -7039,7 +9881,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2023년 제34회 01번",
    "pageEnd": 138,
    "pageTop": 50.0,
-   "pageBottom": 247.8
+   "pageBottom": 247.8,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch17-s06",
+     "chapterKey": "accf-ch17",
+     "label": "재무제표의 표시"
+    },
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch01-h05",
+     "chapterKey": "acc-hg-ch01",
+     "label": "재무제표"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s30",
+     "chapterKey": "accf-ch02",
+     "label": "03 통합"
+    }
+   ]
   },
   {
    "number": "02",
@@ -7069,7 +9931,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2023년 제34회 02번",
    "pageEnd": 138,
    "pageTop": 271.8,
-   "pageBottom": 523.4
+   "pageBottom": 523.4,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch10-s02",
+     "chapterKey": "accf-ch10",
+     "label": "02 무형자산의 정의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch04-s01-t02",
+     "chapterKey": "fin-ch04",
+     "label": "무형자산의 인식"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch10-s06",
+     "chapterKey": "accf-ch10",
+     "label": "01 무형자산의 상각"
+    }
+   ]
   },
   {
    "number": "03",
@@ -7099,7 +9981,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2023년 제34회 03번",
    "pageEnd": 138,
    "pageTop": 547.4,
-   "pageBottom": 782.5
+   "pageBottom": 782.5,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch21-s02",
+     "chapterKey": "accf-ch21",
+     "label": "02 투자부동산의 분류"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch06-s11",
+     "chapterKey": "accf-ch06",
+     "label": "02 용역의 제공"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T10-057",
+     "chapterKey": "acc1obj-ch21",
+     "label": "투자부동산"
+    }
+   ]
   },
   {
    "number": "04",
@@ -7134,7 +10036,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2023년 제34회 04번",
    "pageEnd": 139,
    "pageTop": 50.0,
-   "pageBottom": 327.6
+   "pageBottom": 327.6,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch06-s11",
+     "chapterKey": "accf-ch06",
+     "label": "02 용역의 제공"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch03-s04",
+     "chapterKey": "accf-ch03",
+     "label": "재무상태표"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch18-s04",
+     "chapterKey": "accf-ch18",
+     "label": "주식결제형 주식기준보상거래"
+    }
+   ]
   },
   {
    "number": "05",
@@ -7164,7 +10086,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2023년 제34회 05번",
    "pageEnd": 139,
    "pageTop": 351.6,
-   "pageBottom": 584.8
+   "pageBottom": 584.8,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s01",
+     "chapterKey": "fin-ch13",
+     "label": "재무보고를 위한 개념체계의 목적"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s03",
+     "chapterKey": "accf-ch02",
+     "label": "03 개념체계의 개정"
+    },
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch01-h05",
+     "chapterKey": "acc-hg-ch01",
+     "label": "재무제표"
+    }
+   ]
   },
   {
    "number": "06",
@@ -7199,7 +10141,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2023년 제34회 06번",
    "pageEnd": 140,
    "pageTop": 50.0,
-   "pageBottom": 344.4
+   "pageBottom": 344.4,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch16-s03-t02",
+     "chapterKey": "fin-ch16",
+     "label": "기본주당이익"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch17-s02",
+     "chapterKey": "accf-ch17",
+     "label": "02 주당이익의 유용성과 한계"
+    }
+   ]
   },
   {
    "number": "07",
@@ -7259,7 +10215,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2023년 제34회 08번",
    "pageEnd": 141,
    "pageTop": 50.0,
-   "pageBottom": 459.8
+   "pageBottom": 459.8,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch12-s04",
+     "chapterKey": "accf-ch12",
+     "label": "01 퇴직급여의 의의와 퇴직급여제도의 종류"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s06-t04",
+     "chapterKey": "fin-ch13",
+     "label": "현재가치"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch16-s01-t01",
+     "chapterKey": "fin-ch16",
+     "label": "퇴직급여"
+    }
+   ]
   },
   {
    "number": "09",
@@ -7333,7 +10309,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2023년 제34회 10번",
    "pageEnd": 143,
    "pageTop": 50.0,
-   "pageBottom": 466.2
+   "pageBottom": 466.2,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s08",
+     "chapterKey": "accf-ch13",
+     "label": "01 사채의 액면발행"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s10",
+     "chapterKey": "accf-ch13",
+     "label": "03 사채의 할증발행"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s13",
+     "chapterKey": "accf-ch13",
+     "label": "02 사채의 상환"
+    }
+   ]
   },
   {
    "number": "11",
@@ -7400,7 +10396,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2023년 제34회 12번",
    "pageEnd": 145,
    "pageTop": 318.2,
-   "pageBottom": 237.8
+   "pageBottom": 237.8,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s08",
+     "chapterKey": "accf-ch13",
+     "label": "01 사채의 액면발행"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s13",
+     "chapterKey": "accf-ch13",
+     "label": "02 사채의 상환"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch08-s02-t04",
+     "chapterKey": "fin-ch08",
+     "label": "사채의 상환"
+    }
+   ]
   },
   {
    "number": "13",
@@ -7430,7 +10446,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2023년 제34회 13번",
    "pageEnd": 145,
    "pageTop": 261.8,
-   "pageBottom": 475.8
+   "pageBottom": 475.8,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s33",
+     "chapterKey": "accf-ch02",
+     "label": "01 공정가치의 정의"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s34",
+     "chapterKey": "accf-ch02",
+     "label": "02 공정가치의 측정"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch20-s16",
+     "chapterKey": "accf-ch20",
+     "label": "01 매출"
+    }
+   ]
   },
   {
    "number": "14",
@@ -7468,7 +10504,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2023년 제34회 14번",
    "pageEnd": 146,
    "pageTop": 50.0,
-   "pageBottom": 490.8
+   "pageBottom": 490.8,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s26",
+     "chapterKey": "accf-ch09",
+     "label": "01 차입원가 자본화의 의의"
+    },
+    {
+     "bookId": "theory-acc-fin1-pilgi-sf",
+     "blockId": "accp-ch09-s07",
+     "chapterKey": "accp-ch09",
+     "label": "07 차입원가 자본화"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch02-s02-t14",
+     "chapterKey": "fin-ch02",
+     "label": "차입원가"
+    }
+   ]
   },
   {
    "number": "15",
@@ -7500,7 +10556,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2023년 제34회 15번",
    "pageEnd": 147,
    "pageTop": 50.0,
-   "pageBottom": 495.8
+   "pageBottom": 495.8,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch11-s18",
+     "chapterKey": "accf-ch11",
+     "label": "제품보증충당부채"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch11-s13",
+     "chapterKey": "accf-ch11",
+     "label": "01 제품보증"
+    }
+   ]
   },
   {
    "number": "16",
@@ -7538,7 +10608,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2023년 제34회 16번",
    "pageEnd": 148,
    "pageTop": 50.0,
-   "pageBottom": 466.5
+   "pageBottom": 466.5,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch11-s01-t03",
+     "chapterKey": "fin-ch11",
+     "label": "계약자산과 계약부채"
+    },
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch04-h04",
+     "chapterKey": "acc-hg-ch04",
+     "label": "계약자산과 계약부채"
+    }
+   ]
   },
   {
    "number": "17",
@@ -7609,7 +10693,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2023년 제34회 18번",
    "pageEnd": 149,
    "pageTop": 206.1,
-   "pageBottom": 631.5
+   "pageBottom": 631.5,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s17",
+     "chapterKey": "accf-ch08",
+     "label": "02 선입선출법"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch15-s03",
+     "chapterKey": "accf-ch15",
+     "label": "03 주식의 종류"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s02-t01",
+     "chapterKey": "fin-ch10",
+     "label": "주식의 종류"
+    }
+   ]
   },
   {
    "number": "19",
@@ -7644,7 +10748,15 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2023년 제34회 19번",
    "pageEnd": 150,
    "pageTop": 50.0,
-   "pageBottom": 337.1
+   "pageBottom": 337.1,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch03-s04",
+     "chapterKey": "accf-ch03",
+     "label": "재무상태표"
+    }
+   ]
   },
   {
    "number": "20",
@@ -7674,7 +10786,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2023년 제34회 20번",
    "pageEnd": 150,
    "pageTop": 361.1,
-   "pageBottom": 600.1
+   "pageBottom": 600.1,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s33",
+     "chapterKey": "accf-ch02",
+     "label": "01 공정가치의 정의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch02-s01",
+     "chapterKey": "fin-ch02",
+     "label": "유형자산의 의의"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s10",
+     "chapterKey": "accf-ch09",
+     "label": "06 교환에 의한 취득"
+    }
+   ]
   },
   {
    "number": "21",
@@ -7711,7 +10843,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2023년 제34회 21번",
    "pageEnd": 151,
    "pageTop": 50.0,
-   "pageBottom": 403.3
+   "pageBottom": 403.3,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s20",
+     "chapterKey": "accf-ch08",
+     "label": "01 재고자산의 감모손실"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch20-s16",
+     "chapterKey": "accf-ch20",
+     "label": "01 매출"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch20-s17",
+     "chapterKey": "accf-ch20",
+     "label": "02 매출원가"
+    }
+   ]
   },
   {
    "number": "22",
@@ -7741,7 +10893,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2023년 제34회 22번",
    "pageEnd": 151,
    "pageTop": 427.3,
-   "pageBottom": 713.9
+   "pageBottom": 713.9,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch20-s02",
+     "chapterKey": "accf-ch20",
+     "label": "02 리스의 식별"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch17-s02-t02",
+     "chapterKey": "fin-ch17",
+     "label": "리스 식별"
+    }
+   ]
   },
   {
    "number": "23",
@@ -7771,7 +10937,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2023년 제34회 23번",
    "pageEnd": 152,
    "pageTop": 50.0,
-   "pageBottom": 371.9
+   "pageBottom": 371.9,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch11-s02",
+     "chapterKey": "fin-ch11",
+     "label": "계약수익과 계약원가"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch12-s01",
+     "chapterKey": "fin-ch12",
+     "label": "현금흐름표의 의의"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch06-s10",
+     "chapterKey": "accf-ch06",
+     "label": "01 재화의 판매"
+    }
+   ]
   },
   {
    "number": "24",
@@ -7811,7 +10997,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2023년 제34회 24번",
    "pageEnd": 153,
    "pageTop": 395.9,
-   "pageBottom": 265.5
+   "pageBottom": 265.5,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch19-s09",
+     "chapterKey": "accf-ch19",
+     "label": "08 법인세비용"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch19-s11",
+     "chapterKey": "accf-ch19",
+     "label": "01 법인세비용의 계산절차"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch17-s01-t06",
+     "chapterKey": "fin-ch17",
+     "label": "법인세비용의 계산절차"
+    }
+   ]
   },
   {
    "number": "25",
@@ -7846,7 +11052,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2023년 제34회 25번",
    "pageEnd": 153,
    "pageTop": 289.5,
-   "pageBottom": 601.2
+   "pageBottom": 601.2,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s13",
+     "chapterKey": "accf-ch09",
+     "label": "01 감가상각의 의의"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s14",
+     "chapterKey": "accf-ch09",
+     "label": "02 감가상각의 기본요소"
+    }
+   ]
   },
   {
    "number": "26",
@@ -7880,7 +11100,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2023년 제34회 26번",
    "pageEnd": 154,
    "pageTop": 50.0,
-   "pageBottom": 493.3
+   "pageBottom": 493.3,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s21",
+     "chapterKey": "accf-ch09",
+     "label": "01 재평가모형의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s03-t01",
+     "chapterKey": "fin-ch03",
+     "label": "재평가모형"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s33",
+     "chapterKey": "accf-ch02",
+     "label": "01 공정가치의 정의"
+    }
+   ]
   },
   {
    "number": "27",
@@ -7910,7 +11150,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2023년 제34회 27번",
    "pageEnd": 155,
    "pageTop": 517.3,
-   "pageBottom": 270.6
+   "pageBottom": 270.6,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch21-s02",
+     "chapterKey": "accf-ch21",
+     "label": "02 투자부동산의 분류"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T10-057",
+     "chapterKey": "acc1obj-ch21",
+     "label": "투자부동산"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch21-s07",
+     "chapterKey": "accf-ch21",
+     "label": "02 공정가치모형"
+    }
+   ]
   },
   {
    "number": "28",
@@ -7940,7 +11200,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2023년 제34회 28번",
    "pageEnd": 155,
    "pageTop": 294.6,
-   "pageBottom": 563.2
+   "pageBottom": 563.2,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s08",
+     "chapterKey": "accf-ch09",
+     "label": "04 토지와 건물의 취득"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch14-s20",
+     "chapterKey": "accf-ch14",
+     "label": "관계기업투자"
+    }
+   ]
   },
   {
    "number": "29",
@@ -7975,7 +11249,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2023년 제34회 29번",
    "pageEnd": 156,
    "pageTop": 587.2,
-   "pageBottom": 204.9
+   "pageBottom": 204.9,
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T3-010",
+     "chapterKey": "acc1obj-ch08",
+     "label": "재고자산"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s01",
+     "chapterKey": "accf-ch08",
+     "label": "01 재고자산의 정의 및 종류"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch01-s01",
+     "chapterKey": "fin-ch01",
+     "label": "재고자산의 의의"
+    }
+   ]
   },
   {
    "number": "30",
@@ -8012,7 +11306,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2023년 제34회 30번",
    "pageEnd": 156,
    "pageTop": 228.9,
-   "pageBottom": 659.3
+   "pageBottom": 659.3,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch03-s13",
+     "chapterKey": "accf-ch03",
+     "label": "현금흐름표"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch23-s02",
+     "chapterKey": "accf-ch23",
+     "label": "02 현금흐름표의 유용성"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch23-s05",
+     "chapterKey": "accf-ch23",
+     "label": "현금흐름 유형의 구분"
+    }
+   ]
   },
   {
    "number": "31",
@@ -8124,7 +11438,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2023년 제34회 33번",
    "pageEnd": 159,
    "pageTop": 50.0,
-   "pageBottom": 425.3
+   "pageBottom": 425.3,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s02",
+     "chapterKey": "accc-ch06",
+     "label": "02 표준원가계산의 유용성"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch05-s01",
+     "chapterKey": "cost-ch05",
+     "label": "표준원가계산 — 1. 표준원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s10",
+     "chapterKey": "accc-ch01",
+     "label": "03 제조원가의 계산"
+    }
+   ]
   },
   {
    "number": "34",
@@ -8160,7 +11494,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2023년 제34회 34번",
    "pageEnd": 160,
    "pageTop": 50.0,
-   "pageBottom": 545.3
+   "pageBottom": 545.3,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s07",
+     "chapterKey": "accc-ch01",
+     "label": "제조원가의 흐름"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s09",
+     "chapterKey": "accc-ch01",
+     "label": "02 제조원가의 3요소"
+    }
+   ]
   },
   {
    "number": "35",
@@ -8190,7 +11538,15 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2023년 제34회 35번",
    "pageEnd": 161,
    "pageTop": 569.3,
-   "pageBottom": 216.2
+   "pageBottom": 216.2,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch07-s02",
+     "chapterKey": "accc-ch07",
+     "label": "02 전부원가계산"
+    }
+   ]
   },
   {
    "number": "36",
@@ -8227,7 +11583,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2023년 제34회 36번",
    "pageEnd": 162,
    "pageTop": 240.2,
-   "pageBottom": 362.3
+   "pageBottom": 362.3,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s03",
+     "chapterKey": "accc-ch05",
+     "label": "01 결합원가 배분"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch02-s01",
+     "chapterKey": "cost-ch02",
+     "label": "원가배분 — 1. 원가배분"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s15",
+     "chapterKey": "accc-ch04",
+     "label": "01 공손의 의의"
+    }
+   ]
   },
   {
    "number": "37",
@@ -8265,7 +11641,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2023년 제34회 37번",
    "pageEnd": 163,
    "pageTop": 386.3,
-   "pageBottom": 219.5
+   "pageBottom": 219.5,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch13-s06",
+     "chapterKey": "accc-ch13",
+     "label": "03 이익중심점"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s07",
+     "chapterKey": "accc-ch01",
+     "label": "제조원가의 흐름"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s09",
+     "chapterKey": "accc-ch01",
+     "label": "02 제조원가의 3요소"
+    }
+   ]
   },
   {
    "number": "38",
@@ -8301,7 +11697,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2023년 제34회 38번",
    "pageEnd": 164,
    "pageTop": 243.5,
-   "pageBottom": 443.0
+   "pageBottom": 443.0,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s01",
+     "chapterKey": "cost-ch03",
+     "label": "개별원가계산 — 1. 개별원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s07",
+     "chapterKey": "accc-ch03",
+     "label": "03 제조간접원가 배부차이"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s06",
+     "chapterKey": "accc-ch06",
+     "label": "01 직접재료원가 차이"
+    }
+   ]
   },
   {
    "number": "39",
@@ -8374,7 +11790,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2023년 제34회 40번",
    "pageEnd": 165,
    "pageTop": 188.5,
-   "pageBottom": 589.2
+   "pageBottom": 589.2,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02-t03",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산의 방법 — (1) 평균법"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s12",
+     "chapterKey": "accc-ch04",
+     "label": "01 평균법"
+    }
+   ]
   },
   {
    "number": "01",
@@ -8404,7 +11840,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2024년 제35회 01번",
    "pageEnd": 167,
    "pageTop": 50.0,
-   "pageBottom": 317.4
+   "pageBottom": 317.4,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s01",
+     "chapterKey": "fin-ch13",
+     "label": "재무보고를 위한 개념체계의 목적"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch07-s03-t02",
+     "chapterKey": "fin-ch07",
+     "label": "거래원가"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s06-t03",
+     "chapterKey": "fin-ch13",
+     "label": "현행원가"
+    }
+   ]
   },
   {
    "number": "02",
@@ -8474,7 +11930,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2024년 제35회 03번",
    "pageEnd": 168,
    "pageTop": 50.0,
-   "pageBottom": 502.4
+   "pageBottom": 502.4,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s21",
+     "chapterKey": "accf-ch08",
+     "label": "02 재고자산의 평가손실"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s20",
+     "chapterKey": "accf-ch08",
+     "label": "01 재고자산의 감모손실"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch01-s04",
+     "chapterKey": "fin-ch01",
+     "label": "재고자산감모손실과 재고자산평가손실"
+    }
+   ]
   },
   {
    "number": "04",
@@ -8514,7 +11990,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2024년 제35회 04번",
    "pageEnd": 169,
    "pageTop": 50.0,
-   "pageBottom": 606.7
+   "pageBottom": 606.7,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s20",
+     "chapterKey": "accf-ch08",
+     "label": "01 재고자산의 감모손실"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s21",
+     "chapterKey": "accf-ch08",
+     "label": "02 재고자산의 평가손실"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch01-s04",
+     "chapterKey": "fin-ch01",
+     "label": "재고자산감모손실과 재고자산평가손실"
+    }
+   ]
   },
   {
    "number": "05",
@@ -8544,7 +12040,15 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2024년 제35회 05번",
    "pageEnd": 170,
    "pageTop": 50.0,
-   "pageBottom": 347.8
+   "pageBottom": 347.8,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch18-s07",
+     "chapterKey": "accf-ch18",
+     "label": "현금결제형 주식기준보상거래"
+    }
+   ]
   },
   {
    "number": "06",
@@ -8581,7 +12085,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2024년 제35회 06번",
    "pageEnd": 170,
    "pageTop": 371.8,
-   "pageBottom": 717.3
+   "pageBottom": 717.3,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch03-s02",
+     "chapterKey": "accf-ch03",
+     "label": "02 재무제표"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch03-s01",
+     "chapterKey": "accf-ch03",
+     "label": "01 재무제표의 목적"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s13",
+     "chapterKey": "accf-ch02",
+     "label": "재무제표와 보고기업"
+    }
+   ]
   },
   {
    "number": "07",
@@ -8650,7 +12174,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2024년 제35회 08번",
    "pageEnd": 172,
    "pageTop": 511.8,
-   "pageBottom": 302.0
+   "pageBottom": 302.0,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch15-s02",
+     "chapterKey": "fin-ch15",
+     "label": "오류수정"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch22-s04",
+     "chapterKey": "accf-ch22",
+     "label": "01 오류수정의 의의"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch22-s06",
+     "chapterKey": "accf-ch22",
+     "label": "03 오류수정의 회계처리"
+    }
+   ]
   },
   {
    "number": "09",
@@ -8713,7 +12257,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2024년 제35회 10번",
    "pageEnd": 173,
    "pageTop": 50.0,
-   "pageBottom": 478.5
+   "pageBottom": 478.5,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch11-s01-t01",
+     "chapterKey": "fin-ch11",
+     "label": "수익인식 5단계"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch06-s03",
+     "chapterKey": "accf-ch06",
+     "label": "01 수익인식의 5단계"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch06-s04",
+     "chapterKey": "accf-ch06",
+     "label": "02 1단계 : 고객과의 계약식별"
+    }
+   ]
   },
   {
    "number": "11",
@@ -8743,7 +12307,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2024년 제35회 11번",
    "pageEnd": 173,
    "pageTop": 502.5,
-   "pageBottom": 765.9
+   "pageBottom": 765.9,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch08-s02-t04",
+     "chapterKey": "fin-ch08",
+     "label": "사채의 상환"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s13",
+     "chapterKey": "accf-ch13",
+     "label": "02 사채의 상환"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch03-s04",
+     "chapterKey": "accf-ch03",
+     "label": "재무상태표"
+    }
+   ]
   },
   {
    "number": "12",
@@ -8788,7 +12372,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2024년 제35회 12번",
    "pageEnd": 174,
    "pageTop": 50.0,
-   "pageBottom": 650.5
+   "pageBottom": 650.5,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s06-t01",
+     "chapterKey": "fin-ch10",
+     "label": "신주인수권부 사채"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s08",
+     "chapterKey": "accf-ch13",
+     "label": "01 사채의 액면발행"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch16-s02",
+     "chapterKey": "accf-ch16",
+     "label": "02 복합금융상품의 종류"
+    }
+   ]
   },
   {
    "number": "13",
@@ -8823,7 +12427,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2024년 제35회 13번",
    "pageEnd": 175,
    "pageTop": 50.0,
-   "pageBottom": 536.0
+   "pageBottom": 536.0,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch14-s03",
+     "chapterKey": "fin-ch14",
+     "label": "포괄손익계산서"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch03-s10",
+     "chapterKey": "accf-ch03",
+     "label": "02 포괄손익계산서 작성"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch03-s11",
+     "chapterKey": "accf-ch03",
+     "label": "03 포괄손익계산서 양식"
+    }
+   ]
   },
   {
    "number": "14",
@@ -8853,7 +12477,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2024년 제35회 14번",
    "pageEnd": 176,
    "pageTop": 560.0,
-   "pageBottom": 142.7
+   "pageBottom": 142.7,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch07-s02",
+     "chapterKey": "fin-ch07",
+     "label": "금융자산의 분류"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch14-s10",
+     "chapterKey": "accf-ch14",
+     "label": "01 당기손익-공정가치 측정 금융자산"
+    }
+   ]
   },
   {
    "number": "15",
@@ -8883,7 +12521,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2024년 제35회 15번",
    "pageEnd": 176,
    "pageTop": 166.7,
-   "pageBottom": 565.8
+   "pageBottom": 565.8,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch20-s08",
+     "chapterKey": "accf-ch20",
+     "label": "02 리스제공자의 회계처리"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch17-s02",
+     "chapterKey": "fin-ch17",
+     "label": "리스"
+    }
+   ]
   },
   {
    "number": "16",
@@ -8913,7 +12565,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2024년 제35회 16번",
    "pageEnd": 177,
    "pageTop": 50.0,
-   "pageBottom": 334.0
+   "pageBottom": 334.0,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch11-s14",
+     "chapterKey": "accf-ch11",
+     "label": "02 오염된 토지 : 법률 제정이 거의 확실"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch09-s01-t03",
+     "chapterKey": "fin-ch09",
+     "label": "충당부채의 인식"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T6-035",
+     "chapterKey": "acc1obj-ch11",
+     "label": "충당부채"
+    }
+   ]
   },
   {
    "number": "17",
@@ -8952,15 +12624,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s03-t01",
-     "chapterKey": "fin-ch03",
-     "label": "2. 재평가모형"
-    },
-    {
-     "bookId": "theory-acc-basic-sd",
      "blockId": "fin-ch10-s05",
      "chapterKey": "fin-ch10",
-     "label": "1. 이익잉여금"
+     "label": "이익잉여금"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s21",
+     "chapterKey": "accf-ch09",
+     "label": "01 재평가모형의 의의"
     }
    ]
   },
@@ -8998,7 +12670,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2024년 제35회 18번",
    "pageEnd": 178,
    "pageTop": 344.5,
-   "pageBottom": 780.9
+   "pageBottom": 780.9,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s08",
+     "chapterKey": "accf-ch13",
+     "label": "01 사채의 액면발행"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s13",
+     "chapterKey": "accf-ch13",
+     "label": "02 사채의 상환"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch08-s02-t04",
+     "chapterKey": "fin-ch08",
+     "label": "사채의 상환"
+    }
+   ]
   },
   {
    "number": "19",
@@ -9035,7 +12727,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2024년 제35회 19번",
    "pageEnd": 179,
    "pageTop": 50.0,
-   "pageBottom": 437.3
+   "pageBottom": 437.3,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s08",
+     "chapterKey": "accf-ch13",
+     "label": "01 사채의 액면발행"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s13",
+     "chapterKey": "accf-ch13",
+     "label": "02 사채의 상환"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch08-s02-t04",
+     "chapterKey": "fin-ch08",
+     "label": "사채의 상환"
+    }
+   ]
   },
   {
    "number": "20",
@@ -9100,7 +12812,27 @@
    "answerNote": "전원정답",
    "pageEnd": 181,
    "pageTop": 282.6,
-   "pageBottom": 340.0
+   "pageBottom": 340.0,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s08",
+     "chapterKey": "accf-ch13",
+     "label": "01 사채의 액면발행"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s09",
+     "chapterKey": "accf-ch13",
+     "label": "02 사채의 할인발행"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s13",
+     "chapterKey": "accf-ch13",
+     "label": "02 사채의 상환"
+    }
+   ]
   },
   {
    "number": "22",
@@ -9140,15 +12872,21 @@
    "theoryRefs": [
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s02-t04",
+     "blockId": "fin-ch03-s02-t02",
      "chapterKey": "fin-ch03",
-     "label": "5) 손상차손환입"
+     "label": "손상차손의 인식"
     },
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch04-s04-t01",
-     "chapterKey": "fin-ch04",
-     "label": "2. 원가모형"
+     "blockId": "fin-ch03-s02-t04",
+     "chapterKey": "fin-ch03",
+     "label": "손상차손환입"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s19",
+     "chapterKey": "accf-ch09",
+     "label": "03 손상차손의 인식"
     }
    ]
   },
@@ -9185,7 +12923,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2024년 제35회 23번",
    "pageEnd": 182,
    "pageTop": 213.5,
-   "pageBottom": 726.0
+   "pageBottom": 726.0,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s24",
+     "chapterKey": "accf-ch09",
+     "label": "04 상각자산의 재평가"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch02-s01-t01",
+     "chapterKey": "fin-ch02",
+     "label": "유형자산의 원가"
+    },
+    {
+     "bookId": "theory-acc-fin1-pilgi-sf",
+     "blockId": "accp-ch09-s03",
+     "chapterKey": "accp-ch09",
+     "label": "03 유형자산의 취득원가"
+    }
+   ]
   },
   {
    "number": "24",
@@ -9218,16 +12976,16 @@
    "pageBottom": 314.0,
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch04-s04-t01",
-     "chapterKey": "fin-ch04",
-     "label": "2. 원가모형"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s09",
+     "chapterKey": "accf-ch09",
+     "label": "05 복구비용(원가)"
     },
     {
      "bookId": "theory-acc-basic-sd",
      "blockId": "fin-ch09-s01-t03",
      "chapterKey": "fin-ch09",
-     "label": "4. 충당부채의 인식"
+     "label": "충당부채의 인식"
     }
    ]
   },
@@ -9268,7 +13026,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2024년 제35회 25번",
    "pageEnd": 183,
    "pageTop": 338.0,
-   "pageBottom": 732.8
+   "pageBottom": 732.8,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch03-s04",
+     "chapterKey": "accf-ch03",
+     "label": "재무상태표"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch03-s07",
+     "chapterKey": "accf-ch03",
+     "label": "03 재무상태표의 배열방법"
+    }
+   ]
   },
   {
    "number": "26",
@@ -9328,7 +13100,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2024년 제35회 27번",
    "pageEnd": 184,
    "pageTop": 356.9,
-   "pageBottom": 684.2
+   "pageBottom": 684.2,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch10-s04",
+     "chapterKey": "accf-ch10",
+     "label": "01 무형자산의 인식"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch10-s05",
+     "chapterKey": "accf-ch10",
+     "label": "02 무형자산의 측정"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch04-s01-t02",
+     "chapterKey": "fin-ch04",
+     "label": "무형자산의 인식"
+    }
+   ]
   },
   {
    "number": "28",
@@ -9358,7 +13150,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2024년 제35회 28번",
    "pageEnd": 185,
    "pageTop": 50.0,
-   "pageBottom": 319.0
+   "pageBottom": 319.0,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch24-s09",
+     "chapterKey": "accf-ch24",
+     "label": "02 매각예정비유동자산의 회계처리"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch05-s02-t03",
+     "chapterKey": "fin-ch05",
+     "label": "매각예정비유동자산의 측정"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s06-t04",
+     "chapterKey": "fin-ch13",
+     "label": "현재가치"
+    }
+   ]
   },
   {
    "number": "29",
@@ -9395,13 +13207,13 @@
      "bookId": "theory-acc-basic-sd",
      "blockId": "fin-ch03-s01-t05",
      "chapterKey": "fin-ch03",
-     "label": "6. 감가상각방법"
+     "label": "감가상각방법"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch04-s04-t01",
-     "chapterKey": "fin-ch04",
-     "label": "2. 원가모형"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s15",
+     "chapterKey": "accf-ch09",
+     "label": "03 감가상각비 계산방법"
     }
    ]
   },
@@ -9439,7 +13251,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2024년 제35회 30번",
    "pageEnd": 186,
    "pageTop": 50.0,
-   "pageBottom": 515.6
+   "pageBottom": 515.6,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s10",
+     "chapterKey": "accf-ch09",
+     "label": "06 교환에 의한 취득"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch02-s02-t03",
+     "chapterKey": "fin-ch02",
+     "label": "교환에 의한 취득"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch04-s02-t03",
+     "chapterKey": "fin-ch04",
+     "label": "교환에 의한 취득"
+    }
+   ]
   },
   {
    "number": "31",
@@ -9475,7 +13307,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2024년 제35회 31번",
    "pageEnd": 187,
    "pageTop": 50.0,
-   "pageBottom": 625.9
+   "pageBottom": 625.9,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s05",
+     "chapterKey": "accc-ch03",
+     "label": "01 정상원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s10",
+     "chapterKey": "accc-ch01",
+     "label": "03 제조원가의 계산"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch01-s02-t02",
+     "chapterKey": "cost-ch01",
+     "label": "제조원가의 계산"
+    }
+   ]
   },
   {
    "number": "32",
@@ -9547,7 +13399,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2024년 제35회 33번",
    "pageEnd": 188,
    "pageTop": 351.8,
-   "pageBottom": 759.5
+   "pageBottom": 759.5,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s20",
+     "chapterKey": "accc-ch04",
+     "label": "03 제2공정의 원가계산"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s05",
+     "chapterKey": "accc-ch04",
+     "label": "종합원가계산의 절차"
+    }
+   ]
   },
   {
    "number": "34",
@@ -9577,7 +13449,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2024년 제35회 34번",
    "pageEnd": 189,
    "pageTop": 50.0,
-   "pageBottom": 300.8
+   "pageBottom": 300.8,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s06",
+     "chapterKey": "accc-ch06",
+     "label": "01 직접재료원가 차이"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s05",
+     "chapterKey": "accc-ch06",
+     "label": "02 가격차이와 능률차이"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s02",
+     "chapterKey": "accc-ch06",
+     "label": "02 표준원가계산의 유용성"
+    }
+   ]
   },
   {
    "number": "35",
@@ -9613,7 +13505,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2024년 제35회 35번",
    "pageEnd": 189,
    "pageTop": 324.8,
-   "pageBottom": 749.6
+   "pageBottom": 749.6,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s13",
+     "chapterKey": "accc-ch04",
+     "label": "02 선입선출법"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s04",
+     "chapterKey": "accc-ch01",
+     "label": "01 원가의 개념"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s06",
+     "chapterKey": "accc-ch01",
+     "label": "03 원가의 분류"
+    }
+   ]
   },
   {
    "number": "36",
@@ -9651,7 +13563,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2024년 제35회 36번",
    "pageEnd": 190,
    "pageTop": 50.0,
-   "pageBottom": 489.3
+   "pageBottom": 489.3,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s03",
+     "chapterKey": "accc-ch05",
+     "label": "01 결합원가 배분"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch02-s01",
+     "chapterKey": "cost-ch02",
+     "label": "원가배분 — 1. 원가배분"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s04",
+     "chapterKey": "accc-ch01",
+     "label": "01 원가의 개념"
+    }
+   ]
   },
   {
    "number": "37",
@@ -9711,7 +13643,15 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2024년 제35회 38번",
    "pageEnd": 191,
    "pageTop": 240.0,
-   "pageBottom": 481.0
+   "pageBottom": 481.0,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch13-s10",
+     "chapterKey": "accc-ch13",
+     "label": "03 잔여이익"
+    }
+   ]
   },
   {
    "number": "39",
@@ -9741,7 +13681,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2024년 제35회 39번",
    "pageEnd": 191,
    "pageTop": 505.0,
-   "pageBottom": 776.5
+   "pageBottom": 776.5,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch11-s02",
+     "chapterKey": "accc-ch11",
+     "label": "01 판매예산"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch11-s05",
+     "chapterKey": "accc-ch11",
+     "label": "04 현금예산"
+    }
+   ]
   },
   {
    "number": "40",
@@ -9831,7 +13785,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2025년 제36회 02번",
    "pageEnd": 194,
    "pageTop": 405.2,
-   "pageBottom": 746.3
+   "pageBottom": 746.3,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch17-s06",
+     "chapterKey": "accf-ch17",
+     "label": "재무제표의 표시"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch06-s01-t03",
+     "chapterKey": "fin-ch06",
+     "label": "현금성자산"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s03-t01",
+     "chapterKey": "fin-ch13",
+     "label": "보고기간"
+    }
+   ]
   },
   {
    "number": "03",
@@ -9871,7 +13845,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2025년 제36회 03번",
    "pageEnd": 195,
    "pageTop": 50.0,
-   "pageBottom": 656.9
+   "pageBottom": 656.9,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s21",
+     "chapterKey": "accf-ch08",
+     "label": "02 재고자산의 평가손실"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s20",
+     "chapterKey": "accf-ch08",
+     "label": "01 재고자산의 감모손실"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch01-s03-t01",
+     "chapterKey": "fin-ch01",
+     "label": "소매재고법"
+    }
+   ]
   },
   {
    "number": "04",
@@ -9905,7 +13899,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2025년 제36회 04번",
    "pageEnd": 196,
    "pageTop": 50.0,
-   "pageBottom": 445.4
+   "pageBottom": 445.4,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s20",
+     "chapterKey": "accf-ch08",
+     "label": "01 재고자산의 감모손실"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s21",
+     "chapterKey": "accf-ch08",
+     "label": "02 재고자산의 평가손실"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch01-s04",
+     "chapterKey": "fin-ch01",
+     "label": "재고자산감모손실과 재고자산평가손실"
+    }
+   ]
   },
   {
    "number": "05",
@@ -9944,7 +13958,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2025년 제36회 05번",
    "pageEnd": 197,
    "pageTop": 50.0,
-   "pageBottom": 555.6
+   "pageBottom": 555.6,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s26",
+     "chapterKey": "accf-ch09",
+     "label": "01 차입원가 자본화의 의의"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s28",
+     "chapterKey": "accf-ch09",
+     "label": "03 자본화대상 차입원가"
+    },
+    {
+     "bookId": "theory-acc-fin1-pilgi-sf",
+     "blockId": "accp-ch09-s07",
+     "chapterKey": "accp-ch09",
+     "label": "07 차입원가 자본화"
+    }
+   ]
   },
   {
    "number": "06",
@@ -9978,21 +14012,21 @@
    "theoryRefs": [
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch04-s04-t01",
-     "chapterKey": "fin-ch04",
-     "label": "2. 원가모형"
-    },
-    {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch02-s02-t09",
-     "chapterKey": "fin-ch02",
-     "label": "10. 정부보조금"
-    },
-    {
-     "bookId": "theory-acc-basic-sd",
      "blockId": "fin-ch09-s01-t03",
      "chapterKey": "fin-ch09",
-     "label": "4. 충당부채의 인식"
+     "label": "충당부채의 인식"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T6-035",
+     "chapterKey": "acc1obj-ch11",
+     "label": "충당부채"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s13",
+     "chapterKey": "accf-ch09",
+     "label": "01 감가상각의 의의"
     }
    ]
   },
@@ -10032,16 +14066,16 @@
    "pageBottom": 697.6,
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s03-t01",
-     "chapterKey": "fin-ch03",
-     "label": "2. 재평가모형"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s21",
+     "chapterKey": "accf-ch09",
+     "label": "01 재평가모형의 의의"
     },
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch10-s05",
-     "chapterKey": "fin-ch10",
-     "label": "1. 이익잉여금"
+     "blockId": "fin-ch03-s03-t01",
+     "chapterKey": "fin-ch03",
+     "label": "재평가모형"
     }
    ]
   },
@@ -10075,7 +14109,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2025년 제36회 08번",
    "pageEnd": 199,
    "pageTop": 50.0,
-   "pageBottom": 475.5
+   "pageBottom": 475.5,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s10",
+     "chapterKey": "accf-ch09",
+     "label": "06 교환에 의한 취득"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch02-s02-t03",
+     "chapterKey": "fin-ch02",
+     "label": "교환에 의한 취득"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch04-s02-t03",
+     "chapterKey": "fin-ch04",
+     "label": "교환에 의한 취득"
+    }
+   ]
   },
   {
    "number": "09",
@@ -10105,7 +14159,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2025년 제36회 09번",
    "pageEnd": 200,
    "pageTop": 499.5,
-   "pageBottom": 264.1
+   "pageBottom": 264.1,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch10-s02",
+     "chapterKey": "accf-ch10",
+     "label": "02 무형자산의 정의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s03-t01",
+     "chapterKey": "fin-ch03",
+     "label": "재평가모형"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch04-s01-t02",
+     "chapterKey": "fin-ch04",
+     "label": "무형자산의 인식"
+    }
+   ]
   },
   {
    "number": "10",
@@ -10139,7 +14213,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2025년 제36회 10번",
    "pageEnd": 200,
    "pageTop": 288.1,
-   "pageBottom": 608.9
+   "pageBottom": 608.9,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch02-s01-t01",
+     "chapterKey": "fin-ch02",
+     "label": "유형자산의 원가"
+    },
+    {
+     "bookId": "theory-acc-fin1-pilgi-sf",
+     "blockId": "accp-ch09-s03",
+     "chapterKey": "accp-ch09",
+     "label": "03 유형자산의 취득원가"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s02",
+     "chapterKey": "accf-ch09",
+     "label": "02 유형자산의 종류"
+    }
+   ]
   },
   {
    "number": "11",
@@ -10169,7 +14263,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2025년 제36회 11번",
    "pageEnd": 201,
    "pageTop": 50.0,
-   "pageBottom": 313.3
+   "pageBottom": 313.3,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s12",
+     "chapterKey": "accf-ch09",
+     "label": "08 기타의 취득"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch01-s01-t01",
+     "chapterKey": "fin-ch01",
+     "label": "취득원가"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch02-s01-t02",
+     "chapterKey": "fin-ch02",
+     "label": "취득원가"
+    }
+   ]
   },
   {
    "number": "12",
@@ -10199,7 +14313,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2025년 제36회 12번",
    "pageEnd": 201,
    "pageTop": 337.3,
-   "pageBottom": 594.4
+   "pageBottom": 594.4,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch21-s02",
+     "chapterKey": "accf-ch21",
+     "label": "02 투자부동산의 분류"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T10-057",
+     "chapterKey": "acc1obj-ch21",
+     "label": "투자부동산"
+    }
+   ]
   },
   {
    "number": "13",
@@ -10237,16 +14365,10 @@
    "pageBottom": 414.0,
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch04-s04-t01",
-     "chapterKey": "fin-ch04",
-     "label": "2. 원가모형"
-    },
-    {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch14-s02-t02",
-     "chapterKey": "fin-ch14",
-     "label": "3. 유동자산"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch03-s04",
+     "chapterKey": "accf-ch03",
+     "label": "재무상태표"
     }
    ]
   },
@@ -10278,7 +14400,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2025년 제36회 14번",
    "pageEnd": 202,
    "pageTop": 438.0,
-   "pageBottom": 770.6
+   "pageBottom": 770.6,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch07-s03-t04",
+     "chapterKey": "fin-ch07",
+     "label": "금융자산의 처분"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s08",
+     "chapterKey": "accf-ch13",
+     "label": "01 사채의 액면발행"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch07-s02",
+     "chapterKey": "fin-ch07",
+     "label": "금융자산의 분류"
+    }
+   ]
   },
   {
    "number": "15",
@@ -10308,7 +14450,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2025년 제36회 15번",
    "pageEnd": 203,
    "pageTop": 50.0,
-   "pageBottom": 338.7
+   "pageBottom": 338.7,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch14-s16",
+     "chapterKey": "accf-ch14",
+     "label": "금융자산의 재분류"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch07-s05-t01",
+     "chapterKey": "fin-ch07",
+     "label": "당기손익-공정가치측정의 재분류"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch07-s02",
+     "chapterKey": "fin-ch07",
+     "label": "금융자산의 분류"
+    }
+   ]
   },
   {
    "number": "16",
@@ -10338,7 +14500,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2025년 제36회 16번",
    "pageEnd": 203,
    "pageTop": 362.7,
-   "pageBottom": 672.8
+   "pageBottom": 672.8,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch07-s03-t04",
+     "chapterKey": "fin-ch07",
+     "label": "금융자산의 처분"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch05-s08",
+     "chapterKey": "accf-ch05",
+     "label": "어음할인"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch14-s08",
+     "chapterKey": "accf-ch14",
+     "label": "08 (심화) 금융자산의 제거"
+    }
+   ]
   },
   {
    "number": "17",
@@ -10368,7 +14550,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2025년 제36회 17번",
    "pageEnd": 204,
    "pageTop": 50.0,
-   "pageBottom": 285.4
+   "pageBottom": 285.4,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch08-s02-t04",
+     "chapterKey": "fin-ch08",
+     "label": "사채의 상환"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s13",
+     "chapterKey": "accf-ch13",
+     "label": "02 사채의 상환"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s08",
+     "chapterKey": "accf-ch13",
+     "label": "01 사채의 액면발행"
+    }
+   ]
   },
   {
    "number": "18",
@@ -10408,7 +14610,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2025년 제36회 18번",
    "pageEnd": 204,
    "pageTop": 309.4,
-   "pageBottom": 683.4
+   "pageBottom": 683.4,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch16-s05",
+     "chapterKey": "accf-ch16",
+     "label": "02 전환사채의 회계처리"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s08",
+     "chapterKey": "accf-ch13",
+     "label": "01 사채의 액면발행"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s06",
+     "chapterKey": "fin-ch10",
+     "label": "전환사채"
+    }
+   ]
   },
   {
    "number": "19",
@@ -10438,7 +14660,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2025년 제36회 19번",
    "pageEnd": 205,
    "pageTop": 50.0,
-   "pageBottom": 332.2
+   "pageBottom": 332.2,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch09-s01-t09",
+     "chapterKey": "fin-ch09",
+     "label": "우발자산"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch09-s01",
+     "chapterKey": "fin-ch09",
+     "label": "충당부채(부채O)"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch09-s01-t01",
+     "chapterKey": "fin-ch09",
+     "label": "우발부채(부채X)"
+    }
+   ]
   },
   {
    "number": "20",
@@ -10476,16 +14718,22 @@
    "pageBottom": 683.4,
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch09-s01",
-     "chapterKey": "fin-ch09",
-     "label": "1. 충당부채(부채O)"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch11-s04",
+     "chapterKey": "accf-ch11",
+     "label": "01 최선의 추정치"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch13-s06-t04",
-     "chapterKey": "fin-ch13",
-     "label": "5. 현재가치"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch11-s18",
+     "chapterKey": "accf-ch11",
+     "label": "제품보증충당부채"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch11-s13",
+     "chapterKey": "accf-ch11",
+     "label": "01 제품보증"
     }
    ]
   },
@@ -10522,7 +14770,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2025년 제36회 21번",
    "pageEnd": 206,
    "pageTop": 50.0,
-   "pageBottom": 524.5
+   "pageBottom": 524.5,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s02",
+     "chapterKey": "fin-ch10",
+     "label": "자본금"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch03-s12",
+     "chapterKey": "accf-ch03",
+     "label": "01 자본변동표의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s05-t01",
+     "chapterKey": "fin-ch10",
+     "label": "배당"
+    }
+   ]
   },
   {
    "number": "22",
@@ -10552,7 +14820,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2025년 제36회 22번",
    "pageEnd": 206,
    "pageTop": 548.5,
-   "pageBottom": 761.0
+   "pageBottom": 761.0,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch06-s11",
+     "chapterKey": "accf-ch06",
+     "label": "02 용역의 제공"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s33",
+     "chapterKey": "accf-ch02",
+     "label": "01 공정가치의 정의"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s34",
+     "chapterKey": "accf-ch02",
+     "label": "02 공정가치의 측정"
+    }
+   ]
   },
   {
    "number": "23",
@@ -10621,7 +14909,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2025년 제36회 24번",
    "pageEnd": 208,
    "pageTop": 50.0,
-   "pageBottom": 384.3
+   "pageBottom": 384.3,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch06-s13",
+     "chapterKey": "accf-ch06",
+     "label": "02 고객충성제도의 회계처리"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch02-s34",
+     "chapterKey": "accf-ch02",
+     "label": "02 공정가치의 측정"
+    }
+   ]
   },
   {
    "number": "25",
@@ -10651,7 +14953,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2025년 제36회 25번",
    "pageEnd": 209,
    "pageTop": 408.3,
-   "pageBottom": 109.3
+   "pageBottom": 109.3,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s21",
+     "chapterKey": "accf-ch09",
+     "label": "01 재평가모형의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s03-t01",
+     "chapterKey": "fin-ch03",
+     "label": "재평가모형"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch20-s06",
+     "chapterKey": "accf-ch20",
+     "label": "금융리스의 회계처리"
+    }
+   ]
   },
   {
    "number": "26",
@@ -10686,7 +15008,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2025년 제36회 26번",
    "pageEnd": 209,
    "pageTop": 133.3,
-   "pageBottom": 560.7
+   "pageBottom": 560.7,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch17-s01-t01",
+     "chapterKey": "fin-ch17",
+     "label": "세무조정"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch19-s09",
+     "chapterKey": "accf-ch19",
+     "label": "08 법인세비용"
+    }
+   ]
   },
   {
    "number": "27",
@@ -10723,7 +15059,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2025년 제36회 27번",
    "pageEnd": 210,
    "pageTop": 50.0,
-   "pageBottom": 434.6
+   "pageBottom": 434.6,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s12",
+     "chapterKey": "accf-ch09",
+     "label": "08 기타의 취득"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch01-s01-t01",
+     "chapterKey": "fin-ch01",
+     "label": "취득원가"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch02-s01-t02",
+     "chapterKey": "fin-ch02",
+     "label": "취득원가"
+    }
+   ]
   },
   {
    "number": "28",
@@ -10753,7 +15109,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2025년 제36회 28번",
    "pageEnd": 210,
    "pageTop": 458.6,
-   "pageBottom": 667.3
+   "pageBottom": 667.3,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s06-t04",
+     "chapterKey": "fin-ch10",
+     "label": "부채요소와 자본요소 분류"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch03-s04",
+     "chapterKey": "accf-ch03",
+     "label": "재무상태표"
+    },
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch01-h09",
+     "chapterKey": "acc-hg-ch01",
+     "label": "재무비율 분석"
+    }
+   ]
   },
   {
    "number": "29",
@@ -10783,7 +15159,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2025년 제36회 29번",
    "pageEnd": 211,
    "pageTop": 50.0,
-   "pageBottom": 346.7
+   "pageBottom": 346.7,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch04-s02-t01",
+     "chapterKey": "fin-ch04",
+     "label": "사업결합에 의한 취득"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch03-s04",
+     "chapterKey": "accf-ch03",
+     "label": "재무상태표"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch10-s02",
+     "chapterKey": "accf-ch10",
+     "label": "02 무형자산의 정의"
+    }
+   ]
   },
   {
    "number": "30",
@@ -10813,7 +15209,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2025년 제36회 30번",
    "pageEnd": 211,
    "pageTop": 370.7,
-   "pageBottom": 679.5
+   "pageBottom": 679.5,
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T6-035",
+     "chapterKey": "acc1obj-ch11",
+     "label": "충당부채"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch09-s01",
+     "chapterKey": "fin-ch09",
+     "label": "충당부채(부채O)"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch11-s09",
+     "chapterKey": "accf-ch11",
+     "label": "06 충당부채의 변동과 사용"
+    }
+   ]
   },
   {
    "number": "31",
@@ -10848,7 +15264,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2025년 제36회 31번",
    "pageEnd": 212,
    "pageTop": 50.0,
-   "pageBottom": 613.3
+   "pageBottom": 613.3,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch13-s02",
+     "chapterKey": "accc-ch13",
+     "label": "원가의 통제가능성"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch01-s02-t02",
+     "chapterKey": "cost-ch01",
+     "label": "제조원가의 계산"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch07-s02",
+     "chapterKey": "cost-ch07",
+     "label": "원가·조업도·이익(CVP) 분석 — 1. 개"
+    }
+   ]
   },
   {
    "number": "32",
@@ -10883,7 +15319,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2025년 제36회 32번",
    "pageEnd": 213,
    "pageTop": 50.0,
-   "pageBottom": 469.7
+   "pageBottom": 469.7,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch03-s07",
+     "chapterKey": "accc-ch03",
+     "label": "03 제조간접원가 배부차이"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s10",
+     "chapterKey": "accc-ch06",
+     "label": "01 4분법"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s11",
+     "chapterKey": "accc-ch06",
+     "label": "02 3분법"
+    }
+   ]
   },
   {
    "number": "33",
@@ -10920,7 +15376,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2025년 제36회 33번",
    "pageEnd": 214,
    "pageTop": 50.0,
-   "pageBottom": 613.5
+   "pageBottom": 613.5,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch03-s02",
+     "chapterKey": "cost-ch03",
+     "label": "종합원가계산 — 1. 종합원가계산의 의의"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s20",
+     "chapterKey": "accc-ch04",
+     "label": "03 제2공정의 원가계산"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch04-s05",
+     "chapterKey": "accc-ch04",
+     "label": "종합원가계산의 절차"
+    }
+   ]
   },
   {
    "number": "34",
@@ -10956,7 +15432,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2025년 제36회 34번",
    "pageEnd": 215,
    "pageTop": 50.0,
-   "pageBottom": 362.9
+   "pageBottom": 362.9,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s03",
+     "chapterKey": "accc-ch05",
+     "label": "01 결합원가 배분"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch05-s01",
+     "chapterKey": "accc-ch05",
+     "label": "01 결합제품의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch02-s01",
+     "chapterKey": "cost-ch02",
+     "label": "원가배분 — 1. 원가배분"
+    }
+   ]
   },
   {
    "number": "35",
@@ -10993,7 +15489,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2025년 제36회 35번",
    "pageEnd": 215,
    "pageTop": 386.9,
-   "pageBottom": 751.3
+   "pageBottom": 751.3,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s06",
+     "chapterKey": "accc-ch06",
+     "label": "01 직접재료원가 차이"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch06-s02",
+     "chapterKey": "accc-ch06",
+     "label": "02 표준원가계산의 유용성"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch05-s01",
+     "chapterKey": "cost-ch05",
+     "label": "표준원가계산 — 1. 표준원가계산의 의의"
+    }
+   ]
   },
   {
    "number": "36",
@@ -11023,7 +15539,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2025년 제36회 36번",
    "pageEnd": 216,
    "pageTop": 50.0,
-   "pageBottom": 338.8
+   "pageBottom": 338.8,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch07-s03",
+     "chapterKey": "accc-ch07",
+     "label": "03 초변동원가계산"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch01-s02-t02",
+     "chapterKey": "cost-ch01",
+     "label": "제조원가의 계산"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "cost-ch06-s01",
+     "chapterKey": "cost-ch06",
+     "label": "전부원가계산과 변동원가계산 — 1. 전부원가"
+    }
+   ]
   },
   {
    "number": "37",
@@ -11089,7 +15625,21 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2025년 제36회 38번",
    "pageEnd": 217,
    "pageTop": 50.0,
-   "pageBottom": 390.1
+   "pageBottom": 390.1,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch07-s02",
+     "chapterKey": "accc-ch07",
+     "label": "02 전부원가계산"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s06",
+     "chapterKey": "accc-ch01",
+     "label": "03 원가의 분류"
+    }
+   ]
   },
   {
    "number": "39",
@@ -11125,7 +15675,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2025년 제36회 39번",
    "pageEnd": 218,
    "pageTop": 414.1,
-   "pageBottom": 163.7
+   "pageBottom": 163.7,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch13-s11",
+     "chapterKey": "accc-ch13",
+     "label": "04 경제적 부가가치"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch13-s08",
+     "chapterKey": "accc-ch13",
+     "label": "01 투자중심점 성과평가의 개요"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch13-s10",
+     "chapterKey": "accc-ch13",
+     "label": "03 잔여이익"
+    }
+   ]
   },
   {
    "number": "40",
@@ -11155,7 +15725,27 @@
    "source": "스터디파이터 감정평가사 회계학 연도별 기출 2025년 제36회 40번",
    "pageEnd": 220,
    "pageTop": 187.7,
-   "pageBottom": 774.1
+   "pageBottom": 774.1,
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch15-s01",
+     "chapterKey": "accc-ch15",
+     "label": "전략적 원가관리"
+    },
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch06-h08",
+     "chapterKey": "acc-hg-ch06",
+     "label": "전략적 원가 관리 *32회 기 출 *"
+    },
+    {
+     "bookId": "theory-acc-cost-sf",
+     "blockId": "accc-ch01-s08",
+     "chapterKey": "accc-ch01",
+     "label": "01 제조기업의 경영활동"
+    }
+   ]
   }
  ],
  "theoryBlocks": [],

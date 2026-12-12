@@ -78,9 +78,9 @@
     },
     {
      "bookId": "theory-realestate-hangwon-sd",
-     "blockId": "re-ch05-s01",
+     "blockId": "re-ch05-s01-t06",
      "chapterKey": "re-ch05",
-     "label": "부동산 수요"
+     "label": "공급량의 변화와 공급의 변화"
     }
    ]
   },
@@ -162,9 +162,15 @@
     },
     {
      "bookId": "theory-realestate-hangwon-sd",
-     "blockId": "re-ch05-s01",
+     "blockId": "re-ch05-s01-t08",
      "chapterKey": "re-ch05",
-     "label": "부동산 수요"
+     "label": "부동산 수요와 공급의 특징"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s02",
+     "chapterKey": "re-ch06",
+     "label": "주택시장"
     }
    ]
   },
@@ -274,9 +280,15 @@
     },
     {
      "bookId": "theory-realestate-hangwon-sd",
-     "blockId": "re-ch05-s01",
+     "blockId": "re-ch05-s01-t08",
      "chapterKey": "re-ch05",
-     "label": "부동산 수요"
+     "label": "부동산 수요와 공급의 특징"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s01-t06",
+     "chapterKey": "re-ch05",
+     "label": "공급량의 변화와 공급의 변화"
     }
    ]
   },
@@ -349,6 +361,12 @@
      "blockId": "re-ch05-s01",
      "chapterKey": "re-ch05",
      "label": "부동산 수요"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s03-t02",
+     "chapterKey": "re-ch06",
+     "label": "할당(배분적)효율적 시장"
     }
    ]
   },
@@ -458,9 +476,15 @@
     },
     {
      "bookId": "theory-realestate-hangwon-sd",
-     "blockId": "re-ch05-s01",
+     "blockId": "re-ch05-s01-t06",
      "chapterKey": "re-ch05",
-     "label": "부동산 수요"
+     "label": "공급량의 변화와 공급의 변화"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch03-s01-t02",
+     "chapterKey": "re-ch03",
+     "label": "부증성(비생산성,면적의 유한성, 수량의"
     }
    ]
   },
@@ -540,15 +564,21 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-hangwon-sd",
-     "blockId": "re-ch05-s03",
+     "blockId": "re-ch05-s03-t02",
      "chapterKey": "re-ch05",
-     "label": "수요의 탄력성"
+     "label": "수요의 가격탄력성의 크기에따른 수요곡선의"
     },
     {
      "bookId": "theory-realestate-hangwon-sd",
      "blockId": "re-ch05-s01",
      "chapterKey": "re-ch05",
      "label": "부동산 수요"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s01-t03",
+     "chapterKey": "re-ch05",
+     "label": "수요량의 변화와수요의 변화"
     }
    ]
   },
@@ -608,9 +638,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-hangwon-sd",
-     "blockId": "re-ch05-s03",
+     "blockId": "re-ch05-s03-t02",
      "chapterKey": "re-ch05",
-     "label": "수요의 탄력성"
+     "label": "수요의 가격탄력성의 크기에따른 수요곡선의"
     },
     {
      "bookId": "theory-realestate-hangwon-sd",
@@ -854,9 +884,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-hangwon-sd",
-     "blockId": "re-ch05-s03",
+     "blockId": "re-ch05-s03-t02",
      "chapterKey": "re-ch05",
-     "label": "수요의 탄력성"
+     "label": "수요의 가격탄력성의 크기에따른 수요곡선의"
     },
     {
      "bookId": "theory-realestate-hangwon-sd",
@@ -954,9 +984,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-hangwon-sd",
-     "blockId": "re-ch05-s03",
+     "blockId": "re-ch05-s03-t02",
      "chapterKey": "re-ch05",
-     "label": "수요의 탄력성"
+     "label": "수요의 가격탄력성의 크기에따른 수요곡선의"
     },
     {
      "bookId": "theory-realestate-hangwon-sd",
@@ -1112,9 +1142,9 @@
     },
     {
      "bookId": "theory-realestate-hangwon-sd",
-     "blockId": "re-ch06-s03",
+     "blockId": "re-ch06-s03-t02",
      "chapterKey": "re-ch06",
-     "label": "효율적 시장과 유형"
+     "label": "할당(배분적)효율적 시장"
     }
    ]
   },
@@ -1183,6 +1213,12 @@
      "blockId": "re-ch06-s03",
      "chapterKey": "re-ch06",
      "label": "효율적 시장과 유형"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s05-t15",
+     "chapterKey": "re-ch14",
+     "label": "조언·정보 등의 제공"
     }
    ]
   },
@@ -1263,6 +1299,12 @@
      "blockId": "re-ch06-s03",
      "chapterKey": "re-ch06",
      "label": "효율적 시장과 유형"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s04-t03",
+     "chapterKey": "re-ch05",
+     "label": "제4절 부동산 경기변동론"
     }
    ]
   },
@@ -1403,6 +1445,12 @@
      "blockId": "re-ch06-s03",
      "chapterKey": "re-ch06",
      "label": "효율적 시장과 유형"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s04-t03",
+     "chapterKey": "re-ch05",
+     "label": "제4절 부동산 경기변동론"
     }
    ]
   },
@@ -1544,13 +1592,19 @@
      "bookId": "theory-realestate-hangwon-sd",
      "blockId": "re-ch07-s02",
      "chapterKey": "re-ch07",
-     "label": "정부의 시장개입 필요성*28,29, 32회 기출*"
+     "label": "제2절 정부의 시장개입"
     },
     {
      "bookId": "theory-realestate-hangwon-sd",
      "blockId": "re-ch07-s03",
      "chapterKey": "re-ch07",
      "label": "토지정책의 수단9"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch05-s01-t08",
+     "chapterKey": "re-ch05",
+     "label": "부동산 수요와 공급의 특징"
     }
    ]
   },
@@ -1668,13 +1722,19 @@
      "bookId": "theory-realestate-hangwon-sd",
      "blockId": "re-ch07-s02",
      "chapterKey": "re-ch07",
-     "label": "정부의 시장개입 필요성*28,29, 32회 기출*"
+     "label": "제2절 정부의 시장개입"
     },
     {
      "bookId": "theory-realestate-hangwon-sd",
      "blockId": "re-ch07-s03",
      "chapterKey": "re-ch07",
      "label": "토지정책의 수단9"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch06-s02",
+     "chapterKey": "re-ch06",
+     "label": "주택시장"
     }
    ]
   },
@@ -2006,9 +2066,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-hangwon-sd",
-     "blockId": "re-ch08-s01",
+     "blockId": "re-ch08-s01-t03",
      "chapterKey": "re-ch08",
-     "label": "부동산투자와 투기"
+     "label": "부동산투자의 재무적 의사결정"
     }
    ]
   },
@@ -2054,9 +2114,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-hangwon-sd",
-     "blockId": "re-ch08-s02",
+     "blockId": "re-ch08-s02-t04",
      "chapterKey": "re-ch08",
-     "label": "부동산투자의 위험*34회 기출*"
+     "label": "부동산투자의 수익률"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s02-t05",
+     "chapterKey": "re-ch08",
+     "label": "제2절 부동산투자의 위험과 수익률"
     }
    ]
   },
@@ -2273,6 +2339,12 @@
      "blockId": "re-ch08-s02",
      "chapterKey": "re-ch08",
      "label": "부동산투자의 위험*34회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s03-t04",
+     "chapterKey": "re-ch08",
+     "label": "자본·자산·가격모형(CAPM:"
     }
    ]
   },
@@ -2337,6 +2409,12 @@
      "blockId": "re-ch08-s02",
      "chapterKey": "re-ch08",
      "label": "부동산투자의 위험*34회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s03",
+     "chapterKey": "re-ch08",
+     "label": "대상부동산의 수익과 위험의 측정"
     }
    ]
   },
@@ -2406,12 +2484,6 @@
    "theoryChapterKey": "re-ch08",
    "theorySectionKey": "re-ch08-s04",
    "theoryRefs": [
-    {
-     "bookId": "theory-realestate-hangwon-sd",
-     "blockId": "re-ch08-s04",
-     "chapterKey": "re-ch08",
-     "label": "화폐의 시간가치*27,29, 31,32,33, 34회 기출*"
-    },
     {
      "bookId": "theory-realestate-hangwon-sd",
      "blockId": "re-ch08-s04-t02",
@@ -2600,12 +2672,6 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-hangwon-sd",
-     "blockId": "re-ch08-s04",
-     "chapterKey": "re-ch08",
-     "label": "화폐의 시간가치*27,29, 31,32,33, 34회 기출*"
-    },
-    {
-     "bookId": "theory-realestate-hangwon-sd",
      "blockId": "re-ch08-s04-t02",
      "chapterKey": "re-ch08",
      "label": "연금의 현재가치 응용 3희 기술"
@@ -2666,12 +2732,6 @@
    "theoryChapterKey": "re-ch08",
    "theorySectionKey": "re-ch08-s04",
    "theoryRefs": [
-    {
-     "bookId": "theory-realestate-hangwon-sd",
-     "blockId": "re-ch08-s04",
-     "chapterKey": "re-ch08",
-     "label": "화폐의 시간가치*27,29, 31,32,33, 34회 기출*"
-    },
     {
      "bookId": "theory-realestate-hangwon-sd",
      "blockId": "re-ch08-s04-t02",
@@ -2816,9 +2876,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-hangwon-sd",
-     "blockId": "re-ch08-s04",
+     "blockId": "re-ch08-s04-t04",
      "chapterKey": "re-ch08",
-     "label": "화폐의 시간가치*27,29, 31,32,33, 34회 기출*"
+     "label": "잔금비율과상환비율*31회기술*"
     },
     {
      "bookId": "theory-realestate-hangwon-sd",
@@ -2914,12 +2974,6 @@
    "theoryChapterKey": "re-ch08",
    "theorySectionKey": "re-ch08-s04",
    "theoryRefs": [
-    {
-     "bookId": "theory-realestate-hangwon-sd",
-     "blockId": "re-ch08-s04",
-     "chapterKey": "re-ch08",
-     "label": "화폐의 시간가치*27,29, 31,32,33, 34회 기출*"
-    },
     {
      "bookId": "theory-realestate-hangwon-sd",
      "blockId": "re-ch08-s04-t02",
@@ -3068,7 +3122,13 @@
      "bookId": "theory-realestate-hangwon-sd",
      "blockId": "re-ch08-s04",
      "chapterKey": "re-ch08",
-     "label": "화폐의 시간가치*27,29, 31,32,33, 34회 기출*"
+     "label": "제4절 부동산 투자분석"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch10-s00",
+     "chapterKey": "re-ch10",
+     "label": "제10장 부동산 이용과 개발 및 관리"
     }
    ]
   },
@@ -3500,13 +3560,19 @@
      "bookId": "theory-realestate-hangwon-sd",
      "blockId": "re-ch08-s05",
      "chapterKey": "re-ch08",
-     "label": "할인현금흐름분석법(DCF분석법:Discounted CashFl ow an"
+     "label": "할인현금흐름분석법"
     },
     {
      "bookId": "theory-realestate-hangwon-sd",
      "blockId": "re-ch08-s05-t04",
      "chapterKey": "re-ch08",
      "label": "순현가법과 내부수익률 계산"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s04-t02",
+     "chapterKey": "re-ch08",
+     "label": "연금의 현재가치 응용 3희 기술"
     }
    ]
   },
@@ -3574,9 +3640,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-hangwon-sd",
-     "blockId": "re-ch08-s05",
+     "blockId": "re-ch08-s05-t02",
      "chapterKey": "re-ch08",
-     "label": "할인현금흐름분석법(DCF분석법:Discounted CashFl ow an"
+     "label": "투자안을 채택하는 경우"
     },
     {
      "bookId": "theory-realestate-hangwon-sd",
@@ -3654,15 +3720,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-hangwon-sd",
-     "blockId": "re-ch08-s05",
-     "chapterKey": "re-ch08",
-     "label": "할인현금흐름분석법(DCF분석법:Discounted CashFl ow an"
-    },
-    {
-     "bookId": "theory-realestate-hangwon-sd",
      "blockId": "re-ch08-s05-t04",
      "chapterKey": "re-ch08",
      "label": "순현가법과 내부수익률 계산"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s04-t02",
+     "chapterKey": "re-ch08",
+     "label": "연금의 현재가치 응용 3희 기술"
     }
    ]
   },
@@ -3924,13 +3990,19 @@
      "bookId": "theory-realestate-hangwon-sd",
      "blockId": "re-ch08-s05",
      "chapterKey": "re-ch08",
-     "label": "할인현금흐름분석법(DCF분석법:Discounted CashFl ow an"
+     "label": "할인현금흐름분석법"
     },
     {
      "bookId": "theory-realestate-hangwon-sd",
      "blockId": "re-ch08-s05-t04",
      "chapterKey": "re-ch08",
      "label": "순현가법과 내부수익률 계산"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch13-s03",
+     "chapterKey": "re-ch13",
+     "label": "최유효이용의원칙(최고·최선의"
     }
    ]
   },
@@ -4056,13 +4128,19 @@
      "bookId": "theory-realestate-hangwon-sd",
      "blockId": "re-ch08-s05",
      "chapterKey": "re-ch08",
-     "label": "할인현금흐름분석법(DCF분석법:Discounted CashFl ow an"
+     "label": "할인현금흐름분석법"
     },
     {
      "bookId": "theory-realestate-hangwon-sd",
      "blockId": "re-ch08-s05-t04",
      "chapterKey": "re-ch08",
      "label": "순현가법과 내부수익률 계산"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch09-s02-t03",
+     "chapterKey": "re-ch09",
+     "label": "융자비율과 총부채상환비율"
     }
    ]
   },
@@ -4111,9 +4189,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-hangwon-sd",
-     "blockId": "re-ch08-s05",
+     "blockId": "re-ch08-s05-t02",
      "chapterKey": "re-ch08",
-     "label": "할인현금흐름분석법(DCF분석법:Discounted CashFl ow an"
+     "label": "투자안을 채택하는 경우"
     },
     {
      "bookId": "theory-realestate-hangwon-sd",
@@ -4919,9 +4997,9 @@
     },
     {
      "bookId": "theory-realestate-hangwon-sd",
-     "blockId": "re-ch10-s01",
-     "chapterKey": "re-ch10",
-     "label": "집약적 토지이용과 입지잉여15)"
+     "blockId": "re-ch03-s02-t04",
+     "chapterKey": "re-ch03",
+     "label": "지역성"
     }
    ]
   },
@@ -5003,9 +5081,9 @@
     },
     {
      "bookId": "theory-realestate-hangwon-sd",
-     "blockId": "re-ch10-s01",
-     "chapterKey": "re-ch10",
-     "label": "집약적 토지이용과 입지잉여15)"
+     "blockId": "re-ch06-s04-t02",
+     "chapterKey": "re-ch06",
+     "label": "5개의 동심원지대"
     }
    ]
   },
@@ -5051,12 +5129,6 @@
    "theoryChapterKey": "re-ch06",
    "theorySectionKey": "re-ch06-s05",
    "theoryRefs": [
-    {
-     "bookId": "theory-realestate-hangwon-sd",
-     "blockId": "re-ch06-s05",
-     "chapterKey": "re-ch06",
-     "label": "입지와 입지선정의 의의"
-    },
     {
      "bookId": "theory-realestate-hangwon-sd",
      "blockId": "re-ch10-s01",
@@ -5184,12 +5256,6 @@
      "blockId": "re-ch06-s05-t03",
      "chapterKey": "re-ch06",
      "label": "상업입지"
-    },
-    {
-     "bookId": "theory-realestate-hangwon-sd",
-     "blockId": "re-ch06-s05",
-     "chapterKey": "re-ch06",
-     "label": "입지와 입지선정의 의의"
     }
    ]
   },
@@ -5274,12 +5340,6 @@
      "blockId": "re-ch06-s05-t03",
      "chapterKey": "re-ch06",
      "label": "상업입지"
-    },
-    {
-     "bookId": "theory-realestate-hangwon-sd",
-     "blockId": "re-ch06-s05",
-     "chapterKey": "re-ch06",
-     "label": "입지와 입지선정의 의의"
     }
    ]
   },
@@ -5352,6 +5412,12 @@
      "blockId": "re-ch06-s05",
      "chapterKey": "re-ch06",
      "label": "입지와 입지선정의 의의"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s03-t07",
+     "chapterKey": "re-ch14",
+     "label": "부동산의 비교요인 100±β"
     }
    ]
   },
@@ -5422,12 +5488,6 @@
      "blockId": "re-ch06-s05-t03",
      "chapterKey": "re-ch06",
      "label": "상업입지"
-    },
-    {
-     "bookId": "theory-realestate-hangwon-sd",
-     "blockId": "re-ch06-s05",
-     "chapterKey": "re-ch06",
-     "label": "입지와 입지선정의 의의"
     }
    ]
   },
@@ -5645,9 +5705,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-hangwon-sd",
-     "blockId": "re-ch14-s02",
+     "blockId": "re-ch14-s02-t03",
      "chapterKey": "re-ch14",
-     "label": "원가법"
+     "label": "감가수정"
     },
     {
      "bookId": "theory-realestate-hangwon-sd",
@@ -5710,6 +5770,12 @@
      "blockId": "re-ch14-s02-t05",
      "chapterKey": "re-ch14",
      "label": "적산법"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s02-t04",
+     "chapterKey": "re-ch14",
+     "label": "정액법 정률법상환기금법 비교"
     }
    ]
   },
@@ -5770,6 +5836,12 @@
      "blockId": "re-ch14-s02-t05",
      "chapterKey": "re-ch14",
      "label": "적산법"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s05-t03",
+     "chapterKey": "re-ch14",
+     "label": "건물의 감정평가"
     }
    ]
   },
@@ -5873,9 +5945,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-hangwon-sd",
-     "blockId": "re-ch14-s02",
+     "blockId": "re-ch14-s02-t03",
      "chapterKey": "re-ch14",
-     "label": "원가법"
+     "label": "감가수정"
     },
     {
      "bookId": "theory-realestate-hangwon-sd",
@@ -5929,9 +6001,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-hangwon-sd",
-     "blockId": "re-ch14-s03",
+     "blockId": "re-ch14-s03-t05",
      "chapterKey": "re-ch14",
-     "label": "거래사례비교법*30, 3회 기출*"
+     "label": "부동산의 일부만이 대상부동산과 비교성이"
     },
     {
      "bookId": "theory-realestate-hangwon-sd",
@@ -6008,15 +6080,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-hangwon-sd",
-     "blockId": "re-ch14-s03",
-     "chapterKey": "re-ch14",
-     "label": "거래사례비교법*30, 3회 기출*"
-    },
-    {
-     "bookId": "theory-realestate-hangwon-sd",
      "blockId": "re-ch14-s03-t12",
      "chapterKey": "re-ch14",
      "label": "공시지가기준법*34회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s05",
+     "chapterKey": "re-ch14",
+     "label": "토지의 감정평가"
     }
    ]
   },
@@ -6081,6 +6153,12 @@
      "blockId": "re-ch14-s03-t12",
      "chapterKey": "re-ch14",
      "label": "공시지가기준법*34회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s05",
+     "chapterKey": "re-ch14",
+     "label": "토지의 감정평가"
     }
    ]
   },
@@ -6128,15 +6206,21 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-hangwon-sd",
-     "blockId": "re-ch14-s03",
+     "blockId": "re-ch14-s03-t02",
      "chapterKey": "re-ch14",
-     "label": "거래사례비교법*30, 3회 기출*"
+     "label": "거래사례의 수집 및 선택"
     },
     {
      "bookId": "theory-realestate-hangwon-sd",
      "blockId": "re-ch14-s03-t12",
      "chapterKey": "re-ch14",
      "label": "공시지가기준법*34회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch14-s05",
+     "chapterKey": "re-ch14",
+     "label": "토지의 감정평가"
     }
    ]
   },
@@ -6184,12 +6268,6 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-hangwon-sd",
-     "blockId": "re-ch14-s03",
-     "chapterKey": "re-ch14",
-     "label": "거래사례비교법*30, 3회 기출*"
-    },
-    {
-     "bookId": "theory-realestate-hangwon-sd",
      "blockId": "re-ch14-s03-t12",
      "chapterKey": "re-ch14",
      "label": "공시지가기준법*34회 기출*"
@@ -6234,12 +6312,6 @@
    "theoryChapterKey": "re-ch14",
    "theorySectionKey": "re-ch14-s03",
    "theoryRefs": [
-    {
-     "bookId": "theory-realestate-hangwon-sd",
-     "blockId": "re-ch14-s03",
-     "chapterKey": "re-ch14",
-     "label": "거래사례비교법*30, 3회 기출*"
-    },
     {
      "bookId": "theory-realestate-hangwon-sd",
      "blockId": "re-ch14-s03-t12",
@@ -6333,15 +6405,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-hangwon-sd",
-     "blockId": "re-ch14-s03",
-     "chapterKey": "re-ch14",
-     "label": "거래사례비교법*30, 3회 기출*"
-    },
-    {
-     "bookId": "theory-realestate-hangwon-sd",
      "blockId": "re-ch14-s03-t12",
      "chapterKey": "re-ch14",
      "label": "공시지가기준법*34회 기출*"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch15-s01",
+     "chapterKey": "re-ch15",
+     "label": "표준지공시지가"
     }
    ]
   },
@@ -6389,9 +6461,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-hangwon-sd",
-     "blockId": "re-ch14-s04",
+     "blockId": "re-ch14-s04-t03",
      "chapterKey": "re-ch14",
-     "label": "수익환원법*28, 30, 31, 32,34회 기출*"
+     "label": "순수익 등의 산정"
     }
    ]
   },
@@ -6463,9 +6535,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-hangwon-sd",
-     "blockId": "re-ch14-s04",
+     "blockId": "re-ch14-s04-t06",
      "chapterKey": "re-ch14",
-     "label": "수익환원법*28, 30, 31, 32,34회 기출*"
+     "label": "제4절 수익환원법(소득접근법)"
     }
    ]
   },
@@ -6529,9 +6601,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-hangwon-sd",
-     "blockId": "re-ch14-s04",
+     "blockId": "re-ch14-s04-t11",
      "chapterKey": "re-ch14",
-     "label": "수익환원법*28, 30, 31, 32,34회 기출*"
+     "label": "환원이율의 크기와 수익가액의 크기순"
     }
    ]
   },
@@ -6679,7 +6751,13 @@
      "bookId": "theory-realestate-hangwon-sd",
      "blockId": "re-ch14-s04",
      "chapterKey": "re-ch14",
-     "label": "수익환원법*28, 30, 31, 32,34회 기출*"
+     "label": "제4절 수익환원법(소득접근법)"
+    },
+    {
+     "bookId": "theory-realestate-hangwon-sd",
+     "blockId": "re-ch08-s03",
+     "chapterKey": "re-ch08",
+     "label": "대상부동산의 수익과 위험의 측정"
     }
    ]
   },
@@ -6751,9 +6829,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-hangwon-sd",
-     "blockId": "re-ch14-s04",
+     "blockId": "re-ch14-s04-t02",
      "chapterKey": "re-ch14",
-     "label": "수익환원법*28, 30, 31, 32,34회 기출*"
+     "label": "수익환원법의 3요소"
     }
    ]
   },
@@ -6943,9 +7021,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-hangwon-sd",
-     "blockId": "re-ch14-s04",
+     "blockId": "re-ch14-s04-t11",
      "chapterKey": "re-ch14",
-     "label": "수익환원법*28, 30, 31, 32,34회 기출*"
+     "label": "환원이율의 크기와 수익가액의 크기순"
     }
    ]
   },

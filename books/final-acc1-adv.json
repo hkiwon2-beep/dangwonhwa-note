@@ -46,7 +46,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2012 감정평가사",
-   "source": "2012 감정평가사"
+   "source": "2012 감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T4-002",
+     "chapterKey": "acc26-ch04",
+     "label": "논점 4-1 현금및현금성자산"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch04-s03",
+     "chapterKey": "accf-ch04",
+     "label": "02 현금성자산"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch06-s01-t03",
+     "chapterKey": "fin-ch06",
+     "label": "현금성자산"
+    }
+   ]
   },
   {
    "number": "02",
@@ -73,7 +93,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2013 감정평가사",
-   "source": "2013 감정평가사"
+   "source": "2013 감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T4-002",
+     "chapterKey": "acc26-ch04",
+     "label": "논점 4-1 현금및현금성자산"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch06-s01-t03",
+     "chapterKey": "fin-ch06",
+     "label": "현금성자산"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch14-s02-t03",
+     "chapterKey": "fin-ch14",
+     "label": "유동부채"
+    }
+   ]
   },
   {
    "number": "01",
@@ -100,7 +140,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2016 관세사",
-   "source": "2016 관세사"
+   "source": "2016 관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T4-003",
+     "chapterKey": "acc26-ch04",
+     "label": "논점 4-2 은행계정조정표"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch06-s02-t01",
+     "chapterKey": "fin-ch06",
+     "label": "불일치 조정"
+    },
+    {
+     "bookId": "theory-acc-fin1-pilgi-sf",
+     "blockId": "accp-ch04-s02",
+     "chapterKey": "accp-ch04",
+     "label": "02 은행계정조정표"
+    }
+   ]
   },
   {
    "number": "02",
@@ -127,7 +187,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2023 감정평가사",
-   "source": "2023 감정평가사"
+   "source": "2023 감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T4-003",
+     "chapterKey": "acc26-ch04",
+     "label": "논점 4-2 은행계정조정표"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch04-s04",
+     "chapterKey": "accf-ch04",
+     "label": "03 당좌거래"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T1-004",
+     "chapterKey": "acc1obj-ch04",
+     "label": "논점 4-2 은행계정조정표"
+    }
+   ]
   },
   {
    "number": "01",
@@ -154,7 +234,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2018 관세사",
-   "source": "2018 관세사"
+   "source": "2018 관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T5-004",
+     "chapterKey": "acc26-ch05",
+     "label": "논점 5-1 대손회계"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch05-s01",
+     "chapterKey": "accf-ch05",
+     "label": "수취채권의 종류"
+    },
+    {
+     "bookId": "theory-acc-fin1-pilgi-sf",
+     "blockId": "accp-ch05-s01",
+     "chapterKey": "accp-ch05",
+     "label": "01 수취채권의 종류"
+    }
+   ]
   },
   {
    "number": "02",
@@ -181,7 +281,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2016 관세사",
-   "source": "2016 관세사"
+   "source": "2016 관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T5-004",
+     "chapterKey": "acc26-ch05",
+     "label": "논점 5-1 대손회계"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch14-s03",
+     "chapterKey": "fin-ch14",
+     "label": "포괄손익계산서"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch05-s01",
+     "chapterKey": "accf-ch05",
+     "label": "수취채권의 종류"
+    }
+   ]
   },
   {
    "number": "03",
@@ -213,7 +333,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2016 관세사 고난이도",
-   "source": "2016 관세사 고난이도"
+   "source": "2016 관세사 고난이도",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T5-004",
+     "chapterKey": "acc26-ch05",
+     "label": "논점 5-1 대손회계"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch06-s04-t01",
+     "chapterKey": "fin-ch06",
+     "label": "대손회계"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch05-s01",
+     "chapterKey": "accf-ch05",
+     "label": "수취채권의 종류"
+    }
+   ]
   },
   {
    "number": "01",
@@ -240,7 +380,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2023 감정평가사",
-   "source": "2023 감정평가사"
+   "source": "2023 감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T8-018",
+     "chapterKey": "acc26-ch08",
+     "label": "논점 8-1 재고자산의 취득원가"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch03-s04",
+     "chapterKey": "accf-ch03",
+     "label": "재무상태표"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s07",
+     "chapterKey": "accf-ch08",
+     "label": "03 시송품(시용판매시)"
+    }
+   ]
   },
   {
    "number": "01",
@@ -275,7 +435,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2009 감정평가사",
-   "source": "2009 감정평가사"
+   "source": "2009 감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T8-019",
+     "chapterKey": "acc26-ch08",
+     "label": "논점 8-2 기말재고자산의 포함 여부"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s21",
+     "chapterKey": "accf-ch08",
+     "label": "02 재고자산의 평가손실"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T3-010",
+     "chapterKey": "acc1obj-ch08",
+     "label": "재고자산"
+    }
+   ]
   },
   {
    "number": "02",
@@ -302,7 +482,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2013 감정평가사",
-   "source": "2013 감정평가사"
+   "source": "2013 감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T8-019",
+     "chapterKey": "acc26-ch08",
+     "label": "논점 8-2 기말재고자산의 포함 여부"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s17",
+     "chapterKey": "accf-ch08",
+     "label": "02 선입선출법"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T3-010",
+     "chapterKey": "acc1obj-ch08",
+     "label": "재고자산"
+    }
+   ]
   },
   {
    "number": "03",
@@ -334,7 +534,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2021 감정평가사",
-   "source": "2021 감정평가사"
+   "source": "2021 감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T8-019",
+     "chapterKey": "acc26-ch08",
+     "label": "논점 8-2 기말재고자산의 포함 여부"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T3-010",
+     "chapterKey": "acc1obj-ch08",
+     "label": "재고자산"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s03",
+     "chapterKey": "accf-ch08",
+     "label": "재고자산의 취득원가 결정"
+    }
+   ]
   },
   {
    "number": "04",
@@ -361,7 +581,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2018 감정평가사",
-   "source": "2018 감정평가사"
+   "source": "2018 감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T8-019",
+     "chapterKey": "acc26-ch08",
+     "label": "논점 8-2 기말재고자산의 포함 여부"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T3-010",
+     "chapterKey": "acc1obj-ch08",
+     "label": "재고자산"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s03",
+     "chapterKey": "accf-ch08",
+     "label": "재고자산의 취득원가 결정"
+    }
+   ]
   },
   {
    "number": "05",
@@ -397,7 +637,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2018 감정평가사",
-   "source": "2018 감정평가사"
+   "source": "2018 감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T8-019",
+     "chapterKey": "acc26-ch08",
+     "label": "논점 8-2 기말재고자산의 포함 여부"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T3-010",
+     "chapterKey": "acc1obj-ch08",
+     "label": "재고자산"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s12",
+     "chapterKey": "accf-ch08",
+     "label": "01 계속기록법"
+    }
+   ]
   },
   {
    "number": "01",
@@ -430,7 +690,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2020 감정평가사",
-   "source": "2020 감정평가사"
+   "source": "2020 감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T8-020",
+     "chapterKey": "acc26-ch08",
+     "label": "논점 8-3 재고자산의 수량, 취득단가 결정"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s20",
+     "chapterKey": "accf-ch08",
+     "label": "01 재고자산의 감모손실"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s21",
+     "chapterKey": "accf-ch08",
+     "label": "02 재고자산의 평가손실"
+    }
+   ]
   },
   {
    "number": "02",
@@ -464,7 +744,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2023 감정평가사",
-   "source": "2023 감정평가사"
+   "source": "2023 감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T8-020",
+     "chapterKey": "acc26-ch08",
+     "label": "논점 8-3 재고자산의 수량, 취득단가 결정"
+    },
+    {
+     "bookId": "theory-acc-fin1-pilgi-sf",
+     "blockId": "accp-ch08-s06",
+     "chapterKey": "accp-ch08",
+     "label": "재고자산의 감모손실과 평가손실"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s20",
+     "chapterKey": "accf-ch08",
+     "label": "01 재고자산의 감모손실"
+    }
+   ]
   },
   {
    "number": "03",
@@ -491,7 +791,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2020 세무사",
-   "source": "2020 세무사"
+   "source": "2020 세무사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T8-020",
+     "chapterKey": "acc26-ch08",
+     "label": "논점 8-3 재고자산의 수량, 취득단가 결정"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s21",
+     "chapterKey": "accf-ch08",
+     "label": "02 재고자산의 평가손실"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T3-010",
+     "chapterKey": "acc1obj-ch08",
+     "label": "재고자산"
+    }
+   ]
   },
   {
    "number": "04",
@@ -524,7 +844,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2016 관세사",
-   "source": "2016 관세사"
+   "source": "2016 관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T8-020",
+     "chapterKey": "acc26-ch08",
+     "label": "논점 8-3 재고자산의 수량, 취득단가 결정"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch01-s02-t02",
+     "chapterKey": "fin-ch01",
+     "label": "재고자산의 단가결정"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s20",
+     "chapterKey": "accf-ch08",
+     "label": "01 재고자산의 감모손실"
+    }
+   ]
   },
   {
    "number": "05",
@@ -555,7 +895,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2022 세무사",
-   "source": "2022 세무사"
+   "source": "2022 세무사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T8-020",
+     "chapterKey": "acc26-ch08",
+     "label": "논점 8-3 재고자산의 수량, 취득단가 결정"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s20",
+     "chapterKey": "accf-ch08",
+     "label": "01 재고자산의 감모손실"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s21",
+     "chapterKey": "accf-ch08",
+     "label": "02 재고자산의 평가손실"
+    }
+   ]
   },
   {
    "number": "06",
@@ -590,7 +950,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2024 세무사",
-   "source": "2024 세무사"
+   "source": "2024 세무사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T8-020",
+     "chapterKey": "acc26-ch08",
+     "label": "논점 8-3 재고자산의 수량, 취득단가 결정"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s21",
+     "chapterKey": "accf-ch08",
+     "label": "02 재고자산의 평가손실"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s20",
+     "chapterKey": "accf-ch08",
+     "label": "01 재고자산의 감모손실"
+    }
+   ]
   },
   {
    "number": "07",
@@ -622,7 +1002,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2021 세무사",
-   "source": "2021 세무사"
+   "source": "2021 세무사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T8-020",
+     "chapterKey": "acc26-ch08",
+     "label": "논점 8-3 재고자산의 수량, 취득단가 결정"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s21",
+     "chapterKey": "accf-ch08",
+     "label": "02 재고자산의 평가손실"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s20",
+     "chapterKey": "accf-ch08",
+     "label": "01 재고자산의 감모손실"
+    }
+   ]
   },
   {
    "number": "01",
@@ -656,7 +1056,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2024 감정평가사",
-   "source": "2024 감정평가사"
+   "source": "2024 감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T8-021",
+     "chapterKey": "acc26-ch08",
+     "label": "논점 8-4 재고자산의 감모손실과 평가손실"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s21",
+     "chapterKey": "accf-ch08",
+     "label": "02 재고자산의 평가손실"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s20",
+     "chapterKey": "accf-ch08",
+     "label": "01 재고자산의 감모손실"
+    }
+   ]
   },
   {
    "number": "02",
@@ -689,7 +1109,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2019 세무사 고난이도",
-   "source": "2019 세무사 고난이도"
+   "source": "2019 세무사 고난이도",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T8-021",
+     "chapterKey": "acc26-ch08",
+     "label": "논점 8-4 재고자산의 감모손실과 평가손실"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s21",
+     "chapterKey": "accf-ch08",
+     "label": "02 재고자산의 평가손실"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T3-010",
+     "chapterKey": "acc1obj-ch08",
+     "label": "재고자산"
+    }
+   ]
   },
   {
    "number": "03",
@@ -716,7 +1156,15 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2022 세무사 고난이도",
-   "source": "2022 세무사 고난이도"
+   "source": "2022 세무사 고난이도",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T8-021",
+     "chapterKey": "acc26-ch08",
+     "label": "논점 8-4 재고자산의 감모손실과 평가손실"
+    }
+   ]
   },
   {
    "number": "04",
@@ -743,7 +1191,21 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2024 감정평가사 고난이도",
-   "source": "2024 감정평가사 고난이도"
+   "source": "2024 감정평가사 고난이도",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T8-021",
+     "chapterKey": "acc26-ch08",
+     "label": "논점 8-4 재고자산의 감모손실과 평가손실"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch14-s03",
+     "chapterKey": "fin-ch14",
+     "label": "포괄손익계산서"
+    }
+   ]
   },
   {
    "number": "01",
@@ -770,7 +1232,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2019 감정평가사",
-   "source": "2019 감정평가사"
+   "source": "2019 감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T8-022",
+     "chapterKey": "acc26-ch08",
+     "label": "논점 8-5 저가법"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T3-010",
+     "chapterKey": "acc1obj-ch08",
+     "label": "재고자산"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s22",
+     "chapterKey": "accf-ch08",
+     "label": "01 매출총이익률법"
+    }
+   ]
   },
   {
    "number": "02",
@@ -797,7 +1279,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2019 관세사",
-   "source": "2019 관세사"
+   "source": "2019 관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T8-022",
+     "chapterKey": "acc26-ch08",
+     "label": "논점 8-5 저가법"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch03-s04",
+     "chapterKey": "accf-ch03",
+     "label": "재무상태표"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T3-010",
+     "chapterKey": "acc1obj-ch08",
+     "label": "재고자산"
+    }
+   ]
   },
   {
    "number": "03",
@@ -829,7 +1331,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2012 감정평가사",
-   "source": "2012 감정평가사"
+   "source": "2012 감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T8-022",
+     "chapterKey": "acc26-ch08",
+     "label": "논점 8-5 저가법"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch01-s01-t01",
+     "chapterKey": "fin-ch01",
+     "label": "취득원가"
+    },
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T8-018",
+     "chapterKey": "acc26-ch08",
+     "label": "논점 8-1 재고자산의 취득원가"
+    }
+   ]
   },
   {
    "number": "04",
@@ -865,7 +1387,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2015 관세사",
-   "source": "2015 관세사"
+   "source": "2015 관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T8-022",
+     "chapterKey": "acc26-ch08",
+     "label": "논점 8-5 저가법"
+    },
+    {
+     "bookId": "theory-acc-fin1-pilgi-sf",
+     "blockId": "accp-ch08-s07",
+     "chapterKey": "accp-ch08",
+     "label": "07 재고자산의 추정"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T3-010",
+     "chapterKey": "acc1obj-ch08",
+     "label": "재고자산"
+    }
+   ]
   },
   {
    "number": "05",
@@ -895,16 +1437,22 @@
    "source": "2020 세무사",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch16-s04",
-     "chapterKey": "fin-ch16",
-     "label": "1. 재무비율(유동성·수익성·안정성·활동성)"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T8-022",
+     "chapterKey": "acc26-ch08",
+     "label": "논점 8-5 저가법"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch01-s05",
-     "chapterKey": "fin-ch01",
-     "label": "1. 의의"
+     "bookId": "theory-acc-fin1-pilgi-sf",
+     "blockId": "accp-ch08-s07",
+     "chapterKey": "accp-ch08",
+     "label": "07 재고자산의 추정"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T3-010",
+     "chapterKey": "acc1obj-ch08",
+     "label": "재고자산"
     }
    ]
   },
@@ -942,7 +1490,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2016 관세사",
-   "source": "2016 관세사"
+   "source": "2016 관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T8-023",
+     "chapterKey": "acc26-ch08",
+     "label": "논점 8-6 매출총이익률법"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch01-s03-t01",
+     "chapterKey": "fin-ch01",
+     "label": "소매재고법"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T3-010",
+     "chapterKey": "acc1obj-ch08",
+     "label": "재고자산"
+    }
+   ]
   },
   {
    "number": "02",
@@ -978,7 +1546,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2018 감정평가사",
-   "source": "2018 감정평가사"
+   "source": "2018 감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T8-023",
+     "chapterKey": "acc26-ch08",
+     "label": "논점 8-6 매출총이익률법"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch01-s03-t01",
+     "chapterKey": "fin-ch01",
+     "label": "소매재고법"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T3-010",
+     "chapterKey": "acc1obj-ch08",
+     "label": "재고자산"
+    }
+   ]
   },
   {
    "number": "03",
@@ -1015,7 +1603,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2024 감정평가사",
-   "source": "2024 감정평가사"
+   "source": "2024 감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T8-023",
+     "chapterKey": "acc26-ch08",
+     "label": "논점 8-6 매출총이익률법"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s20",
+     "chapterKey": "accf-ch08",
+     "label": "01 재고자산의 감모손실"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s21",
+     "chapterKey": "accf-ch08",
+     "label": "02 재고자산의 평가손실"
+    }
+   ]
   },
   {
    "number": "04",
@@ -1053,7 +1661,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2020 세무사 고난이도",
-   "source": "2020 세무사 고난이도"
+   "source": "2020 세무사 고난이도",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T8-023",
+     "chapterKey": "acc26-ch08",
+     "label": "논점 8-6 매출총이익률법"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch01-s03-t01",
+     "chapterKey": "fin-ch01",
+     "label": "소매재고법"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T3-010",
+     "chapterKey": "acc1obj-ch08",
+     "label": "재고자산"
+    }
+   ]
   },
   {
    "number": "05",
@@ -1092,7 +1720,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2023 세무사 고난이도",
-   "source": "2023 세무사 고난이도"
+   "source": "2023 세무사 고난이도",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T8-023",
+     "chapterKey": "acc26-ch08",
+     "label": "논점 8-6 매출총이익률법"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch01-s03-t01",
+     "chapterKey": "fin-ch01",
+     "label": "소매재고법"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T3-010",
+     "chapterKey": "acc1obj-ch08",
+     "label": "재고자산"
+    }
+   ]
   },
   {
    "number": "01",
@@ -1119,7 +1767,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2018 감정평가사",
-   "source": "2018 감정평가사"
+   "source": "2018 감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T8-024",
+     "chapterKey": "acc26-ch08",
+     "label": "논점 8-7 소매재고법"
+    },
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch02-h10",
+     "chapterKey": "acc-hg-ch02",
+     "label": "재고 자산의 취득"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch01-s01-t01",
+     "chapterKey": "fin-ch01",
+     "label": "취득원가"
+    }
+   ]
   },
   {
    "number": "02",
@@ -1146,7 +1814,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2018 관세사",
-   "source": "2018 관세사"
+   "source": "2018 관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T8-024",
+     "chapterKey": "acc26-ch08",
+     "label": "논점 8-7 소매재고법"
+    },
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch02-h10",
+     "chapterKey": "acc-hg-ch02",
+     "label": "재고 자산의 취득"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s03",
+     "chapterKey": "fin-ch03",
+     "label": "측정방법"
+    }
+   ]
   },
   {
    "number": "03",
@@ -1173,7 +1861,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2014 감정평가사",
-   "source": "2014 감정평가사"
+   "source": "2014 감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T8-024",
+     "chapterKey": "acc26-ch08",
+     "label": "논점 8-7 소매재고법"
+    },
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch02-h10",
+     "chapterKey": "acc-hg-ch02",
+     "label": "재고 자산의 취득"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T3-010",
+     "chapterKey": "acc1obj-ch08",
+     "label": "재고자산"
+    }
+   ]
   },
   {
    "number": "04",
@@ -1200,7 +1908,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2021 세무사",
-   "source": "2021 세무사"
+   "source": "2021 세무사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T8-024",
+     "chapterKey": "acc26-ch08",
+     "label": "논점 8-7 소매재고법"
+    },
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch02-h10",
+     "chapterKey": "acc-hg-ch02",
+     "label": "재고 자산의 취득"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T3-010",
+     "chapterKey": "acc1obj-ch08",
+     "label": "재고자산"
+    }
+   ]
   },
   {
    "number": "05",
@@ -1227,7 +1955,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2023 세무사",
-   "source": "2023 세무사"
+   "source": "2023 세무사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T8-024",
+     "chapterKey": "acc26-ch08",
+     "label": "논점 8-7 소매재고법"
+    },
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch02-h10",
+     "chapterKey": "acc-hg-ch02",
+     "label": "재고 자산의 취득"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch02-s01-t01",
+     "chapterKey": "fin-ch02",
+     "label": "유형자산의 원가"
+    }
+   ]
   },
   {
    "number": "06",
@@ -1254,7 +2002,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2024 세무사",
-   "source": "2024 세무사"
+   "source": "2024 세무사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T8-024",
+     "chapterKey": "acc26-ch08",
+     "label": "논점 8-7 소매재고법"
+    },
+    {
+     "bookId": "theory-acc-hangwon-sd",
+     "blockId": "acc-hg-ch02-h10",
+     "chapterKey": "acc-hg-ch02",
+     "label": "재고 자산의 취득"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch08-s21",
+     "chapterKey": "accf-ch08",
+     "label": "02 재고자산의 평가손실"
+    }
+   ]
   },
   {
    "number": "01",
@@ -1322,22 +2090,22 @@
    "source": "2018 관세사",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch13-s06-t04",
-     "chapterKey": "fin-ch13",
-     "label": "5. 현재가치"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-025",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-1 유형자산의 취득원가"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch02-s02-t14",
-     "chapterKey": "fin-ch02",
-     "label": "11. 차입원가"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s02",
+     "chapterKey": "accf-ch09",
+     "label": "02 유형자산의 종류"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s01",
-     "chapterKey": "fin-ch03",
-     "label": "1. 감가상각의 의의"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s07",
+     "chapterKey": "accf-ch09",
+     "label": "03 유형자산의 자가건설"
     }
    ]
   },
@@ -1382,16 +2150,22 @@
    "source": "2014 감정평가사",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch02-s02-t14",
-     "chapterKey": "fin-ch02",
-     "label": "11. 차입원가"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-025",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-1 유형자산의 취득원가"
     },
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s01",
-     "chapterKey": "fin-ch03",
-     "label": "1. 감가상각의 의의"
+     "blockId": "fin-ch02-s01-t01",
+     "chapterKey": "fin-ch02",
+     "label": "유형자산의 원가"
+    },
+    {
+     "bookId": "theory-acc-fin1-pilgi-sf",
+     "blockId": "accp-ch09-s03",
+     "chapterKey": "accp-ch09",
+     "label": "03 유형자산의 취득원가"
     }
    ]
   },
@@ -1420,7 +2194,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2017 감정평가사",
-   "source": "2017 감정평가사"
+   "source": "2017 감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-025",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-1 유형자산의 취득원가"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s08",
+     "chapterKey": "accf-ch09",
+     "label": "04 토지와 건물의 취득"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s12",
+     "chapterKey": "accf-ch09",
+     "label": "08 기타의 취득"
+    }
+   ]
   },
   {
    "number": "01",
@@ -1450,22 +2244,16 @@
    "source": "2024 감정평가사",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch04-s04-t01",
-     "chapterKey": "fin-ch04",
-     "label": "2. 원가모형"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-026",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-2 복구원가"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch09-s01-t03",
-     "chapterKey": "fin-ch09",
-     "label": "4. 충당부채의 인식"
-    },
-    {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s01",
-     "chapterKey": "fin-ch03",
-     "label": "1. 감가상각의 의의"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s09",
+     "chapterKey": "accf-ch09",
+     "label": "05 복구비용(원가)"
     }
    ]
   },
@@ -1502,16 +2290,22 @@
    "source": "2023 감정평가사",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch13-s06-t04",
-     "chapterKey": "fin-ch13",
-     "label": "5. 현재가치"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-026",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-2 복구원가"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s01",
-     "chapterKey": "fin-ch03",
-     "label": "1. 감가상각의 의의"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s13",
+     "chapterKey": "accf-ch09",
+     "label": "01 감가상각의 의의"
+    },
+    {
+     "bookId": "theory-acc-fin1-pilgi-sf",
+     "blockId": "accp-ch09-s04",
+     "chapterKey": "accp-ch09",
+     "label": "04 감가상각"
     }
    ]
   },
@@ -1543,22 +2337,22 @@
    "source": "2019 관세사",
    "theoryRefs": [
     {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-026",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-2 복구원가"
+    },
+    {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch02-s02-t08",
+     "blockId": "fin-ch01-s01-t01",
+     "chapterKey": "fin-ch01",
+     "label": "취득원가"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch02-s02-t14",
      "chapterKey": "fin-ch02",
-     "label": "9. 복구비용"
-    },
-    {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch13-s06-t04",
-     "chapterKey": "fin-ch13",
-     "label": "5. 현재가치"
-    },
-    {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s01",
-     "chapterKey": "fin-ch03",
-     "label": "1. 감가상각의 의의"
+     "label": "차입원가"
     }
    ]
   },
@@ -1594,22 +2388,22 @@
    "source": "2020 감정평가사 고난이도",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch09-s01-t03",
-     "chapterKey": "fin-ch09",
-     "label": "4. 충당부채의 인식"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-026",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-2 복구원가"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch13-s06-t04",
-     "chapterKey": "fin-ch13",
-     "label": "5. 현재가치"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s09",
+     "chapterKey": "accf-ch09",
+     "label": "05 복구비용(원가)"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s01",
-     "chapterKey": "fin-ch03",
-     "label": "1. 감가상각의 의의"
+     "bookId": "theory-acc-fin1-pilgi-sf",
+     "blockId": "accp-ch09-s03",
+     "chapterKey": "accp-ch09",
+     "label": "03 유형자산의 취득원가"
     }
    ]
   },
@@ -1641,22 +2435,22 @@
    "source": "2021 세무사 고난이도",
    "theoryRefs": [
     {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-026",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-2 복구원가"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s09",
+     "chapterKey": "accf-ch09",
+     "label": "05 복구비용(원가)"
+    },
+    {
      "bookId": "theory-acc-basic-sd",
      "blockId": "fin-ch02-s02-t08",
      "chapterKey": "fin-ch02",
-     "label": "9. 복구비용"
-    },
-    {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch04-s04-t01",
-     "chapterKey": "fin-ch04",
-     "label": "2. 원가모형"
-    },
-    {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s01",
-     "chapterKey": "fin-ch03",
-     "label": "1. 감가상각의 의의"
+     "label": "복구비용"
     }
    ]
   },
@@ -1685,7 +2479,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2023 감정평가사",
-   "source": "2023 감정평가사"
+   "source": "2023 감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-027",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-3 교환에 의한 취득"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch02-s01",
+     "chapterKey": "fin-ch02",
+     "label": "유형자산의 의의"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s10",
+     "chapterKey": "accf-ch09",
+     "label": "06 교환에 의한 취득"
+    }
+   ]
   },
   {
    "number": "02",
@@ -1712,7 +2526,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2018 감정평가사",
-   "source": "2018 감정평가사"
+   "source": "2018 감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-027",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-3 교환에 의한 취득"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s10",
+     "chapterKey": "accf-ch09",
+     "label": "06 교환에 의한 취득"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch02-s02-t03",
+     "chapterKey": "fin-ch02",
+     "label": "교환에 의한 취득"
+    }
+   ]
   },
   {
    "number": "03",
@@ -1745,7 +2579,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2017 관세사",
-   "source": "2017 관세사"
+   "source": "2017 관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-027",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-3 교환에 의한 취득"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s02",
+     "chapterKey": "accf-ch09",
+     "label": "02 유형자산의 종류"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch02-s01-t01",
+     "chapterKey": "fin-ch02",
+     "label": "유형자산의 원가"
+    }
+   ]
   },
   {
    "number": "04",
@@ -1778,7 +2632,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2019 감정평가사",
-   "source": "2019 감정평가사"
+   "source": "2019 감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-027",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-3 교환에 의한 취득"
+    },
+    {
+     "bookId": "theory-acc-fin1-pilgi-sf",
+     "blockId": "accp-ch09-s03",
+     "chapterKey": "accp-ch09",
+     "label": "03 유형자산의 취득원가"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s10",
+     "chapterKey": "accf-ch09",
+     "label": "06 교환에 의한 취득"
+    }
+   ]
   },
   {
    "number": "05",
@@ -1810,7 +2684,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2024 감정평가사 고난이도",
-   "source": "2024 감정평가사 고난이도"
+   "source": "2024 감정평가사 고난이도",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-027",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-3 교환에 의한 취득"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s10",
+     "chapterKey": "accf-ch09",
+     "label": "06 교환에 의한 취득"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch02-s02-t03",
+     "chapterKey": "fin-ch02",
+     "label": "교환에 의한 취득"
+    }
+   ]
   },
   {
    "number": "06",
@@ -1843,7 +2737,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2019 세무사 고난이도",
-   "source": "2019 세무사 고난이도"
+   "source": "2019 세무사 고난이도",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-027",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-3 교환에 의한 취득"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch01-s01-t01",
+     "chapterKey": "fin-ch01",
+     "label": "취득원가"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s06-t01",
+     "chapterKey": "fin-ch13",
+     "label": "공정가치"
+    }
+   ]
   },
   {
    "number": "07",
@@ -1873,16 +2787,22 @@
    "source": "2024 세무사 고난이도",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch04-s04-t01",
-     "chapterKey": "fin-ch04",
-     "label": "2. 원가모형"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-027",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-3 교환에 의한 취득"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s10",
+     "chapterKey": "accf-ch09",
+     "label": "06 교환에 의한 취득"
     },
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s01",
-     "chapterKey": "fin-ch03",
-     "label": "1. 감가상각의 의의"
+     "blockId": "fin-ch02-s02-t03",
+     "chapterKey": "fin-ch02",
+     "label": "교환에 의한 취득"
     }
    ]
   },
@@ -1914,16 +2834,22 @@
    "source": "2016 관세사",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch02-s02-t09",
-     "chapterKey": "fin-ch02",
-     "label": "10. 정부보조금"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-028",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-4 정부보조금에 의한 취득"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s11",
+     "chapterKey": "accf-ch09",
+     "label": "07 정부보조금에 의한 취득"
     },
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s01",
-     "chapterKey": "fin-ch03",
-     "label": "1. 감가상각의 의의"
+     "blockId": "fin-ch02-s02-t09",
+     "chapterKey": "fin-ch02",
+     "label": "정부보조금"
     }
    ]
   },
@@ -1955,16 +2881,22 @@
    "source": "2014 관세사",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch02-s02-t09",
-     "chapterKey": "fin-ch02",
-     "label": "10. 정부보조금"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-028",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-4 정부보조금에 의한 취득"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s11",
+     "chapterKey": "accf-ch09",
+     "label": "07 정부보조금에 의한 취득"
     },
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s01",
-     "chapterKey": "fin-ch03",
-     "label": "1. 감가상각의 의의"
+     "blockId": "fin-ch02-s02-t09",
+     "chapterKey": "fin-ch02",
+     "label": "정부보조금"
     }
    ]
   },
@@ -1996,16 +2928,22 @@
    "source": "2020 세무사",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch02-s02-t09",
-     "chapterKey": "fin-ch02",
-     "label": "10. 정부보조금"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-028",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-4 정부보조금에 의한 취득"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s11",
+     "chapterKey": "accf-ch09",
+     "label": "07 정부보조금에 의한 취득"
     },
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s01",
-     "chapterKey": "fin-ch03",
-     "label": "1. 감가상각의 의의"
+     "blockId": "fin-ch02-s02-t09",
+     "chapterKey": "fin-ch02",
+     "label": "정부보조금"
     }
    ]
   },
@@ -2037,22 +2975,22 @@
    "source": "2023 세무사",
    "theoryRefs": [
     {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-028",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-4 정부보조금에 의한 취득"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s11",
+     "chapterKey": "accf-ch09",
+     "label": "07 정부보조금에 의한 취득"
+    },
+    {
      "bookId": "theory-acc-basic-sd",
      "blockId": "fin-ch02-s02-t09",
      "chapterKey": "fin-ch02",
-     "label": "10. 정부보조금"
-    },
-    {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch04-s04-t01",
-     "chapterKey": "fin-ch04",
-     "label": "2. 원가모형"
-    },
-    {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s01",
-     "chapterKey": "fin-ch03",
-     "label": "1. 감가상각의 의의"
+     "label": "정부보조금"
     }
    ]
   },
@@ -2088,22 +3026,22 @@
    "source": "2020 감정평가사",
    "theoryRefs": [
     {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-028",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-4 정부보조금에 의한 취득"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s11",
+     "chapterKey": "accf-ch09",
+     "label": "07 정부보조금에 의한 취득"
+    },
+    {
      "bookId": "theory-acc-basic-sd",
      "blockId": "fin-ch02-s02-t09",
      "chapterKey": "fin-ch02",
-     "label": "10. 정부보조금"
-    },
-    {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch13-s06-t04",
-     "chapterKey": "fin-ch13",
-     "label": "5. 현재가치"
-    },
-    {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s01",
-     "chapterKey": "fin-ch03",
-     "label": "1. 감가상각의 의의"
+     "label": "정부보조금"
     }
    ]
   },
@@ -2135,22 +3073,22 @@
    "source": "2024 세무사 고난이도",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch04-s04-t01",
-     "chapterKey": "fin-ch04",
-     "label": "2. 원가모형"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-028",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-4 정부보조금에 의한 취득"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s11",
+     "chapterKey": "accf-ch09",
+     "label": "07 정부보조금에 의한 취득"
     },
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch13-s06-t04",
-     "chapterKey": "fin-ch13",
-     "label": "5. 현재가치"
-    },
-    {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s01",
-     "chapterKey": "fin-ch03",
-     "label": "1. 감가상각의 의의"
+     "blockId": "fin-ch02-s02-t09",
+     "chapterKey": "fin-ch02",
+     "label": "정부보조금"
     }
    ]
   },
@@ -2182,16 +3120,22 @@
    "source": "2017 감정평가사 고난이도",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch02-s02-t09",
-     "chapterKey": "fin-ch02",
-     "label": "10. 정부보조금"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-028",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-4 정부보조금에 의한 취득"
     },
     {
      "bookId": "theory-acc-basic-sd",
      "blockId": "fin-ch03-s01",
      "chapterKey": "fin-ch03",
-     "label": "1. 감가상각의 의의"
+     "label": "감가상각의 의의"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s11",
+     "chapterKey": "accf-ch09",
+     "label": "07 정부보조금에 의한 취득"
     }
    ]
   },
@@ -2220,7 +3164,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2016 관세사",
-   "source": "2016 관세사"
+   "source": "2016 관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-029",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-5 감가상각비"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s01-t05",
+     "chapterKey": "fin-ch03",
+     "label": "감가상각방법"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch02-s01",
+     "chapterKey": "fin-ch02",
+     "label": "유형자산의 의의"
+    }
+   ]
   },
   {
    "number": "02",
@@ -2247,7 +3211,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2011 관세사",
-   "source": "2011 관세사"
+   "source": "2011 관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-029",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-5 감가상각비"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s01-t05",
+     "chapterKey": "fin-ch03",
+     "label": "감가상각방법"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s02",
+     "chapterKey": "accf-ch09",
+     "label": "02 유형자산의 종류"
+    }
+   ]
   },
   {
    "number": "03",
@@ -2274,7 +3258,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2021 세무사",
-   "source": "2021 세무사"
+   "source": "2021 세무사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-029",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-5 감가상각비"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch02-s01-t01",
+     "chapterKey": "fin-ch02",
+     "label": "유형자산의 원가"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s01-t02",
+     "chapterKey": "fin-ch03",
+     "label": "감가상각액의 인식"
+    }
+   ]
   },
   {
    "number": "04",
@@ -2304,16 +3308,22 @@
    "source": "2023 세무사",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch04-s04-t01",
-     "chapterKey": "fin-ch04",
-     "label": "2. 원가모형"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-029",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-5 감가상각비"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s01",
-     "chapterKey": "fin-ch03",
-     "label": "1. 감가상각의 의의"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s08",
+     "chapterKey": "accf-ch09",
+     "label": "04 토지와 건물의 취득"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s13",
+     "chapterKey": "accf-ch09",
+     "label": "01 감가상각의 의의"
     }
    ]
   },
@@ -2345,22 +3355,22 @@
    "source": "2019 세무사",
    "theoryRefs": [
     {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-029",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-5 감가상각비"
+    },
+    {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch04-s04-t01",
-     "chapterKey": "fin-ch04",
-     "label": "2. 원가모형"
+     "blockId": "fin-ch03-s01-t05",
+     "chapterKey": "fin-ch03",
+     "label": "감가상각방법"
     },
     {
      "bookId": "theory-acc-basic-sd",
      "blockId": "fin-ch13-s05-t01",
      "chapterKey": "fin-ch13",
-     "label": "2. 인식기준"
-    },
-    {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s01",
-     "chapterKey": "fin-ch03",
-     "label": "1. 감가상각의 의의"
+     "label": "인식기준"
     }
    ]
   },
@@ -2392,22 +3402,22 @@
    "source": "2020 감정평가사",
    "theoryRefs": [
     {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-029",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-5 감가상각비"
+    },
+    {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch04-s04-t01",
-     "chapterKey": "fin-ch04",
-     "label": "2. 원가모형"
+     "blockId": "fin-ch03-s01-t05",
+     "chapterKey": "fin-ch03",
+     "label": "감가상각방법"
     },
     {
      "bookId": "theory-acc-basic-sd",
      "blockId": "fin-ch13-s05-t01",
      "chapterKey": "fin-ch13",
-     "label": "2. 인식기준"
-    },
-    {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s01",
-     "chapterKey": "fin-ch03",
-     "label": "1. 감가상각의 의의"
+     "label": "인식기준"
     }
    ]
   },
@@ -2439,16 +3449,22 @@
    "source": "2012 관세사",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s01-t05",
-     "chapterKey": "fin-ch03",
-     "label": "6. 감가상각방법"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-029",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-5 감가상각비"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch04-s04-t01",
-     "chapterKey": "fin-ch04",
-     "label": "2. 원가모형"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s13",
+     "chapterKey": "accf-ch09",
+     "label": "01 감가상각의 의의"
+    },
+    {
+     "bookId": "theory-acc-fin1-pilgi-sf",
+     "blockId": "accp-ch09-s04",
+     "chapterKey": "accp-ch09",
+     "label": "04 감가상각"
     }
    ]
   },
@@ -2481,7 +3497,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2020 세무사",
-   "source": "2020 세무사"
+   "source": "2020 세무사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-029",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-5 감가상각비"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch02-s01",
+     "chapterKey": "fin-ch02",
+     "label": "유형자산의 의의"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s12",
+     "chapterKey": "accf-ch09",
+     "label": "08 기타의 취득"
+    }
+   ]
   },
   {
    "number": "01",
@@ -2511,16 +3547,22 @@
    "source": "2021 감정평가사",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch04-s04-t01",
-     "chapterKey": "fin-ch04",
-     "label": "2. 원가모형"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-030",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-6 유형자산 손상차손과 손상차손환입"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s12",
+     "chapterKey": "accf-ch09",
+     "label": "08 기타의 취득"
     },
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s01",
-     "chapterKey": "fin-ch03",
-     "label": "1. 감가상각의 의의"
+     "blockId": "fin-ch02-s01-t02",
+     "chapterKey": "fin-ch02",
+     "label": "취득원가"
     }
    ]
   },
@@ -2552,22 +3594,22 @@
    "source": "2019 감정평가사",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch07-s04-t03",
-     "chapterKey": "fin-ch07",
-     "label": "4. 손상징후"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-030",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-6 유형자산 손상차손과 손상차손환입"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s12",
+     "chapterKey": "accf-ch09",
+     "label": "08 기타의 취득"
     },
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch04-s04-t01",
-     "chapterKey": "fin-ch04",
-     "label": "2. 원가모형"
-    },
-    {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s01",
-     "chapterKey": "fin-ch03",
-     "label": "1. 감가상각의 의의"
+     "blockId": "fin-ch02-s01-t02",
+     "chapterKey": "fin-ch02",
+     "label": "취득원가"
     }
    ]
   },
@@ -2603,22 +3645,22 @@
    "source": "2020 감정평가사",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch04-s04-t01",
-     "chapterKey": "fin-ch04",
-     "label": "2. 원가모형"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-030",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-6 유형자산 손상차손과 손상차손환입"
     },
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch07-s04-t03",
-     "chapterKey": "fin-ch07",
-     "label": "4. 손상징후"
+     "blockId": "fin-ch02-s01-t01",
+     "chapterKey": "fin-ch02",
+     "label": "유형자산의 원가"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s01",
-     "chapterKey": "fin-ch03",
-     "label": "1. 감가상각의 의의"
+     "bookId": "theory-acc-fin1-pilgi-sf",
+     "blockId": "accp-ch09-s03",
+     "chapterKey": "accp-ch09",
+     "label": "03 유형자산의 취득원가"
     }
    ]
   },
@@ -2650,16 +3692,22 @@
    "source": "2023 감정평가사",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch04-s04-t01",
-     "chapterKey": "fin-ch04",
-     "label": "2. 원가모형"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-030",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-6 유형자산 손상차손과 손상차손환입"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s13",
+     "chapterKey": "accf-ch09",
+     "label": "01 감가상각의 의의"
     },
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s01",
+     "blockId": "fin-ch03-s01-t04",
      "chapterKey": "fin-ch03",
-     "label": "1. 감가상각의 의의"
+     "label": "감가상각비의 회계처리"
     }
    ]
   },
@@ -2691,16 +3739,22 @@
    "source": "2019 감정평가사",
    "theoryRefs": [
     {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-030",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-6 유형자산 손상차손과 손상차손환입"
+    },
+    {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch07-s04-t03",
-     "chapterKey": "fin-ch07",
-     "label": "4. 손상징후"
+     "blockId": "fin-ch03-s02-t02",
+     "chapterKey": "fin-ch03",
+     "label": "손상차손의 인식"
     },
     {
      "bookId": "theory-acc-basic-sd",
      "blockId": "fin-ch03-s02-t04",
      "chapterKey": "fin-ch03",
-     "label": "5) 손상차손환입"
+     "label": "손상차손환입"
     }
    ]
   },
@@ -2729,7 +3783,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2018 관세사",
-   "source": "2018 관세사"
+   "source": "2018 관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-030",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-6 유형자산 손상차손과 손상차손환입"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s02-t04",
+     "chapterKey": "fin-ch03",
+     "label": "손상차손환입"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s12",
+     "chapterKey": "accf-ch09",
+     "label": "08 기타의 취득"
+    }
+   ]
   },
   {
    "number": "07",
@@ -2759,16 +3833,22 @@
    "source": "2018 감정평가사",
    "theoryRefs": [
     {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-030",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-6 유형자산 손상차손과 손상차손환입"
+    },
+    {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch04-s04-t01",
-     "chapterKey": "fin-ch04",
-     "label": "2. 원가모형"
+     "blockId": "fin-ch03-s02-t04",
+     "chapterKey": "fin-ch03",
+     "label": "손상차손환입"
     },
     {
      "bookId": "theory-acc-basic-sd",
      "blockId": "fin-ch03-s01",
      "chapterKey": "fin-ch03",
-     "label": "1. 감가상각의 의의"
+     "label": "감가상각의 의의"
     }
    ]
   },
@@ -2805,16 +3885,22 @@
    "source": "2020 세무사",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch04-s04-t01",
-     "chapterKey": "fin-ch04",
-     "label": "2. 원가모형"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-030",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-6 유형자산 손상차손과 손상차손환입"
     },
     {
      "bookId": "theory-acc-basic-sd",
      "blockId": "fin-ch03-s02-t04",
      "chapterKey": "fin-ch03",
-     "label": "5) 손상차손환입"
+     "label": "손상차손환입"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s02-t03",
+     "chapterKey": "fin-ch03",
+     "label": "손상차손 후의 감가상각"
     }
    ]
   },
@@ -2851,16 +3937,22 @@
    "source": "2024 감정평가사",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s02-t04",
-     "chapterKey": "fin-ch03",
-     "label": "5) 손상차손환입"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-030",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-6 유형자산 손상차손과 손상차손환입"
     },
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch04-s04-t01",
-     "chapterKey": "fin-ch04",
-     "label": "2. 원가모형"
+     "blockId": "fin-ch02-s01-t01",
+     "chapterKey": "fin-ch02",
+     "label": "유형자산의 원가"
+    },
+    {
+     "bookId": "theory-acc-fin1-pilgi-sf",
+     "blockId": "accp-ch09-s05",
+     "chapterKey": "accp-ch09",
+     "label": "05 유형자산의 손상"
     }
    ]
   },
@@ -2892,16 +3984,22 @@
    "source": "2021 세무사",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch04-s04-t01",
-     "chapterKey": "fin-ch04",
-     "label": "2. 원가모형"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-030",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-6 유형자산 손상차손과 손상차손환입"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s01",
-     "chapterKey": "fin-ch03",
-     "label": "1. 감가상각의 의의"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s13",
+     "chapterKey": "accf-ch09",
+     "label": "01 감가상각의 의의"
+    },
+    {
+     "bookId": "theory-acc-fin1-pilgi-sf",
+     "blockId": "accp-ch09-s04",
+     "chapterKey": "accp-ch09",
+     "label": "04 감가상각"
     }
    ]
   },
@@ -2933,16 +4031,22 @@
    "source": "2022 세무사",
    "theoryRefs": [
     {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-030",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-6 유형자산 손상차손과 손상차손환입"
+    },
+    {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch04-s04-t01",
-     "chapterKey": "fin-ch04",
-     "label": "2. 원가모형"
+     "blockId": "fin-ch03-s02-t04",
+     "chapterKey": "fin-ch03",
+     "label": "손상차손환입"
     },
     {
      "bookId": "theory-acc-basic-sd",
      "blockId": "fin-ch03-s01",
      "chapterKey": "fin-ch03",
-     "label": "1. 감가상각의 의의"
+     "label": "감가상각의 의의"
     }
    ]
   },
@@ -2971,7 +4075,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2019 감정평가사",
-   "source": "2019 감정평가사"
+   "source": "2019 감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-031",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-7 재평가모형"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s03-t01",
+     "chapterKey": "fin-ch03",
+     "label": "재평가모형"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s21",
+     "chapterKey": "accf-ch09",
+     "label": "01 재평가모형의 의의"
+    }
+   ]
   },
   {
    "number": "02",
@@ -3001,16 +4125,22 @@
    "source": "2018 감정평가사",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s03-t01",
-     "chapterKey": "fin-ch03",
-     "label": "2. 재평가모형"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-031",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-7 재평가모형"
     },
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch10-s05",
-     "chapterKey": "fin-ch10",
-     "label": "1. 이익잉여금"
+     "blockId": "fin-ch03-s03-t01",
+     "chapterKey": "fin-ch03",
+     "label": "재평가모형"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s21",
+     "chapterKey": "accf-ch09",
+     "label": "01 재평가모형의 의의"
     }
    ]
   },
@@ -3042,16 +4172,22 @@
    "source": "2018 관세사",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch10-s05",
-     "chapterKey": "fin-ch10",
-     "label": "1. 이익잉여금"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-031",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-7 재평가모형"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s01",
-     "chapterKey": "fin-ch03",
-     "label": "1. 감가상각의 의의"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s12",
+     "chapterKey": "accf-ch09",
+     "label": "08 기타의 취득"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s22",
+     "chapterKey": "accf-ch09",
+     "label": "02 재평가 회계처리"
     }
    ]
   },
@@ -3083,16 +4219,22 @@
    "source": "2017 감정평가사",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s03-t01",
-     "chapterKey": "fin-ch03",
-     "label": "2. 재평가모형"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-031",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-7 재평가모형"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch10-s05",
-     "chapterKey": "fin-ch10",
-     "label": "1. 이익잉여금"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch03-s04",
+     "chapterKey": "accf-ch03",
+     "label": "재무상태표"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s24",
+     "chapterKey": "accf-ch09",
+     "label": "04 상각자산의 재평가"
     }
    ]
   },
@@ -3129,16 +4271,22 @@
    "source": "2024 감정평가사",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s03-t01",
-     "chapterKey": "fin-ch03",
-     "label": "2. 재평가모형"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-031",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-7 재평가모형"
     },
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch10-s05",
-     "chapterKey": "fin-ch10",
-     "label": "1. 이익잉여금"
+     "blockId": "fin-ch03-s03-t01",
+     "chapterKey": "fin-ch03",
+     "label": "재평가모형"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s21",
+     "chapterKey": "accf-ch09",
+     "label": "01 재평가모형의 의의"
     }
    ]
   },
@@ -3175,16 +4323,22 @@
    "source": "2019 세무사",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s03-t01",
-     "chapterKey": "fin-ch03",
-     "label": "2. 재평가모형"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-031",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-7 재평가모형"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s08",
+     "chapterKey": "accf-ch09",
+     "label": "04 토지와 건물의 취득"
     },
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch13-s05-t01",
-     "chapterKey": "fin-ch13",
-     "label": "2. 인식기준"
+     "blockId": "fin-ch03-s03-t01",
+     "chapterKey": "fin-ch03",
+     "label": "재평가모형"
     }
    ]
   },
@@ -3220,16 +4374,22 @@
    "source": "2021 세무사",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s03-t01",
-     "chapterKey": "fin-ch03",
-     "label": "2. 재평가모형"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-031",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-7 재평가모형"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s24",
+     "chapterKey": "accf-ch09",
+     "label": "04 상각자산의 재평가"
     },
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch10-s05",
-     "chapterKey": "fin-ch10",
-     "label": "1. 이익잉여금"
+     "blockId": "fin-ch03-s03-t01",
+     "chapterKey": "fin-ch03",
+     "label": "재평가모형"
     }
    ]
   },
@@ -3265,16 +4425,22 @@
    "source": "2022 감정평가사",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch04-s04-t01",
-     "chapterKey": "fin-ch04",
-     "label": "2. 원가모형"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-031",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-7 재평가모형"
     },
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s01",
-     "chapterKey": "fin-ch03",
-     "label": "1. 감가상각의 의의"
+     "blockId": "fin-ch02-s01-t01",
+     "chapterKey": "fin-ch02",
+     "label": "유형자산의 원가"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s02",
+     "chapterKey": "accf-ch09",
+     "label": "02 유형자산의 종류"
     }
    ]
   },
@@ -3311,16 +4477,22 @@
    "source": "2019 관세사 고난이도",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s03-t01",
-     "chapterKey": "fin-ch03",
-     "label": "2. 재평가모형"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-031",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-7 재평가모형"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s24",
+     "chapterKey": "accf-ch09",
+     "label": "04 상각자산의 재평가"
     },
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch07-s04-t03",
-     "chapterKey": "fin-ch07",
-     "label": "4. 손상징후"
+     "blockId": "fin-ch03-s03-t01",
+     "chapterKey": "fin-ch03",
+     "label": "재평가모형"
     }
    ]
   },
@@ -3357,16 +4529,22 @@
    "source": "2023 세무사 고난이도",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s03-t01",
-     "chapterKey": "fin-ch03",
-     "label": "2. 재평가모형"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-031",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-7 재평가모형"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s24",
+     "chapterKey": "accf-ch09",
+     "label": "04 상각자산의 재평가"
     },
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch10-s05",
-     "chapterKey": "fin-ch10",
-     "label": "1. 이익잉여금"
+     "blockId": "fin-ch03-s03-t01",
+     "chapterKey": "fin-ch03",
+     "label": "재평가모형"
     }
    ]
   },
@@ -3400,7 +4578,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2020 감정평가사 고난이도",
-   "source": "2020 감정평가사 고난이도"
+   "source": "2020 감정평가사 고난이도",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-031",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-7 재평가모형"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s03-t01",
+     "chapterKey": "fin-ch03",
+     "label": "재평가모형"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s21",
+     "chapterKey": "accf-ch09",
+     "label": "01 재평가모형의 의의"
+    }
+   ]
   },
   {
    "number": "12",
@@ -3430,16 +4628,22 @@
    "source": "2024 세무사 고난이도",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s03-t01",
-     "chapterKey": "fin-ch03",
-     "label": "2. 재평가모형"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-031",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-7 재평가모형"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s24",
+     "chapterKey": "accf-ch09",
+     "label": "04 상각자산의 재평가"
     },
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch10-s05",
-     "chapterKey": "fin-ch10",
-     "label": "1. 이익잉여금"
+     "blockId": "fin-ch03-s03-t01",
+     "chapterKey": "fin-ch03",
+     "label": "재평가모형"
     }
    ]
   },
@@ -3471,16 +4675,22 @@
    "source": "2022 세무사 고난이도",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s03-t01",
-     "chapterKey": "fin-ch03",
-     "label": "2. 재평가모형"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-031",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-7 재평가모형"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s10",
+     "chapterKey": "accf-ch09",
+     "label": "06 교환에 의한 취득"
     },
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch10-s05",
-     "chapterKey": "fin-ch10",
-     "label": "1. 이익잉여금"
+     "blockId": "fin-ch02-s02-t03",
+     "chapterKey": "fin-ch02",
+     "label": "교환에 의한 취득"
     }
    ]
   },
@@ -3518,16 +4728,22 @@
    "source": "2018 감정평가사",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch02-s02-t14",
-     "chapterKey": "fin-ch02",
-     "label": "11. 차입원가"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-032",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-8 차입원가"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s01",
-     "chapterKey": "fin-ch03",
-     "label": "1. 감가상각의 의의"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s26",
+     "chapterKey": "accf-ch09",
+     "label": "01 차입원가 자본화의 의의"
+    },
+    {
+     "bookId": "theory-acc-fin1-pilgi-sf",
+     "blockId": "accp-ch09-s07",
+     "chapterKey": "accp-ch09",
+     "label": "07 차입원가 자본화"
     }
    ]
   },
@@ -3569,16 +4785,22 @@
    "source": "2023 감정평가사",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch02-s02-t14",
-     "chapterKey": "fin-ch02",
-     "label": "11. 차입원가"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-032",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-8 차입원가"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s01",
-     "chapterKey": "fin-ch03",
-     "label": "1. 감가상각의 의의"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s26",
+     "chapterKey": "accf-ch09",
+     "label": "01 차입원가 자본화의 의의"
+    },
+    {
+     "bookId": "theory-acc-fin1-pilgi-sf",
+     "blockId": "accp-ch09-s07",
+     "chapterKey": "accp-ch09",
+     "label": "07 차입원가 자본화"
     }
    ]
   },
@@ -3618,16 +4840,22 @@
    "source": "2019 세무사",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch02-s02-t14",
-     "chapterKey": "fin-ch02",
-     "label": "11. 차입원가"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-032",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-8 차입원가"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s01",
-     "chapterKey": "fin-ch03",
-     "label": "1. 감가상각의 의의"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s26",
+     "chapterKey": "accf-ch09",
+     "label": "01 차입원가 자본화의 의의"
+    },
+    {
+     "bookId": "theory-acc-fin1-pilgi-sf",
+     "blockId": "accp-ch09-s07",
+     "chapterKey": "accp-ch09",
+     "label": "07 차입원가 자본화"
     }
    ]
   },
@@ -3659,16 +4887,22 @@
    "source": "2022 세무사 고난이도",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch02-s02-t14",
-     "chapterKey": "fin-ch02",
-     "label": "11. 차입원가"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-032",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-8 차입원가"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s01",
-     "chapterKey": "fin-ch03",
-     "label": "1. 감가상각의 의의"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s26",
+     "chapterKey": "accf-ch09",
+     "label": "01 차입원가 자본화의 의의"
+    },
+    {
+     "bookId": "theory-acc-fin1-pilgi-sf",
+     "blockId": "accp-ch09-s07",
+     "chapterKey": "accp-ch09",
+     "label": "07 차입원가 자본화"
     }
    ]
   },
@@ -3707,16 +4941,22 @@
    "source": "2017 관세사 고난이도",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch02-s02-t14",
-     "chapterKey": "fin-ch02",
-     "label": "11. 차입원가"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-032",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-8 차입원가"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s01",
-     "chapterKey": "fin-ch03",
-     "label": "1. 감가상각의 의의"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s26",
+     "chapterKey": "accf-ch09",
+     "label": "01 차입원가 자본화의 의의"
+    },
+    {
+     "bookId": "theory-acc-fin1-pilgi-sf",
+     "blockId": "accp-ch09-s07",
+     "chapterKey": "accp-ch09",
+     "label": "07 차입원가 자본화"
     }
    ]
   },
@@ -3756,16 +4996,22 @@
    "source": "2021 세무사 고난이도",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch02-s02-t14",
-     "chapterKey": "fin-ch02",
-     "label": "11. 차입원가"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-032",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-8 차입원가"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s01",
-     "chapterKey": "fin-ch03",
-     "label": "1. 감가상각의 의의"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s26",
+     "chapterKey": "accf-ch09",
+     "label": "01 차입원가 자본화의 의의"
+    },
+    {
+     "bookId": "theory-acc-fin1-pilgi-sf",
+     "blockId": "accp-ch09-s07",
+     "chapterKey": "accp-ch09",
+     "label": "07 차입원가 자본화"
     }
    ]
   },
@@ -3805,16 +5051,22 @@
    "source": "2024 세무사 고난이도",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch02-s02-t14",
-     "chapterKey": "fin-ch02",
-     "label": "11. 차입원가"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T9-032",
+     "chapterKey": "acc26-ch09",
+     "label": "논점 9-8 차입원가"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch03-s01",
-     "chapterKey": "fin-ch03",
-     "label": "1. 감가상각의 의의"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s26",
+     "chapterKey": "accf-ch09",
+     "label": "01 차입원가 자본화의 의의"
+    },
+    {
+     "bookId": "theory-acc-fin1-pilgi-sf",
+     "blockId": "accp-ch09-s07",
+     "chapterKey": "accp-ch09",
+     "label": "07 차입원가 자본화"
     }
    ]
   },
@@ -3843,7 +5095,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2018 관세사",
-   "source": "2018 관세사"
+   "source": "2018 관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T4-028",
+     "chapterKey": "acc1obj-ch09",
+     "label": "논점 9-9 유형자산의 취득원가"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch02-s01-t01",
+     "chapterKey": "fin-ch02",
+     "label": "유형자산의 원가"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s01-t05",
+     "chapterKey": "fin-ch03",
+     "label": "감가상각방법"
+    }
+   ]
   },
   {
    "number": "02",
@@ -3870,7 +5142,27 @@
    "originMissingExplanation": false,
    "subtopic": "2014 감정평가사",
    "source": "2014 감정평가사",
-   "answerOrigin": "explanation"
+   "answerOrigin": "explanation",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T4-028",
+     "chapterKey": "acc1obj-ch09",
+     "label": "논점 9-9 유형자산의 취득원가"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch02-s01-t01",
+     "chapterKey": "fin-ch02",
+     "label": "유형자산의 원가"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s03",
+     "chapterKey": "accf-ch09",
+     "label": "01 유형자산의 인식"
+    }
+   ]
   },
   {
    "number": "03",
@@ -3897,7 +5189,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2017 감정평가사",
-   "source": "2017 감정평가사"
+   "source": "2017 감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T4-028",
+     "chapterKey": "acc1obj-ch09",
+     "label": "논점 9-9 유형자산의 취득원가"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch09-s15",
+     "chapterKey": "accf-ch09",
+     "label": "03 감가상각비 계산방법"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s01-t05",
+     "chapterKey": "fin-ch03",
+     "label": "감가상각방법"
+    }
+   ]
   },
   {
    "number": "01",
@@ -3924,7 +5236,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2017 관세사",
-   "source": "2017 관세사"
+   "source": "2017 관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T10-033",
+     "chapterKey": "acc26-ch10",
+     "label": "논점 10-1 무형자산의 일반"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch10-s06",
+     "chapterKey": "accf-ch10",
+     "label": "01 무형자산의 상각"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch01-s01-t01",
+     "chapterKey": "fin-ch01",
+     "label": "취득원가"
+    }
+   ]
   },
   {
    "number": "02",
@@ -3951,7 +5283,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2016 관세사",
-   "source": "2016 관세사"
+   "source": "2016 관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T10-033",
+     "chapterKey": "acc26-ch10",
+     "label": "논점 10-1 무형자산의 일반"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch10-s06",
+     "chapterKey": "accf-ch10",
+     "label": "01 무형자산의 상각"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch04-s01-t02",
+     "chapterKey": "fin-ch04",
+     "label": "무형자산의 인식"
+    }
+   ]
   },
   {
    "number": "03",
@@ -3978,7 +5330,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2014 관세사",
-   "source": "2014 관세사"
+   "source": "2014 관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T10-033",
+     "chapterKey": "acc26-ch10",
+     "label": "논점 10-1 무형자산의 일반"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch10-s06",
+     "chapterKey": "accf-ch10",
+     "label": "01 무형자산의 상각"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch04-s01-t02",
+     "chapterKey": "fin-ch04",
+     "label": "무형자산의 인식"
+    }
+   ]
   },
   {
    "number": "04",
@@ -4005,7 +5377,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2019 세무사",
-   "source": "2019 세무사"
+   "source": "2019 세무사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T10-033",
+     "chapterKey": "acc26-ch10",
+     "label": "논점 10-1 무형자산의 일반"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch04-s01-t02",
+     "chapterKey": "fin-ch04",
+     "label": "무형자산의 인식"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch10-s06",
+     "chapterKey": "accf-ch10",
+     "label": "01 무형자산의 상각"
+    }
+   ]
   },
   {
    "number": "05",
@@ -4032,7 +5424,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2022 세무사",
-   "source": "2022 세무사"
+   "source": "2022 세무사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T10-033",
+     "chapterKey": "acc26-ch10",
+     "label": "논점 10-1 무형자산의 일반"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch10-s06",
+     "chapterKey": "accf-ch10",
+     "label": "01 무형자산의 상각"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch04-s01-t02",
+     "chapterKey": "fin-ch04",
+     "label": "무형자산의 인식"
+    }
+   ]
   },
   {
    "number": "06",
@@ -4059,7 +5471,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2024 세무사",
-   "source": "2024 세무사"
+   "source": "2024 세무사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T10-033",
+     "chapterKey": "acc26-ch10",
+     "label": "논점 10-1 무형자산의 일반"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch01-s01-t01",
+     "chapterKey": "fin-ch01",
+     "label": "취득원가"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch04-s01-t02",
+     "chapterKey": "fin-ch04",
+     "label": "무형자산의 인식"
+    }
+   ]
   },
   {
    "number": "07",
@@ -4113,7 +5545,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2023 감정평가사",
-   "source": "2023 감정평가사"
+   "source": "2023 감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T10-033",
+     "chapterKey": "acc26-ch10",
+     "label": "논점 10-1 무형자산의 일반"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch04-s01-t02",
+     "chapterKey": "fin-ch04",
+     "label": "무형자산의 인식"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch10-s06",
+     "chapterKey": "accf-ch10",
+     "label": "01 무형자산의 상각"
+    }
+   ]
   },
   {
    "number": "09",
@@ -4170,16 +5622,22 @@
    "source": "2017 관세사",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch10-s05",
-     "chapterKey": "fin-ch10",
-     "label": "1. 이익잉여금"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T10-034",
+     "chapterKey": "acc26-ch10",
+     "label": "논점 10-2 영업권"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch04-s05",
-     "chapterKey": "fin-ch04",
-     "label": "1. 의의"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch10-s06",
+     "chapterKey": "accf-ch10",
+     "label": "01 무형자산의 상각"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch10-s08",
+     "chapterKey": "accf-ch10",
+     "label": "03 무형자산의 재평가"
     }
    ]
   },
@@ -4216,16 +5674,22 @@
    "source": "2017 감정평가사",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch04-s04-t01",
-     "chapterKey": "fin-ch04",
-     "label": "2. 원가모형"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T10-034",
+     "chapterKey": "acc26-ch10",
+     "label": "논점 10-2 영업권"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch07-s04-t03",
-     "chapterKey": "fin-ch07",
-     "label": "4. 손상징후"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch10-s06",
+     "chapterKey": "accf-ch10",
+     "label": "01 무형자산의 상각"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch10-s07",
+     "chapterKey": "accf-ch10",
+     "label": "02 무형자산의 손상"
     }
    ]
   },
@@ -4254,7 +5718,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2019 감정평가사",
-   "source": "2019 감정평가사"
+   "source": "2019 감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch03-s04",
+     "chapterKey": "accf-ch03",
+     "label": "재무상태표"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch10-s12",
+     "chapterKey": "accf-ch10",
+     "label": "01 영업권의 의의"
+    },
+    {
+     "bookId": "theory-acc-fin1-pilgi-sf",
+     "blockId": "accp-ch10-s05",
+     "chapterKey": "accp-ch10",
+     "label": "05 영업권"
+    }
+   ]
   },
   {
    "number": "02",
@@ -4295,15 +5779,21 @@
    "theoryRefs": [
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch14-s02-t02",
-     "chapterKey": "fin-ch14",
-     "label": "3. 유동자산"
+     "blockId": "fin-ch04-s02-t01",
+     "chapterKey": "fin-ch04",
+     "label": "사업결합에 의한 취득"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch03-s06",
+     "chapterKey": "accf-ch03",
+     "label": "02 유동과 비유동의 구분"
     },
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch04-s05",
-     "chapterKey": "fin-ch04",
-     "label": "1. 의의"
+     "blockId": "fin-ch14-s02-t02",
+     "chapterKey": "fin-ch14",
+     "label": "유동자산"
     }
    ]
   },
@@ -4337,7 +5827,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2021 세무사",
-   "source": "2021 세무사"
+   "source": "2021 세무사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch10-s12",
+     "chapterKey": "accf-ch10",
+     "label": "01 영업권의 의의"
+    },
+    {
+     "bookId": "theory-acc-fin1-pilgi-sf",
+     "blockId": "accp-ch10-s05",
+     "chapterKey": "accp-ch10",
+     "label": "05 영업권"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch04-s02-t01",
+     "chapterKey": "fin-ch04",
+     "label": "사업결합에 의한 취득"
+    }
+   ]
   },
   {
    "number": "01",
@@ -4364,7 +5874,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2014 관세사",
-   "source": "2014 관세사"
+   "source": "2014 관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T11-035",
+     "chapterKey": "acc26-ch11",
+     "label": "논점 11-1 제품보증충당부채"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch09-s01",
+     "chapterKey": "fin-ch09",
+     "label": "충당부채(부채O)"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch09-s01-t01",
+     "chapterKey": "fin-ch09",
+     "label": "우발부채(부채X)"
+    }
+   ]
   },
   {
    "number": "02",
@@ -4391,7 +5921,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2022 세무사",
-   "source": "2022 세무사"
+   "source": "2022 세무사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T11-035",
+     "chapterKey": "acc26-ch11",
+     "label": "논점 11-1 제품보증충당부채"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch13-s03-t01",
+     "chapterKey": "fin-ch13",
+     "label": "보고기간"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T6-035",
+     "chapterKey": "acc1obj-ch11",
+     "label": "충당부채"
+    }
+   ]
   },
   {
    "number": "03",
@@ -4418,7 +5968,21 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2023 세무사",
-   "source": "2023 세무사"
+   "source": "2023 세무사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T11-035",
+     "chapterKey": "acc26-ch11",
+     "label": "논점 11-1 제품보증충당부채"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch09-s01",
+     "chapterKey": "fin-ch09",
+     "label": "충당부채(부채O)"
+    }
+   ]
   },
   {
    "number": "04",
@@ -4472,7 +6036,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2023 감정평가사",
-   "source": "2023 감정평가사"
+   "source": "2023 감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch11-s18",
+     "chapterKey": "accf-ch11",
+     "label": "제품보증충당부채"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch11-s13",
+     "chapterKey": "accf-ch11",
+     "label": "01 제품보증"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T6-035",
+     "chapterKey": "acc1obj-ch11",
+     "label": "충당부채"
+    }
+   ]
   },
   {
    "number": "02",
@@ -4505,7 +6089,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2020 세무사",
-   "source": "2020 세무사"
+   "source": "2020 세무사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch11-s18",
+     "chapterKey": "accf-ch11",
+     "label": "제품보증충당부채"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch11-s13",
+     "chapterKey": "accf-ch11",
+     "label": "01 제품보증"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T6-035",
+     "chapterKey": "acc1obj-ch11",
+     "label": "충당부채"
+    }
+   ]
   },
   {
    "number": "03",
@@ -4546,16 +6150,22 @@
    "source": "2024 세무사 고난이도",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch09-s01",
-     "chapterKey": "fin-ch09",
-     "label": "1. 충당부채(부채O)"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch11-s04",
+     "chapterKey": "accf-ch11",
+     "label": "01 최선의 추정치"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch13-s06-t04",
-     "chapterKey": "fin-ch13",
-     "label": "5. 현재가치"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch11-s18",
+     "chapterKey": "accf-ch11",
+     "label": "제품보증충당부채"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch11-s13",
+     "chapterKey": "accf-ch11",
+     "label": "01 제품보증"
     }
    ]
   },
@@ -4584,7 +6194,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2016 관세사",
-   "source": "2016 관세사"
+   "source": "2016 관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T13-037",
+     "chapterKey": "acc26-ch13",
+     "label": "논점 13-1 사채의 발행"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s08",
+     "chapterKey": "accf-ch13",
+     "label": "01 사채의 액면발행"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s09",
+     "chapterKey": "accf-ch13",
+     "label": "02 사채의 할인발행"
+    }
+   ]
   },
   {
    "number": "02",
@@ -4618,22 +6248,22 @@
    "source": "2020 감정평가사",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch08-s01-t01",
-     "chapterKey": "fin-ch08",
-     "label": "2. 금융부채"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T13-037",
+     "chapterKey": "acc26-ch13",
+     "label": "논점 13-1 사채의 발행"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch07-s03-t02",
-     "chapterKey": "fin-ch07",
-     "label": "3. 거래원가"
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T7-039",
+     "chapterKey": "acc1obj-ch13",
+     "label": "금융부채와 사채"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch13-s06-t04",
-     "chapterKey": "fin-ch13",
-     "label": "5. 현재가치"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s11",
+     "chapterKey": "accf-ch13",
+     "label": "04 사채발행비 : 금융부채의 거래원가"
     }
    ]
   },
@@ -4662,7 +6292,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2019 감정평가사",
-   "source": "2019 감정평가사"
+   "source": "2019 감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T13-037",
+     "chapterKey": "acc26-ch13",
+     "label": "논점 13-1 사채의 발행"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s09",
+     "chapterKey": "accf-ch13",
+     "label": "02 사채의 할인발행"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s06",
+     "chapterKey": "accf-ch13",
+     "label": "01 사채의 의의"
+    }
+   ]
   },
   {
    "number": "04",
@@ -4699,16 +6349,22 @@
    "source": "2018 관세사",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch08-s01-t01",
-     "chapterKey": "fin-ch08",
-     "label": "2. 금융부채"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T13-037",
+     "chapterKey": "acc26-ch13",
+     "label": "논점 13-1 사채의 발행"
     },
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch13-s06-t04",
-     "chapterKey": "fin-ch13",
-     "label": "5. 현재가치"
+     "blockId": "fin-ch08-s02",
+     "chapterKey": "fin-ch08",
+     "label": "사채의 의의"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch01-s04-t02",
+     "chapterKey": "fin-ch01",
+     "label": "비용의 인식"
     }
    ]
   },
@@ -4744,16 +6400,22 @@
    "source": "2022 세무사",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch08-s01-t01",
-     "chapterKey": "fin-ch08",
-     "label": "2. 금융부채"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T13-038",
+     "chapterKey": "acc26-ch13",
+     "label": "논점 13-2 사채의 중도발행"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch13-s06-t04",
-     "chapterKey": "fin-ch13",
-     "label": "5. 현재가치"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s08",
+     "chapterKey": "accf-ch13",
+     "label": "01 사채의 액면발행"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T7-039",
+     "chapterKey": "acc1obj-ch13",
+     "label": "금융부채와 사채"
     }
    ]
   },
@@ -4782,7 +6444,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2015 관세사",
-   "source": "2015 관세사"
+   "source": "2015 관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T13-039",
+     "chapterKey": "acc26-ch13",
+     "label": "논점 13-3 연속상환사채"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch08-s02-t04",
+     "chapterKey": "fin-ch08",
+     "label": "사채의 상환"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s09",
+     "chapterKey": "accf-ch13",
+     "label": "02 사채의 할인발행"
+    }
+   ]
   },
   {
    "number": "02",
@@ -4815,7 +6497,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2016 감정평가사",
-   "source": "2016 감정평가사"
+   "source": "2016 감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T13-039",
+     "chapterKey": "acc26-ch13",
+     "label": "논점 13-3 연속상환사채"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s08",
+     "chapterKey": "accf-ch13",
+     "label": "01 사채의 액면발행"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s13",
+     "chapterKey": "accf-ch13",
+     "label": "02 사채의 상환"
+    }
+   ]
   },
   {
    "number": "03",
@@ -4849,7 +6551,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2019 감정평가사",
-   "source": "2019 감정평가사"
+   "source": "2019 감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T13-039",
+     "chapterKey": "acc26-ch13",
+     "label": "논점 13-3 연속상환사채"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch08-s02-t04",
+     "chapterKey": "fin-ch08",
+     "label": "사채의 상환"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s13",
+     "chapterKey": "accf-ch13",
+     "label": "02 사채의 상환"
+    }
+   ]
   },
   {
    "number": "04",
@@ -4884,16 +6606,22 @@
    "source": "2023 세무사",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch08-s01-t01",
-     "chapterKey": "fin-ch08",
-     "label": "2. 금융부채"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T13-039",
+     "chapterKey": "acc26-ch13",
+     "label": "논점 13-3 연속상환사채"
     },
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch13-s06-t04",
-     "chapterKey": "fin-ch13",
-     "label": "5. 현재가치"
+     "blockId": "fin-ch08-s02-t04",
+     "chapterKey": "fin-ch08",
+     "label": "사채의 상환"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s13",
+     "chapterKey": "accf-ch13",
+     "label": "02 사채의 상환"
     }
    ]
   },
@@ -4928,7 +6656,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2019 감정평가사",
-   "source": "2019 감정평가사"
+   "source": "2019 감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T13-039",
+     "chapterKey": "acc26-ch13",
+     "label": "논점 13-3 연속상환사채"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch08-s02-t04",
+     "chapterKey": "fin-ch08",
+     "label": "사채의 상환"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s13",
+     "chapterKey": "accf-ch13",
+     "label": "02 사채의 상환"
+    }
+   ]
   },
   {
    "number": "06",
@@ -4955,7 +6703,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2024 감정평가사 고난이도",
-   "source": "2024 감정평가사 고난이도"
+   "source": "2024 감정평가사 고난이도",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T13-039",
+     "chapterKey": "acc26-ch13",
+     "label": "논점 13-3 연속상환사채"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch08-s02-t04",
+     "chapterKey": "fin-ch08",
+     "label": "사채의 상환"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s13",
+     "chapterKey": "accf-ch13",
+     "label": "02 사채의 상환"
+    }
+   ]
   },
   {
    "number": "07",
@@ -4982,7 +6750,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2019 세무사 고난이도",
-   "source": "2019 세무사 고난이도"
+   "source": "2019 세무사 고난이도",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T13-039",
+     "chapterKey": "acc26-ch13",
+     "label": "논점 13-3 연속상환사채"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch08-s02-t04",
+     "chapterKey": "fin-ch08",
+     "label": "사채의 상환"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s09",
+     "chapterKey": "accf-ch13",
+     "label": "02 사채의 할인발행"
+    }
+   ]
   },
   {
    "number": "08",
@@ -5013,7 +6801,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2021 세무사 고난이도",
-   "source": "2021 세무사 고난이도"
+   "source": "2021 세무사 고난이도",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T13-039",
+     "chapterKey": "acc26-ch13",
+     "label": "논점 13-3 연속상환사채"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch08-s02-t04",
+     "chapterKey": "fin-ch08",
+     "label": "사채의 상환"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s13",
+     "chapterKey": "accf-ch13",
+     "label": "02 사채의 상환"
+    }
+   ]
   },
   {
    "number": "09",
@@ -5047,16 +6855,22 @@
    "source": "2020 세무사 고난이도",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch08-s01-t01",
-     "chapterKey": "fin-ch08",
-     "label": "2. 금융부채"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T13-039",
+     "chapterKey": "acc26-ch13",
+     "label": "논점 13-3 연속상환사채"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch13-s06-t04",
-     "chapterKey": "fin-ch13",
-     "label": "5. 현재가치"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s09",
+     "chapterKey": "accf-ch13",
+     "label": "02 사채의 할인발행"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s08",
+     "chapterKey": "accf-ch13",
+     "label": "01 사채의 액면발행"
     }
    ]
   },
@@ -5091,7 +6905,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2023 감정평가사",
-   "source": "2023 감정평가사"
+   "source": "2023 감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T13-040",
+     "chapterKey": "acc26-ch13",
+     "label": "논점 13-4 사채의 조기상환"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s08",
+     "chapterKey": "accf-ch13",
+     "label": "01 사채의 액면발행"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s13",
+     "chapterKey": "accf-ch13",
+     "label": "02 사채의 상환"
+    }
+   ]
   },
   {
    "number": "02",
@@ -5123,7 +6957,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2024 감정평가사",
-   "source": "2024 감정평가사"
+   "source": "2024 감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T13-040",
+     "chapterKey": "acc26-ch13",
+     "label": "논점 13-4 사채의 조기상환"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s08",
+     "chapterKey": "accf-ch13",
+     "label": "01 사채의 액면발행"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s13",
+     "chapterKey": "accf-ch13",
+     "label": "02 사채의 상환"
+    }
+   ]
   },
   {
    "number": "03",
@@ -5161,16 +7015,22 @@
    "source": "2022 세무사",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch08-s01-t01",
-     "chapterKey": "fin-ch08",
-     "label": "2. 금융부채"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T13-040",
+     "chapterKey": "acc26-ch13",
+     "label": "논점 13-4 사채의 조기상환"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch13-s06-t04",
-     "chapterKey": "fin-ch13",
-     "label": "5. 현재가치"
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T7-039",
+     "chapterKey": "acc1obj-ch13",
+     "label": "금융부채와 사채"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s13",
+     "chapterKey": "accf-ch13",
+     "label": "02 사채의 상환"
     }
    ]
   },
@@ -5205,7 +7065,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2020 세무사",
-   "source": "2020 세무사"
+   "source": "2020 세무사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T14-042",
+     "chapterKey": "acc26-ch14",
+     "label": "논점 14-1 금융자산"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch01-s01-t01",
+     "chapterKey": "fin-ch01",
+     "label": "취득원가"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch07-s03-t04",
+     "chapterKey": "fin-ch07",
+     "label": "금융자산의 처분"
+    }
+   ]
   },
   {
    "number": "01",
@@ -5232,7 +7112,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2019 관세사",
-   "source": "2019 관세사"
+   "source": "2019 관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T14-043",
+     "chapterKey": "acc26-ch14",
+     "label": "논점 14-2 지분상품"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch14-s12",
+     "chapterKey": "accf-ch14",
+     "label": "채무상품"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch14-s11",
+     "chapterKey": "accf-ch14",
+     "label": "02 기타포괄손익-공정가치 측정 금융자산"
+    }
+   ]
   },
   {
    "number": "02",
@@ -5266,7 +7166,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2023 세무사",
-   "source": "2023 세무사"
+   "source": "2023 세무사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T14-043",
+     "chapterKey": "acc26-ch14",
+     "label": "논점 14-2 지분상품"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch14-s13",
+     "chapterKey": "accf-ch14",
+     "label": "01 상각후원가 측정 금융자산"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch07-s02",
+     "chapterKey": "fin-ch07",
+     "label": "금융자산의 분류"
+    }
+   ]
   },
   {
    "number": "03",
@@ -5293,7 +7213,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2017 회계사",
-   "source": "2017 회계사"
+   "source": "2017 회계사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T14-043",
+     "chapterKey": "acc26-ch14",
+     "label": "논점 14-2 지분상품"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch07-s03-t04",
+     "chapterKey": "fin-ch07",
+     "label": "금융자산의 처분"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch14-s12",
+     "chapterKey": "accf-ch14",
+     "label": "채무상품"
+    }
+   ]
   },
   {
    "number": "04",
@@ -5327,7 +7267,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2019 세무사 고난이도",
-   "source": "2019 세무사 고난이도"
+   "source": "2019 세무사 고난이도",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T14-043",
+     "chapterKey": "acc26-ch14",
+     "label": "논점 14-2 지분상품"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch14-s13",
+     "chapterKey": "accf-ch14",
+     "label": "01 상각후원가 측정 금융자산"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch07-s02",
+     "chapterKey": "fin-ch07",
+     "label": "금융자산의 분류"
+    }
+   ]
   },
   {
    "number": "05",
@@ -5360,7 +7320,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2019 세무사 고난이도",
-   "source": "2019 세무사 고난이도"
+   "source": "2019 세무사 고난이도",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T14-043",
+     "chapterKey": "acc26-ch14",
+     "label": "논점 14-2 지분상품"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch13-s08",
+     "chapterKey": "accf-ch13",
+     "label": "01 사채의 액면발행"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch14-s03",
+     "chapterKey": "fin-ch14",
+     "label": "포괄손익계산서"
+    }
+   ]
   },
   {
    "number": "01",
@@ -5387,7 +7367,21 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2019 감정평가사",
-   "source": "2019 감정평가사"
+   "source": "2019 감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T14-044",
+     "chapterKey": "acc26-ch14",
+     "label": "논점 14-3 채무상품"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch07-s05-t01",
+     "chapterKey": "fin-ch07",
+     "label": "당기손익-공정가치측정의 재분류"
+    }
+   ]
   },
   {
    "number": "01",
@@ -5414,7 +7408,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2024 감정평가사",
-   "source": "2024 감정평가사"
+   "source": "2024 감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T15-048",
+     "chapterKey": "acc26-ch15",
+     "label": "논점 15-1 배당금"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s05-t07",
+     "chapterKey": "fin-ch10",
+     "label": "완전참가적 우선주"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s05-t01",
+     "chapterKey": "fin-ch10",
+     "label": "배당"
+    }
+   ]
   },
   {
    "number": "02",
@@ -5441,7 +7455,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2020 세무사",
-   "source": "2020 세무사"
+   "source": "2020 세무사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T15-048",
+     "chapterKey": "acc26-ch15",
+     "label": "논점 15-1 배당금"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s05-t07",
+     "chapterKey": "fin-ch10",
+     "label": "완전참가적 우선주"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s05-t01",
+     "chapterKey": "fin-ch10",
+     "label": "배당"
+    }
+   ]
   },
   {
    "number": "03",
@@ -5473,7 +7507,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2024 세무사 고난이도",
-   "source": "2024 세무사 고난이도"
+   "source": "2024 세무사 고난이도",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T15-048",
+     "chapterKey": "acc26-ch15",
+     "label": "논점 15-1 배당금"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s02",
+     "chapterKey": "fin-ch10",
+     "label": "자본금"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s05-t04",
+     "chapterKey": "fin-ch10",
+     "label": "자본변동표"
+    }
+   ]
   },
   {
    "number": "01",
@@ -5510,7 +7564,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2013 감정평가사",
-   "source": "2013 감정평가사"
+   "source": "2013 감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T15-049",
+     "chapterKey": "acc26-ch15",
+     "label": "논점 15-2 증자·감자·출자"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch15-s03",
+     "chapterKey": "accf-ch15",
+     "label": "03 주식의 종류"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s02-t01",
+     "chapterKey": "fin-ch10",
+     "label": "주식의 종류"
+    }
+   ]
   },
   {
    "number": "01",
@@ -5537,7 +7611,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2016 관세사",
-   "source": "2016 관세사"
+   "source": "2016 관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T15-050",
+     "chapterKey": "acc26-ch15",
+     "label": "논점 15-3 자기주식"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s03-t04",
+     "chapterKey": "fin-ch10",
+     "label": "자기주식"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s03-t03",
+     "chapterKey": "fin-ch10",
+     "label": "주식의 소각"
+    }
+   ]
   },
   {
    "number": "02",
@@ -5564,7 +7658,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2023 감정평가사",
-   "source": "2023 감정평가사"
+   "source": "2023 감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T15-050",
+     "chapterKey": "acc26-ch15",
+     "label": "논점 15-3 자기주식"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s03-t03",
+     "chapterKey": "fin-ch10",
+     "label": "주식의 소각"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s05",
+     "chapterKey": "fin-ch10",
+     "label": "이익잉여금"
+    }
+   ]
   },
   {
    "number": "01",
@@ -5591,7 +7705,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2018 관세사",
-   "source": "2018 관세사"
+   "source": "2018 관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T15-051",
+     "chapterKey": "acc26-ch15",
+     "label": "논점 15-4 상환우선주"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s03",
+     "chapterKey": "fin-ch10",
+     "label": "증자와 감자"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s06-t04",
+     "chapterKey": "fin-ch10",
+     "label": "부채요소와 자본요소 분류"
+    }
+   ]
   },
   {
    "number": "02",
@@ -5618,7 +7752,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2016 관세사",
-   "source": "2016 관세사"
+   "source": "2016 관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T15-051",
+     "chapterKey": "acc26-ch15",
+     "label": "논점 15-4 상환우선주"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s05",
+     "chapterKey": "fin-ch10",
+     "label": "이익잉여금"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s05-t02",
+     "chapterKey": "fin-ch10",
+     "label": "무상증자․주식분할․주식병합"
+    }
+   ]
   },
   {
    "number": "03",
@@ -5679,16 +7833,22 @@
    "source": "2020 세무사 고난이도",
    "theoryRefs": [
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch10-s04",
-     "chapterKey": "fin-ch10",
-     "label": "1. 자본잉여금"
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T15-051",
+     "chapterKey": "acc26-ch15",
+     "label": "논점 15-4 상환우선주"
     },
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch02-s02-t09",
-     "chapterKey": "fin-ch02",
-     "label": "10. 정부보조금"
+     "blockId": "fin-ch10-s04",
+     "chapterKey": "fin-ch10",
+     "label": "자본잉여금"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s03-t04",
+     "chapterKey": "fin-ch10",
+     "label": "자기주식"
     }
    ]
   },
@@ -5717,7 +7877,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2016 관세사",
-   "source": "2016 관세사"
+   "source": "2016 관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T15-052",
+     "chapterKey": "acc26-ch15",
+     "label": "논점 15-5 이익잉여금"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s03-t02",
+     "chapterKey": "fin-ch10",
+     "label": "기타 증자"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch15-s04",
+     "chapterKey": "accf-ch15",
+     "label": "01 증자 거래"
+    }
+   ]
   },
   {
    "number": "02",
@@ -5749,7 +7929,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2013 관세사",
-   "source": "2013 관세사"
+   "source": "2013 관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T15-052",
+     "chapterKey": "acc26-ch15",
+     "label": "논점 15-5 이익잉여금"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch03-s04",
+     "chapterKey": "accf-ch03",
+     "label": "재무상태표"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s03-t02",
+     "chapterKey": "fin-ch10",
+     "label": "기타 증자"
+    }
+   ]
   },
   {
    "number": "03",
@@ -5776,7 +7976,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2022 세무사",
-   "source": "2022 세무사"
+   "source": "2022 세무사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-final-acc-2026-1-24",
+     "blockId": "T15-052",
+     "chapterKey": "acc26-ch15",
+     "label": "논점 15-5 이익잉여금"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s03-t04",
+     "chapterKey": "fin-ch10",
+     "label": "자기주식"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch10-s03-t03",
+     "chapterKey": "fin-ch10",
+     "label": "주식의 소각"
+    }
+   ]
   },
   {
    "number": "01",
@@ -5803,7 +8023,21 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2013 관세사",
-   "source": "2013 관세사"
+   "source": "2013 관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch21-s02",
+     "chapterKey": "accf-ch21",
+     "label": "02 투자부동산의 분류"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T10-057",
+     "chapterKey": "acc1obj-ch21",
+     "label": "투자부동산"
+    }
+   ]
   },
   {
    "number": "02",
@@ -5830,7 +8064,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2023 감정평가사",
-   "source": "2023 감정평가사"
+   "source": "2023 감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch21-s02",
+     "chapterKey": "accf-ch21",
+     "label": "02 투자부동산의 분류"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch06-s11",
+     "chapterKey": "accf-ch06",
+     "label": "02 용역의 제공"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T10-057",
+     "chapterKey": "acc1obj-ch21",
+     "label": "투자부동산"
+    }
+   ]
   },
   {
    "number": "03",
@@ -5857,7 +8111,21 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2022 세무사",
-   "source": "2022 세무사"
+   "source": "2022 세무사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch21-s02",
+     "chapterKey": "accf-ch21",
+     "label": "02 투자부동산의 분류"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T10-057",
+     "chapterKey": "acc1obj-ch21",
+     "label": "투자부동산"
+    }
+   ]
   },
   {
    "number": "04",
@@ -5884,7 +8152,21 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2023 세무사",
-   "source": "2023 세무사"
+   "source": "2023 세무사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch05-s01-t01",
+     "chapterKey": "fin-ch05",
+     "label": "투자부동산의 회계처리"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch06-s11",
+     "chapterKey": "accf-ch06",
+     "label": "02 용역의 제공"
+    }
+   ]
   },
   {
    "number": "05",
@@ -5911,7 +8193,21 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2024 세무사",
-   "source": "2024 세무사"
+   "source": "2024 세무사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch05-s01-t01",
+     "chapterKey": "fin-ch05",
+     "label": "투자부동산의 회계처리"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch02-s02",
+     "chapterKey": "fin-ch02",
+     "label": "현금가격상당액"
+    }
+   ]
   },
   {
    "number": "01",
@@ -5938,7 +8234,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2019 관세사",
-   "source": "2019 관세사"
+   "source": "2019 관세사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch21-s02",
+     "chapterKey": "accf-ch21",
+     "label": "02 투자부동산의 분류"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s01",
+     "chapterKey": "fin-ch03",
+     "label": "감가상각의 의의"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T10-057",
+     "chapterKey": "acc1obj-ch21",
+     "label": "투자부동산"
+    }
+   ]
   },
   {
    "number": "02",
@@ -5965,7 +8281,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2022 감정평가사",
-   "source": "2022 감정평가사"
+   "source": "2022 감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch21-s02",
+     "chapterKey": "accf-ch21",
+     "label": "02 투자부동산의 분류"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T10-057",
+     "chapterKey": "acc1obj-ch21",
+     "label": "투자부동산"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch21-s07",
+     "chapterKey": "accf-ch21",
+     "label": "02 공정가치모형"
+    }
+   ]
   },
   {
    "number": "03",
@@ -5996,7 +8332,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2024 감정평가사",
-   "source": "2024 감정평가사"
+   "source": "2024 감정평가사",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s03-t01",
+     "chapterKey": "fin-ch03",
+     "label": "재평가모형"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch21-s02",
+     "chapterKey": "accf-ch21",
+     "label": "02 투자부동산의 분류"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T10-057",
+     "chapterKey": "acc1obj-ch21",
+     "label": "투자부동산"
+    }
+   ]
   },
   {
    "number": "04",
@@ -6027,7 +8383,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2023 감정평가사 고난이도",
-   "source": "2023 감정평가사 고난이도"
+   "source": "2023 감정평가사 고난이도",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s03-t01",
+     "chapterKey": "fin-ch03",
+     "label": "재평가모형"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch21-s07",
+     "chapterKey": "accf-ch21",
+     "label": "02 공정가치모형"
+    },
+    {
+     "bookId": "theory-acc-basic-sd",
+     "blockId": "fin-ch03-s03-t02",
+     "chapterKey": "fin-ch03",
+     "label": "재평가모형 회계처리"
+    }
+   ]
   },
   {
    "number": "05",
@@ -6062,15 +8438,21 @@
    "theoryRefs": [
     {
      "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch04-s04-t01",
-     "chapterKey": "fin-ch04",
-     "label": "2. 원가모형"
-    },
-    {
-     "bookId": "theory-acc-basic-sd",
      "blockId": "fin-ch03-s03-t01",
      "chapterKey": "fin-ch03",
-     "label": "2. 재평가모형"
+     "label": "재평가모형"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch21-s02",
+     "chapterKey": "accf-ch21",
+     "label": "02 투자부동산의 분류"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T10-057",
+     "chapterKey": "acc1obj-ch21",
+     "label": "투자부동산"
     }
    ]
   },
@@ -6109,13 +8491,19 @@
      "bookId": "theory-acc-basic-sd",
      "blockId": "fin-ch03-s03-t01",
      "chapterKey": "fin-ch03",
-     "label": "2. 재평가모형"
+     "label": "재평가모형"
     },
     {
-     "bookId": "theory-acc-basic-sd",
-     "blockId": "fin-ch10-s05",
-     "chapterKey": "fin-ch10",
-     "label": "1. 이익잉여금"
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch21-s02",
+     "chapterKey": "accf-ch21",
+     "label": "02 투자부동산의 분류"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T10-057",
+     "chapterKey": "acc1obj-ch21",
+     "label": "투자부동산"
     }
    ]
   },
@@ -6148,7 +8536,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2021 세무사 고난이도",
-   "source": "2021 세무사 고난이도"
+   "source": "2021 세무사 고난이도",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch21-s02",
+     "chapterKey": "accf-ch21",
+     "label": "02 투자부동산의 분류"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T10-057",
+     "chapterKey": "acc1obj-ch21",
+     "label": "투자부동산"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch21-s07",
+     "chapterKey": "accf-ch21",
+     "label": "02 공정가치모형"
+    }
+   ]
   },
   {
    "number": "08",
@@ -6175,7 +8583,27 @@
    "originMissingExplanation": false,
    "answerOrigin": "inline",
    "subtopic": "2023 감정평가사 고난이도",
-   "source": "2023 감정평가사 고난이도"
+   "source": "2023 감정평가사 고난이도",
+   "theoryRefs": [
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch21-s02",
+     "chapterKey": "accf-ch21",
+     "label": "02 투자부동산의 분류"
+    },
+    {
+     "bookId": "theory-final-acc1-obj",
+     "blockId": "T10-057",
+     "chapterKey": "acc1obj-ch21",
+     "label": "투자부동산"
+    },
+    {
+     "bookId": "theory-acc-fin-sf",
+     "blockId": "accf-ch21-s07",
+     "chapterKey": "accf-ch21",
+     "label": "02 공정가치모형"
+    }
+   ]
   }
  ],
  "theoryBlocks": [],

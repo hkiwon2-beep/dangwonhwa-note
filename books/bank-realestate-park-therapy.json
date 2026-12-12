@@ -1761,8 +1761,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u05-s03",
+     "chapterKey": "pt20-u05",
+     "label": "가격제원칙"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u02-s02",
-     "label": "2. 연관재"
+     "chapterKey": "pt20-u02",
+     "label": "연관재"
     }
    ]
   },
@@ -2901,8 +2908,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u02-s08",
+     "chapterKey": "pt20-u02",
+     "label": "할당효율적 시장"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u02-s09",
-     "label": "9. 효율적 시장"
+     "chapterKey": "pt20-u02",
+     "label": "효율적 시장"
     }
    ]
   },
@@ -2933,8 +2947,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u02-s08",
+     "chapterKey": "pt20-u02",
+     "label": "할당효율적 시장"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u02-s09",
-     "label": "9. 효율적 시장"
+     "chapterKey": "pt20-u02",
+     "label": "효율적 시장"
     }
    ]
   },
@@ -2960,8 +2981,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u02-s08",
+     "chapterKey": "pt20-u02",
+     "label": "할당효율적 시장"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u02-s09",
-     "label": "9. 효율적 시장"
+     "chapterKey": "pt20-u02",
+     "label": "효율적 시장"
     }
    ]
   },
@@ -2992,8 +3020,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u02-s08",
+     "chapterKey": "pt20-u02",
+     "label": "할당효율적 시장"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u02-s09",
-     "label": "9. 효율적 시장"
+     "chapterKey": "pt20-u02",
+     "label": "효율적 시장"
     }
    ]
   },
@@ -3019,8 +3054,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u02-s08",
+     "chapterKey": "pt20-u02",
+     "label": "할당효율적 시장"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u02-s09",
-     "label": "9. 효율적 시장"
+     "chapterKey": "pt20-u02",
+     "label": "효율적 시장"
     }
    ]
   },
@@ -3299,8 +3341,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u02-s07",
+     "chapterKey": "pt20-u02",
+     "label": "완전경쟁시장"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u02-s09",
-     "label": "9. 효율적 시장"
+     "chapterKey": "pt20-u02",
+     "label": "효율적 시장"
     }
    ]
   },
@@ -4677,7 +4726,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u03-s02",
+     "chapterKey": "pt20-u03",
+     "label": "Ⅲ. 정책론"
+    }
+   ]
   },
   {
    "number": "22-④",
@@ -4703,7 +4759,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u03-s02",
+     "chapterKey": "pt20-u03",
+     "label": "Ⅲ. 정책론"
+    }
+   ]
   },
   {
    "number": "22-⑤",
@@ -4756,7 +4819,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u03-s02",
+     "chapterKey": "pt20-u03",
+     "label": "Ⅲ. 정책론"
+    }
+   ]
   },
   {
    "number": "22-⑦",
@@ -5067,7 +5137,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u01-s09",
+     "chapterKey": "pt20-u01",
+     "label": "효율성과 형평성"
+    }
+   ]
   },
   {
    "number": "25-②",
@@ -5091,8 +5168,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u01-s09",
+     "chapterKey": "pt20-u01",
+     "label": "효율성과 형평성"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u03-s05",
-     "label": "5. 부동산정책"
+     "chapterKey": "pt20-u03",
+     "label": "부동산정책"
     }
    ]
   },
@@ -5118,8 +5202,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u01-s09",
+     "chapterKey": "pt20-u01",
+     "label": "효율성과 형평성"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u02-s06",
-     "label": "6. 경쟁(초과이윤이 없어질 때까지) MM) 경쟁뜨면 “초과이윤=0”"
+     "chapterKey": "pt20-u02",
+     "label": "Ⅱ. 경제론"
     }
    ]
   },
@@ -5150,8 +5241,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u01-s09",
+     "chapterKey": "pt20-u01",
+     "label": "효율성과 형평성"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u02-s06",
-     "label": "6. 경쟁(초과이윤이 없어질 때까지) MM) 경쟁뜨면 “초과이윤=0”"
+     "chapterKey": "pt20-u02",
+     "label": "Ⅱ. 경제론"
     }
    ]
   },
@@ -5174,7 +5272,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u01-s09",
+     "chapterKey": "pt20-u01",
+     "label": "효율성과 형평성"
+    }
+   ]
   },
   {
    "number": "25-⑥",
@@ -5235,8 +5340,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u01-s09",
+     "chapterKey": "pt20-u01",
+     "label": "효율성과 형평성"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u02-s05",
-     "label": "5. 비용(공급자의 정상이윤이 포함됨)=가격"
+     "chapterKey": "pt20-u02",
+     "label": "비용(공급자의 정상이윤이 포함됨)=가격"
     }
    ]
   },
@@ -5264,7 +5376,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u02-s08",
+     "chapterKey": "pt20-u02",
+     "label": "할당효율적 시장"
+    }
+   ]
   },
   {
    "number": "26-②",
@@ -5290,7 +5409,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u13-s01",
+     "chapterKey": "pt20-u13",
+     "label": "제도"
+    }
+   ]
   },
   {
    "number": "26-③",
@@ -5311,7 +5437,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u02-s01",
+     "chapterKey": "pt20-u02",
+     "label": "시장(수요와 공급)"
+    }
+   ]
   },
   {
    "number": "26-④",
@@ -5332,7 +5465,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u13-s01",
+     "chapterKey": "pt20-u13",
+     "label": "제도"
+    }
+   ]
   },
   {
    "number": "26-⑤",
@@ -5358,7 +5498,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u13-s04",
+     "chapterKey": "pt20-u13",
+     "label": "보금자리론(저소득층의 주거안정 도모)"
+    }
+   ]
   },
   {
    "number": "26-⑥",
@@ -5379,7 +5526,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u13-s04",
+     "chapterKey": "pt20-u13",
+     "label": "보금자리론(저소득층의 주거안정 도모)"
+    }
+   ]
   },
   {
    "number": "26-⑦",
@@ -5434,8 +5588,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u13-s04",
+     "chapterKey": "pt20-u13",
+     "label": "보금자리론(저소득층의 주거안정 도모)"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u03-s01",
-     "label": "1. 부동산문제의 특징"
+     "chapterKey": "pt20-u03",
+     "label": "부동산문제의 특징"
     }
    ]
   },
@@ -5517,7 +5678,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u02-s05",
+     "chapterKey": "pt20-u02",
+     "label": "비용(공급자의 정상이윤이 포함됨)=가격"
+    }
+   ]
   },
   {
    "number": "27-⑤",
@@ -5538,7 +5706,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u03-s04",
+     "chapterKey": "pt20-u03",
+     "label": "정책의 순서"
+    }
+   ]
   },
   {
    "number": "27-⑥",
@@ -5559,7 +5734,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u01-s02",
+     "chapterKey": "pt20-u01",
+     "label": "Ⅰ. 부동산학 총론"
+    }
+   ]
   },
   {
    "number": "28-①",
@@ -5585,7 +5767,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u02-s01",
+     "chapterKey": "pt20-u02",
+     "label": "시장(수요와 공급)"
+    }
+   ]
   },
   {
    "number": "28-②",
@@ -5606,7 +5795,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u02-s01",
+     "chapterKey": "pt20-u02",
+     "label": "시장(수요와 공급)"
+    }
+   ]
   },
   {
    "number": "28-③",
@@ -5632,7 +5828,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u02-s01",
+     "chapterKey": "pt20-u02",
+     "label": "시장(수요와 공급)"
+    }
+   ]
   },
   {
    "number": "28-④",
@@ -5658,7 +5861,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u02-s01",
+     "chapterKey": "pt20-u02",
+     "label": "시장(수요와 공급)"
+    }
+   ]
   },
   {
    "number": "28-⑤",
@@ -5682,8 +5892,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u06-s05",
+     "chapterKey": "pt20-u06",
+     "label": "Ⅵ. 지대이론"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u02-s11",
-     "label": "11. 탄력성"
+     "chapterKey": "pt20-u02",
+     "label": "탄력성"
     }
    ]
   },
@@ -5746,8 +5963,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u13-s01",
+     "chapterKey": "pt20-u13",
+     "label": "제도"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u02-s01",
-     "label": "1. 시장(수요와 공급)"
+     "chapterKey": "pt20-u02",
+     "label": "시장(수요와 공급)"
     }
    ]
   },
@@ -5770,7 +5994,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u13-s01",
+     "chapterKey": "pt20-u13",
+     "label": "제도"
+    }
+   ]
   },
   {
    "number": "29-③",
@@ -5791,7 +6022,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u13-s01",
+     "chapterKey": "pt20-u13",
+     "label": "제도"
+    }
+   ]
   },
   {
    "number": "29-④",
@@ -5812,7 +6050,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u13-s01",
+     "chapterKey": "pt20-u13",
+     "label": "제도"
+    }
+   ]
   },
   {
    "number": "29-⑤",
@@ -5833,7 +6078,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u13-s01",
+     "chapterKey": "pt20-u13",
+     "label": "제도"
+    }
+   ]
   },
   {
    "number": "29-⑥",
@@ -5859,7 +6111,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u13-s01",
+     "chapterKey": "pt20-u13",
+     "label": "제도"
+    }
+   ]
   },
   {
    "number": "29-⑦",
@@ -5885,7 +6144,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u13-s01",
+     "chapterKey": "pt20-u13",
+     "label": "제도"
+    }
+   ]
   },
   {
    "number": "30-①",
@@ -6130,8 +6396,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u03-s07",
+     "chapterKey": "pt20-u03",
+     "label": "부동산정책의 수단"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u03-s05",
-     "label": "5. 부동산정책"
+     "chapterKey": "pt20-u03",
+     "label": "부동산정책"
     }
    ]
   },
@@ -6162,8 +6435,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u03-s07",
+     "chapterKey": "pt20-u03",
+     "label": "부동산정책의 수단"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u03-s05",
-     "label": "5. 부동산정책"
+     "chapterKey": "pt20-u03",
+     "label": "부동산정책"
     }
    ]
   },
@@ -6194,8 +6474,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u03-s07",
+     "chapterKey": "pt20-u03",
+     "label": "부동산정책의 수단"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u03-s05",
-     "label": "5. 부동산정책"
+     "chapterKey": "pt20-u03",
+     "label": "부동산정책"
     }
    ]
   },
@@ -6339,7 +6626,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u04-s01",
+     "chapterKey": "pt20-u04",
+     "label": "기대수익률과 요구수익률"
+    }
+   ]
   },
   {
    "number": "34-②",
@@ -6365,7 +6659,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u04-s01",
+     "chapterKey": "pt20-u04",
+     "label": "기대수익률과 요구수익률"
+    }
+   ]
   },
   {
    "number": "34-③",
@@ -6482,7 +6783,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u04-s01",
+     "chapterKey": "pt20-u04",
+     "label": "기대수익률과 요구수익률"
+    }
+   ]
   },
   {
    "number": "34-⑦",
@@ -6508,7 +6816,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u04-s01",
+     "chapterKey": "pt20-u04",
+     "label": "기대수익률과 요구수익률"
+    }
+   ]
   },
   {
    "number": "34-⑧",
@@ -7490,7 +7805,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u01-s04",
+     "chapterKey": "pt20-u01",
+     "label": "Ⅰ. 부동산학 총론"
+    }
+   ]
   },
   {
    "number": "39-②",
@@ -7516,7 +7838,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u04-s03",
+     "chapterKey": "pt20-u04",
+     "label": "Ⅳ. 투자론"
+    }
+   ]
   },
   {
    "number": "40-①",
@@ -7540,8 +7869,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u04-s11",
+     "chapterKey": "pt20-u04",
+     "label": "화폐의 시간가치계수"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u04-s09",
-     "label": "9. 현금의 흐름판단 【 취득, 보유(소득이득), 양도(자본이득) 】"
+     "chapterKey": "pt20-u04",
+     "label": "Ⅳ. 투자론"
     }
    ]
   },
@@ -7567,8 +7903,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u04-s03",
+     "chapterKey": "pt20-u04",
+     "label": "Ⅳ. 투자론"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u04-s09",
-     "label": "9. 현금의 흐름판단 【 취득, 보유(소득이득), 양도(자본이득) 】"
+     "chapterKey": "pt20-u04",
+     "label": "Ⅳ. 투자론"
     }
    ]
   },
@@ -7594,8 +7937,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u04-s03",
+     "chapterKey": "pt20-u04",
+     "label": "Ⅳ. 투자론"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u04-s09",
-     "label": "9. 현금의 흐름판단 【 취득, 보유(소득이득), 양도(자본이득) 】"
+     "chapterKey": "pt20-u04",
+     "label": "Ⅳ. 투자론"
     }
    ]
   },
@@ -7626,8 +7976,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u04-s03",
+     "chapterKey": "pt20-u04",
+     "label": "Ⅳ. 투자론"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u04-s09",
-     "label": "9. 현금의 흐름판단 【 취득, 보유(소득이득), 양도(자본이득) 】"
+     "chapterKey": "pt20-u04",
+     "label": "Ⅳ. 투자론"
     }
    ]
   },
@@ -7793,8 +8150,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u04-s04",
+     "chapterKey": "pt20-u04",
+     "label": "어림셈법(어림잡아 셈하는 방법)"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u04-s05",
-     "label": "5. 기타 투자분석기법"
+     "chapterKey": "pt20-u04",
+     "label": "기타 투자분석기법"
     }
    ]
   },
@@ -7825,8 +8189,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u04-s04",
+     "chapterKey": "pt20-u04",
+     "label": "어림셈법(어림잡아 셈하는 방법)"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u04-s05",
-     "label": "5. 기타 투자분석기법"
+     "chapterKey": "pt20-u04",
+     "label": "기타 투자분석기법"
     }
    ]
   },
@@ -7852,8 +8223,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u04-s04",
+     "chapterKey": "pt20-u04",
+     "label": "어림셈법(어림잡아 셈하는 방법)"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u04-s05",
-     "label": "5. 기타 투자분석기법"
+     "chapterKey": "pt20-u04",
+     "label": "기타 투자분석기법"
     }
    ]
   },
@@ -8007,8 +8385,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u04-s04",
+     "chapterKey": "pt20-u04",
+     "label": "어림셈법(어림잡아 셈하는 방법)"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u04-s05",
-     "label": "5. 기타 투자분석기법"
+     "chapterKey": "pt20-u04",
+     "label": "기타 투자분석기법"
     }
    ]
   },
@@ -8034,8 +8419,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u04-s04",
+     "chapterKey": "pt20-u04",
+     "label": "어림셈법(어림잡아 셈하는 방법)"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u04-s05",
-     "label": "5. 기타 투자분석기법"
+     "chapterKey": "pt20-u04",
+     "label": "기타 투자분석기법"
     }
    ]
   },
@@ -9346,8 +9738,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u01-s08",
+     "chapterKey": "pt20-u01",
+     "label": "Ⅰ. 부동산학 총론"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u05-s01",
-     "label": "1. 가치와 가격"
+     "chapterKey": "pt20-u05",
+     "label": "가치와 가격"
     }
    ]
   },
@@ -9378,8 +9777,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u01-s02",
+     "chapterKey": "pt20-u01",
+     "label": "Ⅰ. 부동산학 총론"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u05-s01",
-     "label": "1. 가치와 가격"
+     "chapterKey": "pt20-u05",
+     "label": "가치와 가격"
     }
    ]
   },
@@ -9410,8 +9816,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u01-s02",
+     "chapterKey": "pt20-u01",
+     "label": "Ⅰ. 부동산학 총론"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u05-s01",
-     "label": "1. 가치와 가격"
+     "chapterKey": "pt20-u05",
+     "label": "가치와 가격"
     }
    ]
   },
@@ -9434,7 +9847,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u01-s02",
+     "chapterKey": "pt20-u01",
+     "label": "Ⅰ. 부동산학 총론"
+    }
+   ]
   },
   {
    "number": "49-⑤",
@@ -10281,8 +10701,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u01-s04",
+     "chapterKey": "pt20-u01",
+     "label": "Ⅰ. 부동산학 총론"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u08-s01",
-     "label": "1. 주거입지론: 한계교통비용=한계주거비용 (조건: 한계교통비용이 “0”이 되는 지점이 더 外바깥쪽에 있을 때)"
+     "chapterKey": "pt20-u08",
+     "label": "Ⅷ. 입지이론"
     }
    ]
   },
@@ -10308,8 +10735,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u06-s02",
+     "chapterKey": "pt20-u06",
+     "label": "Ⅵ. 지대이론"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u08-s01",
-     "label": "1. 주거입지론: 한계교통비용=한계주거비용 (조건: 한계교통비용이 “0”이 되는 지점이 더 外바깥쪽에 있을 때)"
+     "chapterKey": "pt20-u08",
+     "label": "Ⅷ. 입지이론"
     }
    ]
   },
@@ -10335,8 +10769,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u06-s02",
+     "chapterKey": "pt20-u06",
+     "label": "Ⅵ. 지대이론"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u08-s01",
-     "label": "1. 주거입지론: 한계교통비용=한계주거비용 (조건: 한계교통비용이 “0”이 되는 지점이 더 外바깥쪽에 있을 때)"
+     "chapterKey": "pt20-u08",
+     "label": "Ⅷ. 입지이론"
     }
    ]
   },
@@ -10362,8 +10803,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u01-s04",
+     "chapterKey": "pt20-u01",
+     "label": "Ⅰ. 부동산학 총론"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u08-s01",
-     "label": "1. 주거입지론: 한계교통비용=한계주거비용 (조건: 한계교통비용이 “0”이 되는 지점이 더 外바깥쪽에 있을 때)"
+     "chapterKey": "pt20-u08",
+     "label": "Ⅷ. 입지이론"
     }
    ]
   },
@@ -10389,8 +10837,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u06-s02",
+     "chapterKey": "pt20-u06",
+     "label": "Ⅵ. 지대이론"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u08-s01",
-     "label": "1. 주거입지론: 한계교통비용=한계주거비용 (조건: 한계교통비용이 “0”이 되는 지점이 더 外바깥쪽에 있을 때)"
+     "chapterKey": "pt20-u08",
+     "label": "Ⅷ. 입지이론"
     }
    ]
   },
@@ -10674,8 +11129,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u01-s04",
+     "chapterKey": "pt20-u01",
+     "label": "Ⅰ. 부동산학 총론"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u07-s07",
-     "label": "7. 경제기반분석: 기반활동(도시성장을 주도), 비기반활동, 경제기반승수(총고용인수의 배수)"
+     "chapterKey": "pt20-u07",
+     "label": "Ⅶ. 부동산이용"
     }
    ]
   },
@@ -10787,8 +11249,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u01-s04",
+     "chapterKey": "pt20-u01",
+     "label": "Ⅰ. 부동산학 총론"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u07-s07",
-     "label": "7. 경제기반분석: 기반활동(도시성장을 주도), 비기반활동, 경제기반승수(총고용인수의 배수)"
+     "chapterKey": "pt20-u07",
+     "label": "Ⅶ. 부동산이용"
     }
    ]
   },
@@ -10846,8 +11315,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u07-s08",
+     "chapterKey": "pt20-u07",
+     "label": "Ⅶ. 부동산이용"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u07-s07",
-     "label": "7. 경제기반분석: 기반활동(도시성장을 주도), 비기반활동, 경제기반승수(총고용인수의 배수)"
+     "chapterKey": "pt20-u07",
+     "label": "Ⅶ. 부동산이용"
     }
    ]
   },
@@ -10897,7 +11373,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u10-s01",
+     "chapterKey": "pt20-u10",
+     "label": "Ⅹ. 부동산관리와 마케팅"
+    }
+   ]
   },
   {
    "number": "58-③",
@@ -10918,7 +11401,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u10-s01",
+     "chapterKey": "pt20-u10",
+     "label": "Ⅹ. 부동산관리와 마케팅"
+    }
+   ]
   },
   {
    "number": "58-④",
@@ -10939,7 +11429,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u10-s01",
+     "chapterKey": "pt20-u10",
+     "label": "Ⅹ. 부동산관리와 마케팅"
+    }
+   ]
   },
   {
    "number": "58-⑤",
@@ -10960,7 +11457,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u10-s01",
+     "chapterKey": "pt20-u10",
+     "label": "Ⅹ. 부동산관리와 마케팅"
+    }
+   ]
   },
   {
    "number": "58-⑥",
@@ -11249,7 +11753,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u02-s11",
+     "chapterKey": "pt20-u02",
+     "label": "탄력성"
+    }
+   ]
   },
   {
    "number": "60-②",
@@ -11270,7 +11781,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u02-s02",
+     "chapterKey": "pt20-u02",
+     "label": "연관재"
+    }
+   ]
   },
   {
    "number": "60-③",
@@ -11291,7 +11809,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u07-s06",
+     "chapterKey": "pt20-u07",
+     "label": "Ⅶ. 부동산이용"
+    }
+   ]
   },
   {
    "number": "60-④",
@@ -11312,7 +11837,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u05-s02",
+     "chapterKey": "pt20-u05",
+     "label": "가치발생요인과 가치형성요인"
+    }
+   ]
   },
   {
    "number": "60-⑤",
@@ -12181,7 +12713,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u09-s01",
+     "chapterKey": "pt20-u09",
+     "label": "Ⅸ. 부동산개발"
+    }
+   ]
   },
   {
    "number": "65-②",
@@ -12207,7 +12746,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u09-s01",
+     "chapterKey": "pt20-u09",
+     "label": "Ⅸ. 부동산개발"
+    }
+   ]
   },
   {
    "number": "65-③",
@@ -12233,7 +12779,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u09-s01",
+     "chapterKey": "pt20-u09",
+     "label": "Ⅸ. 부동산개발"
+    }
+   ]
   },
   {
    "number": "65-④",
@@ -12257,8 +12810,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u09-s01",
+     "chapterKey": "pt20-u09",
+     "label": "Ⅸ. 부동산개발"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u09-s06",
-     "label": "6. 차지방식(구차지-권리금), 토지개발신탁(명의: 개발업자), 등가교환방식(현물로), 컨소시엄구성방식"
+     "chapterKey": "pt20-u09",
+     "label": "Ⅸ. 부동산개발"
     }
    ]
   },
@@ -12289,8 +12849,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u09-s01",
+     "chapterKey": "pt20-u09",
+     "label": "Ⅸ. 부동산개발"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u09-s03",
-     "label": "3. 개발(계획➙협의➙인가➙시행➙처분)"
+     "chapterKey": "pt20-u09",
+     "label": "개발(계획➙협의➙인가➙시행➙처분)"
     }
    ]
   },
@@ -12313,7 +12880,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u09-s01",
+     "chapterKey": "pt20-u09",
+     "label": "Ⅸ. 부동산개발"
+    }
+   ]
   },
   {
    "number": "65-⑦",
@@ -12334,7 +12908,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u09-s01",
+     "chapterKey": "pt20-u09",
+     "label": "Ⅸ. 부동산개발"
+    }
+   ]
   },
   {
    "number": "66-①",
@@ -12581,7 +13162,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u01-s02",
+     "chapterKey": "pt20-u01",
+     "label": "Ⅰ. 부동산학 총론"
+    }
+   ]
   },
   {
    "number": "67-②",
@@ -12605,8 +13193,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u02-s09",
+     "chapterKey": "pt20-u02",
+     "label": "효율적 시장"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u03-s01",
-     "label": "1. 부동산문제의 특징"
+     "chapterKey": "pt20-u03",
+     "label": "부동산문제의 특징"
     }
    ]
   },
@@ -12629,7 +13224,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u10-s03",
+     "chapterKey": "pt20-u10",
+     "label": "Ⅹ. 부동산관리와 마케팅"
+    }
+   ]
   },
   {
    "number": "67-④",
@@ -12650,7 +13252,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u02-s01",
+     "chapterKey": "pt20-u02",
+     "label": "시장(수요와 공급)"
+    }
+   ]
   },
   {
    "number": "67-⑤",
@@ -12671,7 +13280,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u12-s06",
+     "chapterKey": "pt20-u12",
+     "label": "Ⅻ. 핵심사항"
+    }
+   ]
   },
   {
    "number": "67-⑥",
@@ -12700,8 +13316,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u08-s02",
+     "chapterKey": "pt20-u08",
+     "label": "상업입지론:"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u02-s02",
-     "label": "2. 연관재"
+     "chapterKey": "pt20-u02",
+     "label": "연관재"
     }
    ]
   },
@@ -12727,8 +13350,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u01-s09",
+     "chapterKey": "pt20-u01",
+     "label": "효율성과 형평성"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u13-s03",
-     "label": "3. 공법관련2"
+     "chapterKey": "pt20-u13",
+     "label": "공법관련2"
     }
    ]
   },
@@ -12751,7 +13381,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u07-s01",
+     "chapterKey": "pt20-u07",
+     "label": "Ⅶ. 부동산이용"
+    }
+   ]
   },
   {
    "number": "68-③",
@@ -12777,7 +13414,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u09-s03",
+     "chapterKey": "pt20-u09",
+     "label": "개발(계획➙협의➙인가➙시행➙처분)"
+    }
+   ]
   },
   {
    "number": "68-④",
@@ -12801,8 +13445,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u09-s03",
+     "chapterKey": "pt20-u09",
+     "label": "개발(계획➙협의➙인가➙시행➙처분)"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u07-s01",
-     "label": "1. 토지이용의 상한선과 하한선: (조총손) 조방한계, 총수입=총비용, 손익분기점"
+     "chapterKey": "pt20-u07",
+     "label": "Ⅶ. 부동산이용"
     }
    ]
   },
@@ -12825,7 +13476,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u09-s03",
+     "chapterKey": "pt20-u09",
+     "label": "개발(계획➙협의➙인가➙시행➙처분)"
+    }
+   ]
   },
   {
    "number": "69-①",
@@ -12849,8 +13507,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u07-s01",
+     "chapterKey": "pt20-u07",
+     "label": "Ⅶ. 부동산이용"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u03-s03",
-     "label": "3. 시장실패의 원인 (정부입장에서 판단)"
+     "chapterKey": "pt20-u03",
+     "label": "시장실패의 원인 (정부입장에서 판단)"
     }
    ]
   },
@@ -12932,7 +13597,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u04-s06",
+     "chapterKey": "pt20-u04",
+     "label": "가격=수익/수익률"
+    }
+   ]
   },
   {
    "number": "69-⑤",
@@ -13421,8 +14093,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u02-s02",
+     "chapterKey": "pt20-u02",
+     "label": "연관재"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u11-s05",
-     "label": "5. 저당담보부증권의 종류: [지분형, 혼합형, 채권형] 혼합형의 진화된 형태: CMO(다계층채권)"
+     "chapterKey": "pt20-u11",
+     "label": "Ⅺ. 금융론"
     }
    ]
   },
@@ -13448,8 +14127,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u02-s11",
+     "chapterKey": "pt20-u02",
+     "label": "탄력성"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u11-s05",
-     "label": "5. 저당담보부증권의 종류: [지분형, 혼합형, 채권형] 혼합형의 진화된 형태: CMO(다계층채권)"
+     "chapterKey": "pt20-u11",
+     "label": "Ⅺ. 금융론"
     }
    ]
   },
@@ -13475,8 +14161,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u05-s05",
+     "chapterKey": "pt20-u05",
+     "label": "감가상각과 감가수정"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u11-s05",
-     "label": "5. 저당담보부증권의 종류: [지분형, 혼합형, 채권형] 혼합형의 진화된 형태: CMO(다계층채권)"
+     "chapterKey": "pt20-u11",
+     "label": "Ⅺ. 금융론"
     }
    ]
   },
@@ -13529,8 +14222,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u03-s04",
+     "chapterKey": "pt20-u03",
+     "label": "정책의 순서"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u11-s05",
-     "label": "5. 저당담보부증권의 종류: [지분형, 혼합형, 채권형] 혼합형의 진화된 형태: CMO(다계층채권)"
+     "chapterKey": "pt20-u11",
+     "label": "Ⅺ. 금융론"
     }
    ]
   },
@@ -13790,8 +14490,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u04-s06",
+     "chapterKey": "pt20-u04",
+     "label": "가격=수익/수익률"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u13-s06",
-     "label": "6. 부동산투자회사법"
+     "chapterKey": "pt20-u13",
+     "label": "부동산투자회사법"
     }
    ]
   },
@@ -13814,7 +14521,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u08-s01",
+     "chapterKey": "pt20-u08",
+     "label": "Ⅷ. 입지이론"
+    }
+   ]
   },
   {
    "number": "76-③",
@@ -13843,8 +14557,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u11-s05",
+     "chapterKey": "pt20-u11",
+     "label": "Ⅺ. 금융론"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u11-s04",
-     "label": "4. 저당채권의 유동화: 자본시장의 투자자를 만족시켜줘야 함,"
+     "chapterKey": "pt20-u11",
+     "label": "Ⅺ. 금융론"
     }
    ]
   },
@@ -13902,8 +14623,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u13-s06",
+     "chapterKey": "pt20-u13",
+     "label": "부동산투자회사법"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u10-s01",
-     "label": "1. 부동산관리의 3방식: 자가관리, 혼합관리, 위탁관리 가장 바람직한 관리유형은 없음, 보안관리의"
+     "chapterKey": "pt20-u10",
+     "label": "Ⅹ. 부동산관리와 마케팅"
     }
    ]
   },
@@ -13931,7 +14659,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u13-s06",
+     "chapterKey": "pt20-u13",
+     "label": "부동산투자회사법"
+    }
+   ]
   },
   {
    "number": "76-⑦",
@@ -13955,8 +14690,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u13-s06",
+     "chapterKey": "pt20-u13",
+     "label": "부동산투자회사법"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u10-s01",
-     "label": "1. 부동산관리의 3방식: 자가관리, 혼합관리, 위탁관리 가장 바람직한 관리유형은 없음, 보안관리의"
+     "chapterKey": "pt20-u10",
+     "label": "Ⅹ. 부동산관리와 마케팅"
     }
    ]
   },
@@ -13979,7 +14721,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u13-s06",
+     "chapterKey": "pt20-u13",
+     "label": "부동산투자회사법"
+    }
+   ]
   },
   {
    "number": "76-⑨",
@@ -14000,7 +14749,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u06-s02",
+     "chapterKey": "pt20-u06",
+     "label": "Ⅵ. 지대이론"
+    }
+   ]
   },
   {
    "number": "77-①",
@@ -14181,7 +14937,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u12-s01",
+     "chapterKey": "pt20-u12",
+     "label": "위험과 수익의 비례관계"
+    }
+   ]
   },
   {
    "number": "78-②",
@@ -14207,7 +14970,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u12-s01",
+     "chapterKey": "pt20-u12",
+     "label": "위험과 수익의 비례관계"
+    }
+   ]
   },
   {
    "number": "78-③",
@@ -14231,8 +15001,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u12-s01",
+     "chapterKey": "pt20-u12",
+     "label": "위험과 수익의 비례관계"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u04-s09",
-     "label": "9. 현금의 흐름판단 【 취득, 보유(소득이득), 양도(자본이득) 】"
+     "chapterKey": "pt20-u04",
+     "label": "Ⅳ. 투자론"
     }
    ]
   },
@@ -14260,7 +15037,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u12-s01",
+     "chapterKey": "pt20-u12",
+     "label": "위험과 수익의 비례관계"
+    }
+   ]
   },
   {
    "number": "78-⑤",
@@ -14286,7 +15070,14 @@
    "answerOrigin": "derived",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u12-s01",
+     "chapterKey": "pt20-u12",
+     "label": "위험과 수익의 비례관계"
+    }
+   ]
   },
   {
    "number": "79",
@@ -14309,7 +15100,14 @@
    "source": "합격테라피 문제(2020) · 79번",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "theoryRefs": [],
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u13-s01",
+     "chapterKey": "pt20-u13",
+     "label": "제도"
+    }
+   ],
    "answerOrigin": "explanation"
   },
   {
@@ -14498,8 +15296,21 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u02-s04",
+     "chapterKey": "pt20-u02",
+     "label": "수요의 변화, 수요량의 변화"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u02-s03",
-     "label": "3. 균형점(수요량Qd=Qs공급량)"
+     "chapterKey": "pt20-u02",
+     "label": "균형점(수요량Qd=Qs공급량)"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u02-s01",
+     "chapterKey": "pt20-u02",
+     "label": "시장(수요와 공급)"
     }
    ],
    "answerOrigin": "explanation"
@@ -14588,8 +15399,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u04-s09",
+     "chapterKey": "pt20-u04",
+     "label": "Ⅳ. 투자론"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u05-s07",
-     "label": "7. 기대이율과 환원이율"
+     "chapterKey": "pt20-u05",
+     "label": "기대이율과 환원이율"
     }
    ],
    "answerOrigin": "explanation"
@@ -14648,8 +15466,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u08-s04",
+     "chapterKey": "pt20-u08",
+     "label": "Ⅷ. 입지이론"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u01-s01",
-     "label": "1. 복합개념(법, 경, 기) 기본적 체계 - 모든 판단의 기본(타당성분석, 관리, 최유효이용의 판단)"
+     "chapterKey": "pt20-u01",
+     "label": "Ⅰ. 부동산학 총론"
     }
    ]
   },
@@ -14678,7 +15503,14 @@
     {
      "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u01-s04",
-     "label": "4. 부동산 활동 - 동적, 동태적 분석, 주체(○), 목적(○), 활동의 결과로 현상이 나타남"
+     "chapterKey": "pt20-u01",
+     "label": "Ⅰ. 부동산학 총론"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u01-s02",
+     "chapterKey": "pt20-u01",
+     "label": "Ⅰ. 부동산학 총론"
     }
    ]
   },
@@ -14754,8 +15586,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
-     "blockId": "pt20-u07-s03",
-     "label": "3. 최유효이용(최고·최선의 이용): 보통사람, 법·경·기로 판단, 객관적 증거로 뒷받침(×)→최고는 아님"
+     "blockId": "pt20-u01-s05",
+     "chapterKey": "pt20-u01",
+     "label": "Ⅰ. 부동산학 총론"
     }
    ]
   },
@@ -14812,8 +15645,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
-     "blockId": "pt20-u01-s04",
-     "label": "4. 부동산 활동 - 동적, 동태적 분석, 주체(○), 목적(○), 활동의 결과로 현상이 나타남"
+     "blockId": "pt20-u01-s01",
+     "chapterKey": "pt20-u01",
+     "label": "Ⅰ. 부동산학 총론"
     }
    ]
   },
@@ -14906,7 +15740,14 @@
     {
      "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u02-s01",
-     "label": "1. 시장(수요와 공급)"
+     "chapterKey": "pt20-u02",
+     "label": "시장(수요와 공급)"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u07-s02",
+     "chapterKey": "pt20-u07",
+     "label": "Ⅶ. 부동산이용"
     }
    ]
   },
@@ -14968,8 +15809,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u02-s04",
+     "chapterKey": "pt20-u02",
+     "label": "수요의 변화, 수요량의 변화"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u02-s11",
-     "label": "11. 탄력성"
+     "chapterKey": "pt20-u02",
+     "label": "탄력성"
     }
    ]
   },
@@ -15006,8 +15854,21 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u04-s06",
+     "chapterKey": "pt20-u04",
+     "label": "가격=수익/수익률"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u02-s01",
-     "label": "1. 시장(수요와 공급)"
+     "chapterKey": "pt20-u02",
+     "label": "시장(수요와 공급)"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u07-s02",
+     "chapterKey": "pt20-u07",
+     "label": "Ⅶ. 부동산이용"
     }
    ]
   },
@@ -15108,8 +15969,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u13-s01",
+     "chapterKey": "pt20-u13",
+     "label": "제도"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u02-s11",
-     "label": "11. 탄력성"
+     "chapterKey": "pt20-u02",
+     "label": "탄력성"
     }
    ]
   },
@@ -15169,7 +16037,14 @@
     {
      "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u07-s06",
-     "label": "6. 침입과 계승: 하향여과의 시작(=침입), 하향여과의 완료(=계승) ,"
+     "chapterKey": "pt20-u07",
+     "label": "Ⅶ. 부동산이용"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u13-s01",
+     "chapterKey": "pt20-u13",
+     "label": "제도"
     }
    ]
   },
@@ -15338,8 +16213,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u08-s02",
+     "chapterKey": "pt20-u08",
+     "label": "상업입지론:"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u08-s03",
-     "label": "3. 공업입지론: [비용→수요→이윤극대화]"
+     "chapterKey": "pt20-u08",
+     "label": "공업입지론: [비용→수요→이윤극대화]"
     }
    ]
   },
@@ -15409,7 +16291,14 @@
    "source": "족집게문제특강(2021) · 25번",
    "originMissingAnswer": true,
    "originMissingExplanation": true,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u08-s02",
+     "chapterKey": "pt20-u08",
+     "label": "상업입지론:"
+    }
+   ]
   },
   {
    "number": "26",
@@ -15554,8 +16443,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
-     "blockId": "pt20-u01-s07",
-     "label": "7. 인근지역의 생애주기(성➙성➙쇠➙천➙악) →집단적 노후화"
+     "blockId": "pt20-u03-s03",
+     "chapterKey": "pt20-u03",
+     "label": "시장실패의 원인 (정부입장에서 판단)"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u12-s05",
+     "chapterKey": "pt20-u12",
+     "label": "Ⅻ. 핵심사항"
     }
    ]
   },
@@ -15676,7 +16572,14 @@
    "source": "족집게문제특강(2021) · 33번",
    "originMissingAnswer": true,
    "originMissingExplanation": true,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u10-s03",
+     "chapterKey": "pt20-u10",
+     "label": "Ⅹ. 부동산관리와 마케팅"
+    }
+   ]
   },
   {
    "number": "34",
@@ -15726,7 +16629,14 @@
     {
      "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u03-s07",
-     "label": "7. 부동산정책의 수단"
+     "chapterKey": "pt20-u03",
+     "label": "부동산정책의 수단"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u08-s01",
+     "chapterKey": "pt20-u08",
+     "label": "Ⅷ. 입지이론"
     }
    ]
   },
@@ -15812,8 +16722,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
-     "blockId": "pt20-u02-s11",
-     "label": "11. 탄력성"
+     "blockId": "pt20-u01-s09",
+     "chapterKey": "pt20-u01",
+     "label": "효율성과 형평성"
     }
    ]
   },
@@ -15872,8 +16783,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u10-s01",
+     "chapterKey": "pt20-u10",
+     "label": "Ⅹ. 부동산관리와 마케팅"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u04-s09",
-     "label": "9. 현금의 흐름판단 【 취득, 보유(소득이득), 양도(자본이득) 】"
+     "chapterKey": "pt20-u04",
+     "label": "Ⅳ. 투자론"
     }
    ]
   },
@@ -15911,8 +16829,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u13-s06",
+     "chapterKey": "pt20-u13",
+     "label": "부동산투자회사법"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u04-s08",
-     "label": "8. (금융의)지렛대효과"
+     "chapterKey": "pt20-u04",
+     "label": "(금융의)지렛대효과"
     }
    ]
   },
@@ -15949,8 +16874,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u12-s03",
+     "chapterKey": "pt20-u12",
+     "label": "Ⅻ. 핵심사항"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u04-s08",
-     "label": "8. (금융의)지렛대효과"
+     "chapterKey": "pt20-u04",
+     "label": "(금융의)지렛대효과"
     }
    ]
   },
@@ -16018,7 +16950,14 @@
    "source": "족집게문제특강(2021) · 44번",
    "originMissingAnswer": true,
    "originMissingExplanation": true,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u04-s01",
+     "chapterKey": "pt20-u04",
+     "label": "기대수익률과 요구수익률"
+    }
+   ]
   },
   {
    "number": "45",
@@ -16062,7 +17001,14 @@
    "source": "족집게문제특강(2021) · 45번",
    "originMissingAnswer": true,
    "originMissingExplanation": true,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u04-s01",
+     "chapterKey": "pt20-u04",
+     "label": "기대수익률과 요구수익률"
+    }
+   ]
   },
   {
    "number": "46",
@@ -16481,8 +17427,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u04-s03",
+     "chapterKey": "pt20-u04",
+     "label": "Ⅳ. 투자론"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u04-s05",
-     "label": "5. 기타 투자분석기법"
+     "chapterKey": "pt20-u04",
+     "label": "기타 투자분석기법"
     }
    ]
   },
@@ -16518,7 +17471,14 @@
     {
      "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u11-s02",
-     "label": "2. 저당상환방법:"
+     "chapterKey": "pt20-u11",
+     "label": "저당상환방법:"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u11-s03",
+     "chapterKey": "pt20-u11",
+     "label": "Ⅺ. 금융론"
     }
    ]
   },
@@ -16632,8 +17592,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u01-s02",
+     "chapterKey": "pt20-u01",
+     "label": "Ⅰ. 부동산학 총론"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u11-s02",
-     "label": "2. 저당상환방법:"
+     "chapterKey": "pt20-u11",
+     "label": "저당상환방법:"
     }
    ]
   },
@@ -16692,8 +17659,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
-     "blockId": "pt20-u04-s05",
-     "label": "5. 기타 투자분석기법"
+     "blockId": "pt20-u13-s01",
+     "chapterKey": "pt20-u13",
+     "label": "제도"
     }
    ]
   },
@@ -16722,7 +17690,14 @@
     {
      "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u11-s04",
-     "label": "4. 저당채권의 유동화: 자본시장의 투자자를 만족시켜줘야 함,"
+     "chapterKey": "pt20-u11",
+     "label": "Ⅺ. 금융론"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u11-s01",
+     "chapterKey": "pt20-u11",
+     "label": "Ⅺ. 금융론"
     }
    ]
   },
@@ -16751,7 +17726,14 @@
     {
      "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u11-s04",
-     "label": "4. 저당채권의 유동화: 자본시장의 투자자를 만족시켜줘야 함,"
+     "chapterKey": "pt20-u11",
+     "label": "Ⅺ. 금융론"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u01-s05",
+     "chapterKey": "pt20-u01",
+     "label": "Ⅰ. 부동산학 총론"
     }
    ]
   },
@@ -16780,7 +17762,14 @@
     {
      "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u13-s06",
-     "label": "6. 부동산투자회사법"
+     "chapterKey": "pt20-u13",
+     "label": "부동산투자회사법"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u08-s01",
+     "chapterKey": "pt20-u08",
+     "label": "Ⅷ. 입지이론"
     }
    ]
   },
@@ -16808,8 +17797,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
-     "blockId": "pt20-u04-s09",
-     "label": "9. 현금의 흐름판단 【 취득, 보유(소득이득), 양도(자본이득) 】"
+     "blockId": "pt20-u04-s08",
+     "chapterKey": "pt20-u04",
+     "label": "(금융의)지렛대효과"
     }
    ]
   },
@@ -16839,8 +17829,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
-     "blockId": "pt20-u11-s03",
-     "label": "3. 주택연금, 보금자리론: 연금액 계산과 상환액 계산 시 (역·감, 모·저) MM) 영감~ 뭐줘"
+     "blockId": "pt20-u13-s05",
+     "chapterKey": "pt20-u13",
+     "label": "주택연금(고령자의 주거보장과 생활보장)"
     }
    ]
   },
@@ -16916,8 +17907,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u03-s03",
+     "chapterKey": "pt20-u03",
+     "label": "시장실패의 원인 (정부입장에서 판단)"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u04-s05",
-     "label": "5. 기타 투자분석기법"
+     "chapterKey": "pt20-u04",
+     "label": "기타 투자분석기법"
     }
    ]
   },
@@ -16979,7 +17977,14 @@
    "source": "족집게문제특강(2021) · 72번",
    "originMissingAnswer": true,
    "originMissingExplanation": true,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u09-s01",
+     "chapterKey": "pt20-u09",
+     "label": "Ⅸ. 부동산개발"
+    }
+   ]
   },
   {
    "number": "73",
@@ -17034,7 +18039,14 @@
    "source": "족집게문제특강(2021) · 74번",
    "originMissingAnswer": true,
    "originMissingExplanation": true,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u07-s02",
+     "chapterKey": "pt20-u07",
+     "label": "Ⅶ. 부동산이용"
+    }
+   ]
   },
   {
    "number": "75",
@@ -17061,7 +18073,14 @@
     {
      "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u09-s06",
-     "label": "6. 차지방식(구차지-권리금), 토지개발신탁(명의: 개발업자), 등가교환방식(현물로), 컨소시엄구성방식"
+     "chapterKey": "pt20-u09",
+     "label": "Ⅸ. 부동산개발"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u10-s02",
+     "chapterKey": "pt20-u10",
+     "label": "Ⅹ. 부동산관리와 마케팅"
     }
    ]
   },
@@ -17094,8 +18113,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u09-s01",
+     "chapterKey": "pt20-u09",
+     "label": "Ⅸ. 부동산개발"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u09-s02",
-     "label": "2. 재개발의 종류[수(복) 개(량) 보(전) 철(거)]"
+     "chapterKey": "pt20-u09",
+     "label": "Ⅸ. 부동산개발"
     }
    ]
   },
@@ -17128,7 +18154,14 @@
    "source": "족집게문제특강(2021) · 77번",
    "originMissingAnswer": true,
    "originMissingExplanation": true,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u01-s06",
+     "chapterKey": "pt20-u01",
+     "label": "토지의 구분"
+    }
+   ]
   },
   {
    "number": "78",
@@ -17321,7 +18354,20 @@
    "source": "족집게문제특강(2021) · 83번",
    "originMissingAnswer": true,
    "originMissingExplanation": true,
-   "theoryRefs": []
+   "theoryRefs": [
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u01-s08",
+     "chapterKey": "pt20-u01",
+     "label": "Ⅰ. 부동산학 총론"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u01-s01",
+     "chapterKey": "pt20-u01",
+     "label": "Ⅰ. 부동산학 총론"
+    }
+   ]
   },
   {
    "number": "84",
@@ -17424,7 +18470,14 @@
     {
      "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u10-s03",
-     "label": "3. 부동산마케팅: 폭넓다, 정부(미시적), 실제 부동산시장 수요자 중시 MM) 시장은 폭넓다. 정부미"
+     "chapterKey": "pt20-u10",
+     "label": "Ⅹ. 부동산관리와 마케팅"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u02-s05",
+     "chapterKey": "pt20-u02",
+     "label": "비용(공급자의 정상이윤이 포함됨)=가격"
     }
    ]
   },
@@ -17453,7 +18506,14 @@
     {
      "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u10-s03",
-     "label": "3. 부동산마케팅: 폭넓다, 정부(미시적), 실제 부동산시장 수요자 중시 MM) 시장은 폭넓다. 정부미"
+     "chapterKey": "pt20-u10",
+     "label": "Ⅹ. 부동산관리와 마케팅"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u03-s01",
+     "chapterKey": "pt20-u03",
+     "label": "부동산문제의 특징"
     }
    ]
   },
@@ -17482,7 +18542,14 @@
     {
      "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u05-s06",
-     "label": "6. 기초가액과 시장가치"
+     "chapterKey": "pt20-u05",
+     "label": "기초가액과 시장가치"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u05-s01",
+     "chapterKey": "pt20-u05",
+     "label": "가치와 가격"
     }
    ]
   },
@@ -17511,7 +18578,20 @@
     {
      "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u05-s02",
-     "label": "2. 가치발생요인과 가치형성요인"
+     "chapterKey": "pt20-u05",
+     "label": "가치발생요인과 가치형성요인"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u01-s05",
+     "chapterKey": "pt20-u01",
+     "label": "Ⅰ. 부동산학 총론"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u06-s05",
+     "chapterKey": "pt20-u06",
+     "label": "Ⅵ. 지대이론"
     }
    ]
   },
@@ -17570,8 +18650,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u11-s01",
+     "chapterKey": "pt20-u11",
+     "label": "Ⅺ. 금융론"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u07-s03",
-     "label": "3. 최유효이용(최고·최선의 이용): 보통사람, 법·경·기로 판단, 객관적 증거로 뒷받침(×)→최고는 아님"
+     "chapterKey": "pt20-u07",
+     "label": "Ⅶ. 부동산이용"
     }
    ]
   },
@@ -17812,8 +18899,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u04-s06",
+     "chapterKey": "pt20-u04",
+     "label": "가격=수익/수익률"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
      "blockId": "pt20-u04-s04",
-     "label": "4. 어림셈법(어림잡아 셈하는 방법)"
+     "chapterKey": "pt20-u04",
+     "label": "어림셈법(어림잡아 셈하는 방법)"
     }
    ]
   },
@@ -17841,8 +18935,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
-     "blockId": "pt20-u05-s09",
-     "label": "『3방식 7방법』 — 원가법·수익환원법·거래사례비교법·공시지가기준법·적산법·수익분석법·임대사례비교법"
+     "blockId": "pt20-u05-s02",
+     "chapterKey": "pt20-u05",
+     "label": "가치발생요인과 가치형성요인"
     }
    ]
   },
@@ -17901,8 +18996,15 @@
    "theoryRefs": [
     {
      "bookId": "theory-realestate-park-therapy",
-     "blockId": "pt20-u13-s01",
-     "label": "1. 주택의 구분: 연립주택 다세대주택 다가구주택 다중주택 MM) 한사람이 다 갖구 있으면 단독주택"
+     "blockId": "pt20-u13-s08",
+     "chapterKey": "pt20-u13",
+     "label": "토지가격공시제도"
+    },
+    {
+     "bookId": "theory-realestate-park-therapy",
+     "blockId": "pt20-u13-s07",
+     "chapterKey": "pt20-u13",
+     "label": "주택가격공시제도"
     }
    ]
   },

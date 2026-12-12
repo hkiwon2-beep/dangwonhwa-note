@@ -43,7 +43,27 @@
    "source": "제1법률 · 국토의 계획 및 이용에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-chegyedo",
+     "blockId": "cg-16",
+     "chapterKey": "cg-ch07",
+     "label": "도시·군관리계획 → 도시·군계획시설 → 사업(시설·도시개발·정비·주택건설) 흐름"
+    },
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l01-c05-s015",
+     "chapterKey": "laws-l01-c05",
+     "label": "07 도시ㆍ군계획시설입체복합구역"
+    },
+    {
+     "bookId": "theory-law-chegyedo",
+     "blockId": "cg-04",
+     "chapterKey": "cg-ch02",
+     "label": "국토계획 체계와 용도지역·용도지구·용도구역 총정리"
+    }
+   ]
   },
   {
    "number": "2",
@@ -71,7 +91,27 @@
    "source": "제1법률 · 국토의 계획 및 이용에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l01-c04-s009",
+     "chapterKey": "laws-l01-c04",
+     "label": "02 공간재구조화계획의 입안제안"
+    },
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l01-c04-s012",
+     "chapterKey": "laws-l01-c04",
+     "label": "05 공간재구조화계획결정의 효력"
+    },
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l01-c04-s011",
+     "chapterKey": "laws-l01-c04",
+     "label": "04 공간재구조화계획의 결정"
+    }
+   ]
   },
   {
    "number": "3",
@@ -103,7 +143,26 @@
    "source": "제1법률 · 국토의 계획 및 이용에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l01-c06-s002",
+     "chapterKey": "laws-l01-c06",
+     "label": "02 공동구의 설치ㆍ관리"
+    },
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T1-016",
+     "label": "5. 2026년 개정 반영 점검"
+    },
+    {
+     "bookId": "theory-law-chegyedo",
+     "blockId": "cg-04",
+     "chapterKey": "cg-ch02",
+     "label": "국토계획 체계와 용도지역·용도지구·용도구역 총정리"
+    }
+   ]
   },
   {
    "number": "4",
@@ -132,7 +191,27 @@
    "source": "제1법률 · 국토의 계획 및 이용에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c01-s023",
+     "chapterKey": "lawg-l01-c01",
+     "label": "개발밀도관리구역 (by 특·광·특·특·시장·군수 : 심의만 거쳐 지정)"
+    },
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l01-c10-s002",
+     "chapterKey": "laws-l01-c10",
+     "label": "02 지정기준 및 관리방법"
+    },
+    {
+     "bookId": "theory-law-chegyedo",
+     "blockId": "cg-05",
+     "chapterKey": "cg-ch02",
+     "label": "사적 개발행위와 도시·군계획시설사업의 절차 비교"
+    }
+   ]
   },
   {
    "number": "5",
@@ -161,7 +240,26 @@
    "source": "제1법률 · 국토의 계획 및 이용에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l01-c05-s011",
+     "chapterKey": "laws-l01-c05",
+     "label": "03 시가화조정구역"
+    },
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l01-c04-s007",
+     "chapterKey": "laws-l01-c04",
+     "label": "02 도시ㆍ군관리계획결정의 효력"
+    },
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T1-005",
+     "label": "1-4. 도시·군관리계획 — 입안과 결정"
+    }
+   ]
   },
   {
    "number": "6",
@@ -190,7 +288,26 @@
    "source": "제1법률 · 국토의 계획 및 이용에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T1-010",
+     "label": "1-9. 장기미집행 시설부지의 매수청구와 결정의 실효"
+    },
+    {
+     "bookId": "theory-law-chegyedo",
+     "blockId": "cg-03",
+     "chapterKey": "cg-ch02",
+     "label": "토지이용계획 — 국토의 계획 및 이용 체계와 매수청구"
+    },
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l01-c06-s005",
+     "chapterKey": "laws-l01-c06",
+     "label": "01 장기미집행 도시군계획시설부지의 매수청구"
+    }
+   ]
   },
   {
    "number": "7",
@@ -219,7 +336,27 @@
    "source": "제1법률 · 국토의 계획 및 이용에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c01-s021",
+     "chapterKey": "lawg-l01-c01",
+     "label": "성장관리계획 (지구단위계획과 거의 유사하고 대상지역이 다름)"
+    },
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l01-c07-s005",
+     "chapterKey": "laws-l01-c07",
+     "label": "03 법률규정의 완화 적용"
+    },
+    {
+     "bookId": "theory-law-chegyedo",
+     "blockId": "cg-03",
+     "chapterKey": "cg-ch02",
+     "label": "토지이용계획 — 국토의 계획 및 이용 체계와 매수청구"
+    }
+   ]
   },
   {
    "number": "8",
@@ -248,7 +385,27 @@
    "source": "제1법률 · 국토의 계획 및 이용에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c01-s024",
+     "chapterKey": "lawg-l01-c01",
+     "label": "기반시설부담구역 (by 특·광·특·특·시장·군수:의견 ⇨ 심의 거쳐 지정)"
+    },
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l01-c10-s007",
+     "chapterKey": "laws-l01-c10",
+     "label": "03 기반시설설치비용"
+    },
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l01-c10-s005",
+     "chapterKey": "laws-l01-c10",
+     "label": "01 의의"
+    }
+   ]
   },
   {
    "number": "1",
@@ -270,7 +427,14 @@
    "source": "제1법률 · 국토의 계획 및 이용에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T1-003",
+     "label": "1-2. 광역계획권과 광역도시계획"
+    }
+   ]
   },
   {
    "number": "2",
@@ -292,7 +456,14 @@
    "source": "제1법률 · 국토의 계획 및 이용에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T1-003",
+     "label": "1-2. 광역계획권과 광역도시계획"
+    }
+   ]
   },
   {
    "number": "3",
@@ -318,7 +489,15 @@
    "source": "제1법률 · 국토의 계획 및 이용에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l01-c02-s001",
+     "chapterKey": "laws-l01-c02",
+     "label": "광역계획권의 지정"
+    }
+   ]
   },
   {
    "number": "4",
@@ -340,7 +519,15 @@
    "source": "제1법률 · 국토의 계획 및 이용에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l01-c04-s006",
+     "chapterKey": "laws-l01-c04",
+     "label": "01 도시ㆍ군관리계획의 결정"
+    }
+   ]
   },
   {
    "number": "5",
@@ -362,7 +549,15 @@
    "source": "제1법률 · 국토의 계획 및 이용에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l01-c05-s012",
+     "chapterKey": "laws-l01-c05",
+     "label": "04 수산자원보호구역"
+    }
+   ]
   },
   {
    "number": "6",
@@ -388,7 +583,15 @@
    "source": "제1법률 · 국토의 계획 및 이용에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l01-c03-s001",
+     "chapterKey": "laws-l01-c03",
+     "label": "01 도시ㆍ군기본계획의 수립"
+    }
+   ]
   },
   {
    "number": "7",
@@ -410,7 +613,15 @@
    "source": "제1법률 · 국토의 계획 및 이용에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l01-c01-s003",
+     "chapterKey": "laws-l01-c01",
+     "label": "01 국가계획, 광역도시계획 및 도시ㆍ군계획의 지위"
+    }
+   ]
   },
   {
    "number": "8",
@@ -436,7 +647,14 @@
    "source": "제1법률 · 국토의 계획 및 이용에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T1-005",
+     "label": "1-4. 도시·군관리계획 — 입안과 결정"
+    }
+   ]
   },
   {
    "number": "9",
@@ -462,7 +680,15 @@
    "source": "제1법률 · 국토의 계획 및 이용에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l01-c04-s006",
+     "chapterKey": "laws-l01-c04",
+     "label": "01 도시ㆍ군관리계획의 결정"
+    }
+   ]
   },
   {
    "number": "10",
@@ -484,7 +710,14 @@
    "source": "제1법률 · 국토의 계획 및 이용에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T1-005",
+     "label": "1-4. 도시·군관리계획 — 입안과 결정"
+    }
+   ]
   },
   {
    "number": "11",
@@ -510,7 +743,15 @@
    "source": "제1법률 · 국토의 계획 및 이용에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l01-c04-s006",
+     "chapterKey": "laws-l01-c04",
+     "label": "01 도시ㆍ군관리계획의 결정"
+    }
+   ]
   },
   {
    "number": "12",
@@ -535,7 +776,15 @@
    "source": "제1법률 · 국토의 계획 및 이용에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c01-s005",
+     "chapterKey": "lawg-l01-c01",
+     "label": "지형도면 정리"
+    }
+   ]
   },
   {
    "number": "13",
@@ -556,7 +805,15 @@
    "source": "제1법률 · 국토의 계획 및 이용에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c01-s011",
+     "chapterKey": "lawg-l01-c01",
+     "label": "용도지역이 미지정 된 지역의 행위제한"
+    }
+   ]
   },
   {
    "number": "14",
@@ -577,7 +834,15 @@
    "source": "제1법률 · 국토의 계획 및 이용에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c01-s011",
+     "chapterKey": "lawg-l01-c01",
+     "label": "용도지역이 미지정 된 지역의 행위제한"
+    }
+   ]
   },
   {
    "number": "15",
@@ -602,7 +867,15 @@
    "source": "제1법률 · 국토의 계획 및 이용에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-chegyedo",
+     "blockId": "cg-04",
+     "chapterKey": "cg-ch02",
+     "label": "국토계획 체계와 용도지역·용도지구·용도구역 총정리"
+    }
+   ]
   },
   {
    "number": "16",
@@ -623,7 +896,14 @@
    "source": "제1법률 · 국토의 계획 및 이용에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T1-013",
+     "label": "1-12. 성장관리계획구역 / 개발밀도관리구역 / 기반시설부담구역"
+    }
+   ]
   },
   {
    "number": "17",
@@ -648,7 +928,14 @@
    "source": "제1법률 · 국토의 계획 및 이용에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T1-013",
+     "label": "1-12. 성장관리계획구역 / 개발밀도관리구역 / 기반시설부담구역"
+    }
+   ]
   },
   {
    "number": "18",
@@ -669,7 +956,14 @@
    "source": "제1법률 · 국토의 계획 및 이용에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T1-013",
+     "label": "1-12. 성장관리계획구역 / 개발밀도관리구역 / 기반시설부담구역"
+    }
+   ]
   },
   {
    "number": "19",
@@ -690,7 +984,14 @@
    "source": "제1법률 · 국토의 계획 및 이용에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T1-012",
+     "label": "1-11. 개발행위의 허가"
+    }
+   ]
   },
   {
    "number": "20",
@@ -715,7 +1016,15 @@
    "source": "제1법률 · 국토의 계획 및 이용에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l01-c04-s007",
+     "chapterKey": "laws-l01-c04",
+     "label": "02 도시ㆍ군관리계획결정의 효력"
+    }
+   ]
   },
   {
    "number": "1",
@@ -744,7 +1053,26 @@
    "source": "제2법률 · 도시 및 주거환경정비법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T2-007",
+     "label": "2-6. 시공자 선정과 사업시행계획"
+    },
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l02-c03-s022",
+     "chapterKey": "laws-l02-c03",
+     "label": "01 사업시행계획서의 작성"
+    },
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c02-s003",
+     "chapterKey": "lawg-l01-c02",
+     "label": "토지등소유자, 정비구역 안의 행위제한 등"
+    }
+   ]
   },
   {
    "number": "2",
@@ -772,7 +1100,27 @@
    "source": "제2법률 · 도시 및 주거환경정비법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l02-c03-s029",
+     "chapterKey": "laws-l02-c03",
+     "label": "02 관리처분계획의 인가"
+    },
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c02-s011",
+     "chapterKey": "lawg-l01-c02",
+     "label": "분양신청"
+    },
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l02-c03-s028",
+     "chapterKey": "laws-l02-c03",
+     "label": "01 분양신청"
+    }
+   ]
   },
   {
    "number": "3",
@@ -800,7 +1148,26 @@
    "source": "제2법률 · 도시 및 주거환경정비법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T2-007",
+     "label": "2-6. 시공자 선정과 사업시행계획"
+    },
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c02-s009",
+     "chapterKey": "lawg-l01-c02",
+     "label": "시공자 선정"
+    },
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l02-c03-s012",
+     "chapterKey": "laws-l02-c03",
+     "label": "09 조합의 임원"
+    }
+   ]
   },
   {
    "number": "4",
@@ -828,7 +1195,25 @@
    "source": "제2법률 · 도시 및 주거환경정비법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l02-c03-s003",
+     "chapterKey": "laws-l02-c03",
+     "label": "05 재개발사업ㆍ재건축사업의 지정개발자"
+    },
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T2-004",
+     "label": "2-3. 정비계획의 입안과 정비구역의 지정"
+    },
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T2-007",
+     "label": "2-6. 시공자 선정과 사업시행계획"
+    }
+   ]
   },
   {
    "number": "5",
@@ -857,7 +1242,21 @@
    "source": "제2법률 · 도시 및 주거환경정비법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l02-c03-s033",
+     "chapterKey": "laws-l02-c03",
+     "label": "06 관리처분계획에 따른 처분 등"
+    },
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l02-c04-s005",
+     "chapterKey": "laws-l02-c04",
+     "label": "01 정비기반시설"
+    }
+   ]
   },
   {
    "number": "6",
@@ -886,7 +1285,26 @@
    "source": "제2법률 · 도시 및 주거환경정비법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c02-s004",
+     "chapterKey": "lawg-l01-c02",
+     "label": "정비구역의 해제 (개정 신설)"
+    },
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T2-006",
+     "label": "2-5. 추진위원회와 조합"
+    },
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l02-c03-s007",
+     "chapterKey": "laws-l02-c03",
+     "label": "04 조합의 설립인가"
+    }
+   ]
   },
   {
    "number": "1",
@@ -934,7 +1352,15 @@
    "source": "제2법률 · 도시 및 주거환경정비법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c02-s007",
+     "chapterKey": "lawg-l01-c02",
+     "label": "조합관련 필수 지문 반드시 알아야 할것"
+    }
+   ]
   },
   {
    "number": "3",
@@ -956,7 +1382,15 @@
    "source": "제2법률 · 도시 및 주거환경정비법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c02-s007",
+     "chapterKey": "lawg-l01-c02",
+     "label": "조합관련 필수 지문 반드시 알아야 할것"
+    }
+   ]
   },
   {
    "number": "4",
@@ -982,7 +1416,15 @@
    "source": "제2법률 · 도시 및 주거환경정비법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c02-s007",
+     "chapterKey": "lawg-l01-c02",
+     "label": "조합관련 필수 지문 반드시 알아야 할것"
+    }
+   ]
   },
   {
    "number": "5",
@@ -1078,7 +1520,15 @@
    "source": "제2법률 · 도시 및 주거환경정비법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c02-s007",
+     "chapterKey": "lawg-l01-c02",
+     "label": "조합관련 필수 지문 반드시 알아야 할것"
+    }
+   ]
   },
   {
    "number": "9",
@@ -1100,7 +1550,15 @@
    "source": "제2법률 · 도시 및 주거환경정비법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c02-s003",
+     "chapterKey": "lawg-l01-c02",
+     "label": "토지등소유자, 정비구역 안의 행위제한 등"
+    }
+   ]
   },
   {
    "number": "10",
@@ -1126,7 +1584,15 @@
    "source": "제2법률 · 도시 및 주거환경정비법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c02-s003",
+     "chapterKey": "lawg-l01-c02",
+     "label": "토지등소유자, 정비구역 안의 행위제한 등"
+    }
+   ]
   },
   {
    "number": "11",
@@ -1152,7 +1618,15 @@
    "source": "제2법률 · 도시 및 주거환경정비법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c02-s001",
+     "chapterKey": "lawg-l01-c02",
+     "label": "정비기본계획, 정비계획, 정비구역"
+    }
+   ]
   },
   {
    "number": "12",
@@ -1174,7 +1648,14 @@
    "source": "제2법률 · 도시 및 주거환경정비법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T2-003",
+     "label": "2-2. 정비기본계획"
+    }
+   ]
   },
   {
    "number": "13",
@@ -1200,7 +1681,14 @@
    "source": "제2법률 · 도시 및 주거환경정비법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T2-003",
+     "label": "2-2. 정비기본계획"
+    }
+   ]
   },
   {
    "number": "14",
@@ -1226,7 +1714,15 @@
    "source": "제2법률 · 도시 및 주거환경정비법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c02-s001",
+     "chapterKey": "lawg-l01-c02",
+     "label": "정비기본계획, 정비계획, 정비구역"
+    }
+   ]
   },
   {
    "number": "15",
@@ -1248,7 +1744,15 @@
    "source": "제2법률 · 도시 및 주거환경정비법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l02-c02-s010",
+     "chapterKey": "laws-l02-c02",
+     "label": "09 재건축진단"
+    }
+   ]
   },
   {
    "number": "16",
@@ -1270,7 +1774,15 @@
    "source": "제2법률 · 도시 및 주거환경정비법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c02-s003",
+     "chapterKey": "lawg-l01-c02",
+     "label": "토지등소유자, 정비구역 안의 행위제한 등"
+    }
+   ]
   },
   {
    "number": "17",
@@ -1292,7 +1804,15 @@
    "source": "제2법률 · 도시 및 주거환경정비법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c02-s005",
+     "chapterKey": "lawg-l01-c02",
+     "label": "정비사업의 시행절차"
+    }
+   ]
   },
   {
    "number": "18",
@@ -1318,7 +1838,14 @@
    "source": "제2법률 · 도시 및 주거환경정비법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T2-006",
+     "label": "2-5. 추진위원회와 조합"
+    }
+   ]
   },
   {
    "number": "19",
@@ -1344,7 +1871,14 @@
    "source": "제2법률 · 도시 및 주거환경정비법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T2-005",
+     "label": "2-4. 사업시행자"
+    }
+   ]
   },
   {
    "number": "20",
@@ -1366,7 +1900,14 @@
    "source": "제2법률 · 도시 및 주거환경정비법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T2-006",
+     "label": "2-5. 추진위원회와 조합"
+    }
+   ]
   },
   {
    "number": "21",
@@ -1392,7 +1933,14 @@
    "source": "제2법률 · 도시 및 주거환경정비법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T2-006",
+     "label": "2-5. 추진위원회와 조합"
+    }
+   ]
   },
   {
    "number": "22",
@@ -1418,7 +1966,15 @@
    "source": "제2법률 · 도시 및 주거환경정비법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l02-c03-s011",
+     "chapterKey": "laws-l02-c03",
+     "label": "08 정관의 작성 및 변경"
+    }
+   ]
   },
   {
    "number": "23",
@@ -1444,7 +2000,14 @@
    "source": "제2법률 · 도시 및 주거환경정비법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T2-006",
+     "label": "2-5. 추진위원회와 조합"
+    }
+   ]
   },
   {
    "number": "24",
@@ -1470,7 +2033,15 @@
    "source": "제2법률 · 도시 및 주거환경정비법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l02-c03-s007",
+     "chapterKey": "laws-l02-c03",
+     "label": "04 조합의 설립인가"
+    }
+   ]
   },
   {
    "number": "25",
@@ -1492,7 +2063,14 @@
    "source": "제2법률 · 도시 및 주거환경정비법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T2-006",
+     "label": "2-5. 추진위원회와 조합"
+    }
+   ]
   },
   {
    "number": "26",
@@ -1518,7 +2096,15 @@
    "source": "제2법률 · 도시 및 주거환경정비법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l02-c03-s012",
+     "chapterKey": "laws-l02-c03",
+     "label": "09 조합의 임원"
+    }
+   ]
   },
   {
    "number": "27",
@@ -1544,7 +2130,14 @@
    "source": "제2법률 · 도시 및 주거환경정비법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T2-006",
+     "label": "2-5. 추진위원회와 조합"
+    }
+   ]
   },
   {
    "number": "28",
@@ -1570,7 +2163,15 @@
    "source": "제2법률 · 도시 및 주거환경정비법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l02-c03-s013",
+     "chapterKey": "laws-l02-c03",
+     "label": "10 조합임원 또는 전문조합관리인의 결격사유 및 해임"
+    }
+   ]
   },
   {
    "number": "29",
@@ -1592,7 +2193,14 @@
    "source": "제2법률 · 도시 및 주거환경정비법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T2-006",
+     "label": "2-5. 추진위원회와 조합"
+    }
+   ]
   },
   {
    "number": "30",
@@ -1618,7 +2226,15 @@
    "source": "제2법률 · 도시 및 주거환경정비법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l02-c03-s015",
+     "chapterKey": "laws-l02-c03",
+     "label": "12 대의원회"
+    }
+   ]
   },
   {
    "number": "31",
@@ -1644,7 +2260,15 @@
    "source": "제2법률 · 도시 및 주거환경정비법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l02-c03-s014",
+     "chapterKey": "laws-l02-c03",
+     "label": "11 총회개최 및 의결사항"
+    }
+   ]
   },
   {
    "number": "32",
@@ -1666,7 +2290,15 @@
    "source": "제2법률 · 도시 및 주거환경정비법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l02-c03-s011",
+     "chapterKey": "laws-l02-c03",
+     "label": "08 정관의 작성 및 변경"
+    }
+   ]
   },
   {
    "number": "33",
@@ -1688,7 +2320,15 @@
    "source": "제2법률 · 도시 및 주거환경정비법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l02-c03-s023",
+     "chapterKey": "laws-l02-c03",
+     "label": "02 사업시행계획의 동의"
+    }
+   ]
   },
   {
    "number": "34",
@@ -1714,7 +2354,14 @@
    "source": "제2법률 · 도시 및 주거환경정비법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T2-004",
+     "label": "2-3. 정비계획의 입안과 정비구역의 지정"
+    }
+   ]
   },
   {
    "number": "35",
@@ -1740,7 +2387,15 @@
    "source": "제2법률 · 도시 및 주거환경정비법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c02-s011",
+     "chapterKey": "lawg-l01-c02",
+     "label": "분양신청"
+    }
+   ]
   },
   {
    "number": "36",
@@ -1766,7 +2421,15 @@
    "source": "제2법률 · 도시 및 주거환경정비법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l02-c03-s033",
+     "chapterKey": "laws-l02-c03",
+     "label": "06 관리처분계획에 따른 처분 등"
+    }
+   ]
   },
   {
    "number": "37",
@@ -1788,7 +2451,15 @@
    "source": "제2법률 · 도시 및 주거환경정비법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l02-c03-s029",
+     "chapterKey": "laws-l02-c03",
+     "label": "02 관리처분계획의 인가"
+    }
+   ]
   },
   {
    "number": "38",
@@ -1814,7 +2485,15 @@
    "source": "제2법률 · 도시 및 주거환경정비법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l02-c03-s029",
+     "chapterKey": "laws-l02-c03",
+     "label": "02 관리처분계획의 인가"
+    }
+   ]
   },
   {
    "number": "39",
@@ -1862,7 +2541,15 @@
    "source": "제2법률 · 도시 및 주거환경정비법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l02-c03-s037",
+     "chapterKey": "laws-l02-c03",
+     "label": "03 조합의 해산"
+    }
+   ]
   },
   {
    "number": "1",
@@ -1890,7 +2577,20 @@
    "source": "제3법률 · 건축법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T3-002",
+     "label": "3-1. 용어의 정의 (매년 1문 이상)"
+    },
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c03-s001",
+     "chapterKey": "lawg-l01-c03",
+     "label": "건축법상 용어 정의 (반드시 1문제 이상 출제되는 부분)"
+    }
+   ]
   },
   {
    "number": "2",
@@ -1920,7 +2620,15 @@
    "source": "제3법률 · 건축법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c03-s007",
+     "chapterKey": "lawg-l01-c03",
+     "label": "용도변경과 건축물의 용도 구분"
+    }
+   ]
   },
   {
    "number": "3",
@@ -1950,7 +2658,21 @@
    "source": "제3법률 · 건축법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c03-s014",
+     "chapterKey": "lawg-l01-c03",
+     "label": "공개공지 및 공개공간"
+    },
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c03-s010",
+     "chapterKey": "lawg-l01-c03",
+     "label": "건축법상 수치 간단 암기 사항 정리"
+    }
+   ]
   },
   {
    "number": "4",
@@ -1979,7 +2701,27 @@
    "source": "제3법률 · 건축법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c03-s001",
+     "chapterKey": "lawg-l01-c03",
+     "label": "건축법상 용어 정의 (반드시 1문제 이상 출제되는 부분)"
+    },
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c03-s003",
+     "chapterKey": "lawg-l01-c03",
+     "label": "건축법상 자주 틀리는 용어정리"
+    },
+    {
+     "bookId": "theory-law-chegyedo",
+     "blockId": "cg-08",
+     "chapterKey": "cg-ch04",
+     "label": "건축 절차의 체계와 신고대상 공작물·용도변경"
+    }
+   ]
   },
   {
    "number": "5",
@@ -2007,7 +2749,14 @@
    "source": "제3법률 · 건축법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T3-008",
+     "label": "3-7. 이행강제금·안전영향평가·기타"
+    }
+   ]
   },
   {
    "number": "6",
@@ -2035,7 +2784,26 @@
    "source": "제3법률 · 건축법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T3-010",
+     "label": "5. 2026년 개정 반영 점검"
+    },
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c03-s012",
+     "chapterKey": "lawg-l01-c03",
+     "label": "일조권에 의해 높이 제한을 받는 경우"
+    },
+    {
+     "bookId": "theory-law-chegyedo",
+     "blockId": "cg-24",
+     "chapterKey": "cg-ch09",
+     "label": "부동산공법 고상철의 전범위 체계도 — 시험에 잘 나오는 부분 정리"
+    }
+   ]
   },
   {
    "number": "7",
@@ -2063,7 +2831,26 @@
    "source": "제3법률 · 건축법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T3-010",
+     "label": "5. 2026년 개정 반영 점검"
+    },
+    {
+     "bookId": "theory-law-chegyedo",
+     "blockId": "cg-08",
+     "chapterKey": "cg-ch04",
+     "label": "건축 절차의 체계와 신고대상 공작물·용도변경"
+    },
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c03-s001",
+     "chapterKey": "lawg-l01-c03",
+     "label": "건축법상 용어 정의 (반드시 1문제 이상 출제되는 부분)"
+    }
+   ]
   },
   {
    "number": "1",
@@ -2084,7 +2871,15 @@
    "source": "제3법률 · 건축법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c03-s011",
+     "chapterKey": "lawg-l01-c03",
+     "label": "높이 및 층수의 산정"
+    }
+   ]
   },
   {
    "number": "2",
@@ -2105,7 +2900,14 @@
    "source": "제3법률 · 건축법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T3-002",
+     "label": "3-1. 용어의 정의 (매년 1문 이상)"
+    }
+   ]
   },
   {
    "number": "3",
@@ -2130,7 +2932,15 @@
    "source": "제3법률 · 건축법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c03-s013",
+     "chapterKey": "lawg-l01-c03",
+     "label": "건축면적의 산정"
+    }
+   ]
   },
   {
    "number": "4",
@@ -2151,7 +2961,15 @@
    "source": "제3법률 · 건축법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c03-s009",
+     "chapterKey": "lawg-l01-c03",
+     "label": "대지, 도로, 건축선 등 기타 규정"
+    }
+   ]
   },
   {
    "number": "5",
@@ -2172,7 +2990,15 @@
    "source": "제3법률 · 건축법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c03-s009",
+     "chapterKey": "lawg-l01-c03",
+     "label": "대지, 도로, 건축선 등 기타 규정"
+    }
+   ]
   },
   {
    "number": "6",
@@ -2193,7 +3019,15 @@
    "source": "제3법률 · 건축법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c03-s005",
+     "chapterKey": "lawg-l01-c03",
+     "label": "건축신고 사유 (최근 개정 사항 유의하여 학습)"
+    }
+   ]
   },
   {
    "number": "7",
@@ -2214,7 +3048,15 @@
    "source": "제3법률 · 건축법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c03-s001",
+     "chapterKey": "lawg-l01-c03",
+     "label": "건축법상 용어 정의 (반드시 1문제 이상 출제되는 부분)"
+    }
+   ]
   },
   {
    "number": "8",
@@ -2235,7 +3077,15 @@
    "source": "제3법률 · 건축법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c03-s001",
+     "chapterKey": "lawg-l01-c03",
+     "label": "건축법상 용어 정의 (반드시 1문제 이상 출제되는 부분)"
+    }
+   ]
   },
   {
    "number": "9",
@@ -2256,7 +3106,15 @@
    "source": "제3법률 · 건축법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c03-s001",
+     "chapterKey": "lawg-l01-c03",
+     "label": "건축법상 용어 정의 (반드시 1문제 이상 출제되는 부분)"
+    }
+   ]
   },
   {
    "number": "10",
@@ -2277,7 +3135,14 @@
    "source": "제3법률 · 건축법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T3-002",
+     "label": "3-1. 용어의 정의 (매년 1문 이상)"
+    }
+   ]
   },
   {
    "number": "11",
@@ -2302,7 +3167,14 @@
    "source": "제3법률 · 건축법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T3-002",
+     "label": "3-1. 용어의 정의 (매년 1문 이상)"
+    }
+   ]
   },
   {
    "number": "12",
@@ -2323,7 +3195,14 @@
    "source": "제3법률 · 건축법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T3-004",
+     "label": "3-3. 용도분류와 시설군"
+    }
+   ]
   },
   {
    "number": "13",
@@ -2348,7 +3227,14 @@
    "source": "제3법률 · 건축법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T3-004",
+     "label": "3-3. 용도분류와 시설군"
+    }
+   ]
   },
   {
    "number": "14",
@@ -2369,7 +3255,15 @@
    "source": "제3법률 · 건축법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c03-s014",
+     "chapterKey": "lawg-l01-c03",
+     "label": "공개공지 및 공개공간"
+    }
+   ]
   },
   {
    "number": "15",
@@ -2394,7 +3288,15 @@
    "source": "제3법률 · 건축법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c03-s014",
+     "chapterKey": "lawg-l01-c03",
+     "label": "공개공지 및 공개공간"
+    }
+   ]
   },
   {
    "number": "16",
@@ -2415,7 +3317,15 @@
    "source": "제3법률 · 건축법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c03-s014",
+     "chapterKey": "lawg-l01-c03",
+     "label": "공개공지 및 공개공간"
+    }
+   ]
   },
   {
    "number": "17",
@@ -2436,7 +3346,15 @@
    "source": "제3법률 · 건축법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c03-s012",
+     "chapterKey": "lawg-l01-c03",
+     "label": "일조권에 의해 높이 제한을 받는 경우"
+    }
+   ]
   },
   {
    "number": "18",
@@ -2457,7 +3375,15 @@
    "source": "제3법률 · 건축법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c03-s015",
+     "chapterKey": "lawg-l01-c03",
+     "label": "이행강제금 (과태료부과 절차와 동일)"
+    }
+   ]
   },
   {
    "number": "19",
@@ -2478,7 +3404,15 @@
    "source": "제3법률 · 건축법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c03-s015",
+     "chapterKey": "lawg-l01-c03",
+     "label": "이행강제금 (과태료부과 절차와 동일)"
+    }
+   ]
   },
   {
    "number": "20",
@@ -2499,7 +3433,15 @@
    "source": "제3법률 · 건축법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c03-s016",
+     "chapterKey": "lawg-l01-c03",
+     "label": "특별건축구역 (지정: 국토장, 시도지사)"
+    }
+   ]
   },
   {
    "number": "21",
@@ -2520,7 +3462,15 @@
    "source": "제3법률 · 건축법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c03-s017",
+     "chapterKey": "lawg-l01-c03",
+     "label": "건축협정 제도"
+    }
+   ]
   },
   {
    "number": "22",
@@ -2541,7 +3491,14 @@
    "source": "제3법률 · 건축법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T3-003",
+     "label": "3-2. 건축허가·신고"
+    }
+   ]
   },
   {
    "number": "23",
@@ -2562,7 +3519,15 @@
    "source": "제3법률 · 건축법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c03-s005",
+     "chapterKey": "lawg-l01-c03",
+     "label": "건축신고 사유 (최근 개정 사항 유의하여 학습)"
+    }
+   ]
   },
   {
    "number": "24",
@@ -2583,7 +3548,15 @@
    "source": "제3법률 · 건축법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c03-s009",
+     "chapterKey": "lawg-l01-c03",
+     "label": "대지, 도로, 건축선 등 기타 규정"
+    }
+   ]
   },
   {
    "number": "25",
@@ -2604,7 +3577,14 @@
    "source": "제3법률 · 건축법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T3-002",
+     "label": "3-1. 용어의 정의 (매년 1문 이상)"
+    }
+   ]
   },
   {
    "number": "1",
@@ -2633,7 +3613,26 @@
    "source": "제4법률 · 감정평가 및 감정평가사에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l03-c01-s008",
+     "chapterKey": "laws-l03-c01",
+     "label": "[8] 감정평가사에 대한 징계"
+    },
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T4-003",
+     "label": "4-2. 사무소와 감정평가법인"
+    },
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l03-c01-s003",
+     "chapterKey": "laws-l03-c01",
+     "label": "[3] 등록"
+    }
+   ]
   },
   {
    "number": "2",
@@ -2662,7 +3661,26 @@
    "source": "제4법률 · 감정평가 및 감정평가사에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T4-003",
+     "label": "4-2. 사무소와 감정평가법인"
+    },
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l03-c01-s001",
+     "chapterKey": "laws-l03-c01",
+     "label": "[1] 시험"
+    },
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l02-c01-s001",
+     "chapterKey": "lawg-l02-c01",
+     "label": "[1] 시험"
+    }
+   ]
   },
   {
    "number": "3",
@@ -2690,7 +3708,26 @@
    "source": "제4법률 · 감정평가 및 감정평가사에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T4-003",
+     "label": "4-2. 사무소와 감정평가법인"
+    },
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l03-c01-s005",
+     "chapterKey": "laws-l03-c01",
+     "label": "[5] 감정평가법인"
+    },
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l03-c01-s008",
+     "chapterKey": "laws-l03-c01",
+     "label": "[8] 감정평가사에 대한 징계"
+    }
+   ]
   },
   {
    "number": "4",
@@ -2719,7 +3756,15 @@
    "source": "제4법률 · 감정평가 및 감정평가사에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l03-c01-s005",
+     "chapterKey": "laws-l03-c01",
+     "label": "[5] 감정평가법인"
+    }
+   ]
   },
   {
    "number": "1",
@@ -2740,7 +3785,15 @@
    "source": "제4법률 · 감정평가 및 감정평가사에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l03-c01-s003",
+     "chapterKey": "laws-l03-c01",
+     "label": "[3] 등록"
+    }
+   ]
   },
   {
    "number": "2",
@@ -2761,7 +3814,15 @@
    "source": "제4법률 · 감정평가 및 감정평가사에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l03-c01-s002",
+     "chapterKey": "laws-l03-c01",
+     "label": "[2] 자격"
+    }
+   ]
   },
   {
    "number": "3",
@@ -2782,7 +3843,15 @@
    "source": "제4법률 · 감정평가 및 감정평가사에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l03-c01-s003",
+     "chapterKey": "laws-l03-c01",
+     "label": "[3] 등록"
+    }
+   ]
   },
   {
    "number": "4",
@@ -2807,7 +3876,14 @@
    "source": "제4법률 · 감정평가 및 감정평가사에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T4-003",
+     "label": "4-2. 사무소와 감정평가법인"
+    }
+   ]
   },
   {
    "number": "5",
@@ -2828,7 +3904,14 @@
    "source": "제4법률 · 감정평가 및 감정평가사에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T4-003",
+     "label": "4-2. 사무소와 감정평가법인"
+    }
+   ]
   },
   {
    "number": "6",
@@ -2849,7 +3932,15 @@
    "source": "제4법률 · 감정평가 및 감정평가사에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l02-c01-s005",
+     "chapterKey": "lawg-l02-c01",
+     "label": "[5] 감정평가법인"
+    }
+   ]
   },
   {
    "number": "7",
@@ -2874,7 +3965,15 @@
    "source": "제4법률 · 감정평가 및 감정평가사에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l02-c01-s005",
+     "chapterKey": "lawg-l02-c01",
+     "label": "[5] 감정평가법인"
+    }
+   ]
   },
   {
    "number": "8",
@@ -2899,7 +3998,15 @@
    "source": "제4법률 · 감정평가 및 감정평가사에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l02-c01-s005",
+     "chapterKey": "lawg-l02-c01",
+     "label": "[5] 감정평가법인"
+    }
+   ]
   },
   {
    "number": "9",
@@ -2924,7 +4031,15 @@
    "source": "제4법률 · 감정평가 및 감정평가사에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l03-c01-s005",
+     "chapterKey": "laws-l03-c01",
+     "label": "[5] 감정평가법인"
+    }
+   ]
   },
   {
    "number": "10",
@@ -2945,7 +4060,15 @@
    "source": "제4법률 · 감정평가 및 감정평가사에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l02-c01-s008",
+     "chapterKey": "lawg-l02-c01",
+     "label": "[8] 감정평가사에 대한 징계"
+    }
+   ]
   },
   {
    "number": "11",
@@ -2966,7 +4089,15 @@
    "source": "제4법률 · 감정평가 및 감정평가사에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l02-c01-s008",
+     "chapterKey": "lawg-l02-c01",
+     "label": "[8] 감정평가사에 대한 징계"
+    }
+   ]
   },
   {
    "number": "12",
@@ -2987,7 +4118,15 @@
    "source": "제4법률 · 감정평가 및 감정평가사에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l03-c01-s009",
+     "chapterKey": "laws-l03-c01",
+     "label": "[9] 감정평가법인등에 대한 처벌"
+    }
+   ]
   },
   {
    "number": "13",
@@ -3008,7 +4147,15 @@
    "source": "제4법률 · 감정평가 및 감정평가사에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l03-c01-s008",
+     "chapterKey": "laws-l03-c01",
+     "label": "[8] 감정평가사에 대한 징계"
+    }
+   ]
   },
   {
    "number": "14",
@@ -3029,7 +4176,14 @@
    "source": "제4법률 · 감정평가 및 감정평가사에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T4-003",
+     "label": "4-2. 사무소와 감정평가법인"
+    }
+   ]
   },
   {
    "number": "15",
@@ -3054,7 +4208,14 @@
    "source": "제4법률 · 감정평가 및 감정평가사에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T4-003",
+     "label": "4-2. 사무소와 감정평가법인"
+    }
+   ]
   },
   {
    "number": "16",
@@ -3075,7 +4236,15 @@
    "source": "제4법률 · 감정평가 및 감정평가사에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l02-c01-s005",
+     "chapterKey": "lawg-l02-c01",
+     "label": "[5] 감정평가법인"
+    }
+   ]
   },
   {
    "number": "17",
@@ -3096,7 +4265,14 @@
    "source": "제4법률 · 감정평가 및 감정평가사에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T4-006",
+     "label": "4-5. 징계·인가취소·과징금"
+    }
+   ]
   },
   {
    "number": "18",
@@ -3121,7 +4297,15 @@
    "source": "제4법률 · 감정평가 및 감정평가사에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l03-c01-s003",
+     "chapterKey": "laws-l03-c01",
+     "label": "[3] 등록"
+    }
+   ]
   },
   {
    "number": "19",
@@ -3142,7 +4326,14 @@
    "source": "제4법률 · 감정평가 및 감정평가사에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T4-006",
+     "label": "4-5. 징계·인가취소·과징금"
+    }
+   ]
   },
   {
    "number": "20",
@@ -3163,7 +4354,15 @@
    "source": "제4법률 · 감정평가 및 감정평가사에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l03-c01-s001",
+     "chapterKey": "laws-l03-c01",
+     "label": "[1] 시험"
+    }
+   ]
   },
   {
    "number": "21",
@@ -3184,7 +4383,14 @@
    "source": "제4법률 · 감정평가 및 감정평가사에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T4-004",
+     "label": "4-3. 업무와 기준"
+    }
+   ]
   },
   {
    "number": "22",
@@ -3205,7 +4411,15 @@
    "source": "제4법률 · 감정평가 및 감정평가사에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l03-c01-s002",
+     "chapterKey": "laws-l03-c01",
+     "label": "[2] 자격"
+    }
+   ]
   },
   {
    "number": "23",
@@ -3226,7 +4440,15 @@
    "source": "제4법률 · 감정평가 및 감정평가사에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l03-c01-s008",
+     "chapterKey": "laws-l03-c01",
+     "label": "[8] 감정평가사에 대한 징계"
+    }
+   ]
   },
   {
    "number": "24",
@@ -3247,7 +4469,15 @@
    "source": "제4법률 · 감정평가 및 감정평가사에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l03-c01-s008",
+     "chapterKey": "laws-l03-c01",
+     "label": "[8] 감정평가사에 대한 징계"
+    }
+   ]
   },
   {
    "number": "25",
@@ -3268,7 +4498,15 @@
    "source": "제4법률 · 감정평가 및 감정평가사에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l03-c01-s009",
+     "chapterKey": "laws-l03-c01",
+     "label": "[9] 감정평가법인등에 대한 처벌"
+    }
+   ]
   },
   {
    "number": "1",
@@ -3299,7 +4537,26 @@
    "source": "제5법률 · 부동산 가격공시에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l03-c01-s003",
+     "chapterKey": "lawg-l03-c01",
+     "label": "[3] 개별 공시지가"
+    },
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l04-c01-s003",
+     "chapterKey": "laws-l04-c01",
+     "label": "[3] 개별 공시지가"
+    },
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T5-004",
+     "label": "5-3. 개별공시지가"
+    }
+   ]
   },
   {
    "number": "2",
@@ -3331,7 +4588,27 @@
    "source": "제5법률 · 부동산 가격공시에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l04-c01-s003",
+     "chapterKey": "laws-l04-c01",
+     "label": "[3] 개별 공시지가"
+    },
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l04-c01-s002",
+     "chapterKey": "laws-l04-c01",
+     "label": "[2] 표준지 공시지가"
+    },
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l03-c01-s003",
+     "chapterKey": "lawg-l03-c01",
+     "label": "[3] 개별 공시지가"
+    }
+   ]
   },
   {
    "number": "3",
@@ -3361,7 +4638,27 @@
    "source": "제5법률 · 부동산 가격공시에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l04-c01-s006",
+     "chapterKey": "laws-l04-c01",
+     "label": "[6] 공동주택가격"
+    },
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l03-c01-s006",
+     "chapterKey": "lawg-l03-c01",
+     "label": "[6] 공동주택가격"
+    },
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l04-c01-s007",
+     "chapterKey": "laws-l04-c01",
+     "label": "[7] 부동산가격공시위원회"
+    }
+   ]
   },
   {
    "number": "4",
@@ -3395,7 +4692,15 @@
    "source": "제5법률 · 부동산 가격공시에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l04-c01-s002",
+     "chapterKey": "laws-l04-c01",
+     "label": "[2] 표준지 공시지가"
+    }
+   ]
   },
   {
    "number": "1",
@@ -3416,7 +4721,15 @@
    "source": "제5법률 · 부동산 가격공시에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l03-c01-s002",
+     "chapterKey": "lawg-l03-c01",
+     "label": "[2] 표준지 공시지가"
+    }
+   ]
   },
   {
    "number": "2",
@@ -3437,7 +4750,15 @@
    "source": "제5법률 · 부동산 가격공시에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l03-c01-s002",
+     "chapterKey": "lawg-l03-c01",
+     "label": "[2] 표준지 공시지가"
+    }
+   ]
   },
   {
    "number": "3",
@@ -3458,7 +4779,15 @@
    "source": "제5법률 · 부동산 가격공시에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l03-c01-s002",
+     "chapterKey": "lawg-l03-c01",
+     "label": "[2] 표준지 공시지가"
+    }
+   ]
   },
   {
    "number": "4",
@@ -3479,7 +4808,15 @@
    "source": "제5법률 · 부동산 가격공시에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l03-c01-s002",
+     "chapterKey": "lawg-l03-c01",
+     "label": "[2] 표준지 공시지가"
+    }
+   ]
   },
   {
    "number": "5",
@@ -3500,7 +4837,15 @@
    "source": "제5법률 · 부동산 가격공시에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l03-c01-s002",
+     "chapterKey": "lawg-l03-c01",
+     "label": "[2] 표준지 공시지가"
+    }
+   ]
   },
   {
    "number": "6",
@@ -3521,7 +4866,15 @@
    "source": "제5법률 · 부동산 가격공시에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l04-c01-s010",
+     "chapterKey": "laws-l04-c01",
+     "label": "[보충] 부동산 가격공시 5종 비교표"
+    }
+   ]
   },
   {
    "number": "7",
@@ -3542,7 +4895,15 @@
    "source": "제5법률 · 부동산 가격공시에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l03-c01-s003",
+     "chapterKey": "lawg-l03-c01",
+     "label": "[3] 개별 공시지가"
+    }
+   ]
   },
   {
    "number": "8",
@@ -3563,7 +4924,15 @@
    "source": "제5법률 · 부동산 가격공시에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l04-c01-s003",
+     "chapterKey": "laws-l04-c01",
+     "label": "[3] 개별 공시지가"
+    }
+   ]
   },
   {
    "number": "9",
@@ -3584,7 +4953,15 @@
    "source": "제5법률 · 부동산 가격공시에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l03-c01-s003",
+     "chapterKey": "lawg-l03-c01",
+     "label": "[3] 개별 공시지가"
+    }
+   ]
   },
   {
    "number": "10",
@@ -3609,7 +4986,15 @@
    "source": "제5법률 · 부동산 가격공시에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l03-c01-s003",
+     "chapterKey": "lawg-l03-c01",
+     "label": "[3] 개별 공시지가"
+    }
+   ]
   },
   {
    "number": "11",
@@ -3630,7 +5015,15 @@
    "source": "제5법률 · 부동산 가격공시에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l03-c01-s003",
+     "chapterKey": "lawg-l03-c01",
+     "label": "[3] 개별 공시지가"
+    }
+   ]
   },
   {
    "number": "12",
@@ -3651,7 +5044,15 @@
    "source": "제5법률 · 부동산 가격공시에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l03-c01-s004",
+     "chapterKey": "lawg-l03-c01",
+     "label": "[4] 표준주택가격"
+    }
+   ]
   },
   {
    "number": "13",
@@ -3672,7 +5073,15 @@
    "source": "제5법률 · 부동산 가격공시에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l03-c01-s003",
+     "chapterKey": "lawg-l03-c01",
+     "label": "[3] 개별 공시지가"
+    }
+   ]
   },
   {
    "number": "14",
@@ -3693,7 +5102,15 @@
    "source": "제5법률 · 부동산 가격공시에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l04-c01-s006",
+     "chapterKey": "laws-l04-c01",
+     "label": "[6] 공동주택가격"
+    }
+   ]
   },
   {
    "number": "15",
@@ -3714,7 +5131,15 @@
    "source": "제5법률 · 부동산 가격공시에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l03-c01-s006",
+     "chapterKey": "lawg-l03-c01",
+     "label": "[6] 공동주택가격"
+    }
+   ]
   },
   {
    "number": "16",
@@ -3739,7 +5164,15 @@
    "source": "제5법률 · 부동산 가격공시에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l04-c01-s007",
+     "chapterKey": "laws-l04-c01",
+     "label": "[7] 부동산가격공시위원회"
+    }
+   ]
   },
   {
    "number": "17",
@@ -3760,7 +5193,15 @@
    "source": "제5법률 · 부동산 가격공시에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l04-c01-s007",
+     "chapterKey": "laws-l04-c01",
+     "label": "[7] 부동산가격공시위원회"
+    }
+   ]
   },
   {
    "number": "18",
@@ -3781,7 +5222,15 @@
    "source": "제5법률 · 부동산 가격공시에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l04-c01-s007",
+     "chapterKey": "laws-l04-c01",
+     "label": "[7] 부동산가격공시위원회"
+    }
+   ]
   },
   {
    "number": "19",
@@ -3802,7 +5251,15 @@
    "source": "제5법률 · 부동산 가격공시에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l03-c01-s004",
+     "chapterKey": "lawg-l03-c01",
+     "label": "[4] 표준주택가격"
+    }
+   ]
   },
   {
    "number": "20",
@@ -3823,7 +5280,15 @@
    "source": "제5법률 · 부동산 가격공시에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l03-c01-s005",
+     "chapterKey": "lawg-l03-c01",
+     "label": "[5] 개별주택가격"
+    }
+   ]
   },
   {
    "number": "1",
@@ -3854,7 +5319,26 @@
    "source": "제6법률 · 국유재산법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l04-c02-s011",
+     "chapterKey": "lawg-l04-c02",
+     "label": "[7] 사용허가의 취소와 철회(법 제36조)"
+    },
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l05-c02-s012",
+     "chapterKey": "laws-l05-c02",
+     "label": "[7] 사용허가의 취소와 철회(법 제36조)"
+    },
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T6-003",
+     "label": "6-2. 행정재산 — 처분 제한과 사용허가"
+    }
+   ]
   },
   {
    "number": "2",
@@ -3883,7 +5367,27 @@
    "source": "제6법률 · 국유재산법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l04-c01-s008",
+     "chapterKey": "lawg-l04-c01",
+     "label": "[6] 국유재산 사무의 총괄과 관리 등"
+    },
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l04-c03-s012",
+     "chapterKey": "lawg-l04-c03",
+     "label": "[2] 용도를 지정한 매각(법 제49조)"
+    },
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l05-c03-s012",
+     "chapterKey": "laws-l05-c03",
+     "label": "[2] 용도를 지정한 매각(법 제49조)"
+    }
+   ]
   },
   {
    "number": "3",
@@ -3913,7 +5417,27 @@
    "source": "제6법률 · 국유재산법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l04-c02-s011",
+     "chapterKey": "lawg-l04-c02",
+     "label": "[7] 사용허가의 취소와 철회(법 제36조)"
+    },
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l05-c01-s008",
+     "chapterKey": "laws-l05-c01",
+     "label": "[6] 국유재산 사무의 총괄과 관리 등"
+    },
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l04-c02-s006",
+     "chapterKey": "lawg-l04-c02",
+     "label": "[2] 사용허가의 방법"
+    }
+   ]
   },
   {
    "number": "4",
@@ -3941,7 +5465,26 @@
    "source": "제6법률 · 국유재산법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l04-c03-s005",
+     "chapterKey": "lawg-l04-c03",
+     "label": "[4] 처분재산의 가격결정(법 제44조)"
+    },
+    {
+     "bookId": "theory-law-summary-sf",
+     "blockId": "laws-l05-c03-s006",
+     "chapterKey": "laws-l05-c03",
+     "label": "[5] 물납 증권의 처분 제한(법 제44조의2)"
+    },
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T6-004",
+     "label": "6-3. 일반재산 — 처분·대부·가격"
+    }
+   ]
   },
   {
    "number": "1",
@@ -3962,7 +5505,14 @@
    "source": "제6법률 · 국유재산법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T6-003",
+     "label": "6-2. 행정재산 — 처분 제한과 사용허가"
+    }
+   ]
   },
   {
    "number": "2",
@@ -3983,7 +5533,14 @@
    "source": "제6법률 · 국유재산법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T6-002",
+     "label": "6-1. 총칙 — 구분·보호·관리"
+    }
+   ]
   },
   {
    "number": "3",
@@ -4004,7 +5561,15 @@
    "source": "제6법률 · 국유재산법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l04-c01-s008",
+     "chapterKey": "lawg-l04-c01",
+     "label": "[6] 국유재산 사무의 총괄과 관리 등"
+    }
+   ]
   },
   {
    "number": "4",
@@ -4025,7 +5590,15 @@
    "source": "제6법률 · 국유재산법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l04-c01-s008",
+     "chapterKey": "lawg-l04-c01",
+     "label": "[6] 국유재산 사무의 총괄과 관리 등"
+    }
+   ]
   },
   {
    "number": "5",
@@ -4046,7 +5619,15 @@
    "source": "제6법률 · 국유재산법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l04-c01-s009",
+     "chapterKey": "lawg-l04-c01",
+     "label": "[7] 국유재산의 취득 등"
+    }
+   ]
   },
   {
    "number": "6",
@@ -4067,7 +5648,15 @@
    "source": "제6법률 · 국유재산법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l04-c01-s008",
+     "chapterKey": "lawg-l04-c01",
+     "label": "[6] 국유재산 사무의 총괄과 관리 등"
+    }
+   ]
   },
   {
    "number": "7",
@@ -4088,7 +5677,14 @@
    "source": "제6법률 · 국유재산법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T6-003",
+     "label": "6-2. 행정재산 — 처분 제한과 사용허가"
+    }
+   ]
   },
   {
    "number": "8",
@@ -4109,7 +5705,15 @@
    "source": "제6법률 · 국유재산법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l04-c02-s004",
+     "chapterKey": "lawg-l04-c02",
+     "label": "[3] 관리위탁"
+    }
+   ]
   },
   {
    "number": "9",
@@ -4134,7 +5738,15 @@
    "source": "제6법률 · 국유재산법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l04-c02-s005",
+     "chapterKey": "lawg-l04-c02",
+     "label": "[1] 사용허가"
+    }
+   ]
   },
   {
    "number": "10",
@@ -4155,7 +5767,15 @@
    "source": "제6법률 · 국유재산법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l04-c02-s007",
+     "chapterKey": "lawg-l04-c02",
+     "label": "[3] 사용료"
+    }
+   ]
   },
   {
    "number": "11",
@@ -4176,7 +5796,15 @@
    "source": "제6법률 · 국유재산법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l04-c02-s007",
+     "chapterKey": "lawg-l04-c02",
+     "label": "[3] 사용료"
+    }
+   ]
   },
   {
    "number": "12",
@@ -4197,7 +5825,15 @@
    "source": "제6법률 · 국유재산법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l04-c02-s007",
+     "chapterKey": "lawg-l04-c02",
+     "label": "[3] 사용료"
+    }
+   ]
   },
   {
    "number": "13",
@@ -4218,7 +5854,14 @@
    "source": "제6법률 · 국유재산법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T6-003",
+     "label": "6-2. 행정재산 — 처분 제한과 사용허가"
+    }
+   ]
   },
   {
    "number": "14",
@@ -4239,7 +5882,15 @@
    "source": "제6법률 · 국유재산법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l04-c02-s005",
+     "chapterKey": "lawg-l04-c02",
+     "label": "[1] 사용허가"
+    }
+   ]
   },
   {
    "number": "15",
@@ -4260,7 +5911,14 @@
    "source": "제6법률 · 국유재산법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T6-003",
+     "label": "6-2. 행정재산 — 처분 제한과 사용허가"
+    }
+   ]
   },
   {
    "number": "16",
@@ -4281,7 +5939,14 @@
    "source": "제6법률 · 국유재산법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T6-003",
+     "label": "6-2. 행정재산 — 처분 제한과 사용허가"
+    }
+   ]
   },
   {
    "number": "17",
@@ -4302,7 +5967,15 @@
    "source": "제6법률 · 국유재산법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l04-c01-s006",
+     "chapterKey": "lawg-l04-c01",
+     "label": "[4] 국유재산의 구분과 종류"
+    }
+   ]
   },
   {
    "number": "18",
@@ -4323,7 +5996,15 @@
    "source": "제6법률 · 국유재산법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l04-c03-s015",
+     "chapterKey": "lawg-l04-c03",
+     "label": "[5] 매각계약의 해제(법 제52조)"
+    }
+   ]
   },
   {
    "number": "19",
@@ -4344,7 +6025,15 @@
    "source": "제6법률 · 국유재산법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l04-c03-s013",
+     "chapterKey": "lawg-l04-c03",
+     "label": "[3] 매각대금의 납부(법 제50조)"
+    }
+   ]
   },
   {
    "number": "20",
@@ -4365,7 +6054,15 @@
    "source": "제6법률 · 국유재산법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l04-c03-s004",
+     "chapterKey": "lawg-l04-c03",
+     "label": "[3] 계약의 방법(법 제43조)"
+    }
+   ]
   },
   {
    "number": "1",
@@ -4393,7 +6090,25 @@
    "source": "제7법률 · 공간정보의 구축 및 관리 등에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T7-001",
+     "label": "제7법률 · 공간정보의 구축 및 관리 등에 관한 법률 — 단원 개요"
+    },
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T7-002",
+     "label": "7-1. 지적제도의 틀"
+    },
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c04-s011",
+     "chapterKey": "lawg-l01-c04",
+     "label": "토지의 이동"
+    }
+   ]
   },
   {
    "number": "2",
@@ -4423,7 +6138,26 @@
    "source": "제7법률 · 공간정보의 구축 및 관리 등에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c04-s009",
+     "chapterKey": "lawg-l01-c04",
+     "label": "경계점 좌표등록부"
+    },
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c04-s008",
+     "chapterKey": "lawg-l01-c04",
+     "label": "지적도 및 임야도"
+    },
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T7-003",
+     "label": "7-2. 지적공부"
+    }
+   ]
   },
   {
    "number": "3",
@@ -4451,7 +6185,25 @@
    "source": "제7법률 · 공간정보의 구축 및 관리 등에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T7-001",
+     "label": "제7법률 · 공간정보의 구축 및 관리 등에 관한 법률 — 단원 개요"
+    },
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T7-004",
+     "label": "7-3. 토지의 이동"
+    },
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c04-s011",
+     "chapterKey": "lawg-l01-c04",
+     "label": "토지의 이동"
+    }
+   ]
   },
   {
    "number": "4",
@@ -4481,7 +6233,26 @@
    "source": "제7법률 · 공간정보의 구축 및 관리 등에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T7-001",
+     "label": "제7법률 · 공간정보의 구축 및 관리 등에 관한 법률 — 단원 개요"
+    },
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c04-s003",
+     "chapterKey": "lawg-l01-c04",
+     "label": "지목"
+    },
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c04-s008",
+     "chapterKey": "lawg-l01-c04",
+     "label": "지적도 및 임야도"
+    }
+   ]
   },
   {
    "number": "5",
@@ -4511,7 +6282,27 @@
    "source": "제7법률 · 공간정보의 구축 및 관리 등에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c04-s007",
+     "chapterKey": "lawg-l01-c04",
+     "label": "토지대장 및 임야대장"
+    },
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c04-s001",
+     "chapterKey": "lawg-l01-c04",
+     "label": "지적제도의 의의"
+    },
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c04-s011",
+     "chapterKey": "lawg-l01-c04",
+     "label": "토지의 이동"
+    }
+   ]
   },
   {
    "number": "1",
@@ -4532,7 +6323,15 @@
    "source": "제7법률 · 공간정보의 구축 및 관리 등에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c04-s009",
+     "chapterKey": "lawg-l01-c04",
+     "label": "경계점 좌표등록부"
+    }
+   ]
   },
   {
    "number": "2",
@@ -4553,7 +6352,14 @@
    "source": "제7법률 · 공간정보의 구축 및 관리 등에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T7-002",
+     "label": "7-1. 지적제도의 틀"
+    }
+   ]
   },
   {
    "number": "3",
@@ -4574,7 +6380,15 @@
    "source": "제7법률 · 공간정보의 구축 및 관리 등에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c04-s002",
+     "chapterKey": "lawg-l01-c04",
+     "label": "지번"
+    }
+   ]
   },
   {
    "number": "4",
@@ -4595,7 +6409,15 @@
    "source": "제7법률 · 공간정보의 구축 및 관리 등에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c04-s007",
+     "chapterKey": "lawg-l01-c04",
+     "label": "토지대장 및 임야대장"
+    }
+   ]
   },
   {
    "number": "5",
@@ -4616,7 +6438,15 @@
    "source": "제7법률 · 공간정보의 구축 및 관리 등에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c04-s008",
+     "chapterKey": "lawg-l01-c04",
+     "label": "지적도 및 임야도"
+    }
+   ]
   },
   {
    "number": "6",
@@ -4637,7 +6467,15 @@
    "source": "제7법률 · 공간정보의 구축 및 관리 등에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c04-s008",
+     "chapterKey": "lawg-l01-c04",
+     "label": "지적도 및 임야도"
+    }
+   ]
   },
   {
    "number": "7",
@@ -4662,7 +6500,15 @@
    "source": "제7법률 · 공간정보의 구축 및 관리 등에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c04-s012",
+     "chapterKey": "lawg-l01-c04",
+     "label": "축척변경"
+    }
+   ]
   },
   {
    "number": "8",
@@ -4687,7 +6533,15 @@
    "source": "제7법률 · 공간정보의 구축 및 관리 등에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c04-s012",
+     "chapterKey": "lawg-l01-c04",
+     "label": "축척변경"
+    }
+   ]
   },
   {
    "number": "9",
@@ -4708,7 +6562,15 @@
    "source": "제7법률 · 공간정보의 구축 및 관리 등에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c04-s011",
+     "chapterKey": "lawg-l01-c04",
+     "label": "토지의 이동"
+    }
+   ]
   },
   {
    "number": "10",
@@ -4729,7 +6591,15 @@
    "source": "제7법률 · 공간정보의 구축 및 관리 등에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c04-s008",
+     "chapterKey": "lawg-l01-c04",
+     "label": "지적도 및 임야도"
+    }
+   ]
   },
   {
    "number": "11",
@@ -4750,7 +6620,14 @@
    "source": "제7법률 · 공간정보의 구축 및 관리 등에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T7-005",
+     "label": "7-4. 지적측량과 지적위원회"
+    }
+   ]
   },
   {
    "number": "12",
@@ -4775,7 +6652,14 @@
    "source": "제7법률 · 공간정보의 구축 및 관리 등에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T7-005",
+     "label": "7-4. 지적측량과 지적위원회"
+    }
+   ]
   },
   {
    "number": "13",
@@ -4796,7 +6680,15 @@
    "source": "제7법률 · 공간정보의 구축 및 관리 등에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c04-s003",
+     "chapterKey": "lawg-l01-c04",
+     "label": "지목"
+    }
+   ]
   },
   {
    "number": "14",
@@ -4817,7 +6709,15 @@
    "source": "제7법률 · 공간정보의 구축 및 관리 등에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c04-s007",
+     "chapterKey": "lawg-l01-c04",
+     "label": "토지대장 및 임야대장"
+    }
+   ]
   },
   {
    "number": "15",
@@ -4842,7 +6742,15 @@
    "source": "제7법률 · 공간정보의 구축 및 관리 등에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c04-s003",
+     "chapterKey": "lawg-l01-c04",
+     "label": "지목"
+    }
+   ]
   },
   {
    "number": "16",
@@ -4863,7 +6771,14 @@
    "source": "제7법률 · 공간정보의 구축 및 관리 등에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T7-005",
+     "label": "7-4. 지적측량과 지적위원회"
+    }
+   ]
   },
   {
    "number": "17",
@@ -4884,7 +6799,15 @@
    "source": "제7법률 · 공간정보의 구축 및 관리 등에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c04-s015",
+     "chapterKey": "lawg-l01-c04",
+     "label": "지적위원회 및 지적측량적부심사"
+    }
+   ]
   },
   {
    "number": "18",
@@ -4905,7 +6828,15 @@
    "source": "제7법률 · 공간정보의 구축 및 관리 등에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c04-s012",
+     "chapterKey": "lawg-l01-c04",
+     "label": "축척변경"
+    }
+   ]
   },
   {
    "number": "19",
@@ -4930,7 +6861,15 @@
    "source": "제7법률 · 공간정보의 구축 및 관리 등에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c04-s012",
+     "chapterKey": "lawg-l01-c04",
+     "label": "축척변경"
+    }
+   ]
   },
   {
    "number": "20",
@@ -4955,7 +6894,14 @@
    "source": "제7법률 · 공간정보의 구축 및 관리 등에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T7-004",
+     "label": "7-3. 토지의 이동"
+    }
+   ]
   },
   {
    "number": "1",
@@ -4984,7 +6930,26 @@
    "source": "제8법률 · 부동산등기법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T8-006",
+     "label": "8-5. 신탁등기"
+    },
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c05-s005",
+     "chapterKey": "lawg-l01-c05",
+     "label": "단독신청과 제3자의 신청"
+    },
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c05-s007",
+     "chapterKey": "lawg-l01-c05",
+     "label": "등기에서 잘 나오는 부분 체계도 정리"
+    }
+   ]
   },
   {
    "number": "2",
@@ -5012,7 +6977,26 @@
    "source": "제8법률 · 부동산등기법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c05-s005",
+     "chapterKey": "lawg-l01-c05",
+     "label": "단독신청과 제3자의 신청"
+    },
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c05-s007",
+     "chapterKey": "lawg-l01-c05",
+     "label": "등기에서 잘 나오는 부분 체계도 정리"
+    },
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T8-005",
+     "label": "8-4. 등기신청 — 단독신청이 허용되는 경우"
+    }
+   ]
   },
   {
    "number": "3",
@@ -5041,7 +7025,26 @@
    "source": "제8법률 · 부동산등기법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T8-007",
+     "label": "8-6. 담보권 등기"
+    },
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c05-s007",
+     "chapterKey": "lawg-l01-c05",
+     "label": "등기에서 잘 나오는 부분 체계도 정리"
+    },
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c05-s005",
+     "chapterKey": "lawg-l01-c05",
+     "label": "단독신청과 제3자의 신청"
+    }
+   ]
   },
   {
    "number": "4",
@@ -5071,7 +7074,26 @@
    "source": "제8법률 · 부동산등기법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c05-s002",
+     "chapterKey": "lawg-l01-c05",
+     "label": "부동산등기의 종류"
+    },
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c05-s007",
+     "chapterKey": "lawg-l01-c05",
+     "label": "등기에서 잘 나오는 부분 체계도 정리"
+    },
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T8-004",
+     "label": "8-3. 등기의 종류"
+    }
+   ]
   },
   {
    "number": "1",
@@ -5092,7 +7114,14 @@
    "source": "제8법률 · 부동산등기법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T8-002",
+     "label": "8-1. 등기의 대상과 효력"
+    }
+   ]
   },
   {
    "number": "2",
@@ -5113,7 +7142,14 @@
    "source": "제8법률 · 부동산등기법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T8-002",
+     "label": "8-1. 등기의 대상과 효력"
+    }
+   ]
   },
   {
    "number": "3",
@@ -5138,7 +7174,14 @@
    "source": "제8법률 · 부동산등기법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T8-002",
+     "label": "8-1. 등기의 대상과 효력"
+    }
+   ]
   },
   {
    "number": "4",
@@ -5163,7 +7206,14 @@
    "source": "제8법률 · 부동산등기법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T8-002",
+     "label": "8-1. 등기의 대상과 효력"
+    }
+   ]
   },
   {
    "number": "5",
@@ -5184,7 +7234,14 @@
    "source": "제8법률 · 부동산등기법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T8-002",
+     "label": "8-1. 등기의 대상과 효력"
+    }
+   ]
   },
   {
    "number": "6",
@@ -5205,7 +7262,14 @@
    "source": "제8법률 · 부동산등기법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T8-002",
+     "label": "8-1. 등기의 대상과 효력"
+    }
+   ]
   },
   {
    "number": "7",
@@ -5230,7 +7294,15 @@
    "source": "제8법률 · 부동산등기법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c05-s005",
+     "chapterKey": "lawg-l01-c05",
+     "label": "단독신청과 제3자의 신청"
+    }
+   ]
   },
   {
    "number": "8",
@@ -5251,7 +7323,15 @@
    "source": "제8법률 · 부동산등기법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c05-s006",
+     "chapterKey": "lawg-l01-c05",
+     "label": "등록번호 증명정보 부여기관"
+    }
+   ]
   },
   {
    "number": "9",
@@ -5272,7 +7352,14 @@
    "source": "제8법률 · 부동산등기법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T8-003",
+     "label": "8-2. 등기기록의 편성"
+    }
+   ]
   },
   {
    "number": "10",
@@ -5293,7 +7380,14 @@
    "source": "제8법률 · 부동산등기법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T8-003",
+     "label": "8-2. 등기기록의 편성"
+    }
+   ]
   },
   {
    "number": "11",
@@ -5314,7 +7408,15 @@
    "source": "제8법률 · 부동산등기법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c05-s007",
+     "chapterKey": "lawg-l01-c05",
+     "label": "등기에서 잘 나오는 부분 체계도 정리"
+    }
+   ]
   },
   {
    "number": "12",
@@ -5335,7 +7437,14 @@
    "source": "제8법률 · 부동산등기법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T8-004",
+     "label": "8-3. 등기의 종류"
+    }
+   ]
   },
   {
    "number": "13",
@@ -5356,7 +7465,15 @@
    "source": "제8법률 · 부동산등기법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c05-s005",
+     "chapterKey": "lawg-l01-c05",
+     "label": "단독신청과 제3자의 신청"
+    }
+   ]
   },
   {
    "number": "14",
@@ -5377,7 +7494,15 @@
    "source": "제8법률 · 부동산등기법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c05-s005",
+     "chapterKey": "lawg-l01-c05",
+     "label": "단독신청과 제3자의 신청"
+    }
+   ]
   },
   {
    "number": "15",
@@ -5398,7 +7523,15 @@
    "source": "제8법률 · 부동산등기법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c05-s005",
+     "chapterKey": "lawg-l01-c05",
+     "label": "단독신청과 제3자의 신청"
+    }
+   ]
   },
   {
    "number": "16",
@@ -5423,7 +7556,15 @@
    "source": "제8법률 · 부동산등기법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c05-s005",
+     "chapterKey": "lawg-l01-c05",
+     "label": "단독신청과 제3자의 신청"
+    }
+   ]
   },
   {
    "number": "17",
@@ -5444,7 +7585,15 @@
    "source": "제8법률 · 부동산등기법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c05-s007",
+     "chapterKey": "lawg-l01-c05",
+     "label": "등기에서 잘 나오는 부분 체계도 정리"
+    }
+   ]
   },
   {
    "number": "18",
@@ -5465,7 +7614,14 @@
    "source": "제8법률 · 부동산등기법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T8-006",
+     "label": "8-5. 신탁등기"
+    }
+   ]
   },
   {
    "number": "19",
@@ -5486,7 +7642,14 @@
    "source": "제8법률 · 부동산등기법",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T8-004",
+     "label": "8-3. 등기의 종류"
+    }
+   ]
   },
   {
    "number": "20",
@@ -5511,7 +7674,15 @@
    "source": "제8법률 · 부동산등기법",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-gosangcheol-core",
+     "blockId": "lawg-l01-c05-s001",
+     "chapterKey": "lawg-l01-c05",
+     "label": "부동산등기의 의의"
+    }
+   ]
   },
   {
    "number": "1",
@@ -5540,7 +7711,24 @@
    "source": "제9법률 · 동산·채권 등의 담보에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T9-005",
+     "label": "9-3. 담보등기의 절차"
+    },
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T9-004",
+     "label": "9-2. 담보등기의 대상과 제외"
+    },
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T9-007",
+     "label": "9-5. 담보권의 실행"
+    }
+   ]
   },
   {
    "number": "2",
@@ -5570,7 +7758,24 @@
    "source": "제9법률 · 동산·채권 등의 담보에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T9-006",
+     "label": "9-4. 동산담보권의 효력"
+    },
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T9-004",
+     "label": "9-2. 담보등기의 대상과 제외"
+    },
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T9-007",
+     "label": "9-5. 담보권의 실행"
+    }
+   ]
   },
   {
    "number": "3",
@@ -5599,7 +7804,24 @@
    "source": "제9법률 · 동산·채권 등의 담보에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "inline"
+   "answerOrigin": "inline",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T9-006",
+     "label": "9-4. 동산담보권의 효력"
+    },
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T9-004",
+     "label": "9-2. 담보등기의 대상과 제외"
+    },
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T9-007",
+     "label": "9-5. 담보권의 실행"
+    }
+   ]
   },
   {
    "number": "1",
@@ -5624,7 +7846,14 @@
    "source": "제9법률 · 동산·채권 등의 담보에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T9-006",
+     "label": "9-4. 동산담보권의 효력"
+    }
+   ]
   },
   {
    "number": "2",
@@ -5645,7 +7874,14 @@
    "source": "제9법률 · 동산·채권 등의 담보에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T9-006",
+     "label": "9-4. 동산담보권의 효력"
+    }
+   ]
   },
   {
    "number": "3",
@@ -5670,7 +7906,14 @@
    "source": "제9법률 · 동산·채권 등의 담보에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T9-006",
+     "label": "9-4. 동산담보권의 효력"
+    }
+   ]
   },
   {
    "number": "4",
@@ -5691,7 +7934,14 @@
    "source": "제9법률 · 동산·채권 등의 담보에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T9-006",
+     "label": "9-4. 동산담보권의 효력"
+    }
+   ]
   },
   {
    "number": "5",
@@ -5716,7 +7966,14 @@
    "source": "제9법률 · 동산·채권 등의 담보에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T9-007",
+     "label": "9-5. 담보권의 실행"
+    }
+   ]
   },
   {
    "number": "6",
@@ -5737,7 +7994,14 @@
    "source": "제9법률 · 동산·채권 등의 담보에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T9-004",
+     "label": "9-2. 담보등기의 대상과 제외"
+    }
+   ]
   },
   {
    "number": "7",
@@ -5758,7 +8022,14 @@
    "source": "제9법률 · 동산·채권 등의 담보에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T9-005",
+     "label": "9-3. 담보등기의 절차"
+    }
+   ]
   },
   {
    "number": "8",
@@ -5783,7 +8054,14 @@
    "source": "제9법률 · 동산·채권 등의 담보에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T9-005",
+     "label": "9-3. 담보등기의 절차"
+    }
+   ]
   },
   {
    "number": "9",
@@ -5804,7 +8082,14 @@
    "source": "제9법률 · 동산·채권 등의 담보에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T9-005",
+     "label": "9-3. 담보등기의 절차"
+    }
+   ]
   },
   {
    "number": "10",
@@ -5829,7 +8114,14 @@
    "source": "제9법률 · 동산·채권 등의 담보에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T9-007",
+     "label": "9-5. 담보권의 실행"
+    }
+   ]
   },
   {
    "number": "11",
@@ -5854,7 +8146,14 @@
    "source": "제9법률 · 동산·채권 등의 담보에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T9-004",
+     "label": "9-2. 담보등기의 대상과 제외"
+    }
+   ]
   },
   {
    "number": "12",
@@ -5875,7 +8174,14 @@
    "source": "제9법률 · 동산·채권 등의 담보에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T9-006",
+     "label": "9-4. 동산담보권의 효력"
+    }
+   ]
   },
   {
    "number": "13",
@@ -5896,7 +8202,14 @@
    "source": "제9법률 · 동산·채권 등의 담보에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T9-007",
+     "label": "9-5. 담보권의 실행"
+    }
+   ]
   },
   {
    "number": "14",
@@ -5917,7 +8230,14 @@
    "source": "제9법률 · 동산·채권 등의 담보에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T9-006",
+     "label": "9-4. 동산담보권의 효력"
+    }
+   ]
   },
   {
    "number": "15",
@@ -5942,7 +8262,14 @@
    "source": "제9법률 · 동산·채권 등의 담보에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T9-007",
+     "label": "9-5. 담보권의 실행"
+    }
+   ]
   },
   {
    "number": "16",
@@ -5963,7 +8290,14 @@
    "source": "제9법률 · 동산·채권 등의 담보에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T9-006",
+     "label": "9-4. 동산담보권의 효력"
+    }
+   ]
   },
   {
    "number": "17",
@@ -5984,7 +8318,14 @@
    "source": "제9법률 · 동산·채권 등의 담보에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": true,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T9-007",
+     "label": "9-5. 담보권의 실행"
+    }
+   ]
   },
   {
    "number": "18",
@@ -6009,7 +8350,14 @@
    "source": "제9법률 · 동산·채권 등의 담보에 관한 법률",
    "originMissingAnswer": false,
    "originMissingExplanation": false,
-   "answerOrigin": "key"
+   "answerOrigin": "key",
+   "theoryRefs": [
+    {
+     "bookId": "theory-law-253-merged",
+     "blockId": "T9-008",
+     "label": "9-6. 채권담보권"
+    }
+   ]
   }
  ],
  "theoryBlocks": [],

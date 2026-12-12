@@ -13205,10 +13205,10 @@
      "label": "경제정책"
     },
     {
-     "bookId": "theory-econ-yoon-core",
-     "blockId": "ec-yoon-p2c12-s01",
-     "chapterKey": "ec-yoon-p2c12",
-     "label": "논점 12-1 실업의 개념과 유형"
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mac-ch04-s04",
+     "chapterKey": "mac-ch04",
+     "label": "재정정책의 의의"
     }
    ]
   },
@@ -17080,9 +17080,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-econ-yoon-core",
-     "blockId": "ec-yoon-p1c11-s01",
-     "chapterKey": "ec-yoon-p1c11",
-     "label": "논점 11-1 단기비용"
+     "blockId": "ec-yoon-p2c12-s03",
+     "chapterKey": "ec-yoon-p2c12",
+     "label": "논점 12-3 필립스곡선"
     },
     {
      "bookId": "theory-econ-yoon-core",
@@ -20624,10 +20624,10 @@
    "originMissingExplanation": false,
    "theoryRefs": [
     {
-     "bookId": "theory-econ-yoon-core",
-     "blockId": "ec-yoon-p2c01-s01",
-     "chapterKey": "ec-yoon-p2c01",
-     "label": "논점 1-1 국내총생산 (GDP)"
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "intl-ch01-s02",
+     "chapterKey": "intl-ch01",
+     "label": "국제무역"
     },
     {
      "bookId": "theory-econ-basic-sd",

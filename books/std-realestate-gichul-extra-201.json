@@ -1855,10 +1855,10 @@
    "originMissingExplanation": true,
    "theoryRefs": [
     {
-     "bookId": "theory-realestate-hangwon-sd",
-     "blockId": "re-ch05-s03-t02",
-     "chapterKey": "re-ch05",
-     "label": "수요의 가격탄력성의 크기에따른 수요곡선의"
+     "bookId": "theory-realestate-basic",
+     "blockId": "re-ch08-s07-t39",
+     "chapterKey": "re-ch08",
+     "label": "A지역 주택시장의 시장수요함수는 2QD = 200-P 이고 시장공급함수는 3QS = 60+P 이다. ("
     }
    ]
   },

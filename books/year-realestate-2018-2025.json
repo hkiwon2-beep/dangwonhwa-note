@@ -7767,10 +7767,10 @@
    "answerOrigin": "inline",
    "theoryRefs": [
     {
-     "bookId": "theory-realestate-hangwon-sd",
-     "blockId": "re-ch09-s02",
-     "chapterKey": "re-ch09",
-     "label": "1. 금융의 기초와 저당위험 *28회 기출*"
+     "bookId": "theory-realestate-basic",
+     "blockId": "re-ch08-s07-t17",
+     "chapterKey": "re-ch08",
+     "label": "분양가상한제로 인해 발생할 수 있는 문제점과 그 보완책을 연결한 것으로 옳지 않은 것"
     },
     {
      "bookId": "theory-realestate-hangwon-sd",
@@ -12167,10 +12167,10 @@
    "answerOrigin": "inline",
    "theoryRefs": [
     {
-     "bookId": "theory-realestate-hangwon-sd",
-     "blockId": "re-ch05-s03-t02",
-     "chapterKey": "re-ch05",
-     "label": "[더알아보기] 수요의 가격탄력성의 크기에따른 수요곡선의 형태"
+     "bookId": "theory-realestate-basic",
+     "blockId": "re-ch08-s02",
+     "chapterKey": "re-ch08",
+     "label": "임대료 규제(가격 상한제, 최고가격제)"
     }
    ]
   },

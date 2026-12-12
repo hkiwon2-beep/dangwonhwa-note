@@ -41,7 +41,15 @@
    "theoryChapterKey": "sfmb-c01",
    "printedNumber": 1,
    "oxBox": 2,
-   "subtopic": "중요 지문 01"
+   "subtopic": "중요 지문 01",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c01-s03-03",
+     "chapterKey": "sfmb-c01",
+     "label": "신의성실의 원칙 - 적 용"
+    }
+   ]
   },
   {
    "number": "2",
@@ -69,7 +77,15 @@
    "theoryChapterKey": "sfmb-c01",
    "printedNumber": 2,
    "oxBox": 2,
-   "subtopic": "중요 지문 02"
+   "subtopic": "중요 지문 02",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c01-s02-02",
+     "chapterKey": "sfmb-c01",
+     "label": "불문민법"
+    }
+   ]
   },
   {
    "number": "3",
@@ -97,7 +113,15 @@
    "theoryChapterKey": "sfmb-c01",
    "printedNumber": 3,
    "oxBox": 2,
-   "subtopic": "중요 지문 03"
+   "subtopic": "중요 지문 03",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c01-s05-02",
+     "chapterKey": "sfmb-c01",
+     "label": "계약갱신청구권이나 등기청구권, 상속회복청구권 등은 청구권이다."
+    }
+   ]
   },
   {
    "number": "4",
@@ -125,7 +149,15 @@
    "theoryChapterKey": "sfmb-c01",
    "printedNumber": 4,
    "oxBox": 2,
-   "subtopic": "중요 지문 04"
+   "subtopic": "중요 지문 04",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c01-s02-02",
+     "chapterKey": "sfmb-c01",
+     "label": "불문민법"
+    }
+   ]
   },
   {
    "number": "5",
@@ -153,7 +185,15 @@
    "theoryChapterKey": "sfmb-c01",
    "printedNumber": 5,
    "oxBox": 2,
-   "subtopic": "중요 지문 05"
+   "subtopic": "중요 지문 05",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c01-s03-02",
+     "chapterKey": "sfmb-c01",
+     "label": "신의성실의 원칙 - 근 거"
+    }
+   ]
   },
   {
    "number": "6",
@@ -181,7 +221,15 @@
    "theoryChapterKey": "sfmb-c01",
    "printedNumber": 6,
    "oxBox": 2,
-   "subtopic": "중요 지문 06"
+   "subtopic": "중요 지문 06",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c01-s03",
+     "chapterKey": "sfmb-c01",
+     "label": "신의성실의 원칙 - 의 의"
+    }
+   ]
   },
   {
    "number": "7",
@@ -209,7 +257,15 @@
    "theoryChapterKey": "sfmb-c01",
    "printedNumber": 7,
    "oxBox": 2,
-   "subtopic": "중요 지문 07"
+   "subtopic": "중요 지문 07",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c01-s03-02",
+     "chapterKey": "sfmb-c01",
+     "label": "신의성실의 원칙 - 근 거"
+    }
+   ]
   },
   {
    "number": "8",
@@ -237,7 +293,15 @@
    "theoryChapterKey": "sfmb-c01",
    "printedNumber": 8,
    "oxBox": 2,
-   "subtopic": "중요 지문 08"
+   "subtopic": "중요 지문 08",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c01-s03-04",
+     "chapterKey": "sfmb-c01",
+     "label": "파생원칙"
+    }
+   ]
   },
   {
    "number": "9",
@@ -265,7 +329,15 @@
    "theoryChapterKey": "sfmb-c01",
    "printedNumber": 9,
    "oxBox": 2,
-   "subtopic": "중요 지문 09"
+   "subtopic": "중요 지문 09",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c01-s03-02",
+     "chapterKey": "sfmb-c01",
+     "label": "신의성실의 원칙 - 근 거"
+    }
+   ]
   },
   {
    "number": "10",
@@ -293,7 +365,15 @@
    "theoryChapterKey": "sfmb-c01",
    "printedNumber": 10,
    "oxBox": 2,
-   "subtopic": "중요 지문 10"
+   "subtopic": "중요 지문 10",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c09-s02",
+     "chapterKey": "sfmb-c09",
+     "label": "취득시효"
+    }
+   ]
   },
   {
    "number": "11",
@@ -321,7 +401,15 @@
    "theoryChapterKey": "sfmb-c01",
    "printedNumber": 11,
    "oxBox": 2,
-   "subtopic": "중요 지문 11"
+   "subtopic": "중요 지문 11",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c01-s04-02",
+     "chapterKey": "sfmb-c01",
+     "label": "권리남용금지의 원칙 - 적 용"
+    }
+   ]
   },
   {
    "number": "12",
@@ -349,7 +437,15 @@
    "theoryChapterKey": "sfmb-c01",
    "printedNumber": 12,
    "oxBox": 2,
-   "subtopic": "중요 지문 12"
+   "subtopic": "중요 지문 12",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c01-s03-04",
+     "chapterKey": "sfmb-c01",
+     "label": "파생원칙"
+    }
+   ]
   },
   {
    "number": "13",
@@ -377,7 +473,15 @@
    "theoryChapterKey": "sfmb-c01",
    "printedNumber": 13,
    "oxBox": 2,
-   "subtopic": "중요 지문 13"
+   "subtopic": "중요 지문 13",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c01-s04-04",
+     "chapterKey": "sfmb-c01",
+     "label": "권리남용금지의 원칙 - 판례의 태도"
+    }
+   ]
   },
   {
    "number": "14",
@@ -405,7 +509,15 @@
    "theoryChapterKey": "sfmb-c01",
    "printedNumber": 14,
    "oxBox": 2,
-   "subtopic": "중요 지문 14"
+   "subtopic": "중요 지문 14",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c01-s04-04",
+     "chapterKey": "sfmb-c01",
+     "label": "권리남용금지의 원칙 - 판례의 태도"
+    }
+   ]
   },
   {
    "number": "15",
@@ -433,7 +545,15 @@
    "theoryChapterKey": "sfmb-c01",
    "printedNumber": 15,
    "oxBox": 2,
-   "subtopic": "중요 지문 15"
+   "subtopic": "중요 지문 15",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c01-s05",
+     "chapterKey": "sfmb-c01",
+     "label": "권리의 분류"
+    }
+   ]
   },
   {
    "number": "16",
@@ -461,7 +581,15 @@
    "theoryChapterKey": "sfmb-c01",
    "printedNumber": 16,
    "oxBox": 2,
-   "subtopic": "중요 지문 16"
+   "subtopic": "중요 지문 16",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c01-s04",
+     "chapterKey": "sfmb-c01",
+     "label": "1. 의의 및 근거"
+    }
+   ]
   },
   {
    "number": "17",
@@ -489,7 +617,15 @@
    "theoryChapterKey": "sfmb-c02",
    "printedNumber": 1,
    "oxBox": 4,
-   "subtopic": "중요 지문 01"
+   "subtopic": "중요 지문 01",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c02-s01-02",
+     "chapterKey": "sfmb-c02",
+     "label": "태아의 권리능력"
+    }
+   ]
   },
   {
    "number": "18",
@@ -517,7 +653,15 @@
    "theoryChapterKey": "sfmb-c02",
    "printedNumber": 2,
    "oxBox": 4,
-   "subtopic": "중요 지문 02"
+   "subtopic": "중요 지문 02",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c02-s01-02",
+     "chapterKey": "sfmb-c02",
+     "label": "태아의 권리능력"
+    }
+   ]
   },
   {
    "number": "19",
@@ -545,7 +689,15 @@
    "theoryChapterKey": "sfmb-c02",
    "printedNumber": 3,
    "oxBox": 4,
-   "subtopic": "중요 지문 03"
+   "subtopic": "중요 지문 03",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c02-s01-02",
+     "chapterKey": "sfmb-c02",
+     "label": "태아의 권리능력"
+    }
+   ]
   },
   {
    "number": "20",
@@ -573,7 +725,15 @@
    "theoryChapterKey": "sfmb-c02",
    "printedNumber": 4,
    "oxBox": 4,
-   "subtopic": "중요 지문 04"
+   "subtopic": "중요 지문 04",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-hangwon-sd",
+     "blockId": "civ-ch03-s02",
+     "chapterKey": "civ-ch03",
+     "label": "민사상의 능력"
+    }
+   ]
   },
   {
    "number": "21",
@@ -601,7 +761,15 @@
    "theoryChapterKey": "sfmb-c02",
    "printedNumber": 5,
    "oxBox": 4,
-   "subtopic": "중요 지문 05"
+   "subtopic": "중요 지문 05",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c02-s03-02",
+     "chapterKey": "sfmb-c02",
+     "label": "제한능력자의 법률행위의 효력"
+    }
+   ]
   },
   {
    "number": "22",
@@ -629,7 +797,15 @@
    "theoryChapterKey": "sfmb-c02",
    "printedNumber": 6,
    "oxBox": 4,
-   "subtopic": "중요 지문 06"
+   "subtopic": "중요 지문 06",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c02-s04-04",
+     "chapterKey": "sfmb-c02",
+     "label": "미성년자의 법정대리인의 권한"
+    }
+   ]
   },
   {
    "number": "23",
@@ -657,7 +833,15 @@
    "theoryChapterKey": "sfmb-c02",
    "printedNumber": 7,
    "oxBox": 4,
-   "subtopic": "중요 지문 07"
+   "subtopic": "중요 지문 07",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c02-s04-04",
+     "chapterKey": "sfmb-c02",
+     "label": "미성년자의 법정대리인의 권한"
+    }
+   ]
   },
   {
    "number": "24",
@@ -685,7 +869,15 @@
    "theoryChapterKey": "sfmb-c02",
    "printedNumber": 8,
    "oxBox": 4,
-   "subtopic": "중요 지문 08"
+   "subtopic": "중요 지문 08",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c02-s04-04",
+     "chapterKey": "sfmb-c02",
+     "label": "미성년자의 법정대리인의 권한"
+    }
+   ]
   },
   {
    "number": "25",
@@ -713,7 +905,15 @@
    "theoryChapterKey": "sfmb-c02",
    "printedNumber": 9,
    "oxBox": 4,
-   "subtopic": "중요 지문 09"
+   "subtopic": "중요 지문 09",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c02-s04-04",
+     "chapterKey": "sfmb-c02",
+     "label": "미성년자의 법정대리인의 권한"
+    }
+   ]
   },
   {
    "number": "26",
@@ -741,7 +941,15 @@
    "theoryChapterKey": "sfmb-c02",
    "printedNumber": 10,
    "oxBox": 4,
-   "subtopic": "중요 지문 10"
+   "subtopic": "중요 지문 10",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c02-s04-04",
+     "chapterKey": "sfmb-c02",
+     "label": "미성년자의 법정대리인의 권한"
+    }
+   ]
   },
   {
    "number": "27",
@@ -769,7 +977,15 @@
    "theoryChapterKey": "sfmb-c02",
    "printedNumber": 11,
    "oxBox": 4,
-   "subtopic": "중요 지문 11"
+   "subtopic": "중요 지문 11",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c02-s04-04",
+     "chapterKey": "sfmb-c02",
+     "label": "미성년자의 법정대리인의 권한"
+    }
+   ]
   },
   {
    "number": "28",
@@ -797,7 +1013,15 @@
    "theoryChapterKey": "sfmb-c02",
    "printedNumber": 12,
    "oxBox": 4,
-   "subtopic": "중요 지문 12"
+   "subtopic": "중요 지문 12",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c02-s04-04",
+     "chapterKey": "sfmb-c02",
+     "label": "미성년자의 법정대리인의 권한"
+    }
+   ]
   },
   {
    "number": "29",
@@ -825,7 +1049,15 @@
    "theoryChapterKey": "sfmb-c02",
    "printedNumber": 13,
    "oxBox": 4,
-   "subtopic": "중요 지문 13"
+   "subtopic": "중요 지문 13",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c02-s04-04",
+     "chapterKey": "sfmb-c02",
+     "label": "미성년자의 법정대리인의 권한"
+    }
+   ]
   },
   {
    "number": "30",
@@ -853,7 +1085,15 @@
    "theoryChapterKey": "sfmb-c02",
    "printedNumber": 14,
    "oxBox": 4,
-   "subtopic": "중요 지문 14"
+   "subtopic": "중요 지문 14",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c02-s04-08",
+     "chapterKey": "sfmb-c02",
+     "label": "피성년후견인의 의의"
+    }
+   ]
   },
   {
    "number": "31",
@@ -881,7 +1121,15 @@
    "theoryChapterKey": "sfmb-c02",
    "printedNumber": 15,
    "oxBox": 4,
-   "subtopic": "중요 지문 15"
+   "subtopic": "중요 지문 15",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c02-s04-06",
+     "chapterKey": "sfmb-c02",
+     "label": "피한정후견인의 행위와 동의"
+    }
+   ]
   },
   {
    "number": "32",
@@ -909,7 +1157,15 @@
    "theoryChapterKey": "sfmb-c02",
    "printedNumber": 16,
    "oxBox": 4,
-   "subtopic": "중요 지문 16"
+   "subtopic": "중요 지문 16",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c02-s04-09",
+     "chapterKey": "sfmb-c02",
+     "label": "피성년후견인의 행위와 취소"
+    }
+   ]
   },
   {
    "number": "33",
@@ -937,7 +1193,15 @@
    "theoryChapterKey": "sfmb-c02",
    "printedNumber": 17,
    "oxBox": 4,
-   "subtopic": "중요 지문 17"
+   "subtopic": "중요 지문 17",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c02-s04-08",
+     "chapterKey": "sfmb-c02",
+     "label": "피성년후견인의 의의"
+    }
+   ]
   },
   {
    "number": "34",
@@ -965,7 +1229,15 @@
    "theoryChapterKey": "sfmb-c02",
    "printedNumber": 18,
    "oxBox": 4,
-   "subtopic": "중요 지문 18"
+   "subtopic": "중요 지문 18",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c02-s04-08",
+     "chapterKey": "sfmb-c02",
+     "label": "피성년후견인의 의의"
+    }
+   ]
   },
   {
    "number": "35",
@@ -993,7 +1265,15 @@
    "theoryChapterKey": "sfmb-c02",
    "printedNumber": 19,
    "oxBox": 4,
-   "subtopic": "중요 지문 19"
+   "subtopic": "중요 지문 19",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c02-s04-09",
+     "chapterKey": "sfmb-c02",
+     "label": "피성년후견인의 행위와 취소"
+    }
+   ]
   },
   {
    "number": "36",
@@ -1021,7 +1301,15 @@
    "theoryChapterKey": "sfmb-c02",
    "printedNumber": 20,
    "oxBox": 4,
-   "subtopic": "중요 지문 20"
+   "subtopic": "중요 지문 20",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c02-s04-07",
+     "chapterKey": "sfmb-c02",
+     "label": "한정후견의 종료"
+    }
+   ]
   },
   {
    "number": "37",
@@ -1049,7 +1337,15 @@
    "theoryChapterKey": "sfmb-c02",
    "printedNumber": 21,
    "oxBox": 4,
-   "subtopic": "중요 지문 21"
+   "subtopic": "중요 지문 21",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c02-s05-02",
+     "chapterKey": "sfmb-c02",
+     "label": "제한능력자의 상대방의 철회권과 거절권"
+    }
+   ]
   },
   {
    "number": "38",
@@ -1077,7 +1373,15 @@
    "theoryChapterKey": "sfmb-c02",
    "printedNumber": 22,
    "oxBox": 4,
-   "subtopic": "중요 지문 22"
+   "subtopic": "중요 지문 22",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c02-s04-04",
+     "chapterKey": "sfmb-c02",
+     "label": "미성년자의 법정대리인의 권한"
+    }
+   ]
   },
   {
    "number": "39",
@@ -1105,7 +1409,15 @@
    "theoryChapterKey": "sfmb-c02",
    "printedNumber": 23,
    "oxBox": 4,
-   "subtopic": "중요 지문 23"
+   "subtopic": "중요 지문 23",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c02-s05-02",
+     "chapterKey": "sfmb-c02",
+     "label": "제한능력자의 상대방의 철회권과 거절권"
+    }
+   ]
   },
   {
    "number": "40",
@@ -1133,7 +1445,15 @@
    "theoryChapterKey": "sfmb-c02",
    "printedNumber": 24,
    "oxBox": 4,
-   "subtopic": "중요 지문 24"
+   "subtopic": "중요 지문 24",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c02-s05",
+     "chapterKey": "sfmb-c02",
+     "label": "확답을 촉구할 권리(최고권)"
+    }
+   ]
   },
   {
    "number": "41",
@@ -1161,7 +1481,15 @@
    "theoryChapterKey": "sfmb-c02",
    "printedNumber": 25,
    "oxBox": 4,
-   "subtopic": "중요 지문 25"
+   "subtopic": "중요 지문 25",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c02-s06-02",
+     "chapterKey": "sfmb-c02",
+     "label": "주소와 비슷한 개념"
+    }
+   ]
   },
   {
    "number": "42",
@@ -1189,7 +1517,15 @@
    "theoryChapterKey": "sfmb-c02",
    "printedNumber": 26,
    "oxBox": 4,
-   "subtopic": "중요 지문 26"
+   "subtopic": "중요 지문 26",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c02-s07",
+     "chapterKey": "sfmb-c02",
+     "label": "부재자 자신이 재산관리인을 정한 경우"
+    }
+   ]
   },
   {
    "number": "43",
@@ -1217,7 +1553,15 @@
    "theoryChapterKey": "sfmb-c02",
    "printedNumber": 27,
    "oxBox": 4,
-   "subtopic": "중요 지문 27"
+   "subtopic": "중요 지문 27",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c02-s07",
+     "chapterKey": "sfmb-c02",
+     "label": "부재자 자신이 재산관리인을 정한 경우"
+    }
+   ]
   },
   {
    "number": "44",
@@ -1245,7 +1589,15 @@
    "theoryChapterKey": "sfmb-c02",
    "printedNumber": 28,
    "oxBox": 4,
-   "subtopic": "중요 지문 28"
+   "subtopic": "중요 지문 28",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c02-s02-04",
+     "chapterKey": "sfmb-c02",
+     "label": "실종선고"
+    }
+   ]
   },
   {
    "number": "45",
@@ -1273,7 +1625,15 @@
    "theoryChapterKey": "sfmb-c02",
    "printedNumber": 29,
    "oxBox": 4,
-   "subtopic": "중요 지문 29"
+   "subtopic": "중요 지문 29",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c02-s08-05",
+     "chapterKey": "sfmb-c02",
+     "label": "실종선고의 취소"
+    }
+   ]
   },
   {
    "number": "46",
@@ -1301,7 +1661,15 @@
    "theoryChapterKey": "sfmb-c02",
    "printedNumber": 30,
    "oxBox": 4,
-   "subtopic": "중요 지문 30"
+   "subtopic": "중요 지문 30",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c02-s08-05",
+     "chapterKey": "sfmb-c02",
+     "label": "실종선고의 취소"
+    }
+   ]
   },
   {
    "number": "47",
@@ -1329,7 +1697,15 @@
    "theoryChapterKey": "sfmb-c02",
    "printedNumber": 31,
    "oxBox": 4,
-   "subtopic": "중요 지문 31"
+   "subtopic": "중요 지문 31",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c02-s08-05",
+     "chapterKey": "sfmb-c02",
+     "label": "4. 실종선고의 취소"
+    }
+   ]
   },
   {
    "number": "48",
@@ -1357,7 +1733,15 @@
    "theoryChapterKey": "sfmb-c02",
    "printedNumber": 32,
    "oxBox": 4,
-   "subtopic": "중요 지문 32"
+   "subtopic": "중요 지문 32",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c02-s02",
+     "chapterKey": "sfmb-c02",
+     "label": "자연인의 사망"
+    }
+   ]
   },
   {
    "number": "49",
@@ -1385,7 +1769,15 @@
    "theoryChapterKey": "sfmb-c02",
    "printedNumber": 33,
    "oxBox": 4,
-   "subtopic": "중요 지문 33"
+   "subtopic": "중요 지문 33",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c02-s08-05",
+     "chapterKey": "sfmb-c02",
+     "label": "실종선고의 취소"
+    }
+   ]
   },
   {
    "number": "50",
@@ -1413,7 +1805,15 @@
    "theoryChapterKey": "sfmb-c02",
    "printedNumber": 34,
    "oxBox": 4,
-   "subtopic": "중요 지문 34"
+   "subtopic": "중요 지문 34",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c02-s07-02",
+     "chapterKey": "sfmb-c02",
+     "label": "부재자 자신이 재산관리인을 정하지 않은 경우"
+    }
+   ]
   },
   {
    "number": "51",
@@ -1441,7 +1841,15 @@
    "theoryChapterKey": "sfmb-c03",
    "printedNumber": 1,
    "oxBox": 6,
-   "subtopic": "중요 지문 01"
+   "subtopic": "중요 지문 01",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c03-s05",
+     "chapterKey": "sfmb-c03",
+     "label": "법인의 기관"
+    }
+   ]
   },
   {
    "number": "52",
@@ -1469,7 +1877,15 @@
    "theoryChapterKey": "sfmb-c03",
    "printedNumber": 2,
    "oxBox": 6,
-   "subtopic": "중요 지문 02"
+   "subtopic": "중요 지문 02",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c03-s01",
+     "chapterKey": "sfmb-c03",
+     "label": "사단법인과 재단법인의 비교"
+    }
+   ]
   },
   {
    "number": "53",
@@ -1497,7 +1913,15 @@
    "theoryChapterKey": "sfmb-c03",
    "printedNumber": 3,
    "oxBox": 6,
-   "subtopic": "중요 지문 03"
+   "subtopic": "중요 지문 03",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c03-s02",
+     "chapterKey": "sfmb-c03",
+     "label": "권리능력없는 사단과 재단"
+    }
+   ]
   },
   {
    "number": "54",
@@ -1525,7 +1949,15 @@
    "theoryChapterKey": "sfmb-c03",
    "printedNumber": 4,
    "oxBox": 6,
-   "subtopic": "중요 지문 04"
+   "subtopic": "중요 지문 04",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c03-s04-04",
+     "chapterKey": "sfmb-c03",
+     "label": "법인의 불법행위능력"
+    }
+   ]
   },
   {
    "number": "55",
@@ -1553,7 +1985,15 @@
    "theoryChapterKey": "sfmb-c03",
    "printedNumber": 5,
    "oxBox": 6,
-   "subtopic": "중요 지문 05"
+   "subtopic": "중요 지문 05",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c03-s04-04",
+     "chapterKey": "sfmb-c03",
+     "label": "법인의 불법행위능력"
+    }
+   ]
   },
   {
    "number": "56",
@@ -1581,7 +2021,15 @@
    "theoryChapterKey": "sfmb-c03",
    "printedNumber": 6,
    "oxBox": 6,
-   "subtopic": "중요 지문 06"
+   "subtopic": "중요 지문 06",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c03-s02",
+     "chapterKey": "sfmb-c03",
+     "label": "권리능력없는 사단과 재단"
+    }
+   ]
   },
   {
    "number": "57",
@@ -1609,7 +2057,15 @@
    "theoryChapterKey": "sfmb-c03",
    "printedNumber": 7,
    "oxBox": 6,
-   "subtopic": "중요 지문 07"
+   "subtopic": "중요 지문 07",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c03-s06-02",
+     "chapterKey": "sfmb-c03",
+     "label": "청산인의 청산사무"
+    }
+   ]
   },
   {
    "number": "58",
@@ -1637,7 +2093,15 @@
    "theoryChapterKey": "sfmb-c03",
    "printedNumber": 8,
    "oxBox": 6,
-   "subtopic": "중요 지문 08"
+   "subtopic": "중요 지문 08",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c03-s02",
+     "chapterKey": "sfmb-c03",
+     "label": "권리능력없는 사단과 재단"
+    }
+   ]
   },
   {
    "number": "59",
@@ -1665,7 +2129,15 @@
    "theoryChapterKey": "sfmb-c03",
    "printedNumber": 9,
    "oxBox": 6,
-   "subtopic": "중요 지문 09"
+   "subtopic": "중요 지문 09",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c03-s02",
+     "chapterKey": "sfmb-c03",
+     "label": "권리능력없는 사단과 재단"
+    }
+   ]
   },
   {
    "number": "60",
@@ -1693,7 +2165,15 @@
    "theoryChapterKey": "sfmb-c03",
    "printedNumber": 10,
    "oxBox": 6,
-   "subtopic": "중요 지문 10"
+   "subtopic": "중요 지문 10",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c03-s02",
+     "chapterKey": "sfmb-c03",
+     "label": "권리능력없는 사단과 재단"
+    }
+   ]
   },
   {
    "number": "61",
@@ -1721,7 +2201,15 @@
    "theoryChapterKey": "sfmb-c03",
    "printedNumber": 11,
    "oxBox": 6,
-   "subtopic": "중요 지문 11"
+   "subtopic": "중요 지문 11",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c03-s02",
+     "chapterKey": "sfmb-c03",
+     "label": "권리능력없는 사단과 재단"
+    }
+   ]
   },
   {
    "number": "62",
@@ -1749,7 +2237,15 @@
    "theoryChapterKey": "sfmb-c03",
    "printedNumber": 12,
    "oxBox": 6,
-   "subtopic": "중요 지문 12"
+   "subtopic": "중요 지문 12",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c03-s07-02",
+     "chapterKey": "sfmb-c03",
+     "label": "설립등기"
+    }
+   ]
   },
   {
    "number": "63",
@@ -1777,7 +2273,15 @@
    "theoryChapterKey": "sfmb-c03",
    "printedNumber": 13,
    "oxBox": 6,
-   "subtopic": "중요 지문 13"
+   "subtopic": "중요 지문 13",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c03-s01",
+     "chapterKey": "sfmb-c03",
+     "label": "사단법인과 재단법인의 비교"
+    }
+   ]
   },
   {
    "number": "64",
@@ -1805,7 +2309,15 @@
    "theoryChapterKey": "sfmb-c03",
    "printedNumber": 14,
    "oxBox": 6,
-   "subtopic": "중요 지문 14"
+   "subtopic": "중요 지문 14",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c03-s03-02",
+     "chapterKey": "sfmb-c03",
+     "label": "출연재산(소유권) 귀속시기에 대한 학설의 대립과 판례"
+    }
+   ]
   },
   {
    "number": "65",
@@ -1833,7 +2345,15 @@
    "theoryChapterKey": "sfmb-c03",
    "printedNumber": 15,
    "oxBox": 6,
-   "subtopic": "중요 지문 15"
+   "subtopic": "중요 지문 15",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c03-s04-04",
+     "chapterKey": "sfmb-c03",
+     "label": "3. 법인의 불법행위능력"
+    }
+   ]
   },
   {
    "number": "66",
@@ -1861,7 +2381,15 @@
    "theoryChapterKey": "sfmb-c03",
    "printedNumber": 16,
    "oxBox": 6,
-   "subtopic": "중요 지문 16"
+   "subtopic": "중요 지문 16",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c03-s04-04",
+     "chapterKey": "sfmb-c03",
+     "label": "법인의 불법행위능력"
+    }
+   ]
   },
   {
    "number": "67",
@@ -1889,7 +2417,15 @@
    "theoryChapterKey": "sfmb-c03",
    "printedNumber": 17,
    "oxBox": 6,
-   "subtopic": "중요 지문 17"
+   "subtopic": "중요 지문 17",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c03-s04-04",
+     "chapterKey": "sfmb-c03",
+     "label": "법인의 불법행위능력"
+    }
+   ]
   },
   {
    "number": "68",
@@ -1917,7 +2453,15 @@
    "theoryChapterKey": "sfmb-c03",
    "printedNumber": 18,
    "oxBox": 6,
-   "subtopic": "중요 지문 18"
+   "subtopic": "중요 지문 18",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c03-s04-04",
+     "chapterKey": "sfmb-c03",
+     "label": "법인의 불법행위능력"
+    }
+   ]
   },
   {
    "number": "69",
@@ -1945,7 +2489,15 @@
    "theoryChapterKey": "sfmb-c03",
    "printedNumber": 19,
    "oxBox": 6,
-   "subtopic": "중요 지문 19"
+   "subtopic": "중요 지문 19",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c03-s04-04",
+     "chapterKey": "sfmb-c03",
+     "label": "법인의 불법행위능력"
+    }
+   ]
   },
   {
    "number": "70",
@@ -1973,7 +2525,15 @@
    "theoryChapterKey": "sfmb-c03",
    "printedNumber": 20,
    "oxBox": 6,
-   "subtopic": "중요 지문 20"
+   "subtopic": "중요 지문 20",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c03-s04-04",
+     "chapterKey": "sfmb-c03",
+     "label": "법인의 불법행위능력"
+    }
+   ]
   },
   {
    "number": "71",
@@ -2001,7 +2561,15 @@
    "theoryChapterKey": "sfmb-c03",
    "printedNumber": 21,
    "oxBox": 6,
-   "subtopic": "중요 지문 21"
+   "subtopic": "중요 지문 21",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c03-s06",
+     "chapterKey": "sfmb-c03",
+     "label": "법인의 청산"
+    }
+   ]
   },
   {
    "number": "72",
@@ -2029,7 +2597,15 @@
    "theoryChapterKey": "sfmb-c03",
    "printedNumber": 22,
    "oxBox": 6,
-   "subtopic": "중요 지문 22"
+   "subtopic": "중요 지문 22",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c03-s06",
+     "chapterKey": "sfmb-c03",
+     "label": "법인의 청산"
+    }
+   ]
   },
   {
    "number": "73",
@@ -2057,7 +2633,15 @@
    "theoryChapterKey": "sfmb-c03",
    "printedNumber": 23,
    "oxBox": 6,
-   "subtopic": "중요 지문 23"
+   "subtopic": "중요 지문 23",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c03-s04-02",
+     "chapterKey": "sfmb-c03",
+     "label": "법인의 권리능력"
+    }
+   ]
   },
   {
    "number": "74",
@@ -2085,7 +2669,15 @@
    "theoryChapterKey": "sfmb-c03",
    "printedNumber": 24,
    "oxBox": 6,
-   "subtopic": "중요 지문 24"
+   "subtopic": "중요 지문 24",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c03-s06",
+     "chapterKey": "sfmb-c03",
+     "label": "법인의 청산"
+    }
+   ]
   },
   {
    "number": "75",
@@ -2113,7 +2705,15 @@
    "theoryChapterKey": "sfmb-c03",
    "printedNumber": 25,
    "oxBox": 6,
-   "subtopic": "중요 지문 25"
+   "subtopic": "중요 지문 25",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c03-s06",
+     "chapterKey": "sfmb-c03",
+     "label": "법인의 청산"
+    }
+   ]
   },
   {
    "number": "76",
@@ -2141,7 +2741,15 @@
    "theoryChapterKey": "sfmb-c03",
    "printedNumber": 26,
    "oxBox": 6,
-   "subtopic": "중요 지문 26"
+   "subtopic": "중요 지문 26",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c03-s04-02",
+     "chapterKey": "sfmb-c03",
+     "label": "법인의 권리능력"
+    }
+   ]
   },
   {
    "number": "77",
@@ -2169,7 +2777,15 @@
    "theoryChapterKey": "sfmb-c03",
    "printedNumber": 27,
    "oxBox": 6,
-   "subtopic": "중요 지문 27"
+   "subtopic": "중요 지문 27",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c03-s06",
+     "chapterKey": "sfmb-c03",
+     "label": "법인의 청산"
+    }
+   ]
   },
   {
    "number": "78",
@@ -2197,7 +2813,15 @@
    "theoryChapterKey": "sfmb-c03",
    "printedNumber": 28,
    "oxBox": 6,
-   "subtopic": "중요 지문 28"
+   "subtopic": "중요 지문 28",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c03-s01",
+     "chapterKey": "sfmb-c03",
+     "label": "사단법인과 재단법인의 비교"
+    }
+   ]
   },
   {
    "number": "79",
@@ -2225,7 +2849,15 @@
    "theoryChapterKey": "sfmb-c03",
    "printedNumber": 29,
    "oxBox": 6,
-   "subtopic": "중요 지문 29"
+   "subtopic": "중요 지문 29",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c03-s06",
+     "chapterKey": "sfmb-c03",
+     "label": "법인의 청산"
+    }
+   ]
   },
   {
    "number": "80",
@@ -2253,7 +2885,15 @@
    "theoryChapterKey": "sfmb-c03",
    "printedNumber": 30,
    "oxBox": 6,
-   "subtopic": "중요 지문 30"
+   "subtopic": "중요 지문 30",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c03-s01",
+     "chapterKey": "sfmb-c03",
+     "label": "사단법인과 재단법인의 비교"
+    }
+   ]
   },
   {
    "number": "81",
@@ -2281,7 +2921,15 @@
    "theoryChapterKey": "sfmb-c04",
    "printedNumber": 1,
    "oxBox": 8,
-   "subtopic": "중요 지문 01"
+   "subtopic": "중요 지문 01",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c04-s02-02",
+     "chapterKey": "sfmb-c04",
+     "label": "독립된 존재일 것"
+    }
+   ]
   },
   {
    "number": "82",
@@ -2309,7 +2957,15 @@
    "theoryChapterKey": "sfmb-c04",
    "printedNumber": 2,
    "oxBox": 8,
-   "subtopic": "중요 지문 02"
+   "subtopic": "중요 지문 02",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c04-s01",
+     "chapterKey": "sfmb-c04",
+     "label": "물건의 의의"
+    }
+   ]
   },
   {
    "number": "83",
@@ -2337,7 +2993,15 @@
    "theoryChapterKey": "sfmb-c04",
    "printedNumber": 3,
    "oxBox": 8,
-   "subtopic": "중요 지문 03"
+   "subtopic": "중요 지문 03",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c04-s04-02",
+     "chapterKey": "sfmb-c04",
+     "label": "종물의 효과"
+    }
+   ]
   },
   {
    "number": "84",
@@ -2365,7 +3029,15 @@
    "theoryChapterKey": "sfmb-c04",
    "printedNumber": 4,
    "oxBox": 8,
-   "subtopic": "중요 지문 04"
+   "subtopic": "중요 지문 04",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c04-s04",
+     "chapterKey": "sfmb-c04",
+     "label": "종물의 요건"
+    }
+   ]
   },
   {
    "number": "85",
@@ -2393,7 +3065,15 @@
    "theoryChapterKey": "sfmb-c04",
    "printedNumber": 5,
    "oxBox": 8,
-   "subtopic": "중요 지문 05"
+   "subtopic": "중요 지문 05",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c04-s04-02",
+     "chapterKey": "sfmb-c04",
+     "label": "종물의 효과"
+    }
+   ]
   },
   {
    "number": "86",
@@ -2421,7 +3101,15 @@
    "theoryChapterKey": "sfmb-c04",
    "printedNumber": 6,
    "oxBox": 8,
-   "subtopic": "중요 지문 06"
+   "subtopic": "중요 지문 06",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c04-s01",
+     "chapterKey": "sfmb-c04",
+     "label": "물건의 의의"
+    }
+   ]
   },
   {
    "number": "87",
@@ -2449,7 +3137,15 @@
    "theoryChapterKey": "sfmb-c04",
    "printedNumber": 8,
    "oxBox": 8,
-   "subtopic": "중요 지문 08"
+   "subtopic": "중요 지문 08",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c04-s01",
+     "chapterKey": "sfmb-c04",
+     "label": "물건의 의의"
+    }
+   ]
   },
   {
    "number": "88",
@@ -2477,7 +3173,15 @@
    "theoryChapterKey": "sfmb-c04",
    "printedNumber": 9,
    "oxBox": 8,
-   "subtopic": "중요 지문 09"
+   "subtopic": "중요 지문 09",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c04-s01",
+     "chapterKey": "sfmb-c04",
+     "label": "물건의 의의"
+    }
+   ]
   },
   {
    "number": "89",
@@ -2505,7 +3209,15 @@
    "theoryChapterKey": "sfmb-c04",
    "printedNumber": 10,
    "oxBox": 8,
-   "subtopic": "중요 지문 10"
+   "subtopic": "중요 지문 10",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c04-s04-02",
+     "chapterKey": "sfmb-c04",
+     "label": "종물의 효과"
+    }
+   ]
   },
   {
    "number": "90",
@@ -2533,7 +3245,15 @@
    "theoryChapterKey": "sfmb-c04",
    "printedNumber": 11,
    "oxBox": 8,
-   "subtopic": "중요 지문 11"
+   "subtopic": "중요 지문 11",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c04-s05-02",
+     "chapterKey": "sfmb-c04",
+     "label": "법정과실"
+    }
+   ]
   },
   {
    "number": "91",
@@ -2561,7 +3281,15 @@
    "theoryChapterKey": "sfmb-c04",
    "printedNumber": 12,
    "oxBox": 8,
-   "subtopic": "중요 지문 12"
+   "subtopic": "중요 지문 12",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c04-s04-02",
+     "chapterKey": "sfmb-c04",
+     "label": "종물의 효과"
+    }
+   ]
   },
   {
    "number": "92",
@@ -2589,7 +3317,15 @@
    "theoryChapterKey": "sfmb-c04",
    "printedNumber": 13,
    "oxBox": 8,
-   "subtopic": "중요 지문 13"
+   "subtopic": "중요 지문 13",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c04-s05-02",
+     "chapterKey": "sfmb-c04",
+     "label": "법정과실"
+    }
+   ]
   },
   {
    "number": "93",
@@ -2617,7 +3353,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 1,
    "oxBox": 10,
-   "subtopic": "중요 지문 01"
+   "subtopic": "중요 지문 01",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s04-04",
+     "chapterKey": "sfmb-c05",
+     "label": "표현대리"
+    }
+   ]
   },
   {
    "number": "94",
@@ -2645,7 +3389,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 2,
    "oxBox": 10,
-   "subtopic": "중요 지문 02"
+   "subtopic": "중요 지문 02",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s05",
+     "chapterKey": "sfmb-c05",
+     "label": "법률행위의 무효"
+    }
+   ]
   },
   {
    "number": "95",
@@ -2673,7 +3425,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 3,
    "oxBox": 10,
-   "subtopic": "중요 지문 03"
+   "subtopic": "중요 지문 03",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s02-05",
+     "chapterKey": "sfmb-c05",
+     "label": "부동산의 이중매매"
+    }
+   ]
   },
   {
    "number": "96",
@@ -2701,7 +3461,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 4,
    "oxBox": 10,
-   "subtopic": "중요 지문 04"
+   "subtopic": "중요 지문 04",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s05",
+     "chapterKey": "sfmb-c05",
+     "label": "법률행위의 무효"
+    }
+   ]
   },
   {
    "number": "97",
@@ -2729,7 +3497,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 5,
    "oxBox": 10,
-   "subtopic": "중요 지문 05"
+   "subtopic": "중요 지문 05",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s02-04",
+     "chapterKey": "sfmb-c05",
+     "label": "사회질서위반의 실질적 유형"
+    }
+   ]
   },
   {
    "number": "98",
@@ -2757,7 +3533,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 6,
    "oxBox": 10,
-   "subtopic": "중요 지문 06"
+   "subtopic": "중요 지문 06",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s02-04",
+     "chapterKey": "sfmb-c05",
+     "label": "사회질서위반의 실질적 유형"
+    }
+   ]
   },
   {
    "number": "99",
@@ -2785,7 +3569,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 7,
    "oxBox": 10,
-   "subtopic": "중요 지문 07"
+   "subtopic": "중요 지문 07",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s02-04",
+     "chapterKey": "sfmb-c05",
+     "label": "사회질서위반의 실질적 유형"
+    }
+   ]
   },
   {
    "number": "100",
@@ -2813,7 +3605,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 8,
    "oxBox": 10,
-   "subtopic": "중요 지문 08"
+   "subtopic": "중요 지문 08",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s02-04",
+     "chapterKey": "sfmb-c05",
+     "label": "사회질서위반의 실질적 유형"
+    }
+   ]
   },
   {
    "number": "101",
@@ -2841,7 +3641,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 9,
    "oxBox": 10,
-   "subtopic": "중요 지문 09"
+   "subtopic": "중요 지문 09",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s02-04",
+     "chapterKey": "sfmb-c05",
+     "label": "사회질서위반의 실질적 유형"
+    }
+   ]
   },
   {
    "number": "102",
@@ -2869,7 +3677,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 10,
    "oxBox": 10,
-   "subtopic": "중요 지문 10"
+   "subtopic": "중요 지문 10",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s05",
+     "chapterKey": "sfmb-c05",
+     "label": "법률행위의 무효"
+    }
+   ]
   },
   {
    "number": "103",
@@ -2897,7 +3713,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 11,
    "oxBox": 10,
-   "subtopic": "중요 지문 11"
+   "subtopic": "중요 지문 11",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s06-02",
+     "chapterKey": "sfmb-c05",
+     "label": "기한부 법률행위"
+    }
+   ]
   },
   {
    "number": "104",
@@ -2925,7 +3749,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 12,
    "oxBox": 10,
-   "subtopic": "중요 지문 12"
+   "subtopic": "중요 지문 12",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s02-06",
+     "chapterKey": "sfmb-c05",
+     "label": "불공정한 법률행위"
+    }
+   ]
   },
   {
    "number": "105",
@@ -2953,7 +3785,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 13,
    "oxBox": 10,
-   "subtopic": "중요 지문 13"
+   "subtopic": "중요 지문 13",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s02-06",
+     "chapterKey": "sfmb-c05",
+     "label": "불공정한 법률행위"
+    }
+   ]
   },
   {
    "number": "106",
@@ -2981,7 +3821,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 14,
    "oxBox": 10,
-   "subtopic": "중요 지문 14"
+   "subtopic": "중요 지문 14",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s02-04",
+     "chapterKey": "sfmb-c05",
+     "label": "사회질서위반의 실질적 유형"
+    }
+   ]
   },
   {
    "number": "107",
@@ -3009,7 +3857,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 15,
    "oxBox": 10,
-   "subtopic": "중요 지문 15"
+   "subtopic": "중요 지문 15",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s02-05",
+     "chapterKey": "sfmb-c05",
+     "label": "부동산의 이중매매"
+    }
+   ]
   },
   {
    "number": "108",
@@ -3037,7 +3893,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 16,
    "oxBox": 10,
-   "subtopic": "중요 지문 16"
+   "subtopic": "중요 지문 16",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s05-02",
+     "chapterKey": "sfmb-c05",
+     "label": "법률행위의 취소"
+    }
+   ]
   },
   {
    "number": "109",
@@ -3065,7 +3929,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 17,
    "oxBox": 10,
-   "subtopic": "중요 지문 17"
+   "subtopic": "중요 지문 17",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s02-05",
+     "chapterKey": "sfmb-c05",
+     "label": "부동산의 이중매매"
+    }
+   ]
   },
   {
    "number": "110",
@@ -3093,7 +3965,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 1,
    "oxBox": 12,
-   "subtopic": "중요 지문 01"
+   "subtopic": "중요 지문 01",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s03",
+     "chapterKey": "sfmb-c05",
+     "label": "비진의 의사표시"
+    }
+   ]
   },
   {
    "number": "111",
@@ -3121,7 +4001,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 2,
    "oxBox": 12,
-   "subtopic": "중요 지문 02"
+   "subtopic": "중요 지문 02",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s03",
+     "chapterKey": "sfmb-c05",
+     "label": "비진의 의사표시"
+    }
+   ]
   },
   {
    "number": "112",
@@ -3149,7 +4037,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 3,
    "oxBox": 12,
-   "subtopic": "중요 지문 03"
+   "subtopic": "중요 지문 03",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s03",
+     "chapterKey": "sfmb-c05",
+     "label": "비진의 의사표시"
+    }
+   ]
   },
   {
    "number": "113",
@@ -3177,7 +4073,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 4,
    "oxBox": 12,
-   "subtopic": "중요 지문 04"
+   "subtopic": "중요 지문 04",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s03",
+     "chapterKey": "sfmb-c05",
+     "label": "비진의 의사표시"
+    }
+   ]
   },
   {
    "number": "114",
@@ -3205,7 +4109,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 5,
    "oxBox": 12,
-   "subtopic": "중요 지문 05"
+   "subtopic": "중요 지문 05",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s03",
+     "chapterKey": "sfmb-c05",
+     "label": "비진의 의사표시"
+    }
+   ]
   },
   {
    "number": "115",
@@ -3233,7 +4145,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 6,
    "oxBox": 12,
-   "subtopic": "중요 지문 06"
+   "subtopic": "중요 지문 06",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s03-02",
+     "chapterKey": "sfmb-c05",
+     "label": "통정허위표시"
+    }
+   ]
   },
   {
    "number": "116",
@@ -3261,7 +4181,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 7,
    "oxBox": 12,
-   "subtopic": "중요 지문 07"
+   "subtopic": "중요 지문 07",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c03-s03",
+     "chapterKey": "sfmb-c03",
+     "label": "민법의 규정"
+    }
+   ]
   },
   {
    "number": "117",
@@ -3289,7 +4217,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 8,
    "oxBox": 12,
-   "subtopic": "중요 지문 08"
+   "subtopic": "중요 지문 08",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s03-02",
+     "chapterKey": "sfmb-c05",
+     "label": "통정허위표시"
+    }
+   ]
   },
   {
    "number": "118",
@@ -3317,7 +4253,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 9,
    "oxBox": 12,
-   "subtopic": "중요 지문 09"
+   "subtopic": "중요 지문 09",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s03-02",
+     "chapterKey": "sfmb-c05",
+     "label": "2. 통정허위표시"
+    }
+   ]
   },
   {
    "number": "119",
@@ -3345,7 +4289,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 10,
    "oxBox": 12,
-   "subtopic": "중요 지문 10"
+   "subtopic": "중요 지문 10",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s03-02",
+     "chapterKey": "sfmb-c05",
+     "label": "통정허위표시"
+    }
+   ]
   },
   {
    "number": "120",
@@ -3373,7 +4325,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 11,
    "oxBox": 12,
-   "subtopic": "중요 지문 11"
+   "subtopic": "중요 지문 11",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s05",
+     "chapterKey": "sfmb-c05",
+     "label": "법률행위의 무효"
+    }
+   ]
   },
   {
    "number": "121",
@@ -3401,7 +4361,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 12,
    "oxBox": 12,
-   "subtopic": "중요 지문 12"
+   "subtopic": "중요 지문 12",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s03-03",
+     "chapterKey": "sfmb-c05",
+     "label": "착오로 인한 의사표시"
+    }
+   ]
   },
   {
    "number": "122",
@@ -3429,7 +4397,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 13,
    "oxBox": 12,
-   "subtopic": "중요 지문 13"
+   "subtopic": "중요 지문 13",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s03-03",
+     "chapterKey": "sfmb-c05",
+     "label": "착오로 인한 의사표시"
+    }
+   ]
   },
   {
    "number": "123",
@@ -3457,7 +4433,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 14,
    "oxBox": 12,
-   "subtopic": "중요 지문 14"
+   "subtopic": "중요 지문 14",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s05-02",
+     "chapterKey": "sfmb-c05",
+     "label": "법률행위의 취소"
+    }
+   ]
   },
   {
    "number": "124",
@@ -3485,7 +4469,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 15,
    "oxBox": 12,
-   "subtopic": "중요 지문 15"
+   "subtopic": "중요 지문 15",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s03-03",
+     "chapterKey": "sfmb-c05",
+     "label": "착오로 인한 의사표시"
+    }
+   ]
   },
   {
    "number": "125",
@@ -3513,7 +4505,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 16,
    "oxBox": 12,
-   "subtopic": "중요 지문 16"
+   "subtopic": "중요 지문 16",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s03-03",
+     "chapterKey": "sfmb-c05",
+     "label": "착오로 인한 의사표시"
+    }
+   ]
   },
   {
    "number": "126",
@@ -3541,7 +4541,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 17,
    "oxBox": 12,
-   "subtopic": "중요 지문 17"
+   "subtopic": "중요 지문 17",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s03-03",
+     "chapterKey": "sfmb-c05",
+     "label": "착오로 인한 의사표시"
+    }
+   ]
   },
   {
    "number": "127",
@@ -3569,7 +4577,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 18,
    "oxBox": 12,
-   "subtopic": "중요 지문 18"
+   "subtopic": "중요 지문 18",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s02-06",
+     "chapterKey": "sfmb-c05",
+     "label": "불공정한 법률행위"
+    }
+   ]
   },
   {
    "number": "128",
@@ -3597,7 +4613,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 19,
    "oxBox": 12,
-   "subtopic": "중요 지문 19"
+   "subtopic": "중요 지문 19",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s03-03",
+     "chapterKey": "sfmb-c05",
+     "label": "착오로 인한 의사표시"
+    }
+   ]
   },
   {
    "number": "129",
@@ -3625,7 +4649,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 20,
    "oxBox": 12,
-   "subtopic": "중요 지문 20"
+   "subtopic": "중요 지문 20",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s03-03",
+     "chapterKey": "sfmb-c05",
+     "label": "착오로 인한 의사표시"
+    }
+   ]
   },
   {
    "number": "130",
@@ -3653,7 +4685,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 21,
    "oxBox": 12,
-   "subtopic": "중요 지문 21"
+   "subtopic": "중요 지문 21",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-hangwon-sd",
+     "blockId": "civ-ch07-s15",
+     "chapterKey": "civ-ch07",
+     "label": "법률요건"
+    }
+   ]
   },
   {
    "number": "131",
@@ -3681,7 +4721,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 22,
    "oxBox": 12,
-   "subtopic": "중요 지문 22"
+   "subtopic": "중요 지문 22",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s03-02",
+     "chapterKey": "sfmb-c05",
+     "label": "통정허위표시"
+    }
+   ]
   },
   {
    "number": "132",
@@ -3709,7 +4757,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 23,
    "oxBox": 12,
-   "subtopic": "중요 지문 23"
+   "subtopic": "중요 지문 23",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s03-04",
+     "chapterKey": "sfmb-c05",
+     "label": "하자있는 의사표시"
+    }
+   ]
   },
   {
    "number": "133",
@@ -3737,7 +4793,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 24,
    "oxBox": 12,
-   "subtopic": "중요 지문 24"
+   "subtopic": "중요 지문 24",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s03-04",
+     "chapterKey": "sfmb-c05",
+     "label": "하자있는 의사표시"
+    }
+   ]
   },
   {
    "number": "134",
@@ -3765,7 +4829,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 25,
    "oxBox": 12,
-   "subtopic": "중요 지문 25"
+   "subtopic": "중요 지문 25",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s03-04",
+     "chapterKey": "sfmb-c05",
+     "label": "하자있는 의사표시"
+    }
+   ]
   },
   {
    "number": "135",
@@ -3793,7 +4865,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 26,
    "oxBox": 12,
-   "subtopic": "중요 지문 26"
+   "subtopic": "중요 지문 26",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s03-05",
+     "chapterKey": "sfmb-c05",
+     "label": "의사표시의 효력발생"
+    }
+   ]
   },
   {
    "number": "136",
@@ -3821,7 +4901,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 27,
    "oxBox": 12,
-   "subtopic": "중요 지문 27"
+   "subtopic": "중요 지문 27",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c01-s04-04",
+     "chapterKey": "sfmb-c01",
+     "label": "권리남용금지의 원칙 - 판례의 태도"
+    }
+   ]
   },
   {
    "number": "137",
@@ -3849,7 +4937,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 28,
    "oxBox": 12,
-   "subtopic": "중요 지문 28"
+   "subtopic": "중요 지문 28",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s03-05",
+     "chapterKey": "sfmb-c05",
+     "label": "5. 의사표시의 효력발생"
+    }
+   ]
   },
   {
    "number": "138",
@@ -3877,7 +4973,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 29,
    "oxBox": 12,
-   "subtopic": "중요 지문 29"
+   "subtopic": "중요 지문 29",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s03-05",
+     "chapterKey": "sfmb-c05",
+     "label": "의사표시의 효력발생"
+    }
+   ]
   },
   {
    "number": "139",
@@ -3905,7 +5009,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 30,
    "oxBox": 12,
-   "subtopic": "중요 지문 30"
+   "subtopic": "중요 지문 30",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s03-05",
+     "chapterKey": "sfmb-c05",
+     "label": "의사표시의 효력발생"
+    }
+   ]
   },
   {
    "number": "140",
@@ -3933,7 +5045,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 1,
    "oxBox": 14,
-   "subtopic": "중요 지문 01"
+   "subtopic": "중요 지문 01",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s02-06",
+     "chapterKey": "sfmb-c05",
+     "label": "불공정한 법률행위"
+    }
+   ]
   },
   {
    "number": "141",
@@ -3961,7 +5081,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 2,
    "oxBox": 14,
-   "subtopic": "중요 지문 02"
+   "subtopic": "중요 지문 02",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s04-02",
+     "chapterKey": "sfmb-c05",
+     "label": "법률행위의 대리 - 복대리"
+    }
+   ]
   },
   {
    "number": "142",
@@ -3989,7 +5117,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 3,
    "oxBox": 14,
-   "subtopic": "중요 지문 03"
+   "subtopic": "중요 지문 03",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s04",
+     "chapterKey": "sfmb-c05",
+     "label": "대리권 일반"
+    }
+   ]
   },
   {
    "number": "143",
@@ -4017,7 +5153,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 4,
    "oxBox": 14,
-   "subtopic": "중요 지문 04"
+   "subtopic": "중요 지문 04",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s04",
+     "chapterKey": "sfmb-c05",
+     "label": "대리권 일반"
+    }
+   ]
   },
   {
    "number": "144",
@@ -4045,7 +5189,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 5,
    "oxBox": 14,
-   "subtopic": "중요 지문 05"
+   "subtopic": "중요 지문 05",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s04",
+     "chapterKey": "sfmb-c05",
+     "label": "대리권 일반"
+    }
+   ]
   },
   {
    "number": "145",
@@ -4073,7 +5225,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 6,
    "oxBox": 14,
-   "subtopic": "중요 지문 06"
+   "subtopic": "중요 지문 06",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s04",
+     "chapterKey": "sfmb-c05",
+     "label": "대리권 일반"
+    }
+   ]
   },
   {
    "number": "146",
@@ -4101,7 +5261,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 7,
    "oxBox": 14,
-   "subtopic": "중요 지문 07"
+   "subtopic": "중요 지문 07",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s03-04",
+     "chapterKey": "sfmb-c05",
+     "label": "하자있는 의사표시"
+    }
+   ]
   },
   {
    "number": "147",
@@ -4129,7 +5297,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 8,
    "oxBox": 14,
-   "subtopic": "중요 지문 08"
+   "subtopic": "중요 지문 08",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s02-05",
+     "chapterKey": "sfmb-c05",
+     "label": "부동산의 이중매매"
+    }
+   ]
   },
   {
    "number": "148",
@@ -4157,7 +5333,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 9,
    "oxBox": 14,
-   "subtopic": "중요 지문 09"
+   "subtopic": "중요 지문 09",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s04-03",
+     "chapterKey": "sfmb-c05",
+     "label": "협의의 무권대리"
+    }
+   ]
   },
   {
    "number": "149",
@@ -4185,7 +5369,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 10,
    "oxBox": 14,
-   "subtopic": "중요 지문 10"
+   "subtopic": "중요 지문 10",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s03-04",
+     "chapterKey": "sfmb-c05",
+     "label": "하자있는 의사표시"
+    }
+   ]
   },
   {
    "number": "150",
@@ -4213,7 +5405,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 11,
    "oxBox": 14,
-   "subtopic": "중요 지문 11"
+   "subtopic": "중요 지문 11",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s04",
+     "chapterKey": "sfmb-c05",
+     "label": "대리권 일반"
+    }
+   ]
   },
   {
    "number": "151",
@@ -4241,7 +5441,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 12,
    "oxBox": 14,
-   "subtopic": "중요 지문 12"
+   "subtopic": "중요 지문 12",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s04-02",
+     "chapterKey": "sfmb-c05",
+     "label": "법률행위의 대리 - 복대리"
+    }
+   ]
   },
   {
    "number": "152",
@@ -4269,7 +5477,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 13,
    "oxBox": 14,
-   "subtopic": "중요 지문 13"
+   "subtopic": "중요 지문 13",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s04",
+     "chapterKey": "sfmb-c05",
+     "label": "대리권 일반"
+    }
+   ]
   },
   {
    "number": "153",
@@ -4297,7 +5513,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 14,
    "oxBox": 14,
-   "subtopic": "중요 지문 14"
+   "subtopic": "중요 지문 14",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s04-03",
+     "chapterKey": "sfmb-c05",
+     "label": "협의의 무권대리"
+    }
+   ]
   },
   {
    "number": "154",
@@ -4325,7 +5549,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 15,
    "oxBox": 14,
-   "subtopic": "중요 지문 15"
+   "subtopic": "중요 지문 15",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s04-04",
+     "chapterKey": "sfmb-c05",
+     "label": "표현대리"
+    }
+   ]
   },
   {
    "number": "155",
@@ -4353,7 +5585,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 16,
    "oxBox": 14,
-   "subtopic": "중요 지문 16"
+   "subtopic": "중요 지문 16",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s04-03",
+     "chapterKey": "sfmb-c05",
+     "label": "협의의 무권대리"
+    }
+   ]
   },
   {
    "number": "156",
@@ -4381,7 +5621,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 17,
    "oxBox": 14,
-   "subtopic": "중요 지문 17"
+   "subtopic": "중요 지문 17",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s04-03",
+     "chapterKey": "sfmb-c05",
+     "label": "협의의 무권대리"
+    }
+   ]
   },
   {
    "number": "157",
@@ -4409,7 +5657,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 18,
    "oxBox": 14,
-   "subtopic": "중요 지문 18"
+   "subtopic": "중요 지문 18",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s04-04",
+     "chapterKey": "sfmb-c05",
+     "label": "표현대리"
+    }
+   ]
   },
   {
    "number": "158",
@@ -4437,7 +5693,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 19,
    "oxBox": 14,
-   "subtopic": "중요 지문 19"
+   "subtopic": "중요 지문 19",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s04-04",
+     "chapterKey": "sfmb-c05",
+     "label": "표현대리"
+    }
+   ]
   },
   {
    "number": "159",
@@ -4465,7 +5729,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 20,
    "oxBox": 14,
-   "subtopic": "중요 지문 20"
+   "subtopic": "중요 지문 20",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s04-04",
+     "chapterKey": "sfmb-c05",
+     "label": "표현대리"
+    }
+   ]
   },
   {
    "number": "160",
@@ -4493,7 +5765,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 21,
    "oxBox": 14,
-   "subtopic": "중요 지문 21"
+   "subtopic": "중요 지문 21",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s04-04",
+     "chapterKey": "sfmb-c05",
+     "label": "표현대리"
+    }
+   ]
   },
   {
    "number": "161",
@@ -4521,7 +5801,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 1,
    "oxBox": 16,
-   "subtopic": "중요 지문 01"
+   "subtopic": "중요 지문 01",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s05",
+     "chapterKey": "sfmb-c05",
+     "label": "법률행위의 무효"
+    }
+   ]
   },
   {
    "number": "162",
@@ -4549,7 +5837,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 2,
    "oxBox": 16,
-   "subtopic": "중요 지문 02"
+   "subtopic": "중요 지문 02",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s05",
+     "chapterKey": "sfmb-c05",
+     "label": "법률행위의 무효"
+    }
+   ]
   },
   {
    "number": "163",
@@ -4577,7 +5873,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 3,
    "oxBox": 16,
-   "subtopic": "중요 지문 03"
+   "subtopic": "중요 지문 03",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-hangwon-sd",
+     "blockId": "civ-ch07-s07",
+     "chapterKey": "civ-ch07",
+     "label": "법률효과"
+    }
+   ]
   },
   {
    "number": "164",
@@ -4605,7 +5909,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 4,
    "oxBox": 16,
-   "subtopic": "중요 지문 04"
+   "subtopic": "중요 지문 04",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s05-02",
+     "chapterKey": "sfmb-c05",
+     "label": "법률행위의 취소"
+    }
+   ]
   },
   {
    "number": "165",
@@ -4633,7 +5945,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 5,
    "oxBox": 16,
-   "subtopic": "중요 지문 05"
+   "subtopic": "중요 지문 05",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s05",
+     "chapterKey": "sfmb-c05",
+     "label": "법률행위의 무효"
+    }
+   ]
   },
   {
    "number": "166",
@@ -4661,7 +5981,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 6,
    "oxBox": 16,
-   "subtopic": "중요 지문 06"
+   "subtopic": "중요 지문 06",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s05",
+     "chapterKey": "sfmb-c05",
+     "label": "법률행위의 무효"
+    }
+   ]
   },
   {
    "number": "167",
@@ -4689,7 +6017,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 7,
    "oxBox": 16,
-   "subtopic": "중요 지문 07"
+   "subtopic": "중요 지문 07",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s05-02",
+     "chapterKey": "sfmb-c05",
+     "label": "법률행위의 취소"
+    }
+   ]
   },
   {
    "number": "168",
@@ -4717,7 +6053,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 8,
    "oxBox": 16,
-   "subtopic": "중요 지문 08"
+   "subtopic": "중요 지문 08",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s05-02",
+     "chapterKey": "sfmb-c05",
+     "label": "법률행위의 취소"
+    }
+   ]
   },
   {
    "number": "169",
@@ -4745,7 +6089,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 9,
    "oxBox": 16,
-   "subtopic": "중요 지문 09"
+   "subtopic": "중요 지문 09",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s06",
+     "chapterKey": "sfmb-c05",
+     "label": "조건부 법률행위"
+    }
+   ]
   },
   {
    "number": "170",
@@ -4773,7 +6125,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 10,
    "oxBox": 16,
-   "subtopic": "중요 지문 10"
+   "subtopic": "중요 지문 10",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s06",
+     "chapterKey": "sfmb-c05",
+     "label": "조건부 법률행위"
+    }
+   ]
   },
   {
    "number": "171",
@@ -4801,7 +6161,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 11,
    "oxBox": 16,
-   "subtopic": "중요 지문 11"
+   "subtopic": "중요 지문 11",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s02-06",
+     "chapterKey": "sfmb-c05",
+     "label": "불공정한 법률행위"
+    }
+   ]
   },
   {
    "number": "172",
@@ -4829,7 +6197,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 12,
    "oxBox": 16,
-   "subtopic": "중요 지문 12"
+   "subtopic": "중요 지문 12",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s05",
+     "chapterKey": "sfmb-c05",
+     "label": "법률행위의 무효"
+    }
+   ]
   },
   {
    "number": "173",
@@ -4857,7 +6233,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 13,
    "oxBox": 16,
-   "subtopic": "중요 지문 13"
+   "subtopic": "중요 지문 13",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s04-03",
+     "chapterKey": "sfmb-c05",
+     "label": "협의의 무권대리"
+    }
+   ]
   },
   {
    "number": "174",
@@ -4885,7 +6269,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 14,
    "oxBox": 16,
-   "subtopic": "중요 지문 14"
+   "subtopic": "중요 지문 14",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s06",
+     "chapterKey": "sfmb-c05",
+     "label": "조건부 법률행위"
+    }
+   ]
   },
   {
    "number": "175",
@@ -4913,7 +6305,15 @@
    "theoryChapterKey": "sfmb-c05",
    "printedNumber": 15,
    "oxBox": 16,
-   "subtopic": "중요 지문 15"
+   "subtopic": "중요 지문 15",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c05-s06-02",
+     "chapterKey": "sfmb-c05",
+     "label": "기한부 법률행위"
+    }
+   ]
   },
   {
    "number": "176",
@@ -4941,7 +6341,15 @@
    "theoryChapterKey": "sfmb-c06",
    "printedNumber": 1,
    "oxBox": 18,
-   "subtopic": "중요 지문 01"
+   "subtopic": "중요 지문 01",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c06-s01",
+     "chapterKey": "sfmb-c06",
+     "label": "기간"
+    }
+   ]
   },
   {
    "number": "177",
@@ -4969,7 +6377,15 @@
    "theoryChapterKey": "sfmb-c06",
    "printedNumber": 2,
    "oxBox": 18,
-   "subtopic": "중요 지문 02"
+   "subtopic": "중요 지문 02",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c06-s02-02",
+     "chapterKey": "sfmb-c06",
+     "label": "소멸시효에 걸리지 않는 재산권"
+    }
+   ]
   },
   {
    "number": "178",
@@ -4997,7 +6413,15 @@
    "theoryChapterKey": "sfmb-c06",
    "printedNumber": 3,
    "oxBox": 18,
-   "subtopic": "중요 지문 03"
+   "subtopic": "중요 지문 03",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c06-s02-05",
+     "chapterKey": "sfmb-c06",
+     "label": "소멸시효의 중단"
+    }
+   ]
   },
   {
    "number": "179",
@@ -5025,7 +6449,15 @@
    "theoryChapterKey": "sfmb-c06",
    "printedNumber": 4,
    "oxBox": 18,
-   "subtopic": "중요 지문 04"
+   "subtopic": "중요 지문 04",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c06-s02-08",
+     "chapterKey": "sfmb-c06",
+     "label": "소멸시효와 제척기간"
+    }
+   ]
   },
   {
    "number": "180",
@@ -5053,7 +6485,15 @@
    "theoryChapterKey": "sfmb-c06",
    "printedNumber": 5,
    "oxBox": 18,
-   "subtopic": "중요 지문 05"
+   "subtopic": "중요 지문 05",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c06-s02-05",
+     "chapterKey": "sfmb-c06",
+     "label": "소멸시효의 중단"
+    }
+   ]
   },
   {
    "number": "181",
@@ -5081,7 +6521,15 @@
    "theoryChapterKey": "sfmb-c06",
    "printedNumber": 6,
    "oxBox": 18,
-   "subtopic": "중요 지문 06"
+   "subtopic": "중요 지문 06",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c06-s02-05",
+     "chapterKey": "sfmb-c06",
+     "label": "소멸시효의 중단"
+    }
+   ]
   },
   {
    "number": "182",
@@ -5109,7 +6557,15 @@
    "theoryChapterKey": "sfmb-c06",
    "printedNumber": 7,
    "oxBox": 18,
-   "subtopic": "중요 지문 07"
+   "subtopic": "중요 지문 07",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c06-s02-08",
+     "chapterKey": "sfmb-c06",
+     "label": "소멸시효와 제척기간"
+    }
+   ]
   },
   {
    "number": "183",
@@ -5137,7 +6593,15 @@
    "theoryChapterKey": "sfmb-c06",
    "printedNumber": 8,
    "oxBox": 18,
-   "subtopic": "중요 지문 08"
+   "subtopic": "중요 지문 08",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c06-s02-05",
+     "chapterKey": "sfmb-c06",
+     "label": "소멸시효의 중단"
+    }
+   ]
   },
   {
    "number": "184",
@@ -5165,7 +6629,15 @@
    "theoryChapterKey": "sfmb-c06",
    "printedNumber": 9,
    "oxBox": 18,
-   "subtopic": "중요 지문 09"
+   "subtopic": "중요 지문 09",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c06-s02-03",
+     "chapterKey": "sfmb-c06",
+     "label": "소멸시효기간"
+    }
+   ]
   },
   {
    "number": "185",
@@ -5193,7 +6665,15 @@
    "theoryChapterKey": "sfmb-c06",
    "printedNumber": 10,
    "oxBox": 18,
-   "subtopic": "중요 지문 10"
+   "subtopic": "중요 지문 10",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c06-s02-08",
+     "chapterKey": "sfmb-c06",
+     "label": "소멸시효와 제척기간"
+    }
+   ]
   },
   {
    "number": "186",
@@ -5221,7 +6701,15 @@
    "theoryChapterKey": "sfmb-c06",
    "printedNumber": 11,
    "oxBox": 18,
-   "subtopic": "중요 지문 11"
+   "subtopic": "중요 지문 11",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c06-s02-05",
+     "chapterKey": "sfmb-c06",
+     "label": "소멸시효의 중단"
+    }
+   ]
   },
   {
    "number": "187",
@@ -5249,7 +6737,15 @@
    "theoryChapterKey": "sfmb-c06",
    "printedNumber": 12,
    "oxBox": 18,
-   "subtopic": "중요 지문 12"
+   "subtopic": "중요 지문 12",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c06-s02-08",
+     "chapterKey": "sfmb-c06",
+     "label": "소멸시효와 제척기간"
+    }
+   ]
   },
   {
    "number": "188",
@@ -5277,7 +6773,15 @@
    "theoryChapterKey": "sfmb-c06",
    "printedNumber": 13,
    "oxBox": 18,
-   "subtopic": "중요 지문 13"
+   "subtopic": "중요 지문 13",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c06-s02-08",
+     "chapterKey": "sfmb-c06",
+     "label": "소멸시효와 제척기간"
+    }
+   ]
   },
   {
    "number": "189",
@@ -5305,7 +6809,15 @@
    "theoryChapterKey": "sfmb-c06",
    "printedNumber": 14,
    "oxBox": 18,
-   "subtopic": "중요 지문 14"
+   "subtopic": "중요 지문 14",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c06-s02-08",
+     "chapterKey": "sfmb-c06",
+     "label": "소멸시효와 제척기간"
+    }
+   ]
   },
   {
    "number": "190",
@@ -5333,7 +6845,15 @@
    "theoryChapterKey": "sfmb-c06",
    "printedNumber": 15,
    "oxBox": 18,
-   "subtopic": "중요 지문 15"
+   "subtopic": "중요 지문 15",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c06-s02-08",
+     "chapterKey": "sfmb-c06",
+     "label": "소멸시효와 제척기간"
+    }
+   ]
   },
   {
    "number": "191",
@@ -5361,7 +6881,15 @@
    "theoryChapterKey": "sfmb-c07",
    "printedNumber": 1,
    "oxBox": 20,
-   "subtopic": "중요 지문 01"
+   "subtopic": "중요 지문 01",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c07-s03",
+     "chapterKey": "sfmb-c07",
+     "label": "부동산 물권변동"
+    }
+   ]
   },
   {
    "number": "192",
@@ -5389,7 +6917,15 @@
    "theoryChapterKey": "sfmb-c07",
    "printedNumber": 2,
    "oxBox": 20,
-   "subtopic": "중요 지문 02"
+   "subtopic": "중요 지문 02",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c07-s03",
+     "chapterKey": "sfmb-c07",
+     "label": "부동산 물권변동"
+    }
+   ]
   },
   {
    "number": "193",
@@ -5417,7 +6953,15 @@
    "theoryChapterKey": "sfmb-c07",
    "printedNumber": 3,
    "oxBox": 20,
-   "subtopic": "중요 지문 03"
+   "subtopic": "중요 지문 03",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c07-s03",
+     "chapterKey": "sfmb-c07",
+     "label": "부동산 물권변동"
+    }
+   ]
   },
   {
    "number": "194",
@@ -5445,7 +6989,15 @@
    "theoryChapterKey": "sfmb-c07",
    "printedNumber": 4,
    "oxBox": 20,
-   "subtopic": "중요 지문 04"
+   "subtopic": "중요 지문 04",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c07-s03",
+     "chapterKey": "sfmb-c07",
+     "label": "부동산 물권변동"
+    }
+   ]
   },
   {
    "number": "195",
@@ -5473,7 +7025,15 @@
    "theoryChapterKey": "sfmb-c07",
    "printedNumber": 5,
    "oxBox": 20,
-   "subtopic": "중요 지문 05"
+   "subtopic": "중요 지문 05",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c07-s02",
+     "chapterKey": "sfmb-c07",
+     "label": "물권적 청구권"
+    }
+   ]
   },
   {
    "number": "196",
@@ -5501,7 +7061,15 @@
    "theoryChapterKey": "sfmb-c07",
    "printedNumber": 6,
    "oxBox": 20,
-   "subtopic": "중요 지문 06"
+   "subtopic": "중요 지문 06",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c07-s02",
+     "chapterKey": "sfmb-c07",
+     "label": "물권적 청구권"
+    }
+   ]
   },
   {
    "number": "197",
@@ -5529,7 +7097,15 @@
    "theoryChapterKey": "sfmb-c07",
    "printedNumber": 7,
    "oxBox": 20,
-   "subtopic": "중요 지문 07"
+   "subtopic": "중요 지문 07",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c07-s02",
+     "chapterKey": "sfmb-c07",
+     "label": "물권적 청구권"
+    }
+   ]
   },
   {
    "number": "198",
@@ -5557,7 +7133,15 @@
    "theoryChapterKey": "sfmb-c07",
    "printedNumber": 8,
    "oxBox": 20,
-   "subtopic": "중요 지문 08"
+   "subtopic": "중요 지문 08",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c07-s02",
+     "chapterKey": "sfmb-c07",
+     "label": "물권적 청구권"
+    }
+   ]
   },
   {
    "number": "199",
@@ -5585,7 +7169,15 @@
    "theoryChapterKey": "sfmb-c07",
    "printedNumber": 9,
    "oxBox": 20,
-   "subtopic": "중요 지문 09"
+   "subtopic": "중요 지문 09",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c07-s03",
+     "chapterKey": "sfmb-c07",
+     "label": "부동산 물권변동"
+    }
+   ]
   },
   {
    "number": "200",
@@ -5613,7 +7205,15 @@
    "theoryChapterKey": "sfmb-c07",
    "printedNumber": 10,
    "oxBox": 20,
-   "subtopic": "중요 지문 10"
+   "subtopic": "중요 지문 10",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c07-s03",
+     "chapterKey": "sfmb-c07",
+     "label": "부동산 물권변동"
+    }
+   ]
   },
   {
    "number": "201",
@@ -5641,7 +7241,15 @@
    "theoryChapterKey": "sfmb-c07",
    "printedNumber": 11,
    "oxBox": 20,
-   "subtopic": "중요 지문 11"
+   "subtopic": "중요 지문 11",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c07-s02",
+     "chapterKey": "sfmb-c07",
+     "label": "물권적 청구권"
+    }
+   ]
   },
   {
    "number": "202",
@@ -5669,7 +7277,15 @@
    "theoryChapterKey": "sfmb-c07",
    "printedNumber": 12,
    "oxBox": 20,
-   "subtopic": "중요 지문 12"
+   "subtopic": "중요 지문 12",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c07-s03",
+     "chapterKey": "sfmb-c07",
+     "label": "부동산 물권변동"
+    }
+   ]
   },
   {
    "number": "203",
@@ -5697,7 +7313,15 @@
    "theoryChapterKey": "sfmb-c07",
    "printedNumber": 13,
    "oxBox": 20,
-   "subtopic": "중요 지문 13"
+   "subtopic": "중요 지문 13",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c07-s03",
+     "chapterKey": "sfmb-c07",
+     "label": "부동산 물권변동"
+    }
+   ]
   },
   {
    "number": "204",
@@ -5725,7 +7349,15 @@
    "theoryChapterKey": "sfmb-c07",
    "printedNumber": 14,
    "oxBox": 20,
-   "subtopic": "중요 지문 14"
+   "subtopic": "중요 지문 14",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c07-s03",
+     "chapterKey": "sfmb-c07",
+     "label": "부동산 물권변동"
+    }
+   ]
   },
   {
    "number": "205",
@@ -5753,7 +7385,15 @@
    "theoryChapterKey": "sfmb-c07",
    "printedNumber": 15,
    "oxBox": 20,
-   "subtopic": "중요 지문 15"
+   "subtopic": "중요 지문 15",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c07-s03",
+     "chapterKey": "sfmb-c07",
+     "label": "부동산 물권변동"
+    }
+   ]
   },
   {
    "number": "206",
@@ -5781,7 +7421,15 @@
    "theoryChapterKey": "sfmb-c07",
    "printedNumber": 16,
    "oxBox": 20,
-   "subtopic": "중요 지문 16"
+   "subtopic": "중요 지문 16",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c07-s03",
+     "chapterKey": "sfmb-c07",
+     "label": "부동산 물권변동"
+    }
+   ]
   },
   {
    "number": "207",
@@ -5809,7 +7457,15 @@
    "theoryChapterKey": "sfmb-c07",
    "printedNumber": 17,
    "oxBox": 20,
-   "subtopic": "중요 지문 17"
+   "subtopic": "중요 지문 17",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c07-s03",
+     "chapterKey": "sfmb-c07",
+     "label": "부동산 물권변동"
+    }
+   ]
   },
   {
    "number": "208",
@@ -5837,7 +7493,15 @@
    "theoryChapterKey": "sfmb-c07",
    "printedNumber": 18,
    "oxBox": 20,
-   "subtopic": "중요 지문 18"
+   "subtopic": "중요 지문 18",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c07-s03",
+     "chapterKey": "sfmb-c07",
+     "label": "부동산 물권변동"
+    }
+   ]
   },
   {
    "number": "209",
@@ -5865,7 +7529,15 @@
    "theoryChapterKey": "sfmb-c07",
    "printedNumber": 19,
    "oxBox": 20,
-   "subtopic": "중요 지문 19"
+   "subtopic": "중요 지문 19",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c07-s03",
+     "chapterKey": "sfmb-c07",
+     "label": "부동산 물권변동"
+    }
+   ]
   },
   {
    "number": "210",
@@ -5893,7 +7565,15 @@
    "theoryChapterKey": "sfmb-c07",
    "printedNumber": 20,
    "oxBox": 20,
-   "subtopic": "중요 지문 20"
+   "subtopic": "중요 지문 20",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c07-s03",
+     "chapterKey": "sfmb-c07",
+     "label": "부동산 물권변동"
+    }
+   ]
   },
   {
    "number": "211",
@@ -5921,7 +7601,15 @@
    "theoryChapterKey": "sfmb-c07",
    "printedNumber": 21,
    "oxBox": 20,
-   "subtopic": "중요 지문 21"
+   "subtopic": "중요 지문 21",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c07-s04",
+     "chapterKey": "sfmb-c07",
+     "label": "중간생략등기"
+    }
+   ]
   },
   {
    "number": "212",
@@ -5949,7 +7637,15 @@
    "theoryChapterKey": "sfmb-c07",
    "printedNumber": 22,
    "oxBox": 20,
-   "subtopic": "중요 지문 22"
+   "subtopic": "중요 지문 22",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c07-s03",
+     "chapterKey": "sfmb-c07",
+     "label": "부동산 물권변동"
+    }
+   ]
   },
   {
    "number": "213",
@@ -5977,7 +7673,15 @@
    "theoryChapterKey": "sfmb-c07",
    "printedNumber": 23,
    "oxBox": 20,
-   "subtopic": "중요 지문 23"
+   "subtopic": "중요 지문 23",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-hangwon-sd",
+     "blockId": "civ-ch12-s05",
+     "chapterKey": "civ-ch12",
+     "label": "무효등기의 유용"
+    }
+   ]
   },
   {
    "number": "214",
@@ -6005,7 +7709,15 @@
    "theoryChapterKey": "sfmb-c07",
    "printedNumber": 24,
    "oxBox": 20,
-   "subtopic": "중요 지문 24"
+   "subtopic": "중요 지문 24",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c07-s04-02",
+     "chapterKey": "sfmb-c07",
+     "label": "가등기"
+    }
+   ]
   },
   {
    "number": "215",
@@ -6033,7 +7745,15 @@
    "theoryChapterKey": "sfmb-c07",
    "printedNumber": 25,
    "oxBox": 20,
-   "subtopic": "중요 지문 25"
+   "subtopic": "중요 지문 25",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c07-s04",
+     "chapterKey": "sfmb-c07",
+     "label": "중간생략등기"
+    }
+   ]
   },
   {
    "number": "216",
@@ -6061,7 +7781,15 @@
    "theoryChapterKey": "sfmb-c07",
    "printedNumber": 26,
    "oxBox": 20,
-   "subtopic": "중요 지문 26"
+   "subtopic": "중요 지문 26",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c07-s03",
+     "chapterKey": "sfmb-c07",
+     "label": "부동산 물권변동"
+    }
+   ]
   },
   {
    "number": "217",
@@ -6089,7 +7817,15 @@
    "theoryChapterKey": "sfmb-c07",
    "printedNumber": 27,
    "oxBox": 20,
-   "subtopic": "중요 지문 27"
+   "subtopic": "중요 지문 27",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c07-s03",
+     "chapterKey": "sfmb-c07",
+     "label": "부동산 물권변동"
+    }
+   ]
   },
   {
    "number": "218",
@@ -6117,7 +7853,15 @@
    "theoryChapterKey": "sfmb-c07",
    "printedNumber": 28,
    "oxBox": 20,
-   "subtopic": "중요 지문 28"
+   "subtopic": "중요 지문 28",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c07-s03",
+     "chapterKey": "sfmb-c07",
+     "label": "부동산 물권변동"
+    }
+   ]
   },
   {
    "number": "219",
@@ -6145,7 +7889,15 @@
    "theoryChapterKey": "sfmb-c07",
    "printedNumber": 29,
    "oxBox": 20,
-   "subtopic": "중요 지문 29"
+   "subtopic": "중요 지문 29",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c07-s03",
+     "chapterKey": "sfmb-c07",
+     "label": "부동산 물권변동"
+    }
+   ]
   },
   {
    "number": "220",
@@ -6173,7 +7925,15 @@
    "theoryChapterKey": "sfmb-c07",
    "printedNumber": 30,
    "oxBox": 20,
-   "subtopic": "중요 지문 30"
+   "subtopic": "중요 지문 30",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c07-s03",
+     "chapterKey": "sfmb-c07",
+     "label": "부동산 물권변동"
+    }
+   ]
   },
   {
    "number": "221",
@@ -6201,7 +7961,15 @@
    "theoryChapterKey": "sfmb-c08",
    "printedNumber": 1,
    "oxBox": 22,
-   "subtopic": "중요 지문 01"
+   "subtopic": "중요 지문 01",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c08-s01",
+     "chapterKey": "sfmb-c08",
+     "label": "점유의 모습"
+    }
+   ]
   },
   {
    "number": "222",
@@ -6229,7 +7997,15 @@
    "theoryChapterKey": "sfmb-c08",
    "printedNumber": 2,
    "oxBox": 22,
-   "subtopic": "중요 지문 02"
+   "subtopic": "중요 지문 02",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c08-s02",
+     "chapterKey": "sfmb-c08",
+     "label": "점유자와 회복자와의 관계"
+    }
+   ]
   },
   {
    "number": "223",
@@ -6257,7 +8033,15 @@
    "theoryChapterKey": "sfmb-c08",
    "printedNumber": 3,
    "oxBox": 22,
-   "subtopic": "중요 지문 03"
+   "subtopic": "중요 지문 03",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c08-s02",
+     "chapterKey": "sfmb-c08",
+     "label": "점유자와 회복자와의 관계"
+    }
+   ]
   },
   {
    "number": "224",
@@ -6285,7 +8069,15 @@
    "theoryChapterKey": "sfmb-c08",
    "printedNumber": 4,
    "oxBox": 22,
-   "subtopic": "중요 지문 04"
+   "subtopic": "중요 지문 04",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c08-s02",
+     "chapterKey": "sfmb-c08",
+     "label": "점유자와 회복자와의 관계"
+    }
+   ]
   },
   {
    "number": "225",
@@ -6313,7 +8105,15 @@
    "theoryChapterKey": "sfmb-c08",
    "printedNumber": 5,
    "oxBox": 22,
-   "subtopic": "중요 지문 05"
+   "subtopic": "중요 지문 05",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-hangwon-sd",
+     "blockId": "civ-ch13-s13",
+     "chapterKey": "civ-ch13",
+     "label": "점유의 소와 본권의 소의 관계"
+    }
+   ]
   },
   {
    "number": "226",
@@ -6341,7 +8141,15 @@
    "theoryChapterKey": "sfmb-c08",
    "printedNumber": 6,
    "oxBox": 22,
-   "subtopic": "중요 지문 06"
+   "subtopic": "중요 지문 06",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c08-s02",
+     "chapterKey": "sfmb-c08",
+     "label": "점유자와 회복자와의 관계"
+    }
+   ]
   },
   {
    "number": "227",
@@ -6369,7 +8177,15 @@
    "theoryChapterKey": "sfmb-c08",
    "printedNumber": 7,
    "oxBox": 22,
-   "subtopic": "중요 지문 07"
+   "subtopic": "중요 지문 07",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c08-s02",
+     "chapterKey": "sfmb-c08",
+     "label": "점유자와 회복자와의 관계"
+    }
+   ]
   },
   {
    "number": "228",
@@ -6397,7 +8213,15 @@
    "theoryChapterKey": "sfmb-c08",
    "printedNumber": 8,
    "oxBox": 22,
-   "subtopic": "중요 지문 08"
+   "subtopic": "중요 지문 08",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c08-s01",
+     "chapterKey": "sfmb-c08",
+     "label": "점유의 모습"
+    }
+   ]
   },
   {
    "number": "229",
@@ -6425,7 +8249,15 @@
    "theoryChapterKey": "sfmb-c08",
    "printedNumber": 9,
    "oxBox": 22,
-   "subtopic": "중요 지문 09"
+   "subtopic": "중요 지문 09",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c08-s01",
+     "chapterKey": "sfmb-c08",
+     "label": "점유의 모습"
+    }
+   ]
   },
   {
    "number": "230",
@@ -6453,7 +8285,15 @@
    "theoryChapterKey": "sfmb-c08",
    "printedNumber": 10,
    "oxBox": 22,
-   "subtopic": "중요 지문 10"
+   "subtopic": "중요 지문 10",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c08-s01",
+     "chapterKey": "sfmb-c08",
+     "label": "점유의 모습"
+    }
+   ]
   },
   {
    "number": "231",
@@ -6481,7 +8321,15 @@
    "theoryChapterKey": "sfmb-c08",
    "printedNumber": 11,
    "oxBox": 22,
-   "subtopic": "중요 지문 11"
+   "subtopic": "중요 지문 11",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c08-s01",
+     "chapterKey": "sfmb-c08",
+     "label": "점유의 모습"
+    }
+   ]
   },
   {
    "number": "232",
@@ -6509,7 +8357,15 @@
    "theoryChapterKey": "sfmb-c08",
    "printedNumber": 12,
    "oxBox": 22,
-   "subtopic": "중요 지문 12"
+   "subtopic": "중요 지문 12",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c08-s01",
+     "chapterKey": "sfmb-c08",
+     "label": "점유의 모습"
+    }
+   ]
   },
   {
    "number": "233",
@@ -6537,7 +8393,15 @@
    "theoryChapterKey": "sfmb-c08",
    "printedNumber": 13,
    "oxBox": 22,
-   "subtopic": "중요 지문 13"
+   "subtopic": "중요 지문 13",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c08-s02",
+     "chapterKey": "sfmb-c08",
+     "label": "점유자와 회복자와의 관계"
+    }
+   ]
   },
   {
    "number": "234",
@@ -6565,7 +8429,15 @@
    "theoryChapterKey": "sfmb-c08",
    "printedNumber": 14,
    "oxBox": 22,
-   "subtopic": "중요 지문 14"
+   "subtopic": "중요 지문 14",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c09-s03",
+     "chapterKey": "sfmb-c09",
+     "label": "공동소유"
+    }
+   ]
   },
   {
    "number": "235",
@@ -6593,7 +8465,15 @@
    "theoryChapterKey": "sfmb-c09",
    "printedNumber": 1,
    "oxBox": 24,
-   "subtopic": "중요 지문 01"
+   "subtopic": "중요 지문 01",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c09-s01",
+     "chapterKey": "sfmb-c09",
+     "label": "상린관계"
+    }
+   ]
   },
   {
    "number": "236",
@@ -6621,7 +8501,15 @@
    "theoryChapterKey": "sfmb-c09",
    "printedNumber": 2,
    "oxBox": 24,
-   "subtopic": "중요 지문 02"
+   "subtopic": "중요 지문 02",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c09-s01",
+     "chapterKey": "sfmb-c09",
+     "label": "상린관계"
+    }
+   ]
   },
   {
    "number": "237",
@@ -6649,7 +8537,15 @@
    "theoryChapterKey": "sfmb-c09",
    "printedNumber": 3,
    "oxBox": 24,
-   "subtopic": "중요 지문 03"
+   "subtopic": "중요 지문 03",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c09-s01",
+     "chapterKey": "sfmb-c09",
+     "label": "상린관계"
+    }
+   ]
   },
   {
    "number": "238",
@@ -6677,7 +8573,15 @@
    "theoryChapterKey": "sfmb-c09",
    "printedNumber": 4,
    "oxBox": 24,
-   "subtopic": "중요 지문 04"
+   "subtopic": "중요 지문 04",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c09-s01",
+     "chapterKey": "sfmb-c09",
+     "label": "상린관계"
+    }
+   ]
   },
   {
    "number": "239",
@@ -6705,7 +8609,15 @@
    "theoryChapterKey": "sfmb-c09",
    "printedNumber": 5,
    "oxBox": 24,
-   "subtopic": "중요 지문 05"
+   "subtopic": "중요 지문 05",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c09-s01",
+     "chapterKey": "sfmb-c09",
+     "label": "상린관계"
+    }
+   ]
   },
   {
    "number": "240",
@@ -6733,7 +8645,15 @@
    "theoryChapterKey": "sfmb-c09",
    "printedNumber": 6,
    "oxBox": 24,
-   "subtopic": "중요 지문 06"
+   "subtopic": "중요 지문 06",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c09-s02",
+     "chapterKey": "sfmb-c09",
+     "label": "취득시효"
+    }
+   ]
   },
   {
    "number": "241",
@@ -6761,7 +8681,15 @@
    "theoryChapterKey": "sfmb-c09",
    "printedNumber": 7,
    "oxBox": 24,
-   "subtopic": "중요 지문 07"
+   "subtopic": "중요 지문 07",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c09-s02",
+     "chapterKey": "sfmb-c09",
+     "label": "취득시효"
+    }
+   ]
   },
   {
    "number": "242",
@@ -6789,7 +8717,15 @@
    "theoryChapterKey": "sfmb-c09",
    "printedNumber": 8,
    "oxBox": 24,
-   "subtopic": "중요 지문 08"
+   "subtopic": "중요 지문 08",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-hangwon-sd",
+     "blockId": "civ-ch14-s05",
+     "chapterKey": "civ-ch14",
+     "label": "선의취득()-무권리자로 부의취득"
+    }
+   ]
   },
   {
    "number": "243",
@@ -6817,7 +8753,15 @@
    "theoryChapterKey": "sfmb-c09",
    "printedNumber": 9,
    "oxBox": 24,
-   "subtopic": "중요 지문 09"
+   "subtopic": "중요 지문 09",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-hangwon-sd",
+     "blockId": "civ-ch14-s06",
+     "chapterKey": "civ-ch14",
+     "label": "첨부(부합,혼화,가공)"
+    }
+   ]
   },
   {
    "number": "244",
@@ -6845,7 +8789,15 @@
    "theoryChapterKey": "sfmb-c09",
    "printedNumber": 10,
    "oxBox": 24,
-   "subtopic": "중요 지문 10"
+   "subtopic": "중요 지문 10",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-hangwon-sd",
+     "blockId": "civ-ch15-s02",
+     "chapterKey": "civ-ch15",
+     "label": "타인의 토지를 사용"
+    }
+   ]
   },
   {
    "number": "245",
@@ -6873,7 +8825,15 @@
    "theoryChapterKey": "sfmb-c09",
    "printedNumber": 11,
    "oxBox": 24,
-   "subtopic": "중요 지문 11"
+   "subtopic": "중요 지문 11",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c09-s02",
+     "chapterKey": "sfmb-c09",
+     "label": "취득시효"
+    }
+   ]
   },
   {
    "number": "246",
@@ -6901,7 +8861,15 @@
    "theoryChapterKey": "sfmb-c09",
    "printedNumber": 12,
    "oxBox": 24,
-   "subtopic": "중요 지문 12"
+   "subtopic": "중요 지문 12",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c09-s02",
+     "chapterKey": "sfmb-c09",
+     "label": "취득시효"
+    }
+   ]
   },
   {
    "number": "247",
@@ -6929,7 +8897,15 @@
    "theoryChapterKey": "sfmb-c09",
    "printedNumber": 13,
    "oxBox": 24,
-   "subtopic": "중요 지문 13"
+   "subtopic": "중요 지문 13",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-hangwon-sd",
+     "blockId": "civ-ch14-s06",
+     "chapterKey": "civ-ch14",
+     "label": "첨부(부합,혼화,가공)"
+    }
+   ]
   },
   {
    "number": "248",
@@ -6957,7 +8933,15 @@
    "theoryChapterKey": "sfmb-c09",
    "printedNumber": 14,
    "oxBox": 24,
-   "subtopic": "중요 지문 14"
+   "subtopic": "중요 지문 14",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-hangwon-sd",
+     "blockId": "civ-ch14-s06",
+     "chapterKey": "civ-ch14",
+     "label": "첨부(부합,혼화,가공)"
+    }
+   ]
   },
   {
    "number": "249",
@@ -6985,7 +8969,15 @@
    "theoryChapterKey": "sfmb-c09",
    "printedNumber": 15,
    "oxBox": 24,
-   "subtopic": "중요 지문 15"
+   "subtopic": "중요 지문 15",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-hangwon-sd",
+     "blockId": "civ-ch14-s06",
+     "chapterKey": "civ-ch14",
+     "label": "첨부(부합,혼화,가공)"
+    }
+   ]
   },
   {
    "number": "250",
@@ -7013,7 +9005,15 @@
    "theoryChapterKey": "sfmb-c09",
    "printedNumber": 16,
    "oxBox": 24,
-   "subtopic": "중요 지문 16"
+   "subtopic": "중요 지문 16",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c09-s03",
+     "chapterKey": "sfmb-c09",
+     "label": "공동소유"
+    }
+   ]
   },
   {
    "number": "251",
@@ -7041,7 +9041,15 @@
    "theoryChapterKey": "sfmb-c09",
    "printedNumber": 17,
    "oxBox": 24,
-   "subtopic": "중요 지문 17"
+   "subtopic": "중요 지문 17",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c09-s03",
+     "chapterKey": "sfmb-c09",
+     "label": "공동소유"
+    }
+   ]
   },
   {
    "number": "252",
@@ -7069,7 +9077,15 @@
    "theoryChapterKey": "sfmb-c09",
    "printedNumber": 18,
    "oxBox": 24,
-   "subtopic": "중요 지문 18"
+   "subtopic": "중요 지문 18",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c09-s03",
+     "chapterKey": "sfmb-c09",
+     "label": "공동소유"
+    }
+   ]
   },
   {
    "number": "253",
@@ -7097,7 +9113,15 @@
    "theoryChapterKey": "sfmb-c09",
    "printedNumber": 19,
    "oxBox": 24,
-   "subtopic": "중요 지문 19"
+   "subtopic": "중요 지문 19",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c09-s03",
+     "chapterKey": "sfmb-c09",
+     "label": "공동소유"
+    }
+   ]
   },
   {
    "number": "254",
@@ -7125,7 +9149,15 @@
    "theoryChapterKey": "sfmb-c09",
    "printedNumber": 20,
    "oxBox": 24,
-   "subtopic": "중요 지문 20"
+   "subtopic": "중요 지문 20",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c09-s03",
+     "chapterKey": "sfmb-c09",
+     "label": "공동소유"
+    }
+   ]
   },
   {
    "number": "255",
@@ -7153,7 +9185,15 @@
    "theoryChapterKey": "sfmb-c09",
    "printedNumber": 21,
    "oxBox": 24,
-   "subtopic": "중요 지문 21"
+   "subtopic": "중요 지문 21",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c09-s03",
+     "chapterKey": "sfmb-c09",
+     "label": "공동소유"
+    }
+   ]
   },
   {
    "number": "256",
@@ -7181,7 +9221,15 @@
    "theoryChapterKey": "sfmb-c09",
    "printedNumber": 22,
    "oxBox": 24,
-   "subtopic": "중요 지문 22"
+   "subtopic": "중요 지문 22",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c09-s03",
+     "chapterKey": "sfmb-c09",
+     "label": "공동소유"
+    }
+   ]
   },
   {
    "number": "257",
@@ -7209,7 +9257,15 @@
    "theoryChapterKey": "sfmb-c09",
    "printedNumber": 23,
    "oxBox": 24,
-   "subtopic": "중요 지문 23"
+   "subtopic": "중요 지문 23",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c09-s03",
+     "chapterKey": "sfmb-c09",
+     "label": "공동소유"
+    }
+   ]
   },
   {
    "number": "258",
@@ -7237,7 +9293,15 @@
    "theoryChapterKey": "sfmb-c09",
    "printedNumber": 24,
    "oxBox": 24,
-   "subtopic": "중요 지문 24"
+   "subtopic": "중요 지문 24",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c09-s03",
+     "chapterKey": "sfmb-c09",
+     "label": "공동소유"
+    }
+   ]
   },
   {
    "number": "259",
@@ -7265,7 +9329,15 @@
    "theoryChapterKey": "sfmb-c09",
    "printedNumber": 25,
    "oxBox": 24,
-   "subtopic": "중요 지문 25"
+   "subtopic": "중요 지문 25",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c09-s03",
+     "chapterKey": "sfmb-c09",
+     "label": "공동소유"
+    }
+   ]
   },
   {
    "number": "260",
@@ -7293,7 +9365,15 @@
    "theoryChapterKey": "sfmb-c09",
    "printedNumber": 26,
    "oxBox": 24,
-   "subtopic": "중요 지문 26"
+   "subtopic": "중요 지문 26",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c09-s03",
+     "chapterKey": "sfmb-c09",
+     "label": "공동소유"
+    }
+   ]
   },
   {
    "number": "261",
@@ -7321,7 +9401,15 @@
    "theoryChapterKey": "sfmb-c09",
    "printedNumber": 27,
    "oxBox": 24,
-   "subtopic": "중요 지문 27"
+   "subtopic": "중요 지문 27",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c09-s03",
+     "chapterKey": "sfmb-c09",
+     "label": "공동소유"
+    }
+   ]
   },
   {
    "number": "262",
@@ -7349,7 +9437,15 @@
    "theoryChapterKey": "sfmb-c09",
    "printedNumber": 28,
    "oxBox": 24,
-   "subtopic": "중요 지문 28"
+   "subtopic": "중요 지문 28",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-hangwon-sd",
+     "blockId": "civ-ch22-s03",
+     "chapterKey": "civ-ch22",
+     "label": "명의신탁 약정이 아닌 경우(부동산실명법이 적용되지 않는 경우, 언제나 유효인 경우)"
+    }
+   ]
   },
   {
    "number": "263",
@@ -7377,7 +9473,15 @@
    "theoryChapterKey": "sfmb-c09",
    "printedNumber": 29,
    "oxBox": 24,
-   "subtopic": "중요 지문 29"
+   "subtopic": "중요 지문 29",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c07-s03",
+     "chapterKey": "sfmb-c07",
+     "label": "부동산 물권변동"
+    }
+   ]
   },
   {
    "number": "264",
@@ -7405,7 +9509,15 @@
    "theoryChapterKey": "sfmb-c09",
    "printedNumber": 30,
    "oxBox": 24,
-   "subtopic": "중요 지문 30"
+   "subtopic": "중요 지문 30",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c07-s03",
+     "chapterKey": "sfmb-c07",
+     "label": "부동산 물권변동"
+    }
+   ]
   },
   {
    "number": "265",
@@ -7433,7 +9545,15 @@
    "theoryChapterKey": "sfmb-c10",
    "printedNumber": 1,
    "oxBox": 26,
-   "subtopic": "중요 지문 01"
+   "subtopic": "중요 지문 01",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c10-s01",
+     "chapterKey": "sfmb-c10",
+     "label": "지상권"
+    }
+   ]
   },
   {
    "number": "266",
@@ -7461,7 +9581,15 @@
    "theoryChapterKey": "sfmb-c10",
    "printedNumber": 2,
    "oxBox": 26,
-   "subtopic": "중요 지문 02"
+   "subtopic": "중요 지문 02",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c10-s01",
+     "chapterKey": "sfmb-c10",
+     "label": "지상권"
+    }
+   ]
   },
   {
    "number": "267",
@@ -7489,7 +9617,15 @@
    "theoryChapterKey": "sfmb-c10",
    "printedNumber": 3,
    "oxBox": 26,
-   "subtopic": "중요 지문 03"
+   "subtopic": "중요 지문 03",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-hangwon-sd",
+     "blockId": "civ-ch15-s09",
+     "chapterKey": "civ-ch15",
+     "label": "지료지급 의무"
+    }
+   ]
   },
   {
    "number": "268",
@@ -7517,7 +9653,15 @@
    "theoryChapterKey": "sfmb-c10",
    "printedNumber": 4,
    "oxBox": 26,
-   "subtopic": "중요 지문 04"
+   "subtopic": "중요 지문 04",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c10-s01",
+     "chapterKey": "sfmb-c10",
+     "label": "지상권"
+    }
+   ]
   },
   {
    "number": "269",
@@ -7545,7 +9689,15 @@
    "theoryChapterKey": "sfmb-c10",
    "printedNumber": 5,
    "oxBox": 26,
-   "subtopic": "중요 지문 05"
+   "subtopic": "중요 지문 05",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c10-s01",
+     "chapterKey": "sfmb-c10",
+     "label": "지상권"
+    }
+   ]
   },
   {
    "number": "270",
@@ -7573,7 +9725,15 @@
    "theoryChapterKey": "sfmb-c10",
    "printedNumber": 6,
    "oxBox": 26,
-   "subtopic": "중요 지문 06"
+   "subtopic": "중요 지문 06",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c10-s01",
+     "chapterKey": "sfmb-c10",
+     "label": "지상권"
+    }
+   ]
   },
   {
    "number": "271",
@@ -7601,7 +9761,15 @@
    "theoryChapterKey": "sfmb-c10",
    "printedNumber": 7,
    "oxBox": 26,
-   "subtopic": "중요 지문 07"
+   "subtopic": "중요 지문 07",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c10-s01",
+     "chapterKey": "sfmb-c10",
+     "label": "지상권"
+    }
+   ]
   },
   {
    "number": "272",
@@ -7629,7 +9797,15 @@
    "theoryChapterKey": "sfmb-c10",
    "printedNumber": 8,
    "oxBox": 26,
-   "subtopic": "중요 지문 08"
+   "subtopic": "중요 지문 08",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c10-s01",
+     "chapterKey": "sfmb-c10",
+     "label": "지상권"
+    }
+   ]
   },
   {
    "number": "273",
@@ -7657,7 +9833,15 @@
    "theoryChapterKey": "sfmb-c10",
    "printedNumber": 9,
    "oxBox": 26,
-   "subtopic": "중요 지문 09"
+   "subtopic": "중요 지문 09",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c10-s01",
+     "chapterKey": "sfmb-c10",
+     "label": "지상권"
+    }
+   ]
   },
   {
    "number": "274",
@@ -7685,7 +9869,15 @@
    "theoryChapterKey": "sfmb-c10",
    "printedNumber": 10,
    "oxBox": 26,
-   "subtopic": "중요 지문 10"
+   "subtopic": "중요 지문 10",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c10-s01",
+     "chapterKey": "sfmb-c10",
+     "label": "지상권"
+    }
+   ]
   },
   {
    "number": "275",
@@ -7713,7 +9905,15 @@
    "theoryChapterKey": "sfmb-c10",
    "printedNumber": 11,
    "oxBox": 26,
-   "subtopic": "중요 지문 11"
+   "subtopic": "중요 지문 11",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-hangwon-sd",
+     "blockId": "civ-ch15-s23",
+     "chapterKey": "civ-ch15",
+     "label": "관습상 법정지상권 성립 후 법률관계"
+    }
+   ]
   },
   {
    "number": "276",
@@ -7741,7 +9941,15 @@
    "theoryChapterKey": "sfmb-c10",
    "printedNumber": 12,
    "oxBox": 26,
-   "subtopic": "중요 지문 12"
+   "subtopic": "중요 지문 12",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c10-s02",
+     "chapterKey": "sfmb-c10",
+     "label": "지역권"
+    }
+   ]
   },
   {
    "number": "277",
@@ -7769,7 +9977,15 @@
    "theoryChapterKey": "sfmb-c10",
    "printedNumber": 13,
    "oxBox": 26,
-   "subtopic": "중요 지문 13"
+   "subtopic": "중요 지문 13",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c10-s01",
+     "chapterKey": "sfmb-c10",
+     "label": "지상권"
+    }
+   ]
   },
   {
    "number": "278",
@@ -7797,7 +10013,15 @@
    "theoryChapterKey": "sfmb-c10",
    "printedNumber": 14,
    "oxBox": 26,
-   "subtopic": "중요 지문 14"
+   "subtopic": "중요 지문 14",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c10-s02",
+     "chapterKey": "sfmb-c10",
+     "label": "지역권"
+    }
+   ]
   },
   {
    "number": "279",
@@ -7825,7 +10049,15 @@
    "theoryChapterKey": "sfmb-c10",
    "printedNumber": 15,
    "oxBox": 26,
-   "subtopic": "중요 지문 15"
+   "subtopic": "중요 지문 15",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c10-s02",
+     "chapterKey": "sfmb-c10",
+     "label": "지역권"
+    }
+   ]
   },
   {
    "number": "280",
@@ -7853,7 +10085,15 @@
    "theoryChapterKey": "sfmb-c10",
    "printedNumber": 16,
    "oxBox": 26,
-   "subtopic": "중요 지문 16"
+   "subtopic": "중요 지문 16",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c10-s02",
+     "chapterKey": "sfmb-c10",
+     "label": "지역권"
+    }
+   ]
   },
   {
    "number": "281",
@@ -7881,7 +10121,15 @@
    "theoryChapterKey": "sfmb-c10",
    "printedNumber": 17,
    "oxBox": 26,
-   "subtopic": "중요 지문 17"
+   "subtopic": "중요 지문 17",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c10-s02",
+     "chapterKey": "sfmb-c10",
+     "label": "지역권"
+    }
+   ]
   },
   {
    "number": "282",
@@ -7909,7 +10157,15 @@
    "theoryChapterKey": "sfmb-c10",
    "printedNumber": 18,
    "oxBox": 26,
-   "subtopic": "중요 지문 18"
+   "subtopic": "중요 지문 18",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c10-s03",
+     "chapterKey": "sfmb-c10",
+     "label": "전세권"
+    }
+   ]
   },
   {
    "number": "283",
@@ -7937,7 +10193,15 @@
    "theoryChapterKey": "sfmb-c10",
    "printedNumber": 19,
    "oxBox": 26,
-   "subtopic": "중요 지문 19"
+   "subtopic": "중요 지문 19",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c10-s03",
+     "chapterKey": "sfmb-c10",
+     "label": "전세권"
+    }
+   ]
   },
   {
    "number": "284",
@@ -7965,7 +10229,15 @@
    "theoryChapterKey": "sfmb-c10",
    "printedNumber": 20,
    "oxBox": 26,
-   "subtopic": "중요 지문 20"
+   "subtopic": "중요 지문 20",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c10-s03",
+     "chapterKey": "sfmb-c10",
+     "label": "전세권"
+    }
+   ]
   },
   {
    "number": "285",
@@ -7993,7 +10265,15 @@
    "theoryChapterKey": "sfmb-c10",
    "printedNumber": 21,
    "oxBox": 26,
-   "subtopic": "중요 지문 21"
+   "subtopic": "중요 지문 21",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c10-s03",
+     "chapterKey": "sfmb-c10",
+     "label": "전세권"
+    }
+   ]
   },
   {
    "number": "286",
@@ -8021,7 +10301,15 @@
    "theoryChapterKey": "sfmb-c10",
    "printedNumber": 22,
    "oxBox": 26,
-   "subtopic": "중요 지문 22"
+   "subtopic": "중요 지문 22",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c10-s03",
+     "chapterKey": "sfmb-c10",
+     "label": "전세권"
+    }
+   ]
   },
   {
    "number": "287",
@@ -8049,7 +10337,15 @@
    "theoryChapterKey": "sfmb-c10",
    "printedNumber": 23,
    "oxBox": 26,
-   "subtopic": "중요 지문 23"
+   "subtopic": "중요 지문 23",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c10-s01",
+     "chapterKey": "sfmb-c10",
+     "label": "지상권"
+    }
+   ]
   },
   {
    "number": "288",
@@ -8077,7 +10373,15 @@
    "theoryChapterKey": "sfmb-c10",
    "printedNumber": 24,
    "oxBox": 26,
-   "subtopic": "중요 지문 24"
+   "subtopic": "중요 지문 24",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-hangwon-sd",
+     "blockId": "civ-ch17-s04",
+     "chapterKey": "civ-ch17",
+     "label": "전세금의 지급"
+    }
+   ]
   },
   {
    "number": "289",
@@ -8105,7 +10409,15 @@
    "theoryChapterKey": "sfmb-c10",
    "printedNumber": 25,
    "oxBox": 26,
-   "subtopic": "중요 지문 25"
+   "subtopic": "중요 지문 25",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c10-s03",
+     "chapterKey": "sfmb-c10",
+     "label": "전세권"
+    }
+   ]
   },
   {
    "number": "290",
@@ -8133,7 +10445,15 @@
    "theoryChapterKey": "sfmb-c10",
    "printedNumber": 26,
    "oxBox": 26,
-   "subtopic": "중요 지문 26"
+   "subtopic": "중요 지문 26",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c10-s03",
+     "chapterKey": "sfmb-c10",
+     "label": "전세권"
+    }
+   ]
   },
   {
    "number": "291",
@@ -8161,7 +10481,15 @@
    "theoryChapterKey": "sfmb-c11",
    "printedNumber": 1,
    "oxBox": 28,
-   "subtopic": "중요 지문 01"
+   "subtopic": "중요 지문 01",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c11-s01",
+     "chapterKey": "sfmb-c11",
+     "label": "유치권"
+    }
+   ]
   },
   {
    "number": "292",
@@ -8189,7 +10517,15 @@
    "theoryChapterKey": "sfmb-c11",
    "printedNumber": 2,
    "oxBox": 28,
-   "subtopic": "중요 지문 02"
+   "subtopic": "중요 지문 02",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c11-s01",
+     "chapterKey": "sfmb-c11",
+     "label": "유치권"
+    }
+   ]
   },
   {
    "number": "293",
@@ -8217,7 +10553,15 @@
    "theoryChapterKey": "sfmb-c11",
    "printedNumber": 3,
    "oxBox": 28,
-   "subtopic": "중요 지문 03"
+   "subtopic": "중요 지문 03",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c11-s01",
+     "chapterKey": "sfmb-c11",
+     "label": "유치권"
+    }
+   ]
   },
   {
    "number": "294",
@@ -8245,7 +10589,15 @@
    "theoryChapterKey": "sfmb-c11",
    "printedNumber": 4,
    "oxBox": 28,
-   "subtopic": "중요 지문 04"
+   "subtopic": "중요 지문 04",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c11-s01",
+     "chapterKey": "sfmb-c11",
+     "label": "유치권"
+    }
+   ]
   },
   {
    "number": "295",
@@ -8273,7 +10625,15 @@
    "theoryChapterKey": "sfmb-c11",
    "printedNumber": 5,
    "oxBox": 28,
-   "subtopic": "중요 지문 05"
+   "subtopic": "중요 지문 05",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c11-s01",
+     "chapterKey": "sfmb-c11",
+     "label": "유치권"
+    }
+   ]
   },
   {
    "number": "296",
@@ -8301,7 +10661,15 @@
    "theoryChapterKey": "sfmb-c11",
    "printedNumber": 6,
    "oxBox": 28,
-   "subtopic": "중요 지문 06"
+   "subtopic": "중요 지문 06",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c11-s01",
+     "chapterKey": "sfmb-c11",
+     "label": "유치권"
+    }
+   ]
   },
   {
    "number": "297",
@@ -8329,7 +10697,15 @@
    "theoryChapterKey": "sfmb-c11",
    "printedNumber": 7,
    "oxBox": 28,
-   "subtopic": "중요 지문 07"
+   "subtopic": "중요 지문 07",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c11-s01",
+     "chapterKey": "sfmb-c11",
+     "label": "유치권"
+    }
+   ]
   },
   {
    "number": "298",
@@ -8357,7 +10733,15 @@
    "theoryChapterKey": "sfmb-c11",
    "printedNumber": 8,
    "oxBox": 28,
-   "subtopic": "중요 지문 08"
+   "subtopic": "중요 지문 08",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c11-s01",
+     "chapterKey": "sfmb-c11",
+     "label": "유치권"
+    }
+   ]
   },
   {
    "number": "299",
@@ -8385,7 +10769,15 @@
    "theoryChapterKey": "sfmb-c11",
    "printedNumber": 9,
    "oxBox": 28,
-   "subtopic": "중요 지문 09"
+   "subtopic": "중요 지문 09",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c11-s01",
+     "chapterKey": "sfmb-c11",
+     "label": "유치권"
+    }
+   ]
   },
   {
    "number": "300",
@@ -8413,7 +10805,15 @@
    "theoryChapterKey": "sfmb-c11",
    "printedNumber": 10,
    "oxBox": 28,
-   "subtopic": "중요 지문 10"
+   "subtopic": "중요 지문 10",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c11-s01",
+     "chapterKey": "sfmb-c11",
+     "label": "유치권"
+    }
+   ]
   },
   {
    "number": "301",
@@ -8441,7 +10841,15 @@
    "theoryChapterKey": "sfmb-c11",
    "printedNumber": 11,
    "oxBox": 28,
-   "subtopic": "중요 지문 11"
+   "subtopic": "중요 지문 11",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c11-s01",
+     "chapterKey": "sfmb-c11",
+     "label": "유치권"
+    }
+   ]
   },
   {
    "number": "302",
@@ -8469,7 +10877,15 @@
    "theoryChapterKey": "sfmb-c11",
    "printedNumber": 12,
    "oxBox": 28,
-   "subtopic": "중요 지문 12"
+   "subtopic": "중요 지문 12",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c11-s01",
+     "chapterKey": "sfmb-c11",
+     "label": "유치권"
+    }
+   ]
   },
   {
    "number": "303",
@@ -8497,7 +10913,15 @@
    "theoryChapterKey": "sfmb-c11",
    "printedNumber": 13,
    "oxBox": 28,
-   "subtopic": "중요 지문 13"
+   "subtopic": "중요 지문 13",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c11-s02",
+     "chapterKey": "sfmb-c11",
+     "label": "질권"
+    }
+   ]
   },
   {
    "number": "304",
@@ -8525,7 +10949,15 @@
    "theoryChapterKey": "sfmb-c11",
    "printedNumber": 14,
    "oxBox": 28,
-   "subtopic": "중요 지문 14"
+   "subtopic": "중요 지문 14",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c11-s02",
+     "chapterKey": "sfmb-c11",
+     "label": "질권"
+    }
+   ]
   },
   {
    "number": "305",
@@ -8553,7 +10985,15 @@
    "theoryChapterKey": "sfmb-c11",
    "printedNumber": 15,
    "oxBox": 28,
-   "subtopic": "중요 지문 15"
+   "subtopic": "중요 지문 15",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c11-s03",
+     "chapterKey": "sfmb-c11",
+     "label": "저당권"
+    }
+   ]
   },
   {
    "number": "306",
@@ -8581,7 +11021,15 @@
    "theoryChapterKey": "sfmb-c11",
    "printedNumber": 16,
    "oxBox": 28,
-   "subtopic": "중요 지문 16"
+   "subtopic": "중요 지문 16",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c11-s03",
+     "chapterKey": "sfmb-c11",
+     "label": "저당권"
+    }
+   ]
   },
   {
    "number": "307",
@@ -8609,7 +11057,15 @@
    "theoryChapterKey": "sfmb-c11",
    "printedNumber": 17,
    "oxBox": 28,
-   "subtopic": "중요 지문 17"
+   "subtopic": "중요 지문 17",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c11-s05",
+     "chapterKey": "sfmb-c11",
+     "label": "근저당"
+    }
+   ]
   },
   {
    "number": "308",
@@ -8637,7 +11093,15 @@
    "theoryChapterKey": "sfmb-c11",
    "printedNumber": 18,
    "oxBox": 28,
-   "subtopic": "중요 지문 18"
+   "subtopic": "중요 지문 18",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c11-s03",
+     "chapterKey": "sfmb-c11",
+     "label": "저당권"
+    }
+   ]
   },
   {
    "number": "309",
@@ -8665,7 +11129,15 @@
    "theoryChapterKey": "sfmb-c11",
    "printedNumber": 19,
    "oxBox": 28,
-   "subtopic": "중요 지문 19"
+   "subtopic": "중요 지문 19",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c11-s03",
+     "chapterKey": "sfmb-c11",
+     "label": "저당권"
+    }
+   ]
   },
   {
    "number": "310",
@@ -8693,7 +11165,15 @@
    "theoryChapterKey": "sfmb-c11",
    "printedNumber": 20,
    "oxBox": 28,
-   "subtopic": "중요 지문 20"
+   "subtopic": "중요 지문 20",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c11-s03",
+     "chapterKey": "sfmb-c11",
+     "label": "저당권"
+    }
+   ]
   },
   {
    "number": "311",
@@ -8721,7 +11201,15 @@
    "theoryChapterKey": "sfmb-c11",
    "printedNumber": 21,
    "oxBox": 28,
-   "subtopic": "중요 지문 21"
+   "subtopic": "중요 지문 21",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c11-s03",
+     "chapterKey": "sfmb-c11",
+     "label": "저당권"
+    }
+   ]
   },
   {
    "number": "312",
@@ -8749,7 +11237,15 @@
    "theoryChapterKey": "sfmb-c11",
    "printedNumber": 22,
    "oxBox": 28,
-   "subtopic": "중요 지문 22"
+   "subtopic": "중요 지문 22",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c11-s03",
+     "chapterKey": "sfmb-c11",
+     "label": "저당권"
+    }
+   ]
   },
   {
    "number": "313",
@@ -8777,7 +11273,15 @@
    "theoryChapterKey": "sfmb-c11",
    "printedNumber": 23,
    "oxBox": 28,
-   "subtopic": "중요 지문 23"
+   "subtopic": "중요 지문 23",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c11-s03",
+     "chapterKey": "sfmb-c11",
+     "label": "저당권"
+    }
+   ]
   },
   {
    "number": "314",
@@ -8805,7 +11309,15 @@
    "theoryChapterKey": "sfmb-c11",
    "printedNumber": 24,
    "oxBox": 28,
-   "subtopic": "중요 지문 24"
+   "subtopic": "중요 지문 24",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c11-s03",
+     "chapterKey": "sfmb-c11",
+     "label": "저당권"
+    }
+   ]
   },
   {
    "number": "315",
@@ -8833,7 +11345,15 @@
    "theoryChapterKey": "sfmb-c11",
    "printedNumber": 25,
    "oxBox": 28,
-   "subtopic": "중요 지문 25"
+   "subtopic": "중요 지문 25",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c11-s05",
+     "chapterKey": "sfmb-c11",
+     "label": "근저당"
+    }
+   ]
   },
   {
    "number": "316",
@@ -8861,7 +11381,15 @@
    "theoryChapterKey": "sfmb-c11",
    "printedNumber": 26,
    "oxBox": 28,
-   "subtopic": "중요 지문 26"
+   "subtopic": "중요 지문 26",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c11-s05",
+     "chapterKey": "sfmb-c11",
+     "label": "근저당"
+    }
+   ]
   },
   {
    "number": "317",
@@ -8889,7 +11417,15 @@
    "theoryChapterKey": "sfmb-c11",
    "printedNumber": 27,
    "oxBox": 28,
-   "subtopic": "중요 지문 27"
+   "subtopic": "중요 지문 27",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c11-s05",
+     "chapterKey": "sfmb-c11",
+     "label": "근저당"
+    }
+   ]
   },
   {
    "number": "318",
@@ -8917,7 +11453,15 @@
    "theoryChapterKey": "sfmb-c11",
    "printedNumber": 28,
    "oxBox": 28,
-   "subtopic": "중요 지문 28"
+   "subtopic": "중요 지문 28",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-hangwon-sd",
+     "blockId": "civ-ch24-s01-t02",
+     "chapterKey": "civ-ch24",
+     "label": "제3장 가등기담보 등에 관한 법률 - 서설"
+    }
+   ]
   },
   {
    "number": "319",
@@ -8945,7 +11489,15 @@
    "theoryChapterKey": "sfmb-c11",
    "printedNumber": 29,
    "oxBox": 28,
-   "subtopic": "중요 지문 29"
+   "subtopic": "중요 지문 29",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c11-s02",
+     "chapterKey": "sfmb-c11",
+     "label": "질권"
+    }
+   ]
   },
   {
    "number": "320",
@@ -8973,7 +11525,15 @@
    "theoryChapterKey": "sfmb-c11",
    "printedNumber": 30,
    "oxBox": 28,
-   "subtopic": "중요 지문 30"
+   "subtopic": "중요 지문 30",
+   "theoryRefs": [
+    {
+     "bookId": "theory-minbeop-summary-sf",
+     "blockId": "sfmb-c11-s04",
+     "chapterKey": "sfmb-c11",
+     "label": "공동저당"
+    }
+   ]
   }
  ],
  "theoryBlocks": [],

@@ -608,7 +608,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-final-acc-2026-1-24",
-     "chapterKey": "acc26-ch02"
+     "blockId": "T2-001",
+     "chapterKey": "acc26-ch02",
+     "label": "논점 2-9 자본과 자본유지개념"
     }
    ]
   },
@@ -640,7 +642,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-final-acc-2026-1-24",
-     "chapterKey": "acc26-ch02"
+     "blockId": "T2-001",
+     "chapterKey": "acc26-ch02",
+     "label": "논점 2-9 자본과 자본유지개념"
     }
    ]
   },
@@ -898,7 +902,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-final-acc-2026-1-24",
-     "chapterKey": "acc26-ch02"
+     "blockId": "T2-001",
+     "chapterKey": "acc26-ch02",
+     "label": "논점 2-9 자본과 자본유지개념"
     }
    ]
   },
@@ -975,7 +981,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-final-acc-2026-1-24",
-     "chapterKey": "acc26-ch02"
+     "blockId": "T2-001",
+     "chapterKey": "acc26-ch02",
+     "label": "논점 2-9 자본과 자본유지개념"
     }
    ]
   },
@@ -1378,7 +1386,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-final-acc-2026-1-24",
-     "chapterKey": "acc26-ch02"
+     "blockId": "T2-001",
+     "chapterKey": "acc26-ch02",
+     "label": "논점 2-9 자본과 자본유지개념"
     }
    ]
   },
@@ -1651,7 +1661,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-final-acc-2026-1-24",
-     "chapterKey": "acc26-ch02"
+     "blockId": "T2-001",
+     "chapterKey": "acc26-ch02",
+     "label": "논점 2-9 자본과 자본유지개념"
     }
    ]
   },
@@ -8338,7 +8350,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-final-acc-2026-1-24",
-     "chapterKey": "acc26-ch06"
+     "blockId": "T6-006",
+     "chapterKey": "acc26-ch06",
+     "label": "논점 6-1 고객에게 지급할 대가"
     }
    ]
   },
@@ -12037,7 +12051,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-final-acc-2026-1-24",
-     "chapterKey": "acc26-ch08"
+     "blockId": "T8-018",
+     "chapterKey": "acc26-ch08",
+     "label": "논점 8-1 재고자산의 취득원가"
     }
    ]
   },
@@ -13083,7 +13099,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-final-acc1-obj",
-     "chapterKey": "acc1obj-ch08"
+     "blockId": "T3-013",
+     "chapterKey": "acc1obj-ch08",
+     "label": "논점 8-3 재고자산의 감모손실과 평가손실"
     }
    ]
   },
@@ -16043,7 +16061,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-final-acc1-obj",
-     "chapterKey": "acc1obj-ch08"
+     "blockId": "T3-010",
+     "chapterKey": "acc1obj-ch08",
+     "label": "재고자산"
     }
    ]
   },
@@ -28184,7 +28204,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-final-acc-2026-1-24",
-     "chapterKey": "acc26-ch10"
+     "blockId": "T10-033",
+     "chapterKey": "acc26-ch10",
+     "label": "논점 10-1 무형자산의 일반"
     }
    ]
   },
@@ -28765,7 +28787,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-final-acc-2026-1-24",
-     "chapterKey": "acc26-ch10"
+     "blockId": "T10-033",
+     "chapterKey": "acc26-ch10",
+     "label": "논점 10-1 무형자산의 일반"
     }
    ]
   },
@@ -29223,7 +29247,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-final-acc1-obj",
-     "chapterKey": "acc1obj-ch10"
+     "blockId": "T5-030",
+     "chapterKey": "acc1obj-ch10",
+     "label": "무형자산"
     }
    ]
   },
@@ -30208,7 +30234,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-final-acc1-obj",
-     "chapterKey": "acc1obj-ch10"
+     "blockId": "T5-030",
+     "chapterKey": "acc1obj-ch10",
+     "label": "무형자산"
     }
    ]
   },
@@ -30241,7 +30269,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-final-acc1-obj",
-     "chapterKey": "acc1obj-ch10"
+     "blockId": "T5-030",
+     "chapterKey": "acc1obj-ch10",
+     "label": "무형자산"
     }
    ]
   },
@@ -30820,7 +30850,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-final-acc1-obj",
-     "chapterKey": "acc1obj-ch10"
+     "blockId": "T5-030",
+     "chapterKey": "acc1obj-ch10",
+     "label": "무형자산"
     }
    ]
   },
@@ -37208,7 +37240,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-final-acc1-obj",
-     "chapterKey": "acc1obj-ch13"
+     "blockId": "T7-039",
+     "chapterKey": "acc1obj-ch13",
+     "label": "금융부채와 사채"
     }
    ]
   },
@@ -43325,7 +43359,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-final-acc-2026-1-24",
-     "chapterKey": "acc26-ch15"
+     "blockId": "T15-048",
+     "chapterKey": "acc26-ch15",
+     "label": "논점 15-1 배당금"
     }
    ]
   },
@@ -44771,7 +44807,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-final-acc1-obj",
-     "chapterKey": "acc1obj-ch15"
+     "blockId": "T9-050",
+     "chapterKey": "acc1obj-ch15",
+     "label": "자본"
     }
    ]
   },
@@ -45365,7 +45403,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-final-acc1-obj",
-     "chapterKey": "acc1obj-ch15"
+     "blockId": "T9-050",
+     "chapterKey": "acc1obj-ch15",
+     "label": "자본"
     }
    ]
   },
@@ -45584,7 +45624,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-final-acc1-obj",
-     "chapterKey": "acc1obj-ch15"
+     "blockId": "T9-050",
+     "chapterKey": "acc1obj-ch15",
+     "label": "자본"
     }
    ]
   },
@@ -51776,7 +51818,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-final-acc1-obj",
-     "chapterKey": "acc1obj-ch21"
+     "blockId": "T10-057",
+     "chapterKey": "acc1obj-ch21",
+     "label": "투자부동산"
     }
    ]
   },
@@ -52277,7 +52321,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-final-acc1-obj",
-     "chapterKey": "acc1obj-ch21"
+     "blockId": "T10-057",
+     "chapterKey": "acc1obj-ch21",
+     "label": "투자부동산"
     }
    ]
   },
@@ -87519,7 +87565,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-final-acc-2026-1-24",
-     "chapterKey": "acc26-ch02"
+     "blockId": "T2-001",
+     "chapterKey": "acc26-ch02",
+     "label": "논점 2-9 자본과 자본유지개념"
     }
    ]
   },
@@ -105328,7 +105376,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-final-acc1-obj",
-     "chapterKey": "acc1obj-ch08"
+     "blockId": "T3-012",
+     "chapterKey": "acc1obj-ch08",
+     "label": "논점 8-2 재고자산의 수량 및 단가결정"
     }
    ]
   },

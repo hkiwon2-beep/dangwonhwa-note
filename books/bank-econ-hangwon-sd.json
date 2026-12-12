@@ -13815,10 +13815,10 @@
      "label": "논점 9-2 리카도의 등가정리"
     },
     {
-     "bookId": "theory-econ-yoon-core",
-     "blockId": "ec-yoon-p2c12-s01",
-     "chapterKey": "ec-yoon-p2c12",
-     "label": "논점 12-1 실업의 개념과 유형"
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "mac-ch04-s06",
+     "chapterKey": "mac-ch04",
+     "label": "정부지출"
     }
    ],
    "alsoInSd": true
@@ -17727,10 +17727,10 @@
    "alsoInSd": true,
    "theoryRefs": [
     {
-     "bookId": "theory-econ-basic-sd",
-     "blockId": "mic-ch08-s03",
-     "chapterKey": "mic-ch08",
-     "label": "인적 소득분배의 측정수단 기술 34회"
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c12-s03",
+     "chapterKey": "ec-yoon-p2c12",
+     "label": "논점 12-3 필립스곡선"
     },
     {
      "bookId": "theory-econ-yoon-core",
@@ -18561,10 +18561,10 @@
    ],
    "theoryRefs": [
     {
-     "bookId": "theory-econ-basic-sd",
-     "blockId": "mic-ch08-s03",
-     "chapterKey": "mic-ch08",
-     "label": "인적 소득분배의 측정수단 기술 34회"
+     "bookId": "theory-econ-yoon-core",
+     "blockId": "ec-yoon-p2c12-s03",
+     "chapterKey": "ec-yoon-p2c12",
+     "label": "논점 12-3 필립스곡선"
     },
     {
      "bookId": "theory-econ-yoon-core",
@@ -21276,10 +21276,10 @@
    "alsoInSd": true,
    "theoryRefs": [
     {
-     "bookId": "theory-econ-yoon-core",
-     "blockId": "ec-yoon-p2c01-s01",
-     "chapterKey": "ec-yoon-p2c01",
-     "label": "논점 1-1 국내총생산 (GDP)"
+     "bookId": "theory-econ-basic-sd",
+     "blockId": "intl-ch01-s02",
+     "chapterKey": "intl-ch01",
+     "label": "국제무역"
     },
     {
      "bookId": "theory-econ-yoon-core",
@@ -23201,9 +23201,9 @@
    "theoryRefs": [
     {
      "bookId": "theory-econ-yoon-core",
-     "blockId": "ec-yoon-p1c06-s05",
-     "chapterKey": "ec-yoon-p1c06",
-     "label": "논점 6-5 가격소비곡선 (PCC곡선)"
+     "blockId": "ec-yoon-p1c04-s02",
+     "chapterKey": "ec-yoon-p1c04",
+     "label": "논점 4-2 최고가격제"
     },
     {
      "bookId": "theory-econ-yoon-core",
